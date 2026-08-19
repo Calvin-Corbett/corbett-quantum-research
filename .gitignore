@@ -1,0 +1,32 @@
+# Lean build/package cache (includes a full Mathlib checkout)
+lean/.lake/
+lean/build/
+
+# Python
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+*.key
+.claude/settings.local.json
+
+# Local tooling config (not part of the research artifact)
+.claude/
+
+# Downloaded reference material (papers, sources) -- not checked in
+papers/
+downloads/
+*.pdf.bak
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editable duplicate/scratch files
+*(1).py

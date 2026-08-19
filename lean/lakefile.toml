@@ -1,0 +1,10 @@
+name = "corbett"
+defaultTargets = ["Corbett"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "Corbett"
