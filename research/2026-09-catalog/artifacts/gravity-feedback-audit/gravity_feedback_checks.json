@@ -1,0 +1,102 @@
+{
+  "status": "all checks passed",
+  "seed": 20260905,
+  "scope": "Audit of stipulated monitoring and reciprocal feedback; known framework, no physical discovery.",
+  "quantum_channel": {
+    "kernel_cases": 9,
+    "random_joint_states": 90,
+    "maximum_quadrature_error": 4.442974292054376e-16,
+    "minimum_kernel_eigenvalue": -2.755413344689103e-15,
+    "feedback_only_branch_weights": "unchanged in all tested states"
+  },
+  "readable_records": {
+    "maximum_record_density_difference": 5.551115123125783e-17,
+    "claim": "Both preparations have identical accessible-record statistics."
+  },
+  "localization": [
+    {
+      "time_over_noise": 0.5,
+      "trials": 200000,
+      "mean_plus_weight": 0.2006411413477305,
+      "mean_weight_z": 1.333123704686825,
+      "fraction_above_99_percent_certainty": 0.048155,
+      "fraction_classified_plus": 0.11567
+    },
+    {
+      "time_over_noise": 2.0,
+      "trials": 200000,
+      "mean_plus_weight": 0.19939404505987365,
+      "mean_weight_z": -0.7946549563821819,
+      "fraction_above_99_percent_certainty": 0.536425,
+      "fraction_classified_plus": 0.18615
+    },
+    {
+      "time_over_noise": 10.0,
+      "trials": 200000,
+      "mean_plus_weight": 0.200890587997814,
+      "mean_weight_z": 0.9954937042796927,
+      "fraction_above_99_percent_certainty": 0.994235,
+      "fraction_classified_plus": 0.20084
+    }
+  ],
+  "tradeoff": {
+    "parameter_pairs": 2601,
+    "minimum_sampled_product_over_bound": 1.0000056247468936,
+    "exact_symmetric_saturation_gamma_A": 2.0,
+    "exact_symmetric_saturation_gamma_B": 2.0,
+    "hypothetical_test": {
+      "gravity_phase_radians": 1.0,
+      "visibility_A": 0.9,
+      "visibility_B": 0.9,
+      "geometric_mean_log_loss": 0.10536051565782628,
+      "compatible_with_benchmark": false,
+      "measured_data": false
+    },
+    "noise_variance_checks": [
+      {
+        "noise": 0.01,
+        "monitoring_rate": 50.0,
+        "momentum_variance_rate": 0.052899999999999996,
+        "MC_relative_variance_error": 0.00032899461415336617
+      },
+      {
+        "noise": 0.1,
+        "monitoring_rate": 5.0,
+        "momentum_variance_rate": 0.5289999999999999,
+        "MC_relative_variance_error": 0.0007760096199658228
+      },
+      {
+        "noise": 1.0,
+        "monitoring_rate": 0.5,
+        "momentum_variance_rate": 5.289999999999999,
+        "MC_relative_variance_error": 0.0017270054488041087
+      },
+      {
+        "noise": 10.0,
+        "monitoring_rate": 0.05,
+        "momentum_variance_rate": 52.89999999999999,
+        "MC_relative_variance_error": 0.0019429945132392046
+      }
+    ]
+  },
+  "geometry": {
+    "scope": "Hypothetical point-center approximation; no feasibility or experimental exclusion claimed.",
+    "mass_A_kg": 1e-14,
+    "mass_B_kg": 1e-14,
+    "half_separation_A_m": 1e-06,
+    "half_separation_B_m": 1e-06,
+    "center_distance_m": 0.0001,
+    "K_N_per_m": 1.3348599999999996e-26,
+    "lambda_J": 1.3348599999999995e-38,
+    "g_per_s": 0.0001265783873287508,
+    "symmetric_noise_seconds": 3950.121427139014,
+    "dephasing_rate_per_s": 0.0002531567746575016,
+    "coherence_efold_seconds": 3950.121427139014,
+    "force_half_difference_N": 1.3348599999999995e-32,
+    "feedback_momentum_variance_rate": 7.03852868251574e-61,
+    "monitoring_momentum_variance_rate": 7.03852868251574e-61,
+    "total_noise_heating_W": 7.03852868251574e-47,
+    "relative_phase_radians_at_efold": 1.0,
+    "visibility_at_one_radian": 0.36787944117144233
+  }
+}

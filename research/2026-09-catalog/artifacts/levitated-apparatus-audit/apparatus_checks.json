@@ -1,0 +1,98 @@
+{
+  "status": "Published-parameter audit and deterministic calculations; no new experimental data",
+  "source": "https://arxiv.org/pdf/2103.03853",
+  "published": {
+    "rate_units": "Gamma/(2*pi), kHz",
+    "Gamma_tot": 5.5,
+    "Gamma_tot_reported_error": 0.3,
+    "Gamma_meas": 1.33,
+    "Gamma_meas_reported_error": 0.04,
+    "reported_measurement_efficiency": 0.24,
+    "reported_efficiency_error": 0.02
+  },
+  "calculated": {
+    "eta_meas_from_central_rates": 0.24181818181818182,
+    "circular_residual_if_eta_meas_misused_as_eta_d": 0.0,
+    "central_excess_upper_if_only_eta_d_le_1": 4.17,
+    "central_equivalent_explanations": [
+      {
+        "eta_d": 0.24181818181818182,
+        "backaction": 5.5,
+        "excess": 0.0
+      },
+      {
+        "eta_d": 0.3,
+        "backaction": 4.433333333333334,
+        "excess": 1.0666666666666664
+      },
+      {
+        "eta_d": 0.4,
+        "backaction": 3.325,
+        "excess": 2.175
+      },
+      {
+        "eta_d": 1.0,
+        "backaction": 1.33,
+        "excess": 4.17
+      }
+    ]
+  },
+  "sensitivity_only": {
+    "T_rectangle": [
+      4.9,
+      6.1
+    ],
+    "M_rectangle": [
+      1.25,
+      1.4100000000000001
+    ],
+    "is_confidence_region": false,
+    "efficiency_requirements": [
+      {
+        "assumed_unmonitored_ordinary_upper": 0.0,
+        "required_independent_detection_efficiency_lower_strictly_above": 0.28775510204081634
+      },
+      {
+        "assumed_unmonitored_ordinary_upper": 0.2,
+        "required_independent_detection_efficiency_lower_strictly_above": 0.30000000000000004
+      },
+      {
+        "assumed_unmonitored_ordinary_upper": 0.5,
+        "required_independent_detection_efficiency_lower_strictly_above": 0.32045454545454544
+      },
+      {
+        "assumed_unmonitored_ordinary_upper": 1.0,
+        "required_independent_detection_efficiency_lower_strictly_above": 0.36153846153846153
+      }
+    ]
+  },
+  "hypothetical_power_scan": {
+    "assumptions": "fixed optical geometry, Omega proportional sqrt(P), stable eta and constant unmonitored force diffusion",
+    "scaling": [
+      {
+        "power_ratio": 0.81,
+        "frequency_ratio": 0.9,
+        "recoil_phonon_rate_ratio": 0.9,
+        "constant_force_phonon_rate_ratio": 1.1111111111111112
+      },
+      {
+        "power_ratio": 1.0,
+        "frequency_ratio": 1.0,
+        "recoil_phonon_rate_ratio": 1.0,
+        "constant_force_phonon_rate_ratio": 1.0
+      },
+      {
+        "power_ratio": 1.21,
+        "frequency_ratio": 1.1,
+        "recoil_phonon_rate_ratio": 1.0999999999999999,
+        "constant_force_phonon_rate_ratio": 0.9090909090909091
+      }
+    ],
+    "recovered_eta": 0.34999999999999976,
+    "recovered_intercept": 1.4999999999999982,
+    "intercept_means": "collapse plus constant unmonitored ordinary diffusion",
+    "no_collapse_hidden_background_equivalence": true
+  },
+  "checks_passed": true,
+  "verdict": "Platform has relevant controls and readout. Published rates do not by themselves certify collapse or supply the independent efficiency/background bounds needed for positive attribution."
+}

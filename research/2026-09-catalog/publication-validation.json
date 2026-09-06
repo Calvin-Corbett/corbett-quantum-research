@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-06",
+  "scope": "Publication integrity checks and rerun of the two extracted recent scripts; not independent physics review",
+  "recent_script_outputs_match_recorded_with_tolerance": true,
+  "comparison_absolute_tolerance": 1e-10,
+  "comparison_relative_tolerance": 1e-10,
+  "maximum_absolute_numeric_difference": 2.842170943040401e-14,
+  "noise_revival": {
+    "status": "all checks passed; numerical verification, not experiment",
+    "maximum_cross_method_residual": 9.379164112033322e-13
+  },
+  "coupled_noise": {
+    "status": "all verification checks passed; known mechanisms, not new physics",
+    "closed_bath": {
+      "position_variance": 0.5,
+      "max_stationarity_residual": 4.324281737060866e-17,
+      "max_time_covariance_residual": 4.39648317751562e-14,
+      "max_force_covariance_residual": 3.469446951953614e-17
+    },
+    "finite_angle_witness": {
+      "radial_moments": [
+        1,
+        3,
+        10,
+        42,
+        216
+      ],
+      "quadrature_even_moments": [
+        "1",
+        "3/2",
+        "15/4",
+        "105/8",
+        "945/16"
+      ],
+      "first_excited_value": -28,
+      "ground_control_value": 324,
+      "fixed_witness_mixture_threshold": "81/88",
+      "quadrature_integral_error": 1.4210854715202004e-14,
+      "operator_moment_error": 4.268089781464329e-14,
+      "five_angle_identity_relative_error": 1.143573816860822e-15,
+      "four_angle_negative_control_error": 0.02857142857142847
+    }
+  },
+  "historical_suite_rerun": false,
+  "new_experiment": false,
+  "archive_integrity": {
+    "python_files": 26,
+    "json_files": 30,
+    "relative_links": 79,
+    "manifest_entries": 97,
+    "historical_hashes": 11
+  },
+  "status": "passed"
+}

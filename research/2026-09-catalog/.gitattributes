@@ -1,0 +1,4 @@
+# Preserve historical artifact bytes, including original CSV line endings.
+artifacts/** -text -whitespace
+*.pdf binary
+*.png binary

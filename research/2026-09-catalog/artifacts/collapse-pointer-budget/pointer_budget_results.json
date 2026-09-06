@@ -1,0 +1,24 @@
+{
+  "status": "Conditional mathematical benchmark; no data; no novelty established",
+  "assumptions": [
+    "white-noise mass-proportional CSL trajectory law",
+    "two narrow branches; no branch mixing",
+    "deterministic branch mass profiles",
+    "p0=0.5 for deadline results"
+  ],
+  "tau_definition": "integral gamma(t) dt; ensemble coherence ratio = exp(-tau)",
+  "epsilon_branch_weight": 0.01,
+  "target_fraction_at_deadline": 0.99,
+  "required_tau": 4.7179810178164105,
+  "visibility_at_required_tau": 0.008933196317749512,
+  "fraction_at_tau_one": 0.41786263433805365,
+  "ramp_at_same_final_rate_and_deadline": {
+    "tau": 1.5726603392721368,
+    "fraction_dominant": 0.6847538649929426,
+    "required_final_gamma_times_T": 14.153943053449233
+  },
+  "compact_1000_mass_units_rate_ratio": 999999.9999999999,
+  "max_quadrature_moment_error": 4.440892098500626e-16,
+  "moment_cases": 9,
+  "warning": "Finite-time dominance is not exact extinction or permanent absorption."
+}

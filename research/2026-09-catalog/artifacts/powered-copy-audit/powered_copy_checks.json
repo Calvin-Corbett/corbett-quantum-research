@@ -1,0 +1,185 @@
+{
+  "status": "checks passed; model calculations only",
+  "classical_cases": [
+    {
+      "N": 20,
+      "p": 0.2,
+      "frequency": {
+        "mean": 0.1953,
+        "predicted": 0.2,
+        "standard_error": 0.002803263885976616,
+        "z": 1.676617040412019
+      }
+    },
+    {
+      "N": 20,
+      "p": 0.5,
+      "frequency": {
+        "mean": 0.50195,
+        "predicted": 0.5,
+        "standard_error": 0.0035355954090852703,
+        "z": 0.5515336950006142
+      }
+    },
+    {
+      "N": 20,
+      "p": 0.8,
+      "frequency": {
+        "mean": 0.7962,
+        "predicted": 0.8,
+        "standard_error": 0.0028484528579887374,
+        "z": 1.3340575355995765
+      }
+    },
+    {
+      "N": 50,
+      "p": 0.2,
+      "frequency": {
+        "mean": 0.20155,
+        "predicted": 0.2,
+        "standard_error": 0.0028366850748912376,
+        "z": 0.5464124353174541
+      }
+    },
+    {
+      "N": 50,
+      "p": 0.5,
+      "frequency": {
+        "mean": 0.4979,
+        "predicted": 0.5,
+        "standard_error": 0.003535591113268899,
+        "z": 0.5939600855197295
+      }
+    },
+    {
+      "N": 50,
+      "p": 0.8,
+      "frequency": {
+        "mean": 0.79815,
+        "predicted": 0.8,
+        "standard_error": 0.002838262084724221,
+        "z": 0.6518073189776529
+      }
+    },
+    {
+      "N": 50,
+      "p": 0.2,
+      "bias": -0.01,
+      "frequency": {
+        "mean": 0.1322,
+        "predicted": 0.1288491921707078,
+        "standard_error": 0.002395087643958173,
+        "z": 1.3990334916323084
+      }
+    },
+    {
+      "N": 50,
+      "p": 0.2,
+      "bias": 0.01,
+      "frequency": {
+        "mean": 0.28945,
+        "predicted": 0.28676679825060825,
+        "standard_error": 0.0032068596901725565,
+        "z": 0.8367069371991639
+      }
+    }
+  ],
+  "coherence_cases": [
+    {
+      "qubits": 2,
+      "p": 0.5,
+      "phase": 0.0,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": 1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 2,
+      "p": 0.5,
+      "phase": 3.141592653589793,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": -1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 2,
+      "p": 0.2,
+      "phase": 0.0,
+      "coherent_return_fidelity": 0.9999999999999998,
+      "selected_return_fidelity": 0.68,
+      "coherent_global_X_parity": 0.7999999999999999,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 3,
+      "p": 0.5,
+      "phase": 0.0,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": 1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 3,
+      "p": 0.5,
+      "phase": 3.141592653589793,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": -1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 3,
+      "p": 0.2,
+      "phase": 0.0,
+      "coherent_return_fidelity": 0.9999999999999998,
+      "selected_return_fidelity": 0.68,
+      "coherent_global_X_parity": 0.7999999999999999,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 5,
+      "p": 0.5,
+      "phase": 0.0,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": 1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 5,
+      "p": 0.5,
+      "phase": 3.141592653589793,
+      "coherent_return_fidelity": 1.0000000000000004,
+      "selected_return_fidelity": 0.5000000000000001,
+      "coherent_global_X_parity": -1.0000000000000002,
+      "selected_global_X_parity": 0.0
+    },
+    {
+      "qubits": 5,
+      "p": 0.2,
+      "phase": 0.0,
+      "coherent_return_fidelity": 0.9999999999999998,
+      "selected_return_fidelity": 0.68,
+      "coherent_global_X_parity": 0.7999999999999999,
+      "selected_global_X_parity": 0.0
+    }
+  ],
+  "bias_predictions_N_100_p_0_2": [
+    {
+      "bias": -0.01,
+      "probability": 0.07697642029372095
+    },
+    {
+      "bias": 0.0,
+      "probability": 0.2
+    },
+    {
+      "bias": 0.01,
+      "probability": 0.3812870416154276
+    }
+  ],
+  "pulse_gate_error": 2.482534153247273e-16
+}

@@ -1,0 +1,140 @@
+{
+  "status": "all targeted checks passed",
+  "convex_set_cases": [
+    {
+      "dimension": 2,
+      "vertices": 3,
+      "optimizer_success": true,
+      "lower_bound": 0.9036564689094574,
+      "upper_bound": 0.9036564689094575,
+      "gap": 1.1102230246251565e-16
+    },
+    {
+      "dimension": 2,
+      "vertices": 7,
+      "optimizer_success": true,
+      "lower_bound": 0.8309141950658503,
+      "upper_bound": 0.8309142063870538,
+      "gap": 1.1321203530201274e-08
+    },
+    {
+      "dimension": 2,
+      "vertices": 12,
+      "optimizer_success": true,
+      "lower_bound": 0.7966332790388088,
+      "upper_bound": 0.7966332982459805,
+      "gap": 1.920717174197506e-08
+    },
+    {
+      "dimension": 3,
+      "vertices": 3,
+      "optimizer_success": true,
+      "lower_bound": 0.8720282616425267,
+      "upper_bound": 0.8720282617746223,
+      "gap": 1.3209566773753068e-10
+    },
+    {
+      "dimension": 3,
+      "vertices": 7,
+      "optimizer_success": true,
+      "lower_bound": 0.816247475869554,
+      "upper_bound": 0.8162474831084099,
+      "gap": 7.238855848079595e-09
+    },
+    {
+      "dimension": 3,
+      "vertices": 12,
+      "optimizer_success": true,
+      "lower_bound": 0.7509368173935468,
+      "upper_bound": 0.7509368260608756,
+      "gap": 8.667328854627954e-09
+    },
+    {
+      "dimension": 5,
+      "vertices": 3,
+      "optimizer_success": true,
+      "lower_bound": 0.7870649407964505,
+      "upper_bound": 0.787064940831511,
+      "gap": 3.5060510050755056e-11
+    },
+    {
+      "dimension": 5,
+      "vertices": 7,
+      "optimizer_success": true,
+      "lower_bound": 0.7365434821405815,
+      "upper_bound": 0.7365435064638025,
+      "gap": 2.432322099288342e-08
+    },
+    {
+      "dimension": 5,
+      "vertices": 12,
+      "optimizer_success": true,
+      "lower_bound": 0.6421593189338586,
+      "upper_bound": 0.64215933455667,
+      "gap": 1.5622811377902224e-08
+    },
+    {
+      "dimension": 8,
+      "vertices": 3,
+      "optimizer_success": true,
+      "lower_bound": 0.7928009822293367,
+      "upper_bound": 0.792800983050697,
+      "gap": 8.21360313096875e-10
+    },
+    {
+      "dimension": 8,
+      "vertices": 7,
+      "optimizer_success": true,
+      "lower_bound": 0.6810433550070555,
+      "upper_bound": 0.6810434326751234,
+      "gap": 7.766806786602132e-08
+    },
+    {
+      "dimension": 8,
+      "vertices": 12,
+      "optimizer_success": true,
+      "lower_bound": 0.6522601466184278,
+      "upper_bound": 0.6522602275163841,
+      "gap": 8.089795633381414e-08
+    }
+  ],
+  "near_threshold_cases": [
+    {
+      "overlap": 0.5,
+      "mu": 0.75,
+      "pure_witness_value": 0.7499999999999999
+    },
+    {
+      "overlap": 0.1,
+      "mu": 0.55,
+      "pure_witness_value": 0.55
+    },
+    {
+      "overlap": 0.001,
+      "mu": 0.5005,
+      "pure_witness_value": 0.5005
+    },
+    {
+      "overlap": 1e-05,
+      "mu": 0.500005,
+      "pure_witness_value": 0.5000049999999999
+    }
+  ],
+  "largest_gap": 8.089795633381414e-08,
+  "negative_controls": {
+    "unequal_environment_ranks": {
+      "entropy": 0,
+      "projection_distance": 1.0
+    },
+    "nonconvex_two_orthogonal_states": {
+      "maximum_entropy": 0,
+      "best_common_overlap": 0.5,
+      "method": "analytic: min(p,1-p) <= 1/2"
+    },
+    "full_qubit_state_space_at_threshold": {
+      "minimum_largest_eigenvalue": 0.5,
+      "best_pure_worst_overlap": 0,
+      "method": "analytic: choose the state orthogonal to each proposed pure witness"
+    }
+  }
+}

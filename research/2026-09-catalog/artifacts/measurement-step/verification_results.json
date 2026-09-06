@@ -1,0 +1,116 @@
+{
+  "status": "Derived example and checks of established measurement machinery; not a solution or novelty claim.",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "checks": [
+    {
+      "name": "Gaussian instrument trace preservation",
+      "passed": true,
+      "max_error": 4.440892939339144e-16
+    },
+    {
+      "name": "All matrix units give the same dephasing channel at every tested angle",
+      "passed": true,
+      "max_error": 4.440892939339144e-16,
+      "cases": 64
+    },
+    {
+      "name": "Independently assembled Choi matrix is positive",
+      "passed": true,
+      "minimum_eigenvalue": 0.0
+    },
+    {
+      "name": "Actual normalized Kraus outputs match the separately derived likelihood",
+      "passed": true,
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Efficient conditional updates preserve pure states",
+      "passed": true,
+      "max_error": 4.440892098500626e-16
+    },
+    {
+      "name": "Phase-only records do not change outcome weights",
+      "passed": true,
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "Informative records change outcome weights in opposite directions",
+      "passed": true,
+      "weights": [
+        0.10057153747411847,
+        0.8994284625258815
+      ]
+    },
+    {
+      "name": "Entangled reference marginal is unchanged by the local average",
+      "passed": true,
+      "max_error": 2.2205289079859185e-16
+    },
+    {
+      "name": "Numerically integrated record laws preserve Born weights",
+      "passed": true,
+      "max_error": 6.106226635438361e-15
+    },
+    {
+      "name": "Integrated best decision error matches the Gaussian-tail formula",
+      "passed": true,
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Control: missing Kraus normalization is rejected",
+      "passed": true,
+      "detected_error": 0.8221188003905093
+    },
+    {
+      "name": "Control: deleting phase disturbance breaks equal average dynamics",
+      "passed": true,
+      "detected_error": 0.22559418195298692
+    },
+    {
+      "name": "Control: a factor-of-two error in the likelihood is rejected",
+      "passed": true,
+      "detected_error": 0.1500227776647305
+    },
+    {
+      "name": "Degeneracy control: a collective record leaves an internal superposition",
+      "passed": true,
+      "bell_state_fidelity": 1.0
+    },
+    {
+      "name": "Finite-time projective jumps and nonselecting phase jumps have equal averages",
+      "passed": true,
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "Outside diffusion class: the first projective jump gives an exact pointer outcome",
+      "passed": true,
+      "branch_weights": [
+        0.29999999999999993,
+        0.7000000000000001
+      ],
+      "first_jump_mean_time_at_kappa_1": 0.5
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "finite_information_example": {
+    "limiting_information": 4.0,
+    "limiting_minimum_average_error": 0.022750131948179195,
+    "limiting_mean_residual_weight_product": 0.017149352197684698,
+    "ensemble_coherence_at_t_10": 2.061153622438558e-09
+  },
+  "limitations": [
+    "Numerics supplement the analytic all-time proof.",
+    "Gaussian quadrature is numerical, not formal exact arithmetic.",
+    "One actual measurement/noise record and the Born interface remain assumptions.",
+    "Finite-time exact collapse is absent in the regular diffusive family; the separate projective-jump model does select in finite time.",
+    "The auxiliary binary label in the sampler is not a derived physical hidden variable."
+  ]
+}

@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+# Optional, only for the historical PDF renderer:
+# pillow
+# reportlab

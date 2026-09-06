@@ -1,0 +1,524 @@
+{
+  "status": "candidate_argument_numerically_checked",
+  "seed": 20260905,
+  "logarithm": "natural",
+  "independent_review": false,
+  "priority_established": false,
+  "sharp_family": [
+    {
+      "environment_dimension": 2,
+      "theta": 0.01,
+      "maximum_output_entropy_nats": 0.0010209983365835008,
+      "squared_optimal_projection_error": 9.999666671111082e-05,
+      "mixed_witness_entropy_nats": 0.0005451566220689665
+    },
+    {
+      "environment_dimension": 2,
+      "theta": 0.1,
+      "maximum_output_entropy_nats": 0.055848511746050176,
+      "squared_optimal_projection_error": 0.009966711079379185,
+      "mixed_witness_entropy_nats": 0.03139093387128818
+    },
+    {
+      "environment_dimension": 2,
+      "theta": 0.35,
+      "maximum_output_entropy_nats": 0.3620732141503052,
+      "squared_optimal_projection_error": 0.11757890635775578,
+      "mixed_witness_entropy_nats": 0.22362358619794237
+    },
+    {
+      "environment_dimension": 2,
+      "theta": 0.7,
+      "maximum_output_entropy_nats": 0.6786324023685926,
+      "squared_optimal_projection_error": 0.41501642854987947,
+      "mixed_witness_entropy_nats": 0.51063647261814
+    },
+    {
+      "environment_dimension": 3,
+      "theta": 0.01,
+      "maximum_output_entropy_nats": 0.0010209983365835008,
+      "squared_optimal_projection_error": 9.999666671111082e-05,
+      "mixed_witness_entropy_nats": 0.0003769530789060006
+    },
+    {
+      "environment_dimension": 3,
+      "theta": 0.1,
+      "maximum_output_entropy_nats": 0.055848511746050176,
+      "squared_optimal_projection_error": 0.009966711079379185,
+      "mixed_witness_entropy_nats": 0.022277107420775894
+    },
+    {
+      "environment_dimension": 3,
+      "theta": 0.35,
+      "maximum_output_entropy_nats": 0.3620732141503052,
+      "squared_optimal_projection_error": 0.11757890635775578,
+      "mixed_witness_entropy_nats": 0.16537082341630205
+    },
+    {
+      "environment_dimension": 3,
+      "theta": 0.7,
+      "maximum_output_entropy_nats": 0.6786324023685926,
+      "squared_optimal_projection_error": 0.41501642854987947,
+      "mixed_witness_entropy_nats": 0.40193644452395405
+    },
+    {
+      "environment_dimension": 8,
+      "theta": 0.01,
+      "maximum_output_entropy_nats": 0.0010209983365835008,
+      "squared_optimal_projection_error": 9.999666671111082e-05,
+      "mixed_witness_entropy_nats": 0.00015361749178049379
+    },
+    {
+      "environment_dimension": 8,
+      "theta": 0.1,
+      "maximum_output_entropy_nats": 0.055848511746050176,
+      "squared_optimal_projection_error": 0.009966711079379185,
+      "mixed_witness_entropy_nats": 0.009577165907542144
+    },
+    {
+      "environment_dimension": 8,
+      "theta": 0.35,
+      "maximum_output_entropy_nats": 0.3620732141503052,
+      "squared_optimal_projection_error": 0.11757890635775578,
+      "mixed_witness_entropy_nats": 0.07661297825012203
+    },
+    {
+      "environment_dimension": 8,
+      "theta": 0.7,
+      "maximum_output_entropy_nats": 0.6786324023685926,
+      "squared_optimal_projection_error": 0.41501642854987947,
+      "mixed_witness_entropy_nats": 0.2040054569364305
+    },
+    {
+      "environment_dimension": 32,
+      "theta": 0.01,
+      "maximum_output_entropy_nats": 0.0010209983365835008,
+      "squared_optimal_projection_error": 9.999666671111082e-05,
+      "mixed_witness_entropy_nats": 4.2736413067478644e-05
+    },
+    {
+      "environment_dimension": 32,
+      "theta": 0.1,
+      "maximum_output_entropy_nats": 0.055848511746050176,
+      "squared_optimal_projection_error": 0.009966711079379185,
+      "mixed_witness_entropy_nats": 0.0028262119184644108
+    },
+    {
+      "environment_dimension": 32,
+      "theta": 0.35,
+      "maximum_output_entropy_nats": 0.3620732141503052,
+      "squared_optimal_projection_error": 0.11757890635775578,
+      "mixed_witness_entropy_nats": 0.02426733867968259
+    },
+    {
+      "environment_dimension": 32,
+      "theta": 0.7,
+      "maximum_output_entropy_nats": 0.6786324023685926,
+      "squared_optimal_projection_error": 0.41501642854987947,
+      "mixed_witness_entropy_nats": 0.06923849064436001
+    }
+  ],
+  "max_sharp_bound_residual": 7.216449660063518e-16,
+  "general_channels": [
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 0,
+      "entropy_lower": 0.001245709204693963,
+      "entropy_dual_upper": 0.0012457290013720278,
+      "optimization_gap": 1.979667806485501e-08,
+      "optimizer_success": true,
+      "projection_error": 0.011167082244721007,
+      "bound": 0.011167083240976332,
+      "reference_trace_error": 0.02188116660543478
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 1,
+      "entropy_lower": 0.000920065330628815,
+      "entropy_dual_upper": 0.0009200925466183063,
+      "optimization_gap": 2.7215989491366152e-08,
+      "optimizer_success": true,
+      "projection_error": 0.009439687919775336,
+      "bound": 0.00943968905600934,
+      "reference_trace_error": 0.016385920312122902
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 2,
+      "entropy_lower": 0.004423097609518167,
+      "entropy_dual_upper": 0.004423277455061218,
+      "optimization_gap": 1.798455430508314e-07,
+      "optimizer_success": true,
+      "projection_error": 0.02272028035860134,
+      "bound": 0.022720280941753393,
+      "reference_trace_error": 0.02071922677494574
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 0,
+      "entropy_lower": 0.03007764314698404,
+      "entropy_dual_upper": 0.03007887273231494,
+      "optimization_gap": 1.2295853309002291e-06,
+      "optimizer_success": true,
+      "projection_error": 0.06882453857529318,
+      "bound": 0.06882453885461166,
+      "reference_trace_error": 0.10157633232798971
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 1,
+      "entropy_lower": 0.02795154175778262,
+      "entropy_dual_upper": 0.027952611660644434,
+      "optimization_gap": 1.0699028618124662e-06,
+      "optimizer_success": true,
+      "projection_error": 0.06589677057181813,
+      "bound": 0.06589677085728671,
+      "reference_trace_error": 0.10289978534332783
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 2,
+      "entropy_lower": 0.011774311375850534,
+      "entropy_dual_upper": 0.011774774335164911,
+      "optimization_gap": 4.6295931437762006e-07,
+      "optimizer_success": true,
+      "projection_error": 0.03975799258809488,
+      "bound": 0.039757992981335206,
+      "reference_trace_error": 0.057828660377580395
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 0,
+      "entropy_lower": 0.3250127498345496,
+      "entropy_dual_upper": 0.3250214926392463,
+      "optimization_gap": 8.742804696704187e-06,
+      "optimizer_success": true,
+      "projection_error": 0.31618352384699816,
+      "bound": 0.3161835240542094,
+      "reference_trace_error": 0.47993869731376065
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 1,
+      "entropy_lower": 0.16368928783921438,
+      "entropy_dual_upper": 0.1636934922623602,
+      "optimization_gap": 4.204423145831582e-06,
+      "optimizer_success": true,
+      "projection_error": 0.19664644636037254,
+      "bound": 0.19664644653685165,
+      "reference_trace_error": 0.3739282795278721
+    },
+    {
+      "system_dimension": 2,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 2,
+      "entropy_lower": 0.2997530818363024,
+      "entropy_dual_upper": 0.2997590111518126,
+      "optimization_gap": 5.929315510189159e-06,
+      "optimizer_success": true,
+      "projection_error": 0.29799788350736445,
+      "bound": 0.29799788368036495,
+      "reference_trace_error": 0.45245338284718734
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 0,
+      "entropy_lower": 0.0025840020500725565,
+      "entropy_dual_upper": 0.0025849275428733018,
+      "optimization_gap": 9.25492800745234e-07,
+      "optimizer_success": false,
+      "projection_error": 0.016783766631076835,
+      "bound": 0.01678560917747469,
+      "reference_trace_error": 0.024193833266031896
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 1,
+      "entropy_lower": 0.0011501904630039591,
+      "entropy_dual_upper": 0.0011502192774272342,
+      "optimization_gap": 2.8814423275137432e-08,
+      "optimizer_success": false,
+      "projection_error": 0.010683176968190924,
+      "bound": 0.010683184811072444,
+      "reference_trace_error": 0.01619007611172356
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 2,
+      "entropy_lower": 0.002207400530531949,
+      "entropy_dual_upper": 0.002207406784691837,
+      "optimization_gap": 6.254159887891797e-09,
+      "optimizer_success": true,
+      "projection_error": 0.015363637695584388,
+      "bound": 0.015364000146888306,
+      "reference_trace_error": 0.026168512187901834
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 0,
+      "entropy_lower": 0.04024988235628365,
+      "entropy_dual_upper": 0.04025027637349311,
+      "optimization_gap": 3.940172094638039e-07,
+      "optimizer_success": true,
+      "projection_error": 0.08120908844632845,
+      "bound": 0.08189620614697218,
+      "reference_trace_error": 0.1570833752054413
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 1,
+      "entropy_lower": 0.030040787676021207,
+      "entropy_dual_upper": 0.030041017151809103,
+      "optimization_gap": 2.2947578789608847e-07,
+      "optimizer_success": true,
+      "projection_error": 0.06858990637137025,
+      "bound": 0.06877309948563837,
+      "reference_trace_error": 0.12320579702046278
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 2,
+      "entropy_lower": 0.021001863492417505,
+      "entropy_dual_upper": 0.021001934806038756,
+      "optimization_gap": 7.131362125128993e-08,
+      "optimizer_success": true,
+      "projection_error": 0.05567764468912239,
+      "bound": 0.05567772134037164,
+      "reference_trace_error": 0.1088143720705141
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 0,
+      "entropy_lower": 0.16482023807802504,
+      "entropy_dual_upper": 0.1648222662483959,
+      "optimization_gap": 2.0281703708713295e-06,
+      "optimizer_success": true,
+      "projection_error": 0.19559189422109677,
+      "bound": 0.1975389275609954,
+      "reference_trace_error": 0.30343089035699156
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 1,
+      "entropy_lower": 0.13188824564779278,
+      "entropy_dual_upper": 0.13188943305035664,
+      "optimization_gap": 1.1874025638569652e-06,
+      "optimizer_success": true,
+      "projection_error": 0.16953860912425672,
+      "bound": 0.17082933022064745,
+      "reference_trace_error": 0.3245885007876686
+    },
+    {
+      "system_dimension": 3,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 2,
+      "entropy_lower": 0.12673694566415275,
+      "entropy_dual_upper": 0.12673797587127114,
+      "optimization_gap": 1.030207118390969e-06,
+      "optimizer_success": true,
+      "projection_error": 0.16599707650211054,
+      "bound": 0.16650414328596674,
+      "reference_trace_error": 0.2933250203077233
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 0,
+      "entropy_lower": 0.002672881691506904,
+      "entropy_dual_upper": 0.0026729199448138445,
+      "optimization_gap": 3.825330694047502e-08,
+      "optimizer_success": true,
+      "projection_error": 0.016525222873200636,
+      "bound": 0.017103985188479772,
+      "reference_trace_error": 0.03271234504116809
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 1,
+      "entropy_lower": 0.0017128058777119769,
+      "entropy_dual_upper": 0.0017128243964461627,
+      "optimization_gap": 1.8518734185880847e-08,
+      "optimizer_success": true,
+      "projection_error": 0.013134563526029501,
+      "bound": 0.013333140235377237,
+      "reference_trace_error": 0.02526621343387704
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.03,
+      "trial": 2,
+      "entropy_lower": 0.0031650394658766417,
+      "entropy_dual_upper": 0.003165350149836298,
+      "optimization_gap": 3.1068395965616613e-07,
+      "optimizer_success": false,
+      "projection_error": 0.018809260666893823,
+      "bound": 0.018809713911313072,
+      "reference_trace_error": 0.030739425480455655
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 0,
+      "entropy_lower": 0.026671603459714966,
+      "entropy_dual_upper": 0.026671714558160094,
+      "optimization_gap": 1.1109844512760536e-07,
+      "optimizer_success": true,
+      "projection_error": 0.06406312271960189,
+      "bound": 0.06409289655110433,
+      "reference_trace_error": 0.11956173994626729
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 1,
+      "entropy_lower": 0.04794988914886529,
+      "entropy_dual_upper": 0.04795048128935884,
+      "optimization_gap": 5.92140493547999e-07,
+      "optimizer_success": true,
+      "projection_error": 0.09005549410185083,
+      "bound": 0.09100743535510634,
+      "reference_trace_error": 0.17515914194538207
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.15,
+      "trial": 2,
+      "entropy_lower": 0.04244149367374425,
+      "entropy_dual_upper": 0.042441793969711074,
+      "optimization_gap": 3.0029596682218385e-07,
+      "optimizer_success": true,
+      "projection_error": 0.08454779010929582,
+      "bound": 0.08454786731632409,
+      "reference_trace_error": 0.14759568254289918
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 0,
+      "entropy_lower": 0.13867442230203392,
+      "entropy_dual_upper": 0.13867629898654438,
+      "optimization_gap": 1.8766845104600804e-06,
+      "optimizer_success": true,
+      "projection_error": 0.1699578197353429,
+      "bound": 0.17645988635026022,
+      "reference_trace_error": 0.30657041664570295
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 1,
+      "entropy_lower": 0.14048200689250967,
+      "entropy_dual_upper": 0.14048358778925032,
+      "optimization_gap": 1.58089674065498e-06,
+      "optimizer_success": true,
+      "projection_error": 0.17210053250337906,
+      "bound": 0.17794704594979735,
+      "reference_trace_error": 0.30703123770466045
+    },
+    {
+      "system_dimension": 4,
+      "environment_dimension": 2,
+      "perturbation": 0.4,
+      "trial": 2,
+      "entropy_lower": 0.12578829121705262,
+      "entropy_dual_upper": 0.12579011394323114,
+      "optimization_gap": 1.822726178518641e-06,
+      "optimizer_success": true,
+      "projection_error": 0.15997303522217846,
+      "bound": 0.16570319471598602,
+      "reference_trace_error": 0.28586361891397555
+    }
+  ],
+  "mixed_witness_counterexample": [
+    {
+      "environment_dimension": 4,
+      "mixed_witness_entropy_bits": 0.8112781244591328,
+      "mixed_witness_weight_outside_0": 0.25,
+      "optimal_projection_error": 1.0,
+      "all_environment_entropy_bits": 1.0
+    },
+    {
+      "environment_dimension": 16,
+      "mixed_witness_entropy_bits": 0.3372900666170139,
+      "mixed_witness_weight_outside_0": 0.0625,
+      "optimal_projection_error": 1.0,
+      "all_environment_entropy_bits": 1.0
+    },
+    {
+      "environment_dimension": 256,
+      "mixed_witness_entropy_bits": 0.03687450625387198,
+      "mixed_witness_weight_outside_0": 0.00390625,
+      "optimal_projection_error": 1.0,
+      "all_environment_entropy_bits": 1.0
+    },
+    {
+      "environment_dimension": 1000000,
+      "mixed_witness_entropy_bits": 2.1374262888865376e-05,
+      "mixed_witness_weight_outside_0": 1e-06,
+      "optimal_projection_error": 1.0,
+      "all_environment_entropy_bits": 1.0
+    }
+  ],
+  "pure_only_counterexample": {
+    "unitary": "SWAP",
+    "pure_environment_output_entropy": 0.0,
+    "mixed_environment_output_entropy_bits": 1.0,
+    "optimal_projection_error": 1.0
+  },
+  "survival_is_not_record_creation": {
+    "unitary": "identity",
+    "survival_error": 0.0,
+    "environment_output_depends_on_system_input": false,
+    "single_outcome_selected_by_this_argument": false
+  },
+  "summary": {
+    "sharp_cases": 16,
+    "generic_cases": 27,
+    "all_assertions_passed": true,
+    "largest_optimization_gap": 8.742804696704187e-06,
+    "maximum_projection_bound_excess": -1.7300050281221502e-10
+  }
+}

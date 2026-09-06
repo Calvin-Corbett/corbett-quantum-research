@@ -1,0 +1,216 @@
+{
+  "status": "checks passed; model calculations only",
+  "collision_cases": [
+    {
+      "a": 0.25,
+      "b": 0.4,
+      "frequency": {
+        "mean": 0.04243333333333334,
+        "predicted": 0.04318571590281158,
+        "standard_error": 0.0011638169962893139,
+        "z": 0.6464784170338839
+      }
+    },
+    {
+      "a": 0.25,
+      "b": 0.5,
+      "frequency": {
+        "mean": 0.1039,
+        "predicted": 0.10400000000000005,
+        "standard_error": 0.0017617027141987114,
+        "z": 0.05676326612548148
+      }
+    },
+    {
+      "a": 0.25,
+      "b": 0.6,
+      "frequency": {
+        "mean": 0.2109,
+        "predicted": 0.214267613131297,
+        "standard_error": 0.0023553254379378844,
+        "z": 1.4297867619709395
+      }
+    },
+    {
+      "a": 0.5,
+      "b": 0.4,
+      "frequency": {
+        "mean": 0.114,
+        "predicted": 0.11569903668658922,
+        "standard_error": 0.0018349147746987272,
+        "z": 0.9259485563127476
+      }
+    },
+    {
+      "a": 0.5,
+      "b": 0.5,
+      "frequency": {
+        "mean": 0.20076666666666668,
+        "predicted": 0.2,
+        "standard_error": 0.002312752768510508,
+        "z": 0.33149529733799654
+      }
+    },
+    {
+      "a": 0.5,
+      "b": 0.6,
+      "frequency": {
+        "mean": 0.3194666666666667,
+        "predicted": 0.3166196131745806,
+        "standard_error": 0.0026920559845650784,
+        "z": 1.057575885646392
+      }
+    },
+    {
+      "a": 1.0,
+      "b": 0.4,
+      "frequency": {
+        "mean": 0.20276666666666668,
+        "predicted": 0.20171797627537918,
+        "standard_error": 0.00232133391355555,
+        "z": 0.45176197408033864
+      }
+    },
+    {
+      "a": 1.0,
+      "b": 0.5,
+      "frequency": {
+        "mean": 0.29256666666666664,
+        "predicted": 0.2951672353008665,
+        "standard_error": 0.002626647492522691,
+        "z": 0.9900714281619268
+      }
+    },
+    {
+      "a": 1.0,
+      "b": 0.6,
+      "frequency": {
+        "mean": 0.40236666666666665,
+        "predicted": 0.40749130829444635,
+        "standard_error": 0.002831229109300362,
+        "z": 1.8100413035969654
+      }
+    }
+  ],
+  "fresh_trials": [
+    {
+      "trial": 1,
+      "frequency": {
+        "mean": 0.20056666666666667,
+        "predicted": 0.2,
+        "standard_error": 0.0016347392822782167,
+        "z": 0.34664039263615043
+      }
+    },
+    {
+      "trial": 2,
+      "frequency": {
+        "mean": 0.19663333333333333,
+        "predicted": 0.2,
+        "standard_error": 0.0016226074613130614,
+        "z": 2.074849738421811
+      },
+      "given_previous_0": {
+        "mean": 0.19772338739940792,
+        "predicted": 0.2,
+        "standard_error": 0.0018185651437906164,
+        "z": 1.2518729990869157
+      },
+      "given_previous_1": {
+        "mean": 0.19228851587169685,
+        "predicted": 0.2,
+        "standard_error": 0.0035926742750216237,
+        "z": 2.1464467797478664
+      }
+    },
+    {
+      "trial": 3,
+      "frequency": {
+        "mean": 0.20168333333333333,
+        "predicted": 0.2,
+        "standard_error": 0.001638138424586411,
+        "z": 1.0275891878662904
+      },
+      "given_previous_0": {
+        "mean": 0.20117422513588648,
+        "predicted": 0.2,
+        "standard_error": 0.0018259302310393783,
+        "z": 0.6430832437765505
+      },
+      "given_previous_1": {
+        "mean": 0.2037633497202916,
+        "predicted": 0.2,
+        "standard_error": 0.003708500381696414,
+        "z": 1.0147901666306613
+      }
+    },
+    {
+      "trial": 4,
+      "frequency": {
+        "mean": 0.20016666666666666,
+        "predicted": 0.2,
+        "standard_error": 0.0016335168634960867,
+        "z": 0.10202935175700902
+      },
+      "given_previous_0": {
+        "mean": 0.1993569803127414,
+        "predicted": 0.2,
+        "standard_error": 0.0018254775418332998,
+        "z": 0.35224738323147525
+      },
+      "given_previous_1": {
+        "mean": 0.2033716221799851,
+        "predicted": 0.2,
+        "standard_error": 0.0036591513882282102,
+        "z": 0.9214218878267474
+      }
+    }
+  ],
+  "thermal_cases": [
+    {
+      "epsilon_K_over_kBT": 0.01,
+      "diffusion_over_gain": 100.0,
+      "conditional_upper_probabilities_at_p_0_2": [
+        0.20126826207640988,
+        0.19809828010280203
+      ],
+      "fair_initial_sign_upper_probability_at_p_0_2": 0.19968327108960596,
+      "solver_max_residual": 1.172578087083824e-11,
+      "different_initial_mesh_agreement": 7.37188088351104e-14
+    },
+    {
+      "epsilon_K_over_kBT": 0.1,
+      "diffusion_over_gain": 10.0,
+      "conditional_upper_probabilities_at_p_0_2": [
+        0.21170029699530402,
+        0.18247443051773096
+      ],
+      "fair_initial_sign_upper_probability_at_p_0_2": 0.19708736375651748,
+      "solver_max_residual": 1.3050824500588186e-10,
+      "different_initial_mesh_agreement": 1.8889889652484726e-12
+    },
+    {
+      "epsilon_K_over_kBT": 1.0,
+      "diffusion_over_gain": 1.0,
+      "conditional_upper_probabilities_at_p_0_2": [
+        0.2591874816158896,
+        0.09610921064625338
+      ],
+      "fair_initial_sign_upper_probability_at_p_0_2": 0.1776483461310715,
+      "solver_max_residual": 7.931868624581184e-10,
+      "different_initial_mesh_agreement": 4.638511796883904e-13
+    },
+    {
+      "epsilon_K_over_kBT": 10.0,
+      "diffusion_over_gain": 0.1,
+      "conditional_upper_probabilities_at_p_0_2": [
+        0.20361492832918368,
+        5.552861592777462e-05
+      ],
+      "fair_initial_sign_upper_probability_at_p_0_2": 0.10183522847255573,
+      "solver_max_residual": 9.986821897619349e-10,
+      "different_initial_mesh_agreement": 1.3492540418269527e-12
+    }
+  ],
+  "collision_generator_residual": 1.6653345369377348e-16
+}

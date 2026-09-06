@@ -1,0 +1,359 @@
+{
+  "status": "all checks passed; simulated predictions, not experimental data",
+  "model_status": "finite-time absorbing toy law; no microscopic derivation or novelty claim",
+  "generator_residual": 1.1102230246251565e-16,
+  "mean_time_generator_residual": 8.881784197001252e-16,
+  "ratio_checks": [
+    {
+      "flip_rate_over_gain": 0.5,
+      "initial_weight": 0.1,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.2047,
+        "standard_error": 0.002017436368572137,
+        "predicted": 0.20483276469913345,
+        "standard_errors_from_prediction": 0.06580861790819142
+      },
+      "mean_active_completion_time": {
+        "mean": 1.0024066018351343,
+        "standard_error": 0.005906005388778128
+      }
+    },
+    {
+      "flip_rate_over_gain": 0.5,
+      "initial_weight": 0.2,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.29405,
+        "standard_error": 0.002278101113014308,
+        "predicted": 0.2951672353008665,
+        "standard_errors_from_prediction": 0.4904239300371788
+      },
+      "mean_active_completion_time": {
+        "mean": 0.9972951896943446,
+        "standard_error": 0.004867253206184927
+      }
+    },
+    {
+      "flip_rate_over_gain": 0.5,
+      "initial_weight": 0.5,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.50055,
+        "standard_error": 0.0025000297380665852,
+        "predicted": 0.5000000000000001,
+        "standard_errors_from_prediction": 0.2199973830812451
+      },
+      "mean_active_completion_time": {
+        "mean": 1.0023403769624355,
+        "standard_error": 0.0036740619691552332
+      }
+    },
+    {
+      "flip_rate_over_gain": 0.5,
+      "initial_weight": 0.8,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.70355,
+        "standard_error": 0.0022834875290621546,
+        "predicted": 0.7048327646991335,
+        "standard_errors_from_prediction": 0.5617568227579969
+      },
+      "mean_active_completion_time": {
+        "mean": 1.0040733163688431,
+        "standard_error": 0.0049077130298911765
+      }
+    },
+    {
+      "flip_rate_over_gain": 0.5,
+      "initial_weight": 0.9,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.79675,
+        "standard_error": 0.002012110124267259,
+        "predicted": 0.7951672353008665,
+        "standard_errors_from_prediction": 0.7866193207043379
+      },
+      "mean_active_completion_time": {
+        "mean": 0.9988179204283261,
+        "standard_error": 0.0058939112737419605
+      }
+    },
+    {
+      "flip_rate_over_gain": 1.0,
+      "initial_weight": 0.1,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.098225,
+        "standard_error": 0.001488111755309361,
+        "predicted": 0.1,
+        "standard_errors_from_prediction": 1.1927867605823712
+      },
+      "mean_active_completion_time": {
+        "mean": 0.821223191841909,
+        "standard_error": 0.005450671290468256
+      },
+      "completion_time_check": {
+        "mean": 0.821223191841909,
+        "standard_error": 0.005450671290468256,
+        "predicted": 0.8250829733914482,
+        "standard_errors_from_prediction": 0.708129575945804
+      }
+    },
+    {
+      "flip_rate_over_gain": 1.0,
+      "initial_weight": 0.2,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.19755,
+        "standard_error": 0.001990778495331773,
+        "predicted": 0.2,
+        "standard_errors_from_prediction": 1.2306743345606128
+      },
+      "mean_active_completion_time": {
+        "mean": 0.9997107941965373,
+        "standard_error": 0.005161741853467135
+      },
+      "completion_time_check": {
+        "mean": 0.9997107941965373,
+        "standard_error": 0.005161741853467135,
+        "predicted": 1.0004024235381879,
+        "standard_errors_from_prediction": 0.1339914628210246
+      }
+    },
+    {
+      "flip_rate_over_gain": 1.0,
+      "initial_weight": 0.5,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.500225,
+        "standard_error": 0.002500030997457773,
+        "predicted": 0.5,
+        "standard_errors_from_prediction": 0.08999888410536842
+      },
+      "mean_active_completion_time": {
+        "mean": 1.1879586829527888,
+        "standard_error": 0.0043316668789699555
+      },
+      "completion_time_check": {
+        "mean": 1.1879586829527888,
+        "standard_error": 0.0043316668789699555,
+        "predicted": 1.1931471805599454,
+        "standard_errors_from_prediction": 1.197806237674111
+      }
+    },
+    {
+      "flip_rate_over_gain": 1.0,
+      "initial_weight": 0.8,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.80085,
+        "standard_error": 0.0019968303935964417,
+        "predicted": 0.8,
+        "standard_errors_from_prediction": 0.4256746104855668
+      },
+      "mean_active_completion_time": {
+        "mean": 1.003690111828419,
+        "standard_error": 0.005172001132175434
+      },
+      "completion_time_check": {
+        "mean": 1.003690111828419,
+        "standard_error": 0.005172001132175434,
+        "predicted": 1.0004024235381879,
+        "standard_errors_from_prediction": 0.635670450607232
+      }
+    },
+    {
+      "flip_rate_over_gain": 1.0,
+      "initial_weight": 0.9,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.90145,
+        "standard_error": 0.0014903029767715235,
+        "predicted": 0.9,
+        "standard_errors_from_prediction": 0.9729565213250252
+      },
+      "mean_active_completion_time": {
+        "mean": 0.8229200222414819,
+        "standard_error": 0.005448478417335812
+      },
+      "completion_time_check": {
+        "mean": 0.8229200222414819,
+        "standard_error": 0.005448478417335812,
+        "predicted": 0.8250829733914482,
+        "standard_errors_from_prediction": 0.39698260400267443
+      }
+    },
+    {
+      "flip_rate_over_gain": 2.0,
+      "initial_weight": 0.1,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.0276,
+        "standard_error": 0.0008191292781480576,
+        "predicted": 0.028000000000000008,
+        "standard_errors_from_prediction": 0.4883234071480815
+      },
+      "mean_active_completion_time": {
+        "mean": 0.5970768908477406,
+        "standard_error": 0.0041904487963412215
+      }
+    },
+    {
+      "flip_rate_over_gain": 2.0,
+      "initial_weight": 0.2,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.105325,
+        "standard_error": 0.0015348778471347942,
+        "predicted": 0.10400000000000005,
+        "standard_errors_from_prediction": 0.8632608793418781
+      },
+      "mean_active_completion_time": {
+        "mean": 0.9402636780295679,
+        "standard_error": 0.004982683234187855
+      }
+    },
+    {
+      "flip_rate_over_gain": 2.0,
+      "initial_weight": 0.5,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.4985,
+        "standard_error": 0.0025000200004200094,
+        "predicted": 0.5,
+        "standard_errors_from_prediction": 0.5999951999375995
+      },
+      "mean_active_completion_time": {
+        "mean": 1.4406005121923489,
+        "standard_error": 0.004825025303544094
+      }
+    },
+    {
+      "flip_rate_over_gain": 2.0,
+      "initial_weight": 0.8,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.891425,
+        "standard_error": 0.0015555456365631598,
+        "predicted": 0.896,
+        "standard_errors_from_prediction": 2.9410901824185967
+      },
+      "mean_active_completion_time": {
+        "mean": 0.9439629986870692,
+        "standard_error": 0.005010000021071428
+      }
+    },
+    {
+      "flip_rate_over_gain": 2.0,
+      "initial_weight": 0.9,
+      "samples": 40000,
+      "outcome_frequency": {
+        "mean": 0.972,
+        "standard_error": 0.0008248739360806963,
+        "predicted": 0.972,
+        "standard_errors_from_prediction": 0.0
+      },
+      "mean_active_completion_time": {
+        "mean": 0.5950547105924011,
+        "standard_error": 0.004212570805563039
+      }
+    }
+  ],
+  "pause_setup": {
+    "gain": 1.0,
+    "flip_rate": 1.0,
+    "noise_correlation_time": 0.5,
+    "initial_weight": 0.2,
+    "first_active_duration": 0.2,
+    "samples": 100000
+  },
+  "intermediate_weight": {
+    "mean": 0.13389331897136048,
+    "standard_error": 0.00032827530750938313,
+    "predicted": 0.13357917255194907,
+    "standard_errors_from_prediction": 0.9569602471621487
+  },
+  "intermediate_committor": {
+    "mean": 0.20048010993132098,
+    "standard_error": 0.0006476916238774926,
+    "predicted": 0.2,
+    "standard_errors_from_prediction": 0.7412631468764854
+  },
+  "pause_results": [
+    {
+      "pause_time": 0.0,
+      "remaining_noise_correlation": 1.0,
+      "outcome_frequency": {
+        "mean": 0.20177,
+        "standard_error": 0.001269096047211467,
+        "predicted": 0.2,
+        "standard_errors_from_prediction": 1.3946934937581301
+      },
+      "change_from_uninterrupted_prediction": 0.0
+    },
+    {
+      "pause_time": 0.25,
+      "remaining_noise_correlation": 0.6065306597126334,
+      "outcome_frequency": {
+        "mean": 0.17511,
+        "standard_error": 0.0012018649357532808,
+        "predicted": 0.17386544084267438,
+        "standard_errors_from_prediction": 1.0355233107333839
+      },
+      "change_from_uninterrupted_prediction": -0.026134559157325626
+    },
+    {
+      "pause_time": 0.5,
+      "remaining_noise_correlation": 0.36787944117144233,
+      "outcome_frequency": {
+        "mean": 0.16068,
+        "standard_error": 0.001161306532457569,
+        "predicted": 0.15801402943568285,
+        "standard_errors_from_prediction": 2.295664830779332
+      },
+      "change_from_uninterrupted_prediction": -0.04198597056431716
+    },
+    {
+      "pause_time": 1.0,
+      "remaining_noise_correlation": 0.1353352832366127,
+      "outcome_frequency": {
+        "mean": 0.14212,
+        "standard_error": 0.0011041880493432642,
+        "predicted": 0.14256825404744122,
+        "standard_errors_from_prediction": 0.40595806820027974
+      },
+      "change_from_uninterrupted_prediction": -0.05743174595255879
+    },
+    {
+      "pause_time": 3.0,
+      "remaining_noise_correlation": 0.0024787521766663585,
+      "outcome_frequency": {
+        "mean": 0.13426,
+        "standard_error": 0.0010781252930626732,
+        "predicted": 0.1337438133225619,
+        "standard_errors_from_prediction": 0.47878171559423094
+      },
+      "change_from_uninterrupted_prediction": -0.0662561866774381
+    }
+  ],
+  "frozen_noise_control": {
+    "mean": 0.20178,
+    "standard_error": 0.0012691195462383464,
+    "predicted": 0.2,
+    "standard_errors_from_prediction": 1.4025471479624378
+  },
+  "biased_initial_noise_control": {
+    "mean": 0.35882,
+    "standard_error": 0.0015168075299954278,
+    "predicted": 0.36,
+    "standard_errors_from_prediction": 0.7779497244476176
+  },
+  "limitations": [
+    "Absorption at 0 or 1 is a new postulate, not derived detector physics.",
+    "Matching the noise rate and gain is required for the Born match.",
+    "A two-outcome fixed-basis model is not a complete measurement theory.",
+    "No dark-matter source is specified or established.",
+    "No fit to experimental data has been performed."
+  ]
+}

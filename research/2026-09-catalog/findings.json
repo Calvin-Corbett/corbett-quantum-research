@@ -1,0 +1,216 @@
+{
+  "catalog_date": "2026-09-06",
+  "scope": "Available September 4\u20136 research artifacts; no claim of a complete historical transcript",
+  "findings": [
+    {
+      "id": "R01",
+      "title": "Continuous-time locality witness",
+      "status": "Proof draft; priority unverified",
+      "summary": "Flagged finite-dimensional semigroup with a claimed exact visibility threshold. It does not settle the full infinite-dimensional continuum gap.",
+      "path": "artifacts/selector-extension/flagged_semigroup_note.md"
+    },
+    {
+      "id": "R02",
+      "title": "Single-outcome convergence",
+      "status": "Established-method application",
+      "summary": "Conditional continuous-measurement convergence; does not independently explain why an actual outcome exists.",
+      "path": "artifacts/measurement-step/measurement_step.md"
+    },
+    {
+      "id": "R03",
+      "title": "Prior-art and monitoring audit",
+      "status": "Literature audit; correction candidate",
+      "summary": "Identifies familiar filtering results and a possible inconsistency in a printed monitoring equation; revises the shared-control novelty premise.",
+      "path": "artifacts/literature-audit/selector_literature_audit.md"
+    },
+    {
+      "id": "R04",
+      "title": "Monitoring-only entanglement correction",
+      "status": "Correction candidate; unreviewed",
+      "summary": "Restricted two-position-qubit calculation; not the entire gravity-plus-feedback theory.",
+      "path": "artifacts/monitoring-correction/corrected_monitoring_note.md"
+    },
+    {
+      "id": "R05",
+      "title": "Event-structure stability",
+      "status": "Proof draft; priority unverified",
+      "summary": "Bounded self-adjoint stability construction in von Neumann algebras; actual event occurrence remains open.",
+      "path": "artifacts/event-structure/event_structure_note.md"
+    },
+    {
+      "id": "R06",
+      "title": "Imperfect single-state survival",
+      "status": "Application; originality narrowed by later audit",
+      "summary": "Entropy/survival estimate with extremal examples; read the spectral audit before assessing novelty.",
+      "path": "artifacts/record-survival/record_survival_technical_note.md"
+    },
+    {
+      "id": "R07",
+      "title": "Spectral audit of survival bound",
+      "status": "Known-method reduction",
+      "summary": "Shorter proof via standard spectral optimization; no outcome-selection result.",
+      "path": "artifacts/survival-audit/survival_audit.md"
+    },
+    {
+      "id": "R08",
+      "title": "Whole-family measurement stability",
+      "status": "Proof draft; priority unverified",
+      "summary": "Aggregate-error bound and dimension-dependent counterexample; individually good tests can miss collective failure.",
+      "path": "artifacts/measurement-composition/measurement_composition_note.md"
+    },
+    {
+      "id": "R09",
+      "title": "Readable copies and calibration",
+      "status": "Known-method application",
+      "summary": "Many agreeing, repeatable records do not repair a misidentified measurement basis.",
+      "path": "artifacts/readable-records/readable_records_note.md"
+    },
+    {
+      "id": "R10",
+      "title": "Disturbing readers and state memory",
+      "status": "Scoped toy-model audit",
+      "summary": "Destructive readout can still leave informative records; proposed moment-only state fails a continuation-closure test.",
+      "path": "artifacts/assumption-audit/assumption_audit_note.md"
+    },
+    {
+      "id": "R11",
+      "title": "Alternative finite-time reduction rule",
+      "status": "Conditional toy model",
+      "summary": "Endpoint selection at a tuned balance; pause protocols alter the predicted frequencies.",
+      "path": "artifacts/textbook-reopening/textbook_reopening_note.md"
+    },
+    {
+      "id": "R12",
+      "title": "Reuse of the same influence",
+      "status": "Toy-model failure",
+      "summary": "Memory of the previous result changes later frequencies, even at the tuned rate balance.",
+      "path": "artifacts/reuse-audit/reuse_audit.md"
+    },
+    {
+      "id": "R13",
+      "title": "Fresh-reservoir repair",
+      "status": "Known-method conditional repair",
+      "summary": "Independent unbiased incoming components can reset memory; this does not derive the special balance or initial law.",
+      "path": "artifacts/reservoir-audit/reservoir_audit.md"
+    },
+    {
+      "id": "R14",
+      "title": "Powered copying amplifier",
+      "status": "Known-method conditional model",
+      "summary": "Copying dynamics can amplify a definite initial population; its quantum initialization remains unexplained.",
+      "path": "artifacts/powered-copy-audit/powered_copy_audit.md"
+    },
+    {
+      "id": "R15",
+      "title": "Joint-state collapse jumps",
+      "status": "Toy-model failure",
+      "summary": "Correct final frequencies coexist with preparation-dependent intermediate predictions.",
+      "path": "artifacts/joint-state-audit/joint_state_audit.md"
+    },
+    {
+      "id": "R16",
+      "title": "Gravity and event timing",
+      "status": "Known-method conditional repair",
+      "summary": "State-dependent event rates repair the chosen average evolution; a gravity timescale does not explain the jump law.",
+      "path": "artifacts/gravity-clock-audit/gravity_clock_audit.md"
+    },
+    {
+      "id": "R17",
+      "title": "Gravity sourced by a monitored signal",
+      "status": "Literature audit and benchmark",
+      "summary": "In the inspected construction localization is supplied to source gravity; feedback alone is not its derivation.",
+      "path": "artifacts/gravity-feedback-audit/gravity_feedback_audit.md"
+    },
+    {
+      "id": "R18",
+      "title": "Noise-event analysis protocol",
+      "status": "Literature-grounded proposal",
+      "summary": "Spike/dwell classification, reversal, delay, controls and source attribution; not a discovery claim.",
+      "path": "artifacts/noise-dissection/noise_dissection_protocol.md"
+    },
+    {
+      "id": "R19",
+      "title": "Published-figure noise pilot",
+      "status": "Negative result on limited data",
+      "summary": "Selected event features worsen held-out prediction MSE by 25.69%; no collapse signal or full raw-data analysis.",
+      "path": "artifacts/noise-dissection/noise_pilot_report.md"
+    },
+    {
+      "id": "R20",
+      "title": "Collapse versus missed-noise calibration",
+      "status": "Model-specific identifiability audit",
+      "summary": "An exact ambiguity requires a calibrated physical intervention; a longer record alone cannot resolve it.",
+      "path": "artifacts/collapse-calibration-audit/calibration_audit.md"
+    },
+    {
+      "id": "R21",
+      "title": "Levitated apparatus assessment",
+      "status": "Conditional experimental-design assessment",
+      "summary": "Published efficiency is not the independent calibration required by the preceding calculation.",
+      "path": "artifacts/levitated-apparatus-audit/apparatus_assessment.md"
+    },
+    {
+      "id": "R22",
+      "title": "Pointer collapse budget",
+      "status": "Conditional CSL benchmark",
+      "summary": "Accumulate branch-dependent mass arrangement over the measurement history; no physical source derived.",
+      "path": "artifacts/collapse-pointer-budget/pointer_budget.md"
+    },
+    {
+      "id": "R23",
+      "title": "Recoil of the pointer force source",
+      "status": "Conditional CSL benchmark",
+      "summary": "Correlated motion changes the collapse estimate; not a new collapse theory.",
+      "path": "artifacts/recoiling-pointer/recoiling_pointer.md"
+    },
+    {
+      "id": "R24",
+      "title": "Research novelty gate",
+      "status": "Methodological correction",
+      "summary": "Literature checks must affect go/no-go decisions; parameter changes and reproductions do not establish novelty.",
+      "path": "artifacts/research_novelty_gate_2026-09-05.md"
+    },
+    {
+      "id": "R25",
+      "title": "Finite-memory collapse equation comparison",
+      "status": "Scoped equation audit",
+      "summary": "Fresh-start derivative obstruction in the specified model; known history-dependent constructions remain distinct.",
+      "path": "artifacts/collapse_memory_comparison_2026-09-05.md"
+    },
+    {
+      "id": "R26",
+      "title": "Explicit colored-noise response",
+      "status": "Established-method specialization",
+      "summary": "State-dependent response can produce Born-weight endpoint concentration in the declared setting; physical source is assumed.",
+      "path": "artifacts/colored_noise_response_equation.md"
+    },
+    {
+      "id": "R27",
+      "title": "Physical source of collapse noise",
+      "status": "Bounded literature audit",
+      "summary": "No inspected source supplied a verified complete mechanism meeting the project requirements; not a universal absence proof.",
+      "path": "artifacts/collapse_source_audit_2026-09-05.md"
+    },
+    {
+      "id": "R28",
+      "title": "Assumption dependency map",
+      "status": "Conceptual and mathematical audit",
+      "summary": "Separates R2 readability, wavefunction completeness and universal unitarity; keeps theorem premises explicit.",
+      "path": "artifacts/assumption_dependency_audit_2026-09-06.md"
+    },
+    {
+      "id": "R29",
+      "title": "Autonomous-noise revival obstruction",
+      "status": "Scoped proof candidate; novelty unverified",
+      "summary": "Fresh OU innovations prevent the target ground-state distribution in the stated limit; feedback and node-sector repairs audited.",
+      "path": "artifacts/noise_revival_obstruction_and_repair_2026-09-06.md"
+    },
+    {
+      "id": "R30",
+      "title": "Coupled noise and detector boundary",
+      "status": "Known-method application and scope check",
+      "summary": "Joint bath fixes ground-width stability; finite-angle statistics obstruct direct linear readout; arbitrary detector fits remain circular as derivations.",
+      "path": "artifacts/coupled_noise_and_detector_boundary_2026-09-06.md"
+    }
+  ]
+}

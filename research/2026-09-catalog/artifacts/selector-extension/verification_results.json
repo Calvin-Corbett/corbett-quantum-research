@@ -1,0 +1,268 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite channel identities plus independent finite numerical Bell readout; not a machine-checked theorem or physical validation.",
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "checks": [
+    {
+      "name": "CPTP for the entire affine v-family",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Endpoint Choi diagonals nonnegative; all 36 Kraus completeness sums equal 1. Convexity covers 0<=v<=1."
+    },
+    {
+      "name": "Exact idempotence for every v",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "E_i E_j=E_i for all i,j in {0,1}; expansion proves E_v^2=E_v for all v."
+    },
+    {
+      "name": "Complete two-way no-signalling",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Each endpoint: 1296 matrix units, both partial-trace channel identities; failures=[0, 0]."
+    },
+    {
+      "name": "Identity endpoint also no-signalling",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Affine combination then proves the channel identity for all q,v, including coherent inputs."
+    },
+    {
+      "name": "Semigroup on all matrix units",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Exact q_s=2/3, q_t=3/5 check including coherences; all-time proof separately follows from idempotence."
+    },
+    {
+      "name": "Jump records are nondemolition at write time",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Every post-jump system block has definite X and nonblank pointer values; copying these values changes no block."
+    },
+    {
+      "name": "Entangled spectator preserved",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "Random entangled input on dimension 144; spectator residual=5.55e-17."
+    },
+    {
+      "name": "Bell score from actual channel and local POVMs",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "16 tests on channel+Bell ancilla; maximum score residual=1.33e-15."
+    },
+    {
+      "name": "All runs normalized and no-signalling",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "All four setting-pairs retained in every test; no filtering or conditional renormalization."
+    },
+    {
+      "name": "Weak event probability still exceeds quantum ceiling",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "p=0.001: S=2.829598697621, gap=0.001171572875."
+    },
+    {
+      "name": "No-event boundary saturates, does not exceed",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "At t=0 the same readout returns the Bell-pair quantum optimum."
+    },
+    {
+      "name": "Local implementation below and at threshold",
+      "passed": true,
+      "kind": "numeric",
+      "evidence": "Actual Bell POVMs mixed with white noise; probability residual=1.11e-16."
+    },
+    {
+      "name": "Exact distance-to-identity witness",
+      "passed": true,
+      "kind": "exact",
+      "evidence": "Blank-pointer input yields disjoint branch supports; combined with the channel norm upper bound D_diamond=p."
+    },
+    {
+      "name": "Sabotage: missing normalization detected",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "A single input column gains 1/10 probability."
+    },
+    {
+      "name": "Sabotage: non-CP channel detected",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "v=6/5 is trace preserving but has negative Choi diagonal entries."
+    },
+    {
+      "name": "Sabotage: signalling detected",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "CPTP variant a=y,b=0; failed basis identities=72."
+    },
+    {
+      "name": "Sabotage: lost idempotence detected",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "Overwriting the setting registers breaks E^2=E and invalidates the simple exponential."
+    },
+    {
+      "name": "Sabotage: nonlocality witness rejects local parity",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "Replace xy with x XOR y: CPTP/no-signalling survive, claimed excess disappears (S=-1.517157288)."
+    },
+    {
+      "name": "Control: Bell fallback is essential at weak probability",
+      "passed": true,
+      "kind": "negative control",
+      "evidence": "Constant no-event output gives S=2.002000000; the all-time witness is not just a printed PR constant."
+    }
+  ],
+  "bell_data": [
+    {
+      "v": "0",
+      "no_event_probability": 0.0,
+      "S": 0.0,
+      "expected": 0.0,
+      "residual": 0.0,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "0",
+      "no_event_probability": 0.3,
+      "S": 0.8485281374238564,
+      "expected": 0.848528137423857,
+      "residual": 6.661338147750939e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "0",
+      "no_event_probability": 0.999,
+      "S": 2.825598697621443,
+      "expected": 2.825598697621444,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "0",
+      "no_event_probability": 1.0,
+      "S": 2.8284271247461894,
+      "expected": 2.8284271247461903,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1/2",
+      "no_event_probability": 0.0,
+      "S": 1.9999999999999996,
+      "expected": 2.0,
+      "residual": 4.440892098500626e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1/2",
+      "no_event_probability": 0.3,
+      "S": 2.2485281374238557,
+      "expected": 2.248528137423857,
+      "residual": 1.3322676295501878e-15,
+      "normalization_error": 4.440892098500626e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1/2",
+      "no_event_probability": 0.999,
+      "S": 2.8275986976214433,
+      "expected": 2.8275986976214442,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1/2",
+      "no_event_probability": 1.0,
+      "S": 2.8284271247461894,
+      "expected": 2.8284271247461903,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "3/4",
+      "no_event_probability": 0.0,
+      "S": 2.9999999999999996,
+      "expected": 3.0,
+      "residual": 4.440892098500626e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "3/4",
+      "no_event_probability": 0.3,
+      "S": 2.9485281374238563,
+      "expected": 2.9485281374238568,
+      "residual": 4.440892098500626e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "3/4",
+      "no_event_probability": 0.999,
+      "S": 2.8285986976214432,
+      "expected": 2.828598697621444,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "3/4",
+      "no_event_probability": 1.0,
+      "S": 2.8284271247461894,
+      "expected": 2.8284271247461903,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1",
+      "no_event_probability": 0.0,
+      "S": 3.9999999999999996,
+      "expected": 4.0,
+      "residual": 4.440892098500626e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1",
+      "no_event_probability": 0.3,
+      "S": 3.648528137423856,
+      "expected": 3.648528137423857,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 3.3306690738754696e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1",
+      "no_event_probability": 0.999,
+      "S": 2.8295986976214427,
+      "expected": 2.829598697621444,
+      "residual": 1.3322676295501878e-15,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    },
+    {
+      "v": "1",
+      "no_event_probability": 1.0,
+      "S": 2.8284271247461894,
+      "expected": 2.8284271247461903,
+      "residual": 8.881784197001252e-16,
+      "normalization_error": 2.220446049250313e-16,
+      "nonsignalling_error": 0.0
+    }
+  ]
+}

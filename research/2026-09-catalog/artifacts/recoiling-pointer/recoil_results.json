@@ -1,0 +1,47 @@
+{
+  "status": "Conditional narrow-branch Gaussian CSL benchmark; no novelty established",
+  "scope": "Mechanical buildup and geometry, not a full detector trajectory simulation",
+  "trajectory": "d(t)=1e-4*t^2, recoil(t)=-d(t)/10, 0<=t<=1, r_C=1",
+  "rows": [
+    {
+      "initial_separation_over_r_C": 0.1,
+      "integrated_pair_over_pointer_only": 0.014957052227142938,
+      "small_displacement_prediction": 0.014968786429054356
+    },
+    {
+      "initial_separation_over_r_C": 1.0,
+      "integrated_pair_over_pointer_only": 1.2211227279217993,
+      "small_displacement_prediction": 1.221199216928595
+    },
+    {
+      "initial_separation_over_r_C": 2.449489742783178,
+      "integrated_pair_over_pointer_only": 2.892520640463036,
+      "small_displacement_prediction": 2.892520640593719
+    },
+    {
+      "initial_separation_over_r_C": 10.0,
+      "integrated_pair_over_pointer_only": 2.000000002048775,
+      "small_displacement_prediction": 2.0000000013610184
+    }
+  ],
+  "suppression_factor_at_R_over_r_C_0_1": 66.85809374826377,
+  "fixed_force_mass_check": [
+    {
+      "mass_in_reference_units": 1.0,
+      "exposure_over_mass_independent_limit": 0.9999999993055556
+    },
+    {
+      "mass_in_reference_units": 2.0,
+      "exposure_over_mass_independent_limit": 0.9999999998263889
+    },
+    {
+      "mass_in_reference_units": 10.0,
+      "exposure_over_mass_independent_limit": 0.9999999999930558
+    }
+  ],
+  "max_fourier_vs_70_digit_quadratic_relative_error": 4.478390132508366e-16,
+  "max_Hamiltonian_conservation_residual": 8.470329472543003e-22,
+  "ordinary_mechanical_momentum_conservation_only": true,
+  "collapse_backaction_and_packet_widths_not_simulated": true,
+  "arbitrary_examples_not_experimentally_allowed_parameter_claims": true
+}

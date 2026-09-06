@@ -1,0 +1,115 @@
+{
+  "source_url": "https://zenodo.org/api/records/10568688/files/figRepo.zip/content",
+  "figure_file": "fig1c_tseries_1st.fig",
+  "figure_sha256": "08720985548cce777399392c0426988b6833b4e63c38cbc2dcb688acc910711f",
+  "status": "Pilot on processed published figure trace; no physical intervention",
+  "n": 4096,
+  "dt_s": 0.016666499999999473,
+  "coverage_s": 68.26598399999784,
+  "units": "Stored reflectometry signal; absolute units/calibration not independently verified",
+  "training_samples": 2048,
+  "guard_samples": 120,
+  "prediction_horizon_samples": 60,
+  "baseline_lags_samples": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    120
+  ],
+  "ridge_penalty": 1,
+  "centers": [
+    0.07598999024771037,
+    0.08345074867223856
+  ],
+  "threshold": 0.07972036945997446,
+  "dwell_count": 19,
+  "complete_dwells": 17,
+  "training_dwells": 12,
+  "heldout_predictions": 1868,
+  "baseline_mse": 9.211579307594918e-06,
+  "event_mse": 1.1578081684868601e-05,
+  "mse_reduction_percent": -25.69051731794252,
+  "coarse_blocks": [
+    {
+      "n": 240,
+      "baseline_mse": 5.886036914271094e-06,
+      "event_mse": 1.6049834841893924e-05
+    },
+    {
+      "n": 240,
+      "baseline_mse": 1.246356205862298e-05,
+      "event_mse": 9.293928183755334e-06
+    },
+    {
+      "n": 240,
+      "baseline_mse": 4.2651450489794725e-06,
+      "event_mse": 7.022019624071572e-06
+    },
+    {
+      "n": 240,
+      "baseline_mse": 2.154766321327751e-05,
+      "event_mse": 1.9363069337931546e-05
+    },
+    {
+      "n": 240,
+      "baseline_mse": 1.0131206090192763e-05,
+      "event_mse": 1.100927357683868e-05
+    },
+    {
+      "n": 240,
+      "baseline_mse": 1.5159584528077986e-05,
+      "event_mse": 1.5380246511260696e-05
+    },
+    {
+      "n": 240,
+      "baseline_mse": 1.3762533386067604e-06,
+      "event_mse": 3.978293835870787e-06
+    },
+    {
+      "n": 188,
+      "baseline_mse": 1.107243938832176e-06,
+      "event_mse": 1.023753600289968e-05
+    }
+  ],
+  "blocks_improved": 2,
+  "directional_statistics": [
+    {
+      "lag_samples": 1,
+      "lag_s": 0.016666499999999473,
+      "forward": -0.43829267156221896,
+      "reversed": 0.43829267156221896
+    },
+    {
+      "lag_samples": 6,
+      "lag_s": 0.09999899999999684,
+      "forward": -0.17884280577899989,
+      "reversed": 0.17884280577899989
+    },
+    {
+      "lag_samples": 60,
+      "lag_s": 0.9999899999999684,
+      "forward": 0.0344146804846107,
+      "reversed": -0.034414680484610806
+    }
+  ],
+  "relative_spectrum_reversal_error": 3.4340880312967904e-16,
+  "dwell_reversal_check": "same durations and extrema, opposite order",
+  "offline_mix": {
+    "delay_samples": 60,
+    "gains": [
+      0.7071067811865475,
+      0.7071067811865475
+    ],
+    "original_peak": 0.007164562673697236,
+    "mixed_peak": 0.009054889898252039,
+    "original_rms": 0.0032126643098503854,
+    "mixed_rms": 0.00346534931849818,
+    "interference_identity_absolute_error": 0.0
+  },
+  "conclusion": "No novelty established. A single short processed trace cannot establish a physical mechanism or quantum outcome selection."
+}

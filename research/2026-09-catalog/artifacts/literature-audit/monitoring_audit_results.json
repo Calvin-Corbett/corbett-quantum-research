@@ -1,0 +1,178 @@
+{
+  "status": "All asserted identities and controls passed",
+  "scope": "Printed monitoring-only Eq. 11, H=0, real PSD smeared kernel; no claim about all collapse models",
+  "audited_source": "https://journals.aps.org/prd/pdf/10.1103/83rl-nygv",
+  "exact_rational_projection_coefficients": {
+    "f0": [
+      [
+        "1/4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1/4",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "fa": [
+      [
+        "-1/4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-1/4",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "fd": [
+      [
+        "0",
+        "-1/4",
+        "0"
+      ],
+      [
+        "-1/4",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "fm": [
+      [
+        "0",
+        "1/8",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "fp": [
+      [
+        "0",
+        "1/8",
+        "0"
+      ],
+      [
+        "1/8",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "numerical_cases": [
+    {
+      "a": 1,
+      "center_distance_d": 5,
+      "sigma": 1,
+      "time": 0.1,
+      "units": "G*m^2/hbar = 1",
+      "minimum_kernel_eigenvalue": 0.03323973342964708,
+      "exact_partial_transpose_eigenvalues": [
+        1.2286075869494985e-06,
+        0.0008949328510246216,
+        0.0012846348691034411,
+        0.9978192036722848
+      ],
+      "exact_negativity": -0.0,
+      "printed_Eq13": 0.0012879467931037822,
+      "projected_derivative_eigenvalues": [
+        0,
+        0.012879467931037822,
+        0.008965384936317058
+      ],
+      "truncated_state_minimum_eigenvalue": -3.838396185943973e-08,
+      "truncated_matrix_negativity_not_a_physical_witness": 3.8383961871663215e-08
+    },
+    {
+      "a": 1,
+      "center_distance_d": 1000,
+      "sigma": 1,
+      "time": 0.1,
+      "units": "G*m^2/hbar = 1",
+      "minimum_kernel_eigenvalue": 0.043689704733746386,
+      "exact_partial_transpose_eigenvalues": [
+        1.1903912318504462e-06,
+        0.0010898601014712112,
+        0.0010898601512532747,
+        0.9978190893560436
+      ],
+      "exact_negativity": -0.0,
+      "printed_Eq13": 0.0010922426683677691,
+      "projected_derivative_eigenvalues": [
+        0,
+        0.01092242668367769,
+        0.01092242618367719
+      ],
+      "truncated_state_minimum_eigenvalue": 9.264171181784668e-17,
+      "truncated_matrix_negativity_not_a_physical_witness": -0.0
+    },
+    {
+      "a": 0.125,
+      "center_distance_d": 0.5,
+      "sigma": 1,
+      "time": 1,
+      "units": "G*m^2/hbar = 1",
+      "minimum_kernel_eigenvalue": 4.103191862560308e-07,
+      "exact_partial_transpose_eigenvalues": [
+        6.038535097065097e-08,
+        1.9863622321932196e-05,
+        0.00034677574336995024,
+        0.9996333002489572
+      ],
+      "exact_negativity": -0.0,
+      "printed_Eq13": 1.9864411490738698e-05,
+      "projected_derivative_eigenvalues": [
+        0,
+        1.9864411490738698e-05,
+        0.00034701647283910675
+      ],
+      "truncated_state_minimum_eigenvalue": -2.6766937340684183e-08,
+      "truncated_matrix_negativity_not_a_physical_witness": 2.6766937382069938e-08
+    }
+  ],
+  "controls": {
+    "bell_state_negativity": 0.4999999999999999,
+    "monitoring_only_negativity": -0.0,
+    "double_monitoring_negativity": -0.0,
+    "full_DP_negativity": 9.575597762778712e-05,
+    "full_DP_PT_eigenvalues": [
+      -9.575597762778712e-05,
+      3.4840269020167615e-07,
+      0.0008285521170928857,
+      0.999266855457845
+    ],
+    "parity_conditional_event_probability": 0.5,
+    "parity_conditional_negativity": 0.5,
+    "parity_unconditional_negativity": -0.0
+  }
+}

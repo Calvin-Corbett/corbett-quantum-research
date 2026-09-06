@@ -1,0 +1,806 @@
+{
+  "status": "all numerical checks passed; working proof not independently reviewed",
+  "seed": 20260905,
+  "tolerance": 2e-10,
+  "counts": {
+    "reflection_cases": 15,
+    "gluing_cases": 12,
+    "all_groupings_repair_cases": 9,
+    "total_matrix_cases": 36
+  },
+  "reflection_cases": [
+    {
+      "m": 3,
+      "theta": 0.15,
+      "eta": 0.0012492185541023715,
+      "maximum_entropy_nats": 0.009599760154247329,
+      "sum_eta": 0.0037476556623071144,
+      "global_controlled_distance_lower_bound": 0.03746485363637117,
+      "comparator_distance": 0.07498242311092056,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.07064440549983879,
+          "formula": 0.07064440549983877
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 0.0706444054998388,
+          "formula": 0.07064440549983877
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9987476525345174,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.173406680522096e-16,
+        "entropy_identity": 4.215378046623641e-16,
+        "single_projection_identity": 4.401860820291148e-17,
+        "comparator_identity": 2.7755575615628914e-17
+      }
+    },
+    {
+      "m": 3,
+      "theta": 0.7,
+      "eta": 0.02684954386292626,
+      "maximum_entropy_nats": 0.12361422288826991,
+      "sum_eta": 0.08054863158877879,
+      "global_controlled_distance_lower_bound": 0.17144890372772567,
+      "comparator_distance": 0.3482162751871921,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.3232871532076651,
+          "formula": 0.323287153207665
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 0.3232871532076651,
+          "formula": 0.323287153207665
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9716268435180923,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.4578992434723605e-16,
+        "entropy_identity": 2.0816681711721685e-16,
+        "single_projection_identity": 3.122502256758253e-17,
+        "comparator_identity": 2.220446049250313e-16
+      }
+    },
+    {
+      "m": 3,
+      "theta": 3.141592653589793,
+      "eta": 0.3333333333333333,
+      "maximum_entropy_nats": 0.6365141682948128,
+      "sum_eta": 1.0,
+      "global_controlled_distance_lower_bound": 0.5,
+      "comparator_distance": 1.4142135623730951,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.9428090415820639,
+          "formula": 0.9428090415820634
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 0.9428090415820639,
+          "formula": 0.9428090415820634
+        }
+      ],
+      "smallest_target_gram_eigenvalue": -5.551115123125791e-17,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.2089095157029485e-15,
+        "entropy_identity": 1.1102230246251565e-16,
+        "single_projection_identity": 4.996003610813204e-16,
+        "comparator_identity": 2.220446049250313e-16,
+        "dependent_targets_at_pi": 5.551115123125791e-17
+      }
+    },
+    {
+      "m": 4,
+      "theta": 0.15,
+      "eta": 0.0010538219842705643,
+      "maximum_entropy_nats": 0.00827756581423417,
+      "sum_eta": 0.004215287937082257,
+      "global_controlled_distance_lower_bound": 0.03746485363637117,
+      "comparator_distance": 0.07498242311092053,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.06489102999632648,
+          "formula": 0.06489102999632647
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 0.07492970727274234,
+          "formula": 0.07492970727274234
+        },
+        {
+          "group_size": 3,
+          "commutator_norm": 0.06489102999632652,
+          "formula": 0.06489102999632647
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9978879044860876,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.3010426069826055e-17,
+        "entropy_identity": 3.677613769070831e-16,
+        "single_projection_identity": 4.7704895589362195e-18,
+        "comparator_identity": 0.0
+      }
+    },
+    {
+      "m": 4,
+      "theta": 0.7,
+      "eta": 0.02255476224186631,
+      "maximum_entropy_nats": 0.10782182097322689,
+      "sum_eta": 0.09021904896746524,
+      "global_controlled_distance_lower_bound": 0.17144890372772567,
+      "comparator_distance": 0.34821627518719184,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.296958212158406,
+          "formula": 0.29695821215840595
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 0.34289780745545134,
+          "formula": 0.34289780745545134
+        },
+        {
+          "group_size": 3,
+          "commutator_norm": 0.29695821215840607,
+          "formula": 0.29695821215840595
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9527594780340184,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 2.3311851020575307e-16,
+        "entropy_identity": 4.163336342344337e-16,
+        "single_projection_identity": 1.734723475976807e-17,
+        "comparator_identity": 5.551115123125783e-17
+      }
+    },
+    {
+      "m": 4,
+      "theta": 3.141592653589793,
+      "eta": 0.25,
+      "maximum_entropy_nats": 0.5623351446188083,
+      "sum_eta": 1.0,
+      "global_controlled_distance_lower_bound": 0.5,
+      "comparator_distance": 1.4142135623730956,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.8660254037844389,
+          "formula": 0.8660254037844386
+        },
+        {
+          "group_size": 2,
+          "commutator_norm": 1.0,
+          "formula": 1.0
+        },
+        {
+          "group_size": 3,
+          "commutator_norm": 0.8660254037844386,
+          "formula": 0.8660254037844386
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 3.3306690738754696e-16,
+      "group_flip_probability": 0.9999999999999998,
+      "residuals": {
+        "unitarity": 1.6794659058953335e-32,
+        "entropy_identity": 1.1102230246251565e-16,
+        "single_projection_identity": 5.551115123125783e-16,
+        "comparator_identity": 6.661338147750939e-16,
+        "dependent_targets_at_pi": 3.3306690738754696e-16,
+        "complete_group_flip": 2.220446049250313e-16
+      }
+    },
+    {
+      "m": 8,
+      "theta": 0.15,
+      "eta": 0.000614459235524778,
+      "maximum_entropy_nats": 0.0051580538897575065,
+      "sum_eta": 0.004915673884198224,
+      "global_controlled_distance_lower_bound": 0.03746485363637117,
+      "comparator_distance": 0.07498242311092054,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.04956134281363601,
+          "formula": 0.049561342813636014
+        },
+        {
+          "group_size": 4,
+          "commutator_norm": 0.07492970727274233,
+          "formula": 0.07492970727274234
+        },
+        {
+          "group_size": 7,
+          "commutator_norm": 0.04956134281363602,
+          "formula": 0.049561342813636014
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9963087082902856,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 2.2921874889515433e-16,
+        "entropy_identity": 9.168013570537425e-16,
+        "single_projection_identity": 3.176712365382528e-17,
+        "comparator_identity": 1.3877787807814457e-17
+      }
+    },
+    {
+      "m": 8,
+      "theta": 0.7,
+      "eta": 0.013029973081381097,
+      "maximum_entropy_nats": 0.06950134850276753,
+      "sum_eta": 0.10423978465104877,
+      "global_controlled_distance_lower_bound": 0.17144890372772567,
+      "comparator_distance": 0.34821627518719184,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.22680558090910846,
+          "formula": 0.2268055809091085
+        },
+        {
+          "group_size": 4,
+          "commutator_norm": 0.3428978074554513,
+          "formula": 0.34289780745545134
+        },
+        {
+          "group_size": 7,
+          "commutator_norm": 0.22680558090910846,
+          "formula": 0.2268055809091085
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9197282849388263,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.2461046599508279e-16,
+        "entropy_identity": 6.106226635438361e-16,
+        "single_projection_identity": 4.336808689942018e-17,
+        "comparator_identity": 5.551115123125783e-17
+      }
+    },
+    {
+      "m": 8,
+      "theta": 3.141592653589793,
+      "eta": 0.125,
+      "maximum_entropy_nats": 0.37677016125643675,
+      "sum_eta": 1.0,
+      "global_controlled_distance_lower_bound": 0.5,
+      "comparator_distance": 1.4142135623730951,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.6614378277661476,
+          "formula": 0.6614378277661477
+        },
+        {
+          "group_size": 4,
+          "commutator_norm": 1.0,
+          "formula": 1.0
+        },
+        {
+          "group_size": 7,
+          "commutator_norm": 0.6614378277661478,
+          "formula": 0.6614378277661477
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 1.1102230246251565e-16,
+      "group_flip_probability": 0.9999999999999996,
+      "residuals": {
+        "unitarity": 5.717263969072768e-16,
+        "entropy_identity": 2.220446049250313e-16,
+        "single_projection_identity": 1.3877787807814457e-16,
+        "comparator_identity": 2.220446049250313e-16,
+        "dependent_targets_at_pi": 1.1102230246251565e-16,
+        "complete_group_flip": 4.440892098500626e-16
+      }
+    },
+    {
+      "m": 20,
+      "theta": 0.15,
+      "eta": 0.00026675805888093373,
+      "maximum_entropy_nats": 0.0024619194795463127,
+      "sum_eta": 0.005335161177618675,
+      "global_controlled_distance_lower_bound": 0.03746485363637117,
+      "comparator_distance": 0.07498242311092057,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.032661102187096856,
+          "formula": 0.03266110218709685
+        },
+        {
+          "group_size": 10,
+          "commutator_norm": 0.07492970727274234,
+          "formula": 0.07492970727274234
+        },
+        {
+          "group_size": 19,
+          "commutator_norm": 0.032661102187096926,
+          "formula": 0.03266110218709686
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9951957918176455,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 6.675717998964145e-16,
+        "entropy_identity": 1.5664552988070568e-15,
+        "single_projection_identity": 4.423544863740858e-17,
+        "comparator_identity": 4.163336342344337e-17
+      }
+    },
+    {
+      "m": 20,
+      "theta": 0.7,
+      "eta": 0.005616543614163194,
+      "maximum_entropy_nats": 0.03470588826065292,
+      "sum_eta": 0.11233087228326388,
+      "global_controlled_distance_lower_bound": 0.17144890372772567,
+      "comparator_distance": 0.34821627518719184,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.149465689065998,
+          "formula": 0.149465689065998
+        },
+        {
+          "group_size": 10,
+          "commutator_norm": 0.34289780745545134,
+          "formula": 0.34289780745545134
+        },
+        {
+          "group_size": 19,
+          "commutator_norm": 0.149465689065998,
+          "formula": 0.14946568906599808
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.8977536730354929,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 2.0846671299297475e-16,
+        "entropy_identity": 1.5265566588595902e-16,
+        "single_projection_identity": 1.0408340855860843e-17,
+        "comparator_identity": 5.551115123125783e-17
+      }
+    },
+    {
+      "m": 20,
+      "theta": 3.141592653589793,
+      "eta": 0.04999999999999999,
+      "maximum_entropy_nats": 0.1985152433458725,
+      "sum_eta": 0.9999999999999998,
+      "global_controlled_distance_lower_bound": 0.5,
+      "comparator_distance": 1.4142135623730947,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.4358898943540675,
+          "formula": 0.43588989435406733
+        },
+        {
+          "group_size": 10,
+          "commutator_norm": 1.0000000000000002,
+          "formula": 1.0
+        },
+        {
+          "group_size": 19,
+          "commutator_norm": 0.4358898943540675,
+          "formula": 0.43588989435406755
+        }
+      ],
+      "smallest_target_gram_eigenvalue": -2.012279232133869e-16,
+      "group_flip_probability": 1.0,
+      "residuals": {
+        "unitarity": 7.489433436611063e-16,
+        "entropy_identity": 9.43689570931383e-16,
+        "single_projection_identity": 8.326672684688674e-17,
+        "comparator_identity": 2.220446049250313e-16,
+        "dependent_targets_at_pi": 2.012279232133869e-16,
+        "complete_group_flip": 0.0
+      }
+    },
+    {
+      "m": 40,
+      "theta": 0.15,
+      "eta": 0.00013687122138572594,
+      "maximum_entropy_nats": 0.001354532577786119,
+      "sum_eta": 0.0054748488554290375,
+      "global_controlled_distance_lower_bound": 0.03746485363637117,
+      "comparator_distance": 0.07498242311092058,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.02339679359694269,
+          "formula": 0.023396793596942692
+        },
+        {
+          "group_size": 20,
+          "commutator_norm": 0.07492970727274244,
+          "formula": 0.07492970727274234
+        },
+        {
+          "group_size": 39,
+          "commutator_norm": 0.02339679359694303,
+          "formula": 0.0233967935969427
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.9947974694339183,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.3345031422997468e-15,
+        "entropy_identity": 2.4700077053130265e-14,
+        "single_projection_identity": 3.06287113727155e-18,
+        "comparator_identity": 5.551115123125783e-17
+      }
+    },
+    {
+      "m": 40,
+      "theta": 0.7,
+      "eta": 0.0028742471390868496,
+      "maximum_entropy_nats": 0.01969010476035106,
+      "sum_eta": 0.11496988556347398,
+      "global_controlled_distance_lower_bound": 0.17144890372772567,
+      "comparator_distance": 0.348216275187192,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.10706980606072469,
+          "formula": 0.10706980606072465
+        },
+        {
+          "group_size": 20,
+          "commutator_norm": 0.34289780745545156,
+          "formula": 0.34289780745545134
+        },
+        {
+          "group_size": 39,
+          "commutator_norm": 0.10706980606072475,
+          "formula": 0.10706980606072469
+        }
+      ],
+      "smallest_target_gram_eigenvalue": 0.8901471200629414,
+      "group_flip_probability": null,
+      "residuals": {
+        "unitarity": 1.1431827706687163e-15,
+        "entropy_identity": 3.6012859361278515e-15,
+        "single_projection_identity": 3.0357660829594124e-18,
+        "comparator_identity": 1.1102230246251565e-16
+      }
+    },
+    {
+      "m": 40,
+      "theta": 3.141592653589793,
+      "eta": 0.025000000000000022,
+      "maximum_entropy_nats": 0.11690684913753112,
+      "sum_eta": 1.0000000000000009,
+      "global_controlled_distance_lower_bound": 0.5,
+      "comparator_distance": 1.4142135623730958,
+      "coarse_groups": [
+        {
+          "group_size": 1,
+          "commutator_norm": 0.3122498999199199,
+          "formula": 0.3122498999199199
+        },
+        {
+          "group_size": 20,
+          "commutator_norm": 1.0000000000000004,
+          "formula": 1.0
+        },
+        {
+          "group_size": 39,
+          "commutator_norm": 0.31224989991992025,
+          "formula": 0.31224989991992
+        }
+      ],
+      "smallest_target_gram_eigenvalue": -1.7629127324695223e-15,
+      "group_flip_probability": 1.0,
+      "residuals": {
+        "unitarity": 2.159522560774008e-15,
+        "entropy_identity": 2.6506574712925612e-15,
+        "single_projection_identity": 7.632783294297951e-17,
+        "comparator_identity": 8.881784197001252e-16,
+        "dependent_targets_at_pi": 1.7629127324695223e-15,
+        "complete_group_flip": 0.0
+      }
+    }
+  ],
+  "gluing_cases": [
+    {
+      "m": 2,
+      "d": 2,
+      "perturbation": 0.03,
+      "losses": [
+        0.0005552691649255144,
+        0.0005552691649259555
+      ],
+      "t": 0.0333270540940816,
+      "global_distance": 0.023565785946898316,
+      "proved_upper_bound": 0.0666541081881632,
+      "column_bound_max_excess": 6.935424456955275e-15
+    },
+    {
+      "m": 2,
+      "d": 2,
+      "perturbation": 0.15,
+      "losses": [
+        0.006183615728344062,
+        0.006183615728344281
+      ],
+      "t": 0.11129424670106522,
+      "global_distance": 0.07869691654937183,
+      "proved_upper_bound": 0.22258849340213044,
+      "column_bound_max_excess": 7.494005416219807e-16
+    },
+    {
+      "m": 2,
+      "d": 2,
+      "perturbation": 0.4,
+      "losses": [
+        0.030929692183190326,
+        0.03092969218319084
+      ],
+      "t": 0.24969030948602464,
+      "global_distance": 0.17655771103413584,
+      "proved_upper_bound": 0.4993806189720493,
+      "column_bound_max_excess": 9.992007221626409e-16
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.03,
+      "losses": [
+        0.0001763669744815863,
+        0.0002467127648361188,
+        0.0002992726363512773
+      ],
+      "t": 0.02687745831985141,
+      "global_distance": 0.02034526550644409,
+      "proved_upper_bound": 0.05375491663970282,
+      "column_bound_max_excess": 0.0
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.15,
+      "losses": [
+        0.0036788432738543647,
+        0.0033900132121608396,
+        0.003300414881872677
+      ],
+      "t": 0.10187377824104166,
+      "global_distance": 0.07877992163319025,
+      "proved_upper_bound": 0.20374755648208331,
+      "column_bound_max_excess": 0.0
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.4,
+      "losses": [
+        0.018621246594625118,
+        0.03937681820792123,
+        0.03085691361002315
+      ],
+      "t": 0.2992987194629362,
+      "global_distance": 0.22893794404688056,
+      "proved_upper_bound": 0.5985974389258724,
+      "column_bound_max_excess": 9.71445146547012e-16
+    },
+    {
+      "m": 5,
+      "d": 3,
+      "perturbation": 0.03,
+      "losses": [
+        0.00030940840383944637,
+        0.00025951306520895576,
+        0.00020395269402006524,
+        0.00024442157457678067,
+        0.00031216054889127056
+      ],
+      "t": 0.036462950579538723,
+      "global_distance": 0.024306741952967708,
+      "proved_upper_bound": 0.07292590115907745,
+      "column_bound_max_excess": 3.310199336858943e-14
+    },
+    {
+      "m": 5,
+      "d": 3,
+      "perturbation": 0.15,
+      "losses": [
+        0.006136536343177287,
+        0.007962033352320222,
+        0.008675740780680575,
+        0.00875704691777552,
+        0.008610918696698956
+      ],
+      "t": 0.20056022423673053,
+      "global_distance": 0.11643611357415869,
+      "proved_upper_bound": 0.40112044847346107,
+      "column_bound_max_excess": 4.7878367936959876e-15
+    },
+    {
+      "m": 5,
+      "d": 3,
+      "perturbation": 0.4,
+      "losses": [
+        0.048211271667777784,
+        0.05773103431174191,
+        0.05029699190551546,
+        0.07896777726058447,
+        0.07840836832868439
+      ],
+      "t": 0.5647495999084656,
+      "global_distance": 0.3692431535181457,
+      "proved_upper_bound": 1.1294991998169313,
+      "column_bound_max_excess": 5.273559366969494e-16
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.03,
+      "losses": [
+        0.0001871406239674273,
+        0.00019489201550087164,
+        0.00014170803808293505,
+        0.00024112431065627366,
+        0.0002349916881974432,
+        0.0002524547400394086,
+        0.000235150566858107,
+        0.00019973255196792687
+      ],
+      "t": 0.0410765856404193,
+      "global_distance": 0.02477784641604182,
+      "proved_upper_bound": 0.0821531712808386,
+      "column_bound_max_excess": 1.7562340470789195e-14
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.15,
+      "losses": [
+        0.005464946105094803,
+        0.005923556933182174,
+        0.00781032254001411,
+        0.00777981559474815,
+        0.006465958146865373,
+        0.006221816376039452,
+        0.006271293742135661,
+        0.0095848084495882
+      ],
+      "t": 0.23584409850378332,
+      "global_distance": 0.12828369720663108,
+      "proved_upper_bound": 0.47168819700756665,
+      "column_bound_max_excess": 1.5265566588595902e-15
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.4,
+      "losses": [
+        0.02694718968390598,
+        0.032639498557747545,
+        0.026908382025103747,
+        0.045551907846763585,
+        0.05010924249154097,
+        0.041659816434757774,
+        0.038723806103492485,
+        0.05503017610109706
+      ],
+      "t": 0.5665574388519106,
+      "global_distance": 0.3228189306502155,
+      "proved_upper_bound": 1.1331148777038211,
+      "column_bound_max_excess": 8.881784197001252e-16
+    }
+  ],
+  "grouping_repair_cases": [
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.03,
+      "all_subsets_checked": 8,
+      "epsilon": 0.023207344479212133,
+      "pinching_error": 0.024989903055788357,
+      "controlled_distance": 0.02499047334597271,
+      "proved_upper_bound": 0.047492431398361346
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.15,
+      "all_subsets_checked": 8,
+      "epsilon": 0.09326233936324639,
+      "pinching_error": 0.1051784203424376,
+      "controlled_distance": 0.10528202078222594,
+      "proved_upper_bound": 0.2040744030249798
+    },
+    {
+      "m": 3,
+      "d": 2,
+      "perturbation": 0.4,
+      "all_subsets_checked": 8,
+      "epsilon": 0.27523678575500893,
+      "pinching_error": 0.33114360339216015,
+      "controlled_distance": 0.3347997288480815,
+      "proved_upper_bound": 0.7156209814864823
+    },
+    {
+      "m": 5,
+      "d": 2,
+      "perturbation": 0.03,
+      "all_subsets_checked": 32,
+      "epsilon": 0.023134736953209497,
+      "pinching_error": 0.02804845399267304,
+      "controlled_distance": 0.028050108086808634,
+      "proved_upper_bound": 0.04734047954074172
+    },
+    {
+      "m": 5,
+      "d": 2,
+      "perturbation": 0.15,
+      "all_subsets_checked": 32,
+      "epsilon": 0.12837915387322915,
+      "pinching_error": 0.14772197284709288,
+      "controlled_distance": 0.14798286030157937,
+      "proved_upper_bound": 0.2902826632508637
+    },
+    {
+      "m": 5,
+      "d": 2,
+      "perturbation": 0.4,
+      "all_subsets_checked": 32,
+      "epsilon": 0.3168577423887558,
+      "pinching_error": 0.3762462990614051,
+      "controlled_distance": 0.3805871999993979,
+      "proved_upper_bound": 0.860149272774167
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.03,
+      "all_subsets_checked": 256,
+      "epsilon": 0.023341444769193986,
+      "pinching_error": 0.027808375274067876,
+      "controlled_distance": 0.027810063207528556,
+      "proved_upper_bound": 0.047773129938279424
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.15,
+      "all_subsets_checked": 256,
+      "epsilon": 0.12235574100044634,
+      "pinching_error": 0.1512412427113324,
+      "controlled_distance": 0.15149712629263568,
+      "proved_upper_bound": 0.27511554008646466
+    },
+    {
+      "m": 8,
+      "d": 2,
+      "perturbation": 0.4,
+      "all_subsets_checked": 256,
+      "epsilon": 0.2886871923440197,
+      "pinching_error": 0.3654560856598241,
+      "controlled_distance": 0.3690708956279399,
+      "proved_upper_bound": 0.760894856526979
+    }
+  ],
+  "large_example": {
+    "m": 1000,
+    "method": "analytic formula evaluation only",
+    "optimal_common_target_probability": 0.999,
+    "original_basis_state_minimum_survival_probability": 0.996004,
+    "balanced_group_commutator_norm": 1,
+    "balanced_coherent_input_group_flip_probability": 1,
+    "global_controlled_distance_lower_bound": 0.5
+  }
+}

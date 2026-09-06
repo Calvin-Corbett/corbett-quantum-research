@@ -1,0 +1,1 @@
+record_id,event_id,channel,threshold,baseline,sign,start_time,peak_time,end_time,peak_residual,duration,area_above_threshold,squared_residual_integral,rise_time,fall_time,previous_gap,next_gap,subpeak_count,boundary_truncated,clipped,category,category_fit_partition

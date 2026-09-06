@@ -1,0 +1,294 @@
+{
+  "status": "all checks passed; these hypothetical models are not experimental data",
+  "scope": "standard Bell steering plus explicitly declared nonlinear readout; no novelty claim",
+  "tolerance": 2e-11,
+  "largest_residual": 3.3306690738754696e-16,
+  "visibility_cases": [
+    {
+      "visibility": 0.0,
+      "record_probability_one_Z": 0.4999999999999999,
+      "record_probability_one_X": 0.4999999999999999,
+      "record_total_variation": 0.0,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        }
+      ],
+      "forced_spacelike_update_gap": 0.0
+    },
+    {
+      "visibility": 0.01,
+      "record_probability_one_Z": 0.5049999999999999,
+      "record_probability_one_X": 0.4949999999999999,
+      "record_total_variation": 0.010000000000000009,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.010000000000000009
+        }
+      ],
+      "forced_spacelike_update_gap": 0.010000000000000009
+    },
+    {
+      "visibility": 0.1,
+      "record_probability_one_Z": 0.5499999999999999,
+      "record_probability_one_X": 0.4499999999999999,
+      "record_total_variation": 0.10000000000000006,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.10000000000000006
+        }
+      ],
+      "forced_spacelike_update_gap": 0.10000000000000006
+    },
+    {
+      "visibility": 0.25,
+      "record_probability_one_Z": 0.6249999999999999,
+      "record_probability_one_X": 0.3749999999999999,
+      "record_total_variation": 0.25,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.25
+        }
+      ],
+      "forced_spacelike_update_gap": 0.25
+    },
+    {
+      "visibility": 0.5,
+      "record_probability_one_Z": 0.7499999999999998,
+      "record_probability_one_X": 0.24999999999999994,
+      "record_total_variation": 0.49999999999999983,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.49999999999999983
+        }
+      ],
+      "forced_spacelike_update_gap": 0.49999999999999983
+    },
+    {
+      "visibility": 1.0,
+      "record_probability_one_Z": 0.9999999999999998,
+      "record_probability_one_X": 0.0,
+      "record_total_variation": 0.9999999999999998,
+      "post_read_qubit_distance": 0.0,
+      "causal_cases": [
+        {
+          "read_time": 0.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 0.75,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.0
+        },
+        {
+          "read_time": 1.25,
+          "distance_in_light_time": 1.0,
+          "record_gap": 0.9999999999999998
+        }
+      ],
+      "forced_spacelike_update_gap": 0.9999999999999998
+    }
+  ],
+  "spectral_cases": [
+    {
+      "index": 0,
+      "spectral_spread": 0.2338690723491868,
+      "observed_gap": 0.23386907234918675
+    },
+    {
+      "index": 1,
+      "spectral_spread": 0.24480858208804063,
+      "observed_gap": 0.2448085820880404
+    },
+    {
+      "index": 2,
+      "spectral_spread": 0.3040442512123301,
+      "observed_gap": 0.3040442512123298
+    },
+    {
+      "index": 3,
+      "spectral_spread": 0.3034871102478027,
+      "observed_gap": 0.3034871102478027
+    },
+    {
+      "index": 4,
+      "spectral_spread": 0.3178951469979415,
+      "observed_gap": 0.3178951469979415
+    },
+    {
+      "index": 5,
+      "spectral_spread": 0.30332477350492687,
+      "observed_gap": 0.30332477350492665
+    },
+    {
+      "index": 6,
+      "spectral_spread": 0.3224084008928338,
+      "observed_gap": 0.3224084008928338
+    },
+    {
+      "index": 7,
+      "spectral_spread": 0.35351577365662945,
+      "observed_gap": 0.35351577365662934
+    },
+    {
+      "index": 8,
+      "spectral_spread": 0.3197476010862508,
+      "observed_gap": 0.3197476010862508
+    },
+    {
+      "index": 9,
+      "spectral_spread": 0.3232199859626266,
+      "observed_gap": 0.32321998596262663
+    },
+    {
+      "index": 10,
+      "spectral_spread": 0.3262335036432179,
+      "observed_gap": 0.3262335036432179
+    },
+    {
+      "index": 11,
+      "spectral_spread": 0.29766169447848095,
+      "observed_gap": 0.29766169447848073
+    },
+    {
+      "index": 12,
+      "spectral_spread": 0.3186377749710029,
+      "observed_gap": 0.31863777497100276
+    },
+    {
+      "index": 13,
+      "spectral_spread": 0.3094567006495901,
+      "observed_gap": 0.30945670064958997
+    },
+    {
+      "index": 14,
+      "spectral_spread": 0.33247832514862785,
+      "observed_gap": 0.3324783251486278
+    },
+    {
+      "index": 15,
+      "spectral_spread": 0.3037277580834707,
+      "observed_gap": 0.3037277580834708
+    }
+  ],
+  "composition_counterexample": {
+    "scope": "single-site classical preparations; no claim of relativistic completion",
+    "preparations": "uniform octahedral and tetrahedral pure Bloch vectors",
+    "initial_first_moment": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_second_moment": [
+      [
+        0.3333333333333333,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.3333333333333333,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.3333333333333333
+      ]
+    ],
+    "filter_success_probability": 0.6666666666666666,
+    "post_filter_reader_probability_octahedral": 0.49999999999999994,
+    "post_filter_reader_probability_tetrahedral": 0.4545454545454546,
+    "conditional_reader_gap": 0.04545454545454536,
+    "joint_success_and_click_probabilities": [
+      0.33333333333333326,
+      0.3030303030303031
+    ],
+    "ordinary_reader_probabilities_after_filter": [
+      0.575,
+      0.575
+    ],
+    "conclusion": "all first and second moments do not close under this composition"
+  },
+  "controls": {
+    "zero_visibility_has_no_signal": true,
+    "positive_visibility_detected_despite_identical_final_qubits": true,
+    "ordinary_affine_reader_has_no_signal": true,
+    "ordinary_reader_conditional_probabilities": [
+      0.4,
+      0.6,
+      0.35,
+      0.65,
+      0.4599108137131363,
+      0.5400891862868636
+    ],
+    "isotropic_quadratic_reader_has_no_signal": true,
+    "causal_local_state_control_has_no_spacelike_signal_in_this_setup": true
+  }
+}

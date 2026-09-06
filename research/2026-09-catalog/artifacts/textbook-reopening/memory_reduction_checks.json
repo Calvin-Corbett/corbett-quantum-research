@@ -1,0 +1,169 @@
+{
+  "status": "all checks passed; simulated predictions only",
+  "model_status": "unreviewed, reverse-engineered two-outcome law; no novelty or dark-matter claim",
+  "epsilon": 0.6,
+  "flip_rate": 1.0,
+  "noise_correlation_time": 0.5,
+  "initial_weight": 0.2,
+  "initial_noise": "stationary symmetric and independent of the preparation",
+  "stage_one_active_time": 1.0,
+  "samples_stage_one": 50000,
+  "generator_residual": 1.6653345369377348e-16,
+  "analytic_flow_vs_ODE_error": 3.817168803266213e-12,
+  "maximum_analytic_flow_inversion_residual": 1.234212732015294e-11,
+  "intermediate_branch_weight": {
+    "mean": 0.1720742046548735,
+    "standard_error": 0.0006439842967163752
+  },
+  "uninterrupted_committor_check": {
+    "mean": 0.19929679472718617,
+    "standard_error": 0.0009125167629713187,
+    "expected": 0.2,
+    "standard_errors_from_expected": 0.7706217587982456
+  },
+  "pause_protocol": [
+    {
+      "wait": 0.0,
+      "remaining_noise_correlation": 1.0,
+      "predicted_final_probability_using_initial_Born_match": 0.2,
+      "post_pause_committor": {
+        "mean": 0.19929679472718617,
+        "standard_error": 0.0009125167629713187
+      },
+      "conditional_parity_check": {
+        "mean": 0.0,
+        "standard_error": 0.0,
+        "expected": 0.0,
+        "standard_errors_from_expected": 0.0
+      }
+    },
+    {
+      "wait": 0.25,
+      "remaining_noise_correlation": 0.6065306597126334,
+      "predicted_final_probability_using_initial_Born_match": 0.18901205572855306,
+      "post_pause_committor": {
+        "mean": 0.18780893479107377,
+        "standard_error": 0.0008542549386468881
+      },
+      "conditional_parity_check": {
+        "mean": -0.0007766053794461255,
+        "standard_error": 0.0003199494544660761,
+        "expected": 0.0,
+        "standard_errors_from_expected": 2.427275210523818
+      }
+    },
+    {
+      "wait": 1.0,
+      "remaining_noise_correlation": 0.1353352832366127,
+      "predicted_final_probability_using_initial_Born_match": 0.17585355007751388,
+      "post_pause_committor": {
+        "mean": 0.17568954683210203,
+        "standard_error": 0.0007824901346250934
+      },
+      "conditional_parity_check": {
+        "mean": -6.883476064212523e-05,
+        "standard_error": 0.0003949401018940421,
+        "expected": 0.0,
+        "standard_errors_from_expected": 0.17429164653578988
+      }
+    },
+    {
+      "wait": 3.0,
+      "remaining_noise_correlation": 0.0024787521766663585,
+      "predicted_final_probability_using_initial_Born_match": 0.17214342578087036,
+      "post_pause_committor": {
+        "mean": 0.17229480365118593,
+        "standard_error": 0.0007601467981020246
+      },
+      "conditional_parity_check": {
+        "mean": 0.00015312094191619876,
+        "standard_error": 0.000399013955384057,
+        "expected": 0.0,
+        "standard_errors_from_expected": 0.38374833724504076
+      }
+    }
+  ],
+  "late_trajectory_checks": [
+    {
+      "wait": 0.0,
+      "samples": 20000,
+      "additional_active_time": 40.0,
+      "terminal_branch_weight": {
+        "mean": 0.1940629510477633,
+        "standard_error": 0.002796404494794509
+      },
+      "terminal_committor": {
+        "mean": 0.19405764841788906,
+        "standard_error": 0.002796417126822119
+      },
+      "paired_martingale_check": {
+        "mean": -0.004005790778817486,
+        "standard_error": 0.002409798737527855,
+        "expected": 0.0,
+        "standard_errors_from_expected": 1.662292670518582
+      },
+      "fraction_outside_endpoint_tolerance_1e_minus_3": 0.00035,
+      "mean_distance_to_nearest_endpoint": 1.5680995248672902e-05
+    },
+    {
+      "wait": 3.0,
+      "samples": 20000,
+      "additional_active_time": 40.0,
+      "terminal_branch_weight": {
+        "mean": 0.17059429636259482,
+        "standard_error": 0.002659723134430955
+      },
+      "terminal_committor": {
+        "mean": 0.17059638034767163,
+        "standard_error": 0.0026597980725910067
+      },
+      "paired_martingale_check": {
+        "mean": -0.00037284807014918036,
+        "standard_error": 0.0023741847815351744,
+        "expected": 0.0,
+        "standard_errors_from_expected": 0.15704256595735258
+      },
+      "fraction_outside_endpoint_tolerance_1e_minus_3": 0.00025,
+      "mean_distance_to_nearest_endpoint": 2.0784804969714044e-05
+    }
+  ],
+  "other_preparations": [
+    {
+      "initial_weight": 0.5,
+      "samples": 20000,
+      "terminal_branch_weight": {
+        "mean": 0.4964058218633283,
+        "standard_error": 0.0035354060084702137
+      },
+      "terminal_committor": {
+        "mean": 0.4964110187402468,
+        "standard_error": 0.0035353873133330952,
+        "expected": 0.5,
+        "standard_errors_from_expected": 1.0151592857218203
+      },
+      "fraction_outside_endpoint_tolerance_1e_minus_3": 0.00055
+    },
+    {
+      "initial_weight": 0.8,
+      "samples": 20000,
+      "terminal_branch_weight": {
+        "mean": 0.8008963743592399,
+        "standard_error": 0.0028236996723609055
+      },
+      "terminal_committor": {
+        "mean": 0.8008972560273513,
+        "standard_error": 0.0028237023123358794,
+        "expected": 0.8,
+        "standard_errors_from_expected": 0.31775871820177787
+      },
+      "fraction_outside_endpoint_tolerance_1e_minus_3": 0.0002
+    }
+  ],
+  "wrong_drift_detected": true,
+  "limitations": [
+    "No microscopic origin for the added physical noise or drift.",
+    "Almost-sure collapse is an infinite-time statement; finite runs retain tails.",
+    "No complete entangled, spatial, energy-conserving, or relativistic theory.",
+    "No fit to experimental data or experimental exclusion derived here."
+  ]
+}

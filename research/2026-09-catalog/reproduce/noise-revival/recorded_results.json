@@ -1,0 +1,89 @@
+{
+  "status": "all checks passed; numerical verification, not experiment",
+  "units": {
+    "hbar": 1,
+    "mass": 1,
+    "omega": 1
+  },
+  "cases": [
+    {
+      "beta_over_omega": 0.1,
+      "stationary_added_variance": 0.030647557977010114,
+      "fresh_innovation_variance": 0.030540885414930993,
+      "independent_ground_variance_ratio": 1.0612951159540203,
+      "window_probability_gap_bound": 0.0
+    },
+    {
+      "beta_over_omega": 0.5,
+      "stationary_added_variance": 0.5517756441790604,
+      "fresh_innovation_variance": 0.5151580599308939,
+      "independent_ground_variance_ratio": 2.103551288358121,
+      "window_probability_gap_bound": 0.00722608410606973
+    },
+    {
+      "beta_over_omega": 1.0,
+      "stationary_added_variance": 1.3212631874778236,
+      "fresh_innovation_variance": 1.196729612242956,
+      "independent_ground_variance_ratio": 3.642526374955647,
+      "window_probability_gap_bound": 0.20072367481686215
+    },
+    {
+      "beta_over_omega": 3.0,
+      "stationary_added_variance": 2.557433389989165,
+      "fresh_innovation_variance": 2.4224333917475165,
+      "independent_ground_variance_ratio": 6.11486677997833,
+      "window_probability_gap_bound": 0.3322901048141549
+    },
+    {
+      "beta_over_omega": 10.0,
+      "stationary_added_variance": 3.0124581708907865,
+      "fresh_innovation_variance": 2.9634433684204406,
+      "independent_ground_variance_ratio": 7.024916341781573,
+      "window_probability_gap_bound": 0.3639390305156155
+    },
+    {
+      "beta_over_omega": 100.0,
+      "stationary_added_variance": 3.1312805254372593,
+      "fresh_innovation_variance": 3.1262815252872795,
+      "independent_ground_variance_ratio": 7.262561050874519,
+      "window_probability_gap_bound": 0.3719064006128596
+    },
+    {
+      "beta_over_omega": 1000.0,
+      "stationary_added_variance": 3.140589514000278,
+      "fresh_innovation_variance": 3.1400895150002768,
+      "independent_ground_variance_ratio": 7.281179028000556,
+      "window_probability_gap_bound": 0.37255487786536406
+    }
+  ],
+  "maximum_cross_method_residual": 9.663381206337363e-13,
+  "minimum_correlated_initial_variance_slack": 0.3490779591406379,
+  "maximum_repair_stationary_residual": 0.0,
+  "maximum_repair_time_dependent_residual": 1.887379141862766e-15,
+  "minimum_detected_feedback_sabotage": 0.0049999999999999975,
+  "missing_feedback_maximum_fp_residual": 4.803425666540079,
+  "nodal_sector_stationary_examples": [
+    {
+      "left_sector_mass": 0.1,
+      "born_left_sector_mass": 0.5,
+      "integrated_normalization": 1.0000000000000018
+    },
+    {
+      "left_sector_mass": 0.5,
+      "born_left_sector_mass": 0.5,
+      "integrated_normalization": 1.0000000000000022
+    },
+    {
+      "left_sector_mass": 0.9,
+      "born_left_sector_mass": 0.5,
+      "integrated_normalization": 1.0000000000000027
+    }
+  ],
+  "white_limit": {
+    "fresh_variance": 3.141592653589793,
+    "independent_ground_variance_ratio": 7.283185307179586,
+    "quantum_window_probability": 0.6826894921370859,
+    "model_window_probability_cap": 0.3100642654488372,
+    "window_gap": 0.37262522668824866
+  }
+}

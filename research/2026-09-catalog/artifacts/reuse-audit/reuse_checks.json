@@ -1,0 +1,868 @@
+{
+  "status": "checks passed",
+  "samples_per_protocol": 40000,
+  "meaning": "Checks of invented equations, not evidence about nature.",
+  "reuse": [
+    {
+      "preparation": 0.2,
+      "wait": 0.0,
+      "stationary_prediction": 0.058823529411764684,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.20185,
+            "standard_error": 0.0020069292791795854,
+            "predicted": 0.2,
+            "z": 0.92180627349074
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.1035,
+            "standard_error": 0.00152307312490031,
+            "predicted": 0.104,
+            "z": 0.3282836469409353
+          },
+          "given_previous_0": {
+            "mean": 0.03902775167575017,
+            "standard_error": 0.001083868853802843,
+            "predicted": 0.03999999999999998,
+            "z": 0.89701657247424
+          },
+          "given_previous_1": {
+            "mean": 0.35843448105028486,
+            "standard_error": 0.005337131728084899,
+            "predicted": 0.36000000000000004,
+            "z": 0.2933258966566546
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.071925,
+            "standard_error": 0.0012918345793055345,
+            "predicted": 0.07327999999999998,
+            "z": 1.0488959048676365
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.062825,
+            "standard_error": 0.0012132548306341504,
+            "predicted": 0.0634496,
+            "z": 0.5148135282292837
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.059375,
+            "standard_error": 0.001181640868137833,
+            "predicted": 0.06030387199999998,
+            "z": 0.7860865556078878
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.060125,
+            "standard_error": 0.0011886062968864942,
+            "predicted": 0.05929723903999998,
+            "z": 0.6964130698014195
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.05985,
+            "standard_error": 0.0011860584327364088,
+            "predicted": 0.05897511649279996,
+            "z": 0.7376394645089751
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.0582,
+            "standard_error": 0.0011706208860393149,
+            "predicted": 0.058872037277695966,
+            "z": 0.5740861842724662
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.060375,
+            "standard_error": 0.0011909164292357105,
+            "predicted": 0.058839051928862685,
+            "z": 1.2897194407864812
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.05885,
+            "standard_error": 0.0011767334256486794,
+            "predicted": 0.05882849661723605,
+            "z": 0.01827379276839846
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.057525,
+            "standard_error": 0.00116422967886222,
+            "predicted": 0.05882511891751552,
+            "z": 1.116720301088785
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.06005,
+            "standard_error": 0.001187912124645757,
+            "predicted": 0.05882403805360495,
+            "z": 1.0320308387799644
+          }
+        }
+      ]
+    },
+    {
+      "preparation": 0.2,
+      "wait": 0.5,
+      "stationary_prediction": 0.15997134329217583,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.198825,
+            "standard_error": 0.0019956051827393446,
+            "predicted": 0.2,
+            "z": 0.5887938206229251
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.16505,
+            "standard_error": 0.0018561515482212784,
+            "predicted": 0.16468357364754155,
+            "z": 0.19741187232777146
+          },
+          "given_previous_0": {
+            "mean": 0.14094923081723718,
+            "standard_error": 0.0019438101987236621,
+            "predicted": 0.14113928941256923,
+            "z": 0.09777631347795684
+          },
+          "given_previous_1": {
+            "mean": 0.26216522067144477,
+            "standard_error": 0.004932066391591212,
+            "predicted": 0.2588607105874308,
+            "z": 0.6700051908562863
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.161025,
+            "standard_error": 0.001837793016488605,
+            "predicted": 0.1605260737465128,
+            "z": 0.2714812000104842
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.15845,
+            "standard_error": 0.001825834954022949,
+            "predicted": 0.16003664694962935,
+            "z": 0.8689980143787968
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.157175,
+            "standard_error": 0.001819851169967484,
+            "predicted": 0.15997903093153917,
+            "z": 1.5408023347256825
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.159325,
+            "standard_error": 0.0018299172998548618,
+            "predicted": 0.15997224829200715,
+            "z": 0.35370357559792104
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.1607,
+            "standard_error": 0.0018362930183664131,
+            "predicted": 0.15997144983004213,
+            "z": 0.3967504982434677
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.159975,
+            "standard_error": 0.0018329372536585635,
+            "predicted": 0.15997135583396485,
+            "z": 0.001988156456464149
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.1593,
+            "standard_error": 0.0018298009329668504,
+            "predicted": 0.15997134476861305,
+            "z": 0.3668949755777695
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.15775,
+            "standard_error": 0.001822554932001229,
+            "predicted": 0.15997134346598413,
+            "z": 1.2188074153381014
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.1623,
+            "standard_error": 0.0018436520079229044,
+            "predicted": 0.1599713433126368,
+            "z": 1.263067367028075
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.156725,
+            "standard_error": 0.001817729205041711,
+            "predicted": 0.1599713432945845,
+            "z": 1.7859333973291227
+          }
+        }
+      ]
+    },
+    {
+      "preparation": 0.2,
+      "wait": 2.0,
+      "stationary_prediction": 0.19823133249859515,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.202075,
+            "standard_error": 0.002007764462612194,
+            "predicted": 0.2,
+            "z": 1.0334877614579963
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.195375,
+            "standard_error": 0.001982470299673422,
+            "predicted": 0.19824169866668154,
+            "z": 1.4460235127627303
+          },
+          "given_previous_0": {
+            "mean": 0.1934705642760911,
+            "standard_error": 0.0022111251893934592,
+            "predicted": 0.19706949777780255,
+            "z": 1.6276480042718358
+          },
+          "given_previous_1": {
+            "mean": 0.20289496474081406,
+            "standard_error": 0.004473361419388433,
+            "predicted": 0.20293050222219747,
+            "z": 0.007944245512866686
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.19895,
+            "standard_error": 0.0019960766632449614,
+            "predicted": 0.19823139325475236,
+            "z": 0.36000959205615224
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.1974,
+            "standard_error": 0.001990208537628804,
+            "predicted": 0.19823133285468725,
+            "z": 0.4177114302191323
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.20155,
+            "standard_error": 0.00200581417877205,
+            "predicted": 0.1982313325006822,
+            "z": 1.654523900787998
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.198175,
+            "standard_error": 0.0019931485269295062,
+            "predicted": 0.19823133249860736,
+            "z": 0.028263071139084387
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.199425,
+            "standard_error": 0.0019978654912275813,
+            "predicted": 0.1982313324985952,
+            "z": 0.5974714046796731
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.19765,
+            "standard_error": 0.001991158219548708,
+            "predicted": 0.19823133249859515,
+            "z": 0.29195695896376983
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.201925,
+            "standard_error": 0.0020072077823314748,
+            "predicted": 0.19823133249859515,
+            "z": 1.8402018634635133
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.198,
+            "standard_error": 0.0019924856963053086,
+            "predicted": 0.19823133249859515,
+            "z": 0.11610246388423312
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.196725,
+            "standard_error": 0.001987638203249192,
+            "predicted": 0.19823133249859515,
+            "z": 0.7578504458873525
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.19955,
+            "standard_error": 0.0019983355001398735,
+            "predicted": 0.19823133249859515,
+            "z": 0.659882938231622
+          }
+        }
+      ]
+    },
+    {
+      "preparation": 0.5,
+      "wait": 0.0,
+      "stationary_prediction": 0.5,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.499925,
+            "standard_error": 0.002500031222460598,
+            "predicted": 0.5,
+            "z": 0.029999625335148706
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.495275,
+            "standard_error": 0.002499919618573262,
+            "predicted": 0.5,
+            "z": 1.8900607703125276
+          },
+          "given_previous_0": {
+            "mean": 0.24826276058591212,
+            "standard_error": 0.003054584270584477,
+            "predicted": 0.25,
+            "z": 0.5687318666626493
+          },
+          "given_previous_1": {
+            "mean": 0.7423613542031304,
+            "standard_error": 0.0030927272255696255,
+            "predicted": 0.75,
+            "z": 2.469873752109731
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.500525,
+            "standard_error": 0.002500029872443343,
+            "predicted": 0.5,
+            "z": 0.2099974907447413
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.500875,
+            "standard_error": 0.0025000274224101665,
+            "predicted": 0.5,
+            "z": 0.3499961609046712
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.50045,
+            "standard_error": 0.002500030238073088,
+            "predicted": 0.5,
+            "z": 0.17999782288505053
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.49985,
+            "standard_error": 0.002500031138084541,
+            "predicted": 0.5,
+            "z": 0.059999252695272266
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.499225,
+            "standard_error": 0.0025000282474216063,
+            "predicted": 0.5,
+            "z": 0.30999649735930734
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.498575,
+            "standard_error": 0.002500021097313416,
+            "predicted": 0.5,
+            "z": 0.5699951898531375
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.498125,
+            "standard_error": 0.00250001367217942,
+            "predicted": 0.5,
+            "z": 0.7499958983686116
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.498325,
+            "standard_error": 0.0025000172222462364,
+            "predicted": 0.5,
+            "z": 0.6699953844697973
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.500975,
+            "standard_error": 0.0025000264973970153,
+            "predicted": 0.5,
+            "z": 0.3899958664498562
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.502525,
+            "standard_error": 0.0024999993718592176,
+            "predicted": 0.5,
+            "z": 1.0100002537689396
+          }
+        }
+      ]
+    },
+    {
+      "preparation": 0.5,
+      "wait": 0.5,
+      "stationary_prediction": 0.5,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.5013,
+            "standard_error": 0.0025000228004660426,
+            "predicted": 0.5,
+            "z": 0.5199952575463024
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.5039,
+            "standard_error": 0.002499955198478537,
+            "predicted": 0.5,
+            "z": 1.560027956650399
+          },
+          "given_previous_0": {
+            "mean": 0.41116903950270706,
+            "standard_error": 0.003483908395722735,
+            "predicted": 0.4080301397071394,
+            "z": 0.9009708175511535
+          },
+          "given_previous_1": {
+            "mean": 0.5961500099740674,
+            "standard_error": 0.0034651321144574263,
+            "predicted": 0.5919698602928606,
+            "z": 1.2063464084864675
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.504175,
+            "standard_error": 0.0024999440948523096,
+            "predicted": 0.5,
+            "z": 1.6700373454737947
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.502075,
+            "standard_error": 0.0025000097220991497,
+            "predicted": 0.5,
+            "z": 0.829996772275654
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.498325,
+            "standard_error": 0.0025000172222462364,
+            "predicted": 0.5,
+            "z": 0.6699953844697973
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.4942,
+            "standard_error": 0.002499863042824711,
+            "predicted": 0.5,
+            "z": 2.3201271032217585
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.4952,
+            "standard_error": 0.002499916046491559,
+            "predicted": 0.5,
+            "z": 1.9200644784597705
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.5005,
+            "standard_error": 0.0025000300005700122,
+            "predicted": 0.5,
+            "z": 0.19999759998317773
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.50325,
+            "standard_error": 0.00249997843686793,
+            "predicted": 0.5,
+            "z": 1.3000112129253807
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.5034,
+            "standard_error": 0.0024999734491952443,
+            "predicted": 0.5,
+            "z": 1.3600144437911683
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.5021,
+            "standard_error": 0.002500009200213077,
+            "predicted": 0.5,
+            "z": 0.8399969087397785
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.50165,
+            "standard_error": 0.0025000176378787296,
+            "predicted": 0.5,
+            "z": 0.6599953436328829
+          }
+        }
+      ]
+    },
+    {
+      "preparation": 0.5,
+      "wait": 2.0,
+      "stationary_prediction": 0.5,
+      "trials": [
+        {
+          "trial": 1,
+          "frequency": {
+            "mean": 0.50005,
+            "standard_error": 0.0025000312380857935,
+            "predicted": 0.5,
+            "z": 0.01999975009843403
+          }
+        },
+        {
+          "trial": 2,
+          "frequency": {
+            "mean": 0.500575,
+            "standard_error": 0.002500029597439739,
+            "predicted": 0.5,
+            "z": 0.2299972770677776
+          },
+          "given_previous_0": {
+            "mean": 0.49544954495449545,
+            "standard_error": 0.0035356526687321853,
+            "predicted": 0.49542109027781644,
+            "z": 0.008047927594993369
+          },
+          "given_previous_1": {
+            "mean": 0.5056994300569942,
+            "standard_error": 0.0035352158261277916,
+            "predicted": 0.5045789097221836,
+            "z": 0.3169595266374518
+          }
+        },
+        {
+          "trial": 3,
+          "frequency": {
+            "mean": 0.497725,
+            "standard_error": 0.0025000053720035287,
+            "predicted": 0.5,
+            "z": 0.9099980445949282
+          }
+        },
+        {
+          "trial": 4,
+          "frequency": {
+            "mean": 0.497375,
+            "standard_error": 0.002499996796792868,
+            "predicted": 0.5,
+            "z": 1.0500013453487147
+          }
+        },
+        {
+          "trial": 5,
+          "frequency": {
+            "mean": 0.502475,
+            "standard_error": 0.0025000006218904697,
+            "predicted": 0.5,
+            "z": 0.9899997537314372
+          }
+        },
+        {
+          "trial": 6,
+          "frequency": {
+            "mean": 0.502375,
+            "standard_error": 0.0025000030469493175,
+            "predicted": 0.5,
+            "z": 0.9499988421606769
+          }
+        },
+        {
+          "trial": 7,
+          "frequency": {
+            "mean": 0.5007,
+            "standard_error": 0.002500028800554124,
+            "predicted": 0.5,
+            "z": 0.2799967743751116
+          }
+        },
+        {
+          "trial": 8,
+          "frequency": {
+            "mean": 0.500575,
+            "standard_error": 0.0025000295974397387,
+            "predicted": 0.5,
+            "z": 0.22999727706777764
+          }
+        },
+        {
+          "trial": 9,
+          "frequency": {
+            "mean": 0.49945,
+            "standard_error": 0.002500029738066586,
+            "predicted": 0.5,
+            "z": 0.21999738308126723
+          }
+        },
+        {
+          "trial": 10,
+          "frequency": {
+            "mean": 0.499225,
+            "standard_error": 0.002500028247421606,
+            "predicted": 0.5,
+            "z": 0.3099964973593074
+          }
+        },
+        {
+          "trial": 11,
+          "frequency": {
+            "mean": 0.5002,
+            "standard_error": 0.0025000310505834417,
+            "predicted": 0.5,
+            "z": 0.07999900639366188
+          }
+        },
+        {
+          "trial": 12,
+          "frequency": {
+            "mean": 0.49935,
+            "standard_error": 0.0025000291380586504,
+            "predicted": 0.5,
+            "z": 0.25999696967721303
+          }
+        }
+      ]
+    }
+  ],
+  "fresh_field_control": [
+    {
+      "preparation": 0.2,
+      "trial": 1,
+      "frequency": {
+        "mean": 0.2039,
+        "standard_error": 0.002014502719166727,
+        "predicted": 0.2,
+        "z": 1.9359616459654971
+      }
+    },
+    {
+      "preparation": 0.2,
+      "trial": 2,
+      "frequency": {
+        "mean": 0.197,
+        "standard_error": 0.001988686468965582,
+        "predicted": 0.2,
+        "z": 1.508533419830858
+      }
+    },
+    {
+      "preparation": 0.2,
+      "trial": 3,
+      "frequency": {
+        "mean": 0.19935,
+        "standard_error": 0.0019975833389322957,
+        "predicted": 0.2,
+        "z": 0.32539318251794963
+      }
+    },
+    {
+      "preparation": 0.2,
+      "trial": 4,
+      "frequency": {
+        "mean": 0.1982,
+        "standard_error": 0.001993243167668746,
+        "predicted": 0.2,
+        "z": 0.9030508816971211
+      }
+    },
+    {
+      "preparation": 0.5,
+      "trial": 1,
+      "frequency": {
+        "mean": 0.503075,
+        "standard_error": 0.002499983971422904,
+        "predicted": 0.5,
+        "z": 1.2300078861105126
+      }
+    },
+    {
+      "preparation": 0.5,
+      "trial": 2,
+      "frequency": {
+        "mean": 0.50145,
+        "standard_error": 0.0025000207379324386,
+        "predicted": 0.5,
+        "z": 0.5799951888395641
+      }
+    },
+    {
+      "preparation": 0.5,
+      "trial": 3,
+      "frequency": {
+        "mean": 0.50005,
+        "standard_error": 0.0025000312380857935,
+        "predicted": 0.5,
+        "z": 0.01999975009843403
+      }
+    },
+    {
+      "preparation": 0.5,
+      "trial": 4,
+      "frequency": {
+        "mean": 0.49655,
+        "standard_error": 0.0024999717366336557,
+        "predicted": 0.5,
+        "z": 1.3800156015546066
+      }
+    }
+  ],
+  "rate_sensitivity": [
+    {
+      "lambda_over_kappa": 0.99,
+      "upper_probability_at_p_0_2": 0.2014407406533623
+    },
+    {
+      "lambda_over_kappa": 1.0,
+      "upper_probability_at_p_0_2": 0.2
+    },
+    {
+      "lambda_over_kappa": 1.01,
+      "upper_probability_at_p_0_2": 0.1985732169908697
+    }
+  ],
+  "generator_identity_error": 4.440892098500626e-16,
+  "wait_for_stationary_error_below_0_001_in_memory_times": 4.5676759815605115,
+  "wait_for_conditional_error_below_0_001_in_memory_times": 5.0751738152338275
+}

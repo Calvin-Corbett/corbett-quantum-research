@@ -1,0 +1,121 @@
+{
+  "status": "All correction checks and controls passed",
+  "claim_scope": "Efficient real QND monitoring, pure |++> input, H=0; explicit record averaging",
+  "source": "https://journals.aps.org/prd/pdf/10.1103/83rl-nygv",
+  "geometry_cases": [
+    {
+      "physical_probability_total": 0.9999999999999977,
+      "maximum_completeness_error": 5.551115123125783e-16,
+      "PPT_integrated_mean_conditional_negativity": 0.0003897020180788614,
+      "formula": 0.0003897020180788709,
+      "upper_bound_for_every_conditional_record": 0.00039140821952018886,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 0.00038970962522721133,
+      "maximum_average_state_error": 3.0531133177191805e-16,
+      "a": 1,
+      "center_distance_d": 5,
+      "sigma": 1,
+      "g": 1,
+      "time": 0.1,
+      "A": 0.04368970573470976,
+      "B": 0.015656331978883054,
+      "printed_Eq13": 0.0012879467931037822,
+      "correct_first_order_conditional_mean": 0.00039140829947207636
+    },
+    {
+      "physical_probability_total": 0.9999999999999994,
+      "maximum_completeness_error": 7.771561172376096e-16,
+      "PPT_integrated_mean_conditional_negativity": 4.97821182320715e-11,
+      "formula": 4.978207775553134e-11,
+      "upper_bound_for_every_conditional_record": 5.0000049998770446e-11,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 4.9783060344597786e-11,
+      "maximum_average_state_error": 6.38378239159465e-16,
+      "a": 1,
+      "center_distance_d": 1000,
+      "sigma": 1,
+      "g": 1,
+      "time": 0.1,
+      "A": 0.04368970573470976,
+      "B": 2.000001999950818e-09,
+      "printed_Eq13": 0.0010922426683677691,
+      "correct_first_order_conditional_mean": 5.0000049998770446e-11
+    },
+    {
+      "physical_probability_total": 0.9999999999999992,
+      "maximum_completeness_error": 5.551115123125783e-16,
+      "PPT_integrated_mean_conditional_negativity": 0.00032691212104795573,
+      "formula": 0.00032691212104798154,
+      "upper_bound_for_every_conditional_record": 0.0003271520146622627,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 0.00032691243614359206,
+      "maximum_average_state_error": 3.0531133177191805e-16,
+      "a": 0.125,
+      "center_distance_d": 0.5,
+      "sigma": 1,
+      "g": 1,
+      "time": 1,
+      "A": 0.0007337617686596909,
+      "B": -0.0013086082453934722,
+      "printed_Eq13": 1.9864411490738698e-05,
+      "correct_first_order_conditional_mean": 0.00032715206134836805
+    }
+  ],
+  "controls": {
+    "informative": {
+      "physical_probability_total": 1.0000000000000002,
+      "maximum_completeness_error": 2.220446049250313e-15,
+      "PPT_integrated_mean_conditional_negativity": 0.09172071489659525,
+      "formula": 0.09172071489659539,
+      "upper_bound_for_every_conditional_record": 0.2231218051243898,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 0.1324791592331442,
+      "maximum_average_state_error": 5.551115123125783e-16
+    },
+    "no_knowledge": {
+      "physical_probability_total": 0.9999999999999993,
+      "maximum_completeness_error": 7.771561172376096e-16,
+      "PPT_integrated_mean_conditional_negativity": 8.732981588021812e-17,
+      "formula": 0,
+      "upper_bound_for_every_conditional_record": 0.0,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 8.732981588021812e-17,
+      "maximum_average_state_error": 3.054472554527574e-16
+    },
+    "zero_cross_correlation": {
+      "physical_probability_total": 0.9999999999999973,
+      "maximum_completeness_error": 3.3306690738754696e-16,
+      "PPT_integrated_mean_conditional_negativity": 4.668467524715557e-17,
+      "formula": 0.0,
+      "upper_bound_for_every_conditional_record": 0.0,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 4.720142050580323e-17,
+      "maximum_average_state_error": 2.914335439641036e-16
+    },
+    "reversed_cross_correlation": {
+      "physical_probability_total": 1.0000000000000002,
+      "maximum_completeness_error": 2.220446049250313e-15,
+      "PPT_integrated_mean_conditional_negativity": 0.09172071489659524,
+      "formula": 0.09172071489659539,
+      "upper_bound_for_every_conditional_record": 0.2231218051243898,
+      "negativity_of_averaged_state": 0.0,
+      "unweighted_reference_mean_not_physical": 0.13247915923314424,
+      "maximum_average_state_error": 5.551115123125783e-16
+    },
+    "physical_Born_sampling": {
+      "samples": 100000,
+      "seed": 20260904,
+      "mean": 0.09167363099515105,
+      "standard_error": 0.00019294317690141265,
+      "formula": 0.09172071489659539,
+      "factor_of_two_error_detected": true
+    },
+    "full_DP_negativity": 9.575597762778712e-05,
+    "full_DP_mean_conditional_negativity_bound": 0.00032691212104798154,
+    "large_distance_ratios": [
+      1.002506265690354,
+      1.0006253908696108,
+      1.0001562744168588
+    ]
+  }
+}

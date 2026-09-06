@@ -1,0 +1,156 @@
+{
+  "status": "all checks passed; analytic proof is separate; no independent review",
+  "tolerance": 2e-10,
+  "ready_cases": [
+    {
+      "m": 4,
+      "record_fragments": 1,
+      "label_error": 0.75,
+      "correct_calibration_probability": 0.25,
+      "maximum_entropy_nats_formula": 1.3862943611198906,
+      "coherent_group_flip_probability": 0.9999999999999998,
+      "classical_mixture_group_flip_probability": 0.5,
+      "readout_distribution_l1_distance": 1.9999999999999996,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 4.440892098500626e-16
+    },
+    {
+      "m": 8,
+      "record_fragments": 1,
+      "label_error": 0.4375,
+      "correct_calibration_probability": 0.5625,
+      "maximum_entropy_nats_formula": 1.5366498974881577,
+      "coherent_group_flip_probability": 1.0,
+      "classical_mixture_group_flip_probability": 0.25,
+      "readout_distribution_l1_distance": 2.0,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 6.661338147750939e-16
+    },
+    {
+      "m": 40,
+      "record_fragments": 1,
+      "label_error": 0.0975,
+      "correct_calibration_probability": 0.9024999999999984,
+      "maximum_entropy_nats_formula": 0.6767521897125569,
+      "coherent_group_flip_probability": 1.0000000000000007,
+      "classical_mixture_group_flip_probability": 0.04999999999999948,
+      "readout_distribution_l1_distance": 2.000000000000001,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 4.37872514443304e-15
+    },
+    {
+      "m": 80,
+      "record_fragments": 1,
+      "label_error": 0.049375,
+      "correct_calibration_probability": 0.9506249999999968,
+      "maximum_entropy_nats_formula": 0.4124123285238823,
+      "coherent_group_flip_probability": 1.0000000000000009,
+      "classical_mixture_group_flip_probability": 0.024999999999999536,
+      "readout_distribution_l1_distance": 1.9999999999999991,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 2.3304322590593863e-14
+    },
+    {
+      "m": 4,
+      "record_fragments": 2,
+      "label_error": 0.75,
+      "correct_calibration_probability": 0.25,
+      "maximum_entropy_nats_formula": 1.3862943611198906,
+      "coherent_group_flip_probability": 0.9999999999999998,
+      "classical_mixture_group_flip_probability": 0.5,
+      "readout_distribution_l1_distance": 1.9999999999999996,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 4.440892098500626e-16
+    },
+    {
+      "m": 8,
+      "record_fragments": 2,
+      "label_error": 0.4375,
+      "correct_calibration_probability": 0.5625,
+      "maximum_entropy_nats_formula": 1.5366498974881577,
+      "coherent_group_flip_probability": 1.0,
+      "classical_mixture_group_flip_probability": 0.25,
+      "readout_distribution_l1_distance": 2.0,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 6.661338147750939e-16
+    },
+    {
+      "m": 16,
+      "record_fragments": 2,
+      "label_error": 0.234375,
+      "correct_calibration_probability": 0.765625,
+      "maximum_entropy_nats_formula": 1.1792081676187234,
+      "coherent_group_flip_probability": 0.9999999999999993,
+      "classical_mixture_group_flip_probability": 0.125,
+      "readout_distribution_l1_distance": 1.9999999999999998,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 8.881784197001252e-16
+    },
+    {
+      "m": 4,
+      "record_fragments": 3,
+      "label_error": 0.75,
+      "correct_calibration_probability": 0.25,
+      "maximum_entropy_nats_formula": 1.3862943611198906,
+      "coherent_group_flip_probability": 0.9999999999999998,
+      "classical_mixture_group_flip_probability": 0.5,
+      "readout_distribution_l1_distance": 1.9999999999999996,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 4.440892098500626e-16
+    },
+    {
+      "m": 8,
+      "record_fragments": 3,
+      "label_error": 0.4375,
+      "correct_calibration_probability": 0.5625,
+      "maximum_entropy_nats_formula": 1.5366498974881577,
+      "coherent_group_flip_probability": 1.0,
+      "classical_mixture_group_flip_probability": 0.25,
+      "readout_distribution_l1_distance": 2.0,
+      "record_disagreement_probability": 0.0,
+      "largest_residual": 6.661338147750939e-16
+    }
+  ],
+  "environment_cases": [
+    {
+      "m": 4,
+      "record_fragments": 1,
+      "environment_dimension": 4,
+      "random_mixed_inputs_checked": 5,
+      "largest_residual": 5.551115123125783e-17
+    },
+    {
+      "m": 8,
+      "record_fragments": 1,
+      "environment_dimension": 8,
+      "random_mixed_inputs_checked": 5,
+      "largest_residual": 2.220446049250313e-16
+    },
+    {
+      "m": 4,
+      "record_fragments": 2,
+      "environment_dimension": 16,
+      "random_mixed_inputs_checked": 5,
+      "largest_residual": 2.7755575615628914e-17
+    },
+    {
+      "m": 8,
+      "record_fragments": 2,
+      "environment_dimension": 64,
+      "random_mixed_inputs_checked": 5,
+      "largest_residual": 2.220446049250313e-16
+    }
+  ],
+  "large_example": {
+    "m": 1000,
+    "method": "analytic formula evaluation, not a 1000-state simulation",
+    "correct_label_probability": 0.996004,
+    "maximum_entropy_nats": 0.0536551532585923,
+    "maximum_entropy_bits": 0.07740802352430841,
+    "best_uniform_pure_target_failure": 0.003996,
+    "coherent_group_flip_probability": 1,
+    "classical_mixture_group_flip_probability": 0.002,
+    "readout_channel_diamond_distance": 2,
+    "record_fragments": "any positive integer; require at least two for redundant records"
+  }
+}

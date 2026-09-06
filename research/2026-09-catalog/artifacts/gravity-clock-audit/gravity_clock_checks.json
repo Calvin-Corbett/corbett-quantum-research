@@ -1,0 +1,159 @@
+{
+  "status": "all checks passed",
+  "seed": 20260906,
+  "scope": "Postulated dynamics, no novelty claim, no experimental validation.",
+  "generator": {
+    "joint_states": 160,
+    "maximum_generator_error": 2.8163979790360587e-15
+  },
+  "timed_ensembles": [
+    {
+      "tau": 0.2,
+      "trials_per_ensemble": 180000,
+      "expected_both_plus_X": 0.7456192259233945,
+      "A_plus_X": 0.7465829266143414,
+      "B_plus_X": 0.7453527777777778,
+      "A_MC_z": 2.7354438849331792,
+      "B_MC_z": -0.2971666296838446,
+      "A_no_event": 0.5517277777777778,
+      "B_no_event": 0.8196277777777777,
+      "A_expected_no_event": 0.5488116360940264,
+      "B_expected_no_event": 0.8187307530779818
+    },
+    {
+      "tau": 1.0,
+      "trials_per_ensemble": 180000,
+      "expected_both_plus_X": 0.6103638323514327,
+      "A_plus_X": 0.6104104020096791,
+      "B_plus_X": 0.6094166666666667,
+      "A_MC_z": 0.10586002656118922,
+      "B_MC_z": -1.4213844093037091,
+      "A_no_event": 0.04989444444444444,
+      "B_no_event": 0.3676,
+      "A_expected_no_event": 0.049787068367863944,
+      "B_expected_no_event": 0.36787944117144233
+    },
+    {
+      "tau": 2.0,
+      "trials_per_ensemble": 180000,
+      "expected_both_plus_X": 0.5406005849709838,
+      "A_plus_X": 0.54099202550123,
+      "B_plus_X": 0.5402722222222223,
+      "A_MC_z": 1.2726113782343609,
+      "B_MC_z": -0.7772909909151168,
+      "A_no_event": 0.002438888888888889,
+      "B_no_event": 0.13497777777777778,
+      "A_expected_no_event": 0.0024787521766663585,
+      "B_expected_no_event": 0.1353352832366127
+    }
+  ],
+  "completion": [
+    {
+      "p": 0.1,
+      "trials": 100000,
+      "upper_frequency": 0.09956,
+      "binomial_z": -0.46380072349137264,
+      "mean_duration_in_inverse_gamma": 0.7890675655566322,
+      "mean_steps": 2.00261
+    },
+    {
+      "p": 0.25,
+      "trials": 100000,
+      "upper_frequency": 0.24942,
+      "binomial_z": -0.4235721111373264,
+      "mean_duration_in_inverse_gamma": 0.9153526986644117,
+      "mean_steps": 1.49905
+    },
+    {
+      "p": 0.49,
+      "trials": 100000,
+      "upper_frequency": 0.49142,
+      "binomial_z": 0.898266526762117,
+      "mean_duration_in_inverse_gamma": 1.177259993536419,
+      "mean_steps": 1.99833
+    },
+    {
+      "p": 0.5,
+      "trials": 100000,
+      "upper_frequency": 0.49699,
+      "binomial_z": -1.9036911514213724,
+      "mean_duration_in_inverse_gamma": 1.0033864428734265,
+      "mean_steps": 1.0
+    },
+    {
+      "p": 0.9,
+      "trials": 100000,
+      "upper_frequency": 0.90068,
+      "binomial_z": 0.7167829363048474,
+      "mean_duration_in_inverse_gamma": 0.78951691886333,
+      "mean_steps": 1.99983
+    }
+  ],
+  "gravity": {
+    "density_convention": "m*(2*pi*sigma^2)^(-3/2)*exp(-|x-x0|^2/(2*sigma^2))",
+    "energy_definition": "(G/2) double integral (mu0-mu1)(x)(mu0-mu1)(y)/|x-y| dx dy",
+    "quadrature": [
+      {
+        "separation_over_sigma": 0.01,
+        "formula": 4.701544601193319e-06,
+        "integral": 4.701544601266774e-06
+      },
+      {
+        "separation_over_sigma": 0.1,
+        "formula": 0.0004698055775901322,
+        "integral": 0.0004698055775900539
+      },
+      {
+        "separation_over_sigma": 1.0,
+        "formula": 0.04368970573470976,
+        "integral": 0.04368970573470975
+      },
+      {
+        "separation_over_sigma": 3.0,
+        "formula": 0.2421545347226527,
+        "integral": 0.2421545347226527
+      },
+      {
+        "separation_over_sigma": 10.0,
+        "formula": 0.46418958354791,
+        "integral": 0.46418958354791007
+      }
+    ],
+    "illustrative_scenarios": [
+      {
+        "mass_kg": 1e-17,
+        "gaussian_sigma_m": 1e-07,
+        "separation_m": 1e-07,
+        "energy_J": 2.915982029851734e-39,
+        "gamma_per_second": 2.76508624738362e-05,
+        "coherence_efold_seconds": 36165.23719454393,
+        "naive_balanced_mean_completion_seconds": 36165.23719454393,
+        "compensated_balanced_mean_completion_seconds": 36165.23719454393,
+        "compensated_p_point1_initial_event_rate": 8.29525874215086e-05
+      },
+      {
+        "mass_kg": 1e-15,
+        "gaussian_sigma_m": 1e-06,
+        "separation_m": 1e-06,
+        "energy_J": 2.9159820298517342e-36,
+        "gamma_per_second": 0.0276508624738362,
+        "coherence_efold_seconds": 36.165237194543934,
+        "naive_balanced_mean_completion_seconds": 36.165237194543934,
+        "compensated_balanced_mean_completion_seconds": 36.165237194543934,
+        "compensated_p_point1_initial_event_rate": 0.0829525874215086
+      },
+      {
+        "mass_kg": 1e-12,
+        "gaussian_sigma_m": 1e-05,
+        "separation_m": 1e-05,
+        "energy_J": 2.915982029851733e-31,
+        "gamma_per_second": 2765.086247383619,
+        "coherence_efold_seconds": 0.0003616523719454394,
+        "naive_balanced_mean_completion_seconds": 0.0003616523719454394,
+        "compensated_balanced_mean_completion_seconds": 0.0003616523719454394,
+        "compensated_p_point1_initial_event_rate": 8295.258742150858
+      }
+    ],
+    "caveat": "These are smooth hypothetical densities, not measured devices or a derived microscopic regularization."
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "Algebraic audit; hypothetical numerical inputs only",
+  "model_grid_cases": 96,
+  "matrix_states": 100,
+  "max_observed_coefficient_error": 2.7755575615628914e-17,
+  "max_matrix_drift_error": 2.220446049250313e-16,
+  "max_matrix_diffusion_error": 0.0,
+  "max_record_drift_error": 0.0,
+  "ranks": {
+    "unknown_efficiency": 2,
+    "attenuation_scan": 2,
+    "calibrated_same_channel_injection": 3,
+    "injection_with_hidden_channel": 3
+  },
+  "parameter_counts": {
+    "without_hidden_channel": 3,
+    "with_hidden_channel": 4
+  },
+  "example": {
+    "true_parameters": {
+      "e": 1.0,
+      "c": 0.2,
+      "eta": 0.4
+    },
+    "baseline_T_M": [
+      1.2,
+      0.4
+    ],
+    "injected_T_M": [
+      1.7,
+      0.6000000000000001
+    ],
+    "injection_q": 0.5,
+    "baseline_equivalent_null": {
+      "e": 1.2,
+      "c": 0.0,
+      "eta": 0.33333333333333337
+    },
+    "same_null_after_injection_T_M": [
+      1.7,
+      0.5666666666666668
+    ],
+    "inferred_eta": 0.40000000000000013,
+    "inferred_environment": 0.9999999999999998,
+    "inferred_unmonitored_residual": 0.20000000000000018,
+    "null_efficiencies_if_drift_allowed": [
+      0.33333333333333337,
+      0.3529411764705883
+    ],
+    "relative_drift_percent": 5.882352941176472
+  },
+  "interval_example": {
+    "T": [
+      1.18,
+      1.22
+    ],
+    "M": [
+      0.39,
+      0.41
+    ],
+    "eta": [
+      0.38,
+      0.42
+    ],
+    "independently_bounded_hidden_noise_max": 0.05,
+    "collapse_interval": [
+      0.05105263157894728,
+      0.29142857142857137
+    ],
+    "lp_verified": true,
+    "interval_if_eta_between_035_045": [
+      0.0,
+      0.3533333333333333
+    ],
+    "eta_lower_must_exceed_for_positive_bound": 0.36283185840707965
+  },
+  "checks_passed": true,
+  "limitations": [
+    "Same Markovian diffusion operator and known common dynamics",
+    "Full detector gain/time calibration needed to estimate T and M",
+    "Noise injection must share the monitored channel and efficiency",
+    "Efficiency and unmodulated background must remain stable",
+    "Hidden unmonitored diffusion can always mimic collapse in this model",
+    "Positive residual identifies model discrepancy, not its unique cause",
+    "No derivation of outcome selection and no novelty established"
+  ]
+}
