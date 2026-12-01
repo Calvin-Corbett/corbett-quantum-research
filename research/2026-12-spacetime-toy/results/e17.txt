@@ -1,0 +1,25 @@
+mode seed  [(pieces, every-node-has-2-links, links) at rounds 200/300/400]  same-graph-all-three
+none 0 [(2, False, 12), (2, False, 12), (3, False, 10)] False
+none 1 [(3, False, 14), (3, False, 14), (3, False, 14)] True
+none 2 [(4, False, 13), (4, False, 13), (4, False, 13)] True
+none 3 [(3, False, 11), (3, False, 12), (3, False, 11)] False
+none 4 [(3, False, 11), (3, False, 11), (3, False, 12)] False
+none 5 [(2, True, 12), (2, True, 12), (2, True, 12)] True
+none 6 [(4, False, 14), (4, False, 14), (4, False, 14)] True
+none 7 [(3, True, 12), (3, True, 12), (3, True, 12)] True
+white 0 [(3, False, 16), (3, False, 18), (3, False, 19)] False
+white 1 [(3, False, 16), (3, False, 17), (3, False, 18)] False
+white 2 [(3, False, 15), (3, False, 14), (3, False, 14)] False
+white 3 [(3, False, 14), (3, False, 14), (3, False, 14)] True
+white 4 [(3, False, 11), (3, False, 11), (4, False, 10)] False
+white 5 [(3, False, 13), (2, False, 14), (2, False, 20)] False
+white 6 [(2, False, 15), (2, False, 20), (2, False, 16)] False
+white 7 [(3, True, 12), (4, False, 14), (3, False, 14)] False
+pattern 0 [(3, False, 9), (2, False, 11), (5, False, 9)] False
+pattern 1 [(2, True, 12), (2, True, 12), (2, True, 12)] True
+pattern 2 [(2, True, 12), (2, True, 12), (2, True, 12)] True
+pattern 3 [(3, False, 18), (3, False, 18), (3, False, 18)] True
+pattern 4 [(4, False, 10), (3, False, 13), (3, False, 14)] False
+pattern 5 [(3, False, 11), (3, True, 12), (3, False, 17)] False
+pattern 6 [(2, True, 12), (2, False, 13), (2, True, 12)] False
+pattern 7 [(3, False, 19), (3, False, 16), (3, False, 16)] False

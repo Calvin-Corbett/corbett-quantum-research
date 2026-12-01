@@ -56,6 +56,12 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Status:** Followed. Twelve rule variants were tried (see README). Where it stopped: in these dynamics, pairwise entanglement per link drops sharply as particles gain neighbors, so only 1D survived; region-level glue needs simulations larger than exact methods allow. (An earlier draft credited this to the monogamy theorem; that theorem is about a different measure and doesn't establish it.)
 
+### I38 — Combine the toys: the September ideas inside the spacetime loop
+
+**Calvin's instruction:** Bring the earlier catalog ideas (I10 noise isn't random; I21/I22 the past as an index / the whole history underlies the present) into today's loop and see what happens.
+
+**Status:** Tested (`e16.py`, `e17.py`). Memory changed nothing; keeping the whole history turned every run into a blob; white noise made it worse; patterned noise was no better than none across 8 seeds. None built a 2D space or a single connected space from scratch. One finding worth keeping: in this toy, local space required each round to forget the last.
+
 ## Attribution boundary
 
 Calvin supplied the questions, the push toward determinism, the light-speed idea and the instruction to iterate. The assistant supplied the pilot-wave and network equations, the specific feedback rules, the code and the readings of the results. Every physics ingredient is published work (see README).
