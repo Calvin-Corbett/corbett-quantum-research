@@ -54,7 +54,7 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's instruction:** Iterate numerically until the ideas run out or the thread fails.
 
-**Status:** Followed. Twelve rule variants were tried (see README). Where it stopped: monogamy of entanglement limits pairwise glue to 1D, and region-level glue needs simulations larger than exact methods allow.
+**Status:** Followed. Twelve rule variants were tried (see README). Where it stopped: in these dynamics, pairwise entanglement per link drops sharply as particles gain neighbors, so only 1D survived; region-level glue needs simulations larger than exact methods allow. (An earlier draft credited this to the monogamy theorem; that theorem is about a different measure and doesn't establish it.)
 
 ## Attribution boundary
 

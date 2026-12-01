@@ -1,0 +1,4 @@
+neighbor mutual information after one burst, same coupling J on every link (h=0.5, tau=1)
+J=0.7: ring(deg 2): 0.160 | ring+3(deg 5): 0.033 | grid(deg 4): 0.054 | ring+2(deg 4): 0.076
+J=1.16: ring(deg 2): 0.220 | ring+3(deg 5): 0.021 | grid(deg 4): 0.055 | ring+2(deg 4): 0.051
+J=2.0: ring(deg 2): 0.171 | ring+3(deg 5): 0.014 | grid(deg 4): 0.024 | ring+2(deg 4): 0.034
