@@ -36,12 +36,13 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 | I-3 | Same rule on a 2D 3×4 torus, 36 parameter settings | ❌ 0/36 survive; the grid peels into separate rings | `e12.py` |
 | J | Replace entanglement with plain correlation | Worse: even rings die | `e13.py` |
 | — | Signal speed on the surviving ring | ≈1.3 links per update time — one data point, not a pattern | `e14.py` |
+| — | Same coupling, more neighbors: how much neighbor entanglement is left? | Drops 3–10× from 2 to 4–5 neighbors | `e15.py` |
 
 ## What it shows
 
 - **Three failure modes keep appearing:** *shatter* (pairs), *blob* (everything adjacent to everything), *vacuum* (no links at all).
 - **A speed limit kept space local.** Without a finite propagation time, every version ended in blob or shatter. With one, far links stayed at zero. That is the one constructive result, and it matches Calvin's instinct that light speed is a key piece. It is a property of these toy dynamics (a Lieb–Robinson-type light cone), not evidence about our universe.
-- **Why only 1D survives:** monogamy of entanglement. A particle shares less pairwise entanglement with each partner as it gains partners, so a rule built on pairwise entanglement weakens every link once a particle has more than two neighbors. This is a known theorem (Coffman–Kundu–Wootters for concurrence). It is not a new finding, but it explains every 2D failure above.
+- **Why only 1D survives — a measured effect in this model, not a theorem.** With the same coupling on every link, neighbor mutual information after one time burst drops 3–10× when a particle has 4–5 neighbors instead of 2 (`e15.py` → `results/e15.txt`; e.g. at J=1.16: 0.220 on a ring vs 0.055 on the 2D grid). Since the loop sets each link from its own entanglement, higher-degree links weaken and die. An earlier draft attributed this to the Coffman–Kundu–Wootters monogamy theorem; that was wrong. CKW bounds squared concurrence, not mutual information, and imposes no two-neighbor limit; a GHZ state has pairwise mutual information ln 2 with every other qubit at any size (the "blob" outcomes above are exactly this). Whether some other dynamics or glue measure avoids the dilution is untested, so higher-dimensional configurations are not ruled out in general.
 
 ## Where the thread ends
 
@@ -72,7 +73,7 @@ Runs take a few minutes on 2 cores. Outputs in `results/` are from the 1 Decembe
 - H. Price, K. Wharton — retrocausal readings of Bell correlations.
 - A. Valentini — quantum non-equilibrium relics.
 - S. Bose et al.; C. Marletto, V. Vedral (2017) — gravity-induced entanglement tests.
-- V. Coffman, J. Kundu, W. K. Wootters (2000) — monogamy of entanglement.
+- V. Coffman, J. Kundu, W. K. Wootters (2000) — monogamy of entanglement (for concurrence; it does not by itself explain the 1D result, see above).
 - E. H. Lieb, D. W. Robinson (1972) — finite propagation speed in lattice systems.
 
 Citations are from working knowledge and were not re-checked against the papers in this session. Check them before relying on them.

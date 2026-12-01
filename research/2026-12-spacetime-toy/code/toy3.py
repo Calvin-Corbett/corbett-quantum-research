@@ -12,7 +12,7 @@ def connected(edges):
 print("=== RUN 3: same loop, but each node must keep k strongest links (degree floor) ===")
 for k in [2,3]:
   for seed in range(4):
-    rng=np.random.default_rng(seed); J={p:rng.uniform(0.1,1) for p in pairs}; prev=None; cyc=0
+    rng=np.random.default_rng(seed); J={p:rng.uniform(0.1,1) for p in pairs}; prev=None; converged=False
     for it in range(100):
         I=MI(ground(J,0.5))
         keep=set()
@@ -21,10 +21,10 @@ for k in [2,3]:
             for _,j in nb: keep.add(tuple(sorted((i,j))))
         Jn={p:(1.0 if p in keep else 0.0) for p in pairs}
         key=tuple(sorted(keep))
-        if key==prev: break
+        if key==prev: converged=True; break
         prev=key; J=Jn
     deg=np.bincount(np.array(list(keep)).ravel(),minlength=n)
-    print(f"k={k} seed={seed} steps={it+1} fixed_point={key==prev} edges={len(keep)} connected={connected(keep)} degrees={deg.tolist()}")
+    print(f"k={k} seed={seed} steps={it+1} fixed_point={converged} edges={len(keep)} connected={connected(keep)} degrees={deg.tolist()}")
     print("   graph:",sorted(keep))
 
 print("\n=== RUN 4: Bell jump process restricted to entanglement-near hops: does it keep the quantum odds? ===")
