@@ -40,6 +40,8 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 | M1 | Calvin's I21/I22 as **memory**: links remember far more of their past (mix 0.05 vs 0.3) | No change: ring survives, grid peels, random starts stay broken. Expected: heavier memory keeps the same fixed points and only changes how fast they're reached | `e16.py` |
 | M2 | Calvin's I22 as **whole history**: never reset the state; it keeps evolving while links update | **Blob** in 8/9 runs. Without a reset, entanglement keeps spreading past the light cone until everything touches everything | `e16.py` |
 | N1 | Calvin's I10 as **white noise** in the nudges | Worse: extra links, nothing clean | `e16.py`, `e17.py` |
+| G1 | **Quantum-graphity add-on** (Konopka–Markopoulou–Severini): reward links that close loops, penalize points with the wrong number of links | Multiplying the terms in (`e18.py`) collapses everything (implementation problem). Added properly (`e19.py`) with true 4-cycles: the **2D grid survives** at loop weight 0.5, valence weight 3; without the loop reward it goes to vacuum | `e18.py`, `e19.py` |
+| G2 | Same, **with entanglement switched off** | The grid **still survives** a 10% kick. The graph rules alone hold it; entanglement adds nothing, and at k=8 it breaks the grid. Every version dies at 30% kicks and none forms from random starts | `e20.py` |
 | N2 | Calvin's I10 as **patterned noise** (smooth in space, slow in time) | Looked promising in one run (clean loops from random starts) but over 8 seeds it equals no noise: 2/8 stable clean loops either way, and never one connected piece | `e16.py`, `e17.py` |
 
 ## What it shows
@@ -49,6 +51,8 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 - **Why only 1D survives — a measured effect in this model, not a theorem.** With the same coupling on every link, neighbor mutual information after one time burst drops 3–10× when a particle has 4–5 neighbors instead of 2 (`e15.py` → `results/e15.txt`; e.g. at J=1.16: 0.220 on a ring vs 0.055 on the 2D grid). Since the loop sets each link from its own entanglement, higher-degree links weaken and die. An earlier draft attributed this to the Coffman–Kundu–Wootters monogamy theorem; that was wrong. CKW bounds squared concurrence, not mutual information, and imposes no two-neighbor limit; a GHZ state has pairwise mutual information ln 2 with every other qubit at any size (the "blob" outcomes above are exactly this). Whether some other dynamics or glue measure avoids the dilution is untested, so higher-dimensional configurations are not ruled out in general.
 
 - **Locality needed forgetting.** Keeping the whole history (M2) destroyed locality the same way removing the speed limit did. In this toy, space stays local only if each round starts fresh. That's a property of these rules, not a claim about the universe.
+
+- **The 2D rescue was not entanglement's doing.** Loop and valence rules keep a grid alive, but they do so with the entanglement term set to zero. That hard-codes the geometry instead of growing it. This closes the "entanglement feedback builds space" line for this toy.
 
 ## Where the thread ends
 
@@ -79,6 +83,8 @@ Runs take a few minutes on 2 cores. Outputs in `results/` are from the 1 Decembe
 - H. Price, K. Wharton — retrocausal readings of Bell correlations.
 - A. Valentini — quantum non-equilibrium relics.
 - S. Bose et al.; C. Marletto, V. Vedral (2017) — gravity-induced entanglement tests.
+- T. Konopka, F. Markopoulou, S. Severini, "Quantum graphity: a model of emergent locality" (arXiv:0801.0861, 2008); A. Hamma et al., Bose–Hubbard model with evolving graph (arXiv:0911.5075) — links as quantum degrees of freedom; S. Wilkinson, A. Greentree (arXiv:1409.2557); Y. Spector, M. Schwartz (arXiv:1808.05632).
+- C. A. Trugenberger, combinatorial quantum gravity (arXiv:1610.05934; with C. Kelly arXiv:1811.12905; arXiv:1710.00221; arXiv:2311.17526) — geometry from random graphs via short-cycle condensation and Ollivier curvature. Read at abstract level only.
 - V. Coffman, J. Kundu, W. K. Wootters (2000) — monogamy of entanglement (for concurrence; it does not by itself explain the 1D result, see above).
 - E. H. Lieb, D. W. Robinson (1972) — finite propagation speed in lattice systems.
 
