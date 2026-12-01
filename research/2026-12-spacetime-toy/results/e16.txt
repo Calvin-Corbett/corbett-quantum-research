@@ -1,0 +1,45 @@
+base ring 0 RING SURVIVES 1.157
+base ring 1 RING SURVIVES 1.157
+base ring 2 RING SURVIVES 1.157
+base grid 0 broken(links=12,pieces=4,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.436
+base grid 1 broken(links=12,pieces=4,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.429
+base grid 2 broken(links=12,pieces=4,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.47
+base random 0 broken(links=12,pieces=2,deg=[2, 2, 2, 3, 2, 2, 1, 2, 2, 2, 2, 2]) 2.667
+base random 1 broken(links=14,pieces=3,deg=[3, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 3]) 2.732
+base random 2 broken(links=13,pieces=4,deg=[2, 1, 3, 2, 3, 2, 2, 3, 1, 3, 2, 2]) 1.959
+M1 ring 0 RING SURVIVES 1.157
+M1 ring 1 RING SURVIVES 1.157
+M1 ring 2 RING SURVIVES 1.157
+M1 grid 0 broken(links=12,pieces=3,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.413
+M1 grid 1 broken(links=12,pieces=3,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.413
+M1 grid 2 broken(links=12,pieces=2,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.154
+M1 random 0 broken(links=14,pieces=2,deg=[3, 2, 2, 2, 2, 3, 1, 3, 2, 2, 3, 3]) 1.472
+M1 random 1 broken(links=14,pieces=2,deg=[3, 2, 2, 3, 2, 2, 3, 3, 2, 3, 1, 2]) 1.473
+M1 random 2 broken(links=12,pieces=4,deg=[2, 1, 3, 1, 3, 1, 1, 3, 2, 3, 2, 2]) 2.291
+M2 ring 0 BLOB(links=59) 0.977
+M2 ring 1 BLOB(links=53) 0.992
+M2 ring 2 BLOB(links=52) 0.914
+M2 grid 0 BLOB(links=66) 0.469
+M2 grid 1 BLOB(links=54) 0.62
+M2 grid 2 BLOB(links=65) 0.497
+M2 random 0 broken(links=32,pieces=3,deg=[8, 7, 0, 4, 1, 9, 8, 7, 0, 6, 7, 7]) 0.521
+M2 random 1 BLOB(links=64) 0.479
+M2 random 2 broken(links=3,pieces=9,deg=[1, 2, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1]) 0.449
+N1 ring 0 broken(links=13,pieces=1,deg=[2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]) 1.162
+N1 ring 1 broken(links=13,pieces=1,deg=[2, 2, 2, 3, 2, 3, 2, 2, 2, 2, 2, 2]) 1.102
+N1 ring 2 broken(links=11,pieces=1,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 2]) 1.454
+N1 grid 0 broken(links=18,pieces=2,deg=[3, 3, 3, 3, 4, 3, 4, 3, 3, 2, 3, 2]) 1.056
+N1 grid 1 broken(links=13,pieces=2,deg=[2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 3]) 1.008
+N1 grid 2 broken(links=17,pieces=2,deg=[5, 2, 3, 3, 2, 2, 3, 3, 3, 2, 2, 4]) 1.374
+N1 random 0 broken(links=16,pieces=3,deg=[2, 2, 3, 3, 3, 2, 3, 3, 3, 3, 2, 3]) 1.425
+N1 random 1 broken(links=16,pieces=3,deg=[3, 3, 2, 3, 2, 2, 3, 3, 3, 3, 2, 3]) 1.341
+N1 random 2 broken(links=15,pieces=3,deg=[3, 2, 3, 3, 3, 2, 2, 3, 2, 3, 2, 2]) 1.345
+N2 ring 0 RING SURVIVES 1.192
+N2 ring 1 RING SURVIVES 1.157
+N2 ring 2 RING SURVIVES 1.348
+N2 grid 0 broken(links=8,pieces=5,deg=[2, 1, 1, 0, 2, 1, 2, 1, 2, 1, 2, 1]) 3.26
+N2 grid 1 broken(links=12,pieces=3,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 2.698
+N2 grid 2 broken(links=13,pieces=3,deg=[2, 3, 3, 2, 2, 3, 3, 2, 2, 1, 1, 2]) 2.172
+N2 random 0 broken(links=9,pieces=3,deg=[2, 1, 2, 1, 2, 1, 2, 1, 2, 2, 1, 1]) 2.753
+N2 random 1 broken(links=12,pieces=2,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.146
+N2 random 2 broken(links=12,pieces=2,deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]) 1.235
