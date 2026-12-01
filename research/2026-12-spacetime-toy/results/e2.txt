@@ -1,0 +1,17 @@
+Two failure modes so far: SHATTER (pairs, Heisenberg/XY) or BLOB (all-to-all, Ising).
+IDEA C: sharpen the map J=(I/Imax)^alpha so weak links die (alpha>1). Ising.
+h=0.5 a=1.5: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=0.5 a=2: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=0.5 a=3: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=0.5 a=4: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=0.5 a=6: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=1.0 a=1.5: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=1.0 a=2: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=1.0 a=3: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=1.0 a=4: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=1.0 a=6: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=2.0 a=1.5: fromRing links,pieces,deg=(45, 1, [9, 9, 9, 9, 9, 9, 9, 9, 9, 9]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=2.0 a=2: fromRing links,pieces,deg=(1, 9, [0, 0, 0, 0, 1, 1, 0, 0, 0, 0]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=2.0 a=3: fromRing links,pieces,deg=(1, 9, [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=2.0 a=4: fromRing links,pieces,deg=(1, 9, [0, 0, 0, 0, 0, 0, 1, 1, 0, 0]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)
+h=2.0 a=6: fromRing links,pieces,deg=(1, 9, [0, 0, 0, 0, 0, 0, 0, 0, 1, 1]) | rand0=(45, 1) deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | rand1=(45, 1)

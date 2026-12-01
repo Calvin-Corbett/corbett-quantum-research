@@ -1,0 +1,7 @@
+Light-speed version kept a ring alive. Kick test (the one the frozen version failed):
+h=0.0 tau=0.2: kick 0.01: breaks(links=1,pieces=9) far=0.00 | kick 0.1: breaks(links=1,pieces=9) far=0.00 | kick 0.3: breaks(links=1,pieces=9) far=0.00
+h=0.5 tau=0.2: kick 0.01: breaks(links=1,pieces=9) far=0.00 | kick 0.1: breaks(links=1,pieces=9) far=0.00 | kick 0.3: breaks(links=1,pieces=9) far=0.00
+h=0.5 tau=1.0: kick 0.01: breaks(links=2,pieces=8) far=0.00 | kick 0.1: breaks(links=2,pieces=8) far=0.00 | kick 0.3: breaks(links=2,pieces=8) far=0.00
+h=0.5 tau=0.7: kick 0.01: breaks(links=3,pieces=7) far=0.00 | kick 0.1: breaks(links=3,pieces=7) far=0.00 | kick 0.3: breaks(links=3,pieces=7) far=0.00
+h=0.3 tau=1.0: kick 0.01: breaks(links=6,pieces=5) far=0.00 | kick 0.1: breaks(links=8,pieces=4) far=0.00 | kick 0.3: breaks(links=8,pieces=4) far=0.00
+h=0.8 tau=1.0: kick 0.01: breaks(links=3,pieces=7) far=0.00 | kick 0.1: breaks(links=2,pieces=8) far=0.00 | kick 0.3: breaks(links=2,pieces=8) far=0.00

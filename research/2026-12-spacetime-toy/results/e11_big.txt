@@ -1,0 +1,5 @@
+TEST 2: bigger universe, 12 particles. 1D ring vs 2D grid (3x4 torus) - which survives?
+ ring kick=0.0: settled=True links=12 (orig links kept 12/12) pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+ ring kick=0.2: settled=True links=12 (orig links kept 12/12) pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+ grid kick=0.0: settled=False links=12 (orig links kept 12/24) pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+ grid kick=0.2: settled=False links=12 (orig links kept 12/24) pieces=3 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]

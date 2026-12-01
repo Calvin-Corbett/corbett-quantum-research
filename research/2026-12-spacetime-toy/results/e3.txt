@@ -1,0 +1,36 @@
+Diagnosis: global-max normalization = positive feedback => winner-take-all (shatter) or cat state (blob).
+IDEA D: fixed 'connection budget' per particle: J_ij = I_ij/sqrt(S_i S_j), S_i = sum_k I_ik
+IDEA E: softmax spread: J_ij = exp(beta*I_ij/Imax)/max
+-- heis h=0
+  D budget   ring-start: it= 71 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.50/0.00
+             rand-start: it= 49 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.10/0.16
+  E beta=2   ring-start: it= 64 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.57/0.14
+             rand-start: it= 50 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.22/0.27
+  E beta=5   ring-start: it= 59 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.50/0.01
+             rand-start: it= 51 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.11/0.17
+  E beta=10  ring-start: it= 57 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.50/0.00
+             rand-start: it= 55 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.10/0.16
+  E beta=20  ring-start: it= 55 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.50/0.00
+             rand-start: it= 67 links= 5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] near/far=0.10/0.16
+-- ising h=2.0
+  D budget   ring-start: it= 51 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 48 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=2   ring-start: it= 50 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 53 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=5   ring-start: it= 68 links= 1 pieces=9 deg=[0, 0, 0, 0, 0, 0, 1, 1, 0, 0] near/far=0.11/0.01
+             rand-start: it= 73 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=10  ring-start: it= 61 links= 1 pieces=9 deg=[0, 1, 1, 0, 0, 0, 0, 0, 0, 0] near/far=0.10/0.00
+             rand-start: it= 55 links= 1 pieces=9 deg=[0, 0, 0, 1, 0, 1, 0, 0, 0, 0] near/far=0.00/0.00
+  E beta=20  ring-start: it=  1 links=10 pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2] near/far=1.00/0.00
+             rand-start: it= 50 links= 1 pieces=9 deg=[0, 0, 0, 1, 0, 1, 0, 0, 0, 0] near/far=0.00/0.00
+-- ising h=1.0
+  D budget   ring-start: it= 47 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 47 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=2   ring-start: it= 47 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 47 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=5   ring-start: it= 48 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 50 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=10  ring-start: it= 50 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+             rand-start: it= 56 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00
+  E beta=20  ring-start: it= 63 links= 1 pieces=9 deg=[0, 1, 1, 0, 0, 0, 0, 0, 0, 0] near/far=0.10/0.00
+             rand-start: it= 74 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] near/far=1.00/1.00

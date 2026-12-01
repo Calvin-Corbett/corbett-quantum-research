@@ -1,0 +1,17 @@
+IDEA I: light-speed burst (keeps it local) + NO dividing-by-max (no rich-get-richer): J = k*I
+h=0.0 tau=0.5 k=1: kick0.0: ring J=0.000 [0.00-0.00] off-ring=0.0000 VACUUM | kick0.1: ring J=0.000 [0.00-0.00] off-ring=0.0000 VACUUM | kick0.3: ring J=0.398 [0.00-1.33] off-ring=0.0000 messy
+h=0.0 tau=0.5 k=2: kick0.0: ring J=1.073 [0.00-2.15] off-ring=0.0000 messy | kick0.1: ring J=1.073 [0.00-2.15] off-ring=0.0000 messy | kick0.3: ring J=0.983 [0.00-2.15] off-ring=0.0792 messy
+h=0.0 tau=0.5 k=4: kick0.0: ring J=1.257 [0.00-2.51] off-ring=0.0000 messy | kick0.1: ring J=1.357 [0.00-2.51] off-ring=0.1126 messy | kick0.3: ring J=1.432 [0.00-2.51] off-ring=0.1327 messy
+h=0.0 tau=0.5 k=8: kick0.0: ring J=2.120 [0.00-2.65] off-ring=0.9085 messy | kick0.1: ring J=1.597 [0.00-2.65] off-ring=0.5844 messy | kick0.3: ring J=1.511 [0.00-2.65] off-ring=0.7764 messy
+h=0.0 tau=1.0 k=1: kick0.0: ring J=0.537 [0.00-1.07] off-ring=0.0000 messy | kick0.1: ring J=0.492 [0.00-1.07] off-ring=0.0396 messy | kick0.3: ring J=0.492 [0.00-1.07] off-ring=0.0396 messy
+h=0.0 tau=1.0 k=2: kick0.0: ring J=0.629 [0.00-1.26] off-ring=0.0000 messy | kick0.1: ring J=0.724 [0.00-1.26] off-ring=0.1172 messy | kick0.3: ring J=0.716 [0.00-1.26] off-ring=0.0663 messy
+h=0.0 tau=1.0 k=4: kick0.0: ring J=0.695 [0.00-1.44] off-ring=0.1866 messy | kick0.1: ring J=0.734 [0.00-1.32] off-ring=0.4188 messy | kick0.3: ring J=0.920 [0.00-1.38] off-ring=0.2390 messy
+h=0.0 tau=1.0 k=8: kick0.0: ring J=1.117 [0.00-2.45] off-ring=0.3462 messy | kick0.1: ring J=1.134 [0.00-3.16] off-ring=0.3609 messy | kick0.3: ring J=1.190 [0.00-3.04] off-ring=0.3347 messy
+h=0.5 tau=0.5 k=1: kick0.0: ring J=0.000 [0.00-0.00] off-ring=0.0000 VACUUM | kick0.1: ring J=0.000 [0.00-0.00] off-ring=0.0000 VACUUM | kick0.3: ring J=0.123 [0.00-1.23] off-ring=0.0000 messy
+h=0.5 tau=0.5 k=2: kick0.0: ring J=1.132 [0.00-2.26] off-ring=0.0000 messy | kick0.1: ring J=1.000 [0.00-2.26] off-ring=0.0782 messy | kick0.3: ring J=1.000 [0.00-2.26] off-ring=0.0782 messy
+h=0.5 tau=0.5 k=4: kick0.0: ring J=1.420 [0.00-2.84] off-ring=0.0000 messy | kick0.1: ring J=1.576 [0.00-2.84] off-ring=0.1440 messy | kick0.3: ring J=1.576 [0.00-2.84] off-ring=0.1440 messy
+h=0.5 tau=0.5 k=8: kick0.0: ring J=2.693 [2.15-3.44] off-ring=0.0826 RING ALIVE | kick0.1: ring J=2.606 [2.15-2.99] off-ring=0.0831 RING ALIVE | kick0.3: ring J=2.689 [2.19-3.45] off-ring=0.0834 RING ALIVE
+h=0.5 tau=1.0 k=1: kick0.0: ring J=0.000 [0.00-0.00] off-ring=0.0000 VACUUM | kick0.1: ring J=0.538 [0.00-1.32] off-ring=0.0393 messy | kick0.3: ring J=0.538 [0.00-1.32] off-ring=0.0393 messy
+h=0.5 tau=1.0 k=2: kick0.0: ring J=0.992 [0.00-2.34] off-ring=0.0751 messy | kick0.1: ring J=0.992 [0.00-2.34] off-ring=0.0751 messy | kick0.3: ring J=0.992 [0.00-2.34] off-ring=0.0751 messy
+h=0.5 tau=1.0 k=4: kick0.0: ring J=0.686 [0.69-0.69] off-ring=0.0362 RING ALIVE | kick0.1: ring J=1.157 [1.16-1.16] off-ring=0.0772 RING ALIVE | kick0.3: ring J=1.157 [1.16-1.16] off-ring=0.0772 RING ALIVE
+h=0.5 tau=1.0 k=8: kick0.0: ring J=0.479 [0.00-1.35] off-ring=0.6192 messy | kick0.1: ring J=0.797 [0.00-1.54] off-ring=0.2994 messy | kick0.3: ring J=1.100 [0.01-1.42] off-ring=0.2383 messy

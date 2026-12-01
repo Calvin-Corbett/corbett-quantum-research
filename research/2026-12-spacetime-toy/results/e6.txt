@@ -1,0 +1,11 @@
+Three dead ends: SHATTER (pairs), BLOB (all-to-all), VACUUM (J->0). Scan k between vacuum and blob for a middle phase.
+k=0.55: it= 49 neighbor J=0.0000  2-away J=0.00000  far J=0.000000  -> VACUUM
+k=0.6: it= 50 neighbor J=0.0000  2-away J=0.00000  far J=0.000000  -> VACUUM
+k=0.65: it= 64 neighbor J=0.4010  2-away J=0.40104  far J=0.401043  -> BLOB
+k=0.7: it= 59 neighbor J=0.4411  2-away J=0.44107  far J=0.441074  -> BLOB
+k=0.75: it= 56 neighbor J=0.4799  2-away J=0.47987  far J=0.479873  -> BLOB
+k=0.8: it= 55 neighbor J=0.5179  2-away J=0.51786  far J=0.517860  -> BLOB
+k=0.85: it= 53 neighbor J=0.5553  2-away J=0.55527  far J=0.555274  -> BLOB
+k=0.9: it= 52 neighbor J=0.5923  2-away J=0.59226  far J=0.592263  -> BLOB
+k=0.95: it= 52 neighbor J=0.6289  2-away J=0.62892  far J=0.628924  -> BLOB
+k=1.0: it= 51 neighbor J=0.6653  2-away J=0.66533  far J=0.665327  -> BLOB

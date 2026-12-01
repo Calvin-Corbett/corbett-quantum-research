@@ -1,0 +1,9 @@
+LIGHT SPEED on the self-made 1D spaces: does the signal speed lock to the update tick (tau)?
+tau | settled | link J | signal speed v (links per time) | v*tau (links per tick)
+h=0.5 tau=1.0 k=4: settled=True J=1.157 v=1.299 v*tau=1.299  arrival times={1: np.float64(0.75), 2: np.float64(0.8), 3: np.float64(2.15), 4: np.float64(2.6), 5: np.float64(3.8), 6: np.float64(4.0)}
+h=0.5 tau=0.6 k=4: no clean ring (J=1.266, off=0.639)
+h=0.5 tau=0.6 k=2: settled=True J=1.041 v=None v*tau=None  arrival times={1: np.float64(0.3)}
+h=0.5 tau=1.0 k=2: no clean ring (J=1.022, off=1.314)
+h=1.0 tau=1.0 k=2: no clean ring (J=0.476, off=0.476)
+h=0.5 tau=0.3 k=4: settled=True J=1.931 v=None v*tau=None  arrival times={}
+h=1.0 tau=0.3 k=4: no clean ring (J=1.919, off=2.634)

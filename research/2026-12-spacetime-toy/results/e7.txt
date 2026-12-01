@@ -1,0 +1,14 @@
+IDEA H (your light-speed idea): use a SHORT burst of time instead of the frozen lowest-energy state.
+Entanglement can only spread so fast, so in a short time it only reaches near neighbors. Maybe that keeps space local.
+ising h=0.0 tau=0.2: ring-start it=47 near=1.00 far=0.00 links=10 pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2] || random-start it=76 near=1.00 far=1.00 links=45 pieces=1
+ising h=0.0 tau=0.5: ring-start it=150 near=0.50 far=0.00 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] || random-start it=67 near=0.10 far=0.00 links=1 pieces=9
+ising h=0.0 tau=1.0: ring-start it=121 near=0.42 far=0.00 links=8 pieces=4 deg=[2, 2, 1, 1, 2, 2, 2, 1, 1, 2] || random-start it=49 near=0.10 far=0.16 links=5 pieces=5
+ising h=0.0 tau=2.0: ring-start it=150 near=0.62 far=0.17 links=18 pieces=2 deg=[3, 3, 3, 3, 4, 4, 4, 4, 4, 4] || random-start it=150 near=0.36 far=0.51 links=20 pieces=2
+ising h=0.5 tau=0.2: ring-start it=51 near=1.00 far=0.00 links=10 pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2] || random-start it=64 near=1.00 far=1.00 links=45 pieces=1
+ising h=0.5 tau=0.5: ring-start it=150 near=0.48 far=0.00 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] || random-start it=109 near=0.36 far=0.47 links=21 pieces=2
+ising h=0.5 tau=1.0: ring-start it=33 near=1.00 far=0.01 links=10 pieces=1 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2] || random-start it=104 near=0.13 far=0.15 links=9 pieces=4
+ising h=0.5 tau=2.0: ring-start it=142 near=0.08 far=0.26 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] || random-start it=96 near=0.17 far=0.19 links=12 pieces=3
+heis h=0.0 tau=0.2: ring-start it=44 near=1.00 far=1.00 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] || random-start it=40 near=1.00 far=1.00 links=45 pieces=1
+heis h=0.0 tau=0.5: ring-start it=150 near=1.00 far=1.00 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] || random-start it=150 near=0.99 far=0.99 links=45 pieces=1
+heis h=0.0 tau=1.0: ring-start it=150 near=1.00 far=1.00 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] || random-start it=150 near=0.99 far=0.99 links=45 pieces=1
+heis h=0.0 tau=2.0: ring-start it=150 near=1.00 far=1.00 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] || random-start it=150 near=1.00 far=1.00 links=45 pieces=1

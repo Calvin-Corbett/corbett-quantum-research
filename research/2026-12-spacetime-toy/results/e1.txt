@@ -1,0 +1,13 @@
+IDEA A: different force laws (maybe Heisenberg's pairing is the problem). random start, J<-I/Imax, n=10
+heis  h=0: it=26 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] | it=26 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] | it=25 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+xy    h=0: it=26 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] | it=27 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] | it=25 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+ising h=1.0: it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+ising h=0.5: it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+ising h=2.0: it=26 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=26 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] | it=26 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+
+IDEA B: start FROM space (a ring) - does space keep itself alive?
+heis  h=0: it=43 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] ring-links strength=[0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0]
+xy    h=0: it=41 links=5 pieces=5 deg=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1] ring-links strength=[1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0]
+ising h=1.0: it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring-links strength=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+ising h=0.5: it=25 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring-links strength=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+ising h=2.0: it=28 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring-links strength=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]

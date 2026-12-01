@@ -1,0 +1,9 @@
+=== RUN 2: thermal state rho=exp(-H/T)/Z, map J <- (I/Imax)^alpha ===
+T=0.0 alpha=1.0: it=23 dJ=9e-07 E=3 conn=False deg=[1, 1, 0, 0, 1, 1, 1, 1] | it=23 dJ=5e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=22 dJ=7e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1]
+T=0.0 alpha=0.5: it=27 dJ=8e-07 E=3 conn=False deg=[1, 1, 0, 0, 1, 1, 1, 1] | it=25 dJ=6e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=24 dJ=8e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1]
+T=0.5 alpha=1.0: it=26 dJ=7e-07 E=3 conn=False deg=[1, 1, 0, 0, 1, 1, 1, 1] | it=27 dJ=6e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=24 dJ=1e-06 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1]
+T=0.5 alpha=0.5: it=46 dJ=6e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=25 dJ=7e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=24 dJ=9e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1]
+T=1.0 alpha=1.0: it=80 dJ=5e-04 E=2 conn=False deg=[1, 0, 0, 0, 0, 1, 1, 1] | it=80 dJ=5e-06 E=2 conn=False deg=[1, 1, 1, 0, 0, 1, 0, 0] | it=28 dJ=6e-07 E=1 conn=False deg=[1, 0, 0, 1, 0, 0, 0, 0]
+T=1.0 alpha=0.5: it=80 dJ=7e-06 E=3 conn=False deg=[1, 1, 0, 0, 1, 1, 1, 1] | it=43 dJ=8e-07 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1] | it=43 dJ=1e-06 E=4 conn=False deg=[1, 1, 1, 1, 1, 1, 1, 1]
+T=2.0 alpha=1.0: it=30 dJ=9e-07 E=1 conn=False deg=[1, 0, 0, 0, 0, 0, 1, 0] | it=27 dJ=7e-07 E=1 conn=False deg=[1, 0, 1, 0, 0, 0, 0, 0] | it=25 dJ=7e-07 E=1 conn=False deg=[1, 0, 0, 1, 0, 0, 0, 0]
+T=2.0 alpha=0.5: it=80 dJ=1e-03 E=3 conn=False deg=[1, 1, 0, 0, 1, 1, 1, 1] | it=80 dJ=7e-03 E=2 conn=False deg=[1, 1, 1, 0, 0, 1, 0, 0] | it=80 dJ=7e-03 E=3 conn=False deg=[1, 0, 1, 1, 1, 1, 1, 0]

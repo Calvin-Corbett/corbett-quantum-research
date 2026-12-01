@@ -1,0 +1,78 @@
+# Spacetime-from-entanglement toy — December 2026
+
+1 December 2026. Status: exploratory toy models and numerical experiments. No human review, no experiment, no novelty claim. Every ingredient comes from published work (see *Prior work*). The toy combines those pieces in one place and runs the combination to see where it breaks.
+
+## Plain explanation
+
+The session started with a podcast: a Trace Institute interview with Charles Yokoyama about Donald Hoffman's conscious agent theory ([video](https://www.youtube.com/watch?v=oy6JfsLEiUI); notes in [TRACE_VIDEO_NOTES.md](TRACE_VIDEO_NOTES.md)). From there the conversation moved through decoherence, Bell tests, pilot-wave theory, the idea that space is built out of entanglement, and Calvin's question about how light speed fits in. That produced a toy picture:
+
+1. **A deterministic world.** Particles always have definite positions, and a wave steers them (pilot-wave / Bohm–Bell).
+2. **Space built from entanglement.** Two things are "close" when they are strongly entangled (Cao–Carroll–Michalakis style).
+3. **Light speed as a key piece.** On a light ray the spacetime distance is zero (Calvin's idea, connected to Penrose, Page–Wootters and Price–Wharton).
+
+The question tested numerically: **can entanglement, fed back into the forces that create it, build and keep a space by itself?**
+
+**Answer: only a one-dimensional space, only if one is there to begin with, and only when a speed limit is built in.** Nothing here builds 2D or 3D space or predicts anything new.
+
+## What was run
+
+All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual information I(i:j) = S_i + S_j − S_ij as the "closeness" between particles. The loop is: couplings J → quantum state → entanglement I → new couplings J → repeat until nothing changes.
+
+| Step | Rule tried | Outcome | Script / result |
+|---|---|---|---|
+| Run 1 | Ground state, J ← I/I_max | **Shatters into isolated pairs** (21/21 runs) | `toy.py` → `results/toy.txt` |
+| Run 2 | Add temperature; soften the map with an exponent | Still pairs or a single link (0/24 connected) | `toy2.py` |
+| Run 3 | Force every particle to keep k links | Connected, but random hub tangles, not space-like | `toy3.py` |
+| Run 4 | Bell jump process allowed only between entangled neighbors | Breaks the quantum odds by about 0.7–1.2% unless the forces themselves are local | `toy3.py` |
+| Run 5 | Order of magnitude for the gravity-entanglement (BMV-type) phase | ~0.3–0.4 rad at 10⁻¹⁴ kg, 200 µm, 2.5 s (standard prediction, not the toy's) | `toy3.py` |
+| A | Other forces: Heisenberg, XY, transverse-field Ising | Heisenberg/XY → pairs; Ising → **blob** (all-to-all) | `e1.py` |
+| B | Start from a ring | Heisenberg ring dimerizes (spin-Peierls-like); Ising ring → blob | `e1.py` |
+| C | Sharper map (I/I_max)^α | Blob, or collapse to a single link | `e2.py` |
+| D, E | Per-particle budget; softmax spreading | Ring is a fixed point at one setting but **unstable** (a 1% kick kills it) | `e3.py`, `e4.py` |
+| F | No normalization: J = k·I | Jumps straight from **vacuum** (J→0) to **blob** between k≈0.60 and 0.65; no middle phase | `e5.py`, `e6.py` |
+| H | **Short time bursts instead of the ground state** (finite propagation speed) | Far links stay at zero: **the blob is gone.** Still collapses when kicked while normalized | `e7.py`, `e8.py` |
+| **I** | **Time burst + J = k·I** | ✅ **The ring survives 30% kicks (6/6 seeds) and holds at n = 12** (h=0.5, τ=1, k=4) | `e9.py`, `e10.py`, `e11.py big` |
+| I-2 | Same rule from random starts | ❌ Cannot build a space from scratch | `e11.py scratch` |
+| I-3 | Same rule on a 2D 3×4 torus, 36 parameter settings | ❌ 0/36 survive; the grid peels into separate rings | `e12.py` |
+| J | Replace entanglement with plain correlation | Worse: even rings die | `e13.py` |
+| — | Signal speed on the surviving ring | ≈1.3 links per update time — one data point, not a pattern | `e14.py` |
+
+## What it shows
+
+- **Three failure modes keep appearing:** *shatter* (pairs), *blob* (everything adjacent to everything), *vacuum* (no links at all).
+- **A speed limit kept space local.** Without a finite propagation time, every version ended in blob or shatter. With one, far links stayed at zero. That is the one constructive result, and it matches Calvin's instinct that light speed is a key piece. It is a property of these toy dynamics (a Lieb–Robinson-type light cone), not evidence about our universe.
+- **Why only 1D survives:** monogamy of entanglement. A particle shares less pairwise entanglement with each partner as it gains partners, so a rule built on pairwise entanglement weakens every link once a particle has more than two neighbors. This is a known theorem (Coffman–Kundu–Wootters for concurrence). It is not a new finding, but it explains every 2D failure above.
+
+## Where the thread ends
+
+The next fix is to measure entanglement between *regions* (blocks of particles), not single pairs. That is how Cao–Carroll–Michalakis set it up, so it would not be new, and testing it needs roughly 20+ particles: past exact simulation here, so tensor-network methods would be needed. The toy predicts no number that standard physics does not. The only experiment it touches is the gravity-entanglement test, where most quantum-gravity proposals predict the same "yes".
+
+## Reproducing
+
+```bash
+pip install numpy scipy
+cd code && ./run_all.sh        # writes every printout to ../results/
+```
+
+Runs take a few minutes on 2 cores. Outputs in `results/` are from the 1 December 2026 run.
+
+## Other files
+
+- [CALVIN_IDEAS.md](CALVIN_IDEAS.md) — Calvin's questions and ideas from this session, continuing the I01–I28 numbering
+- [THEORY_SKETCH.md](THEORY_SKETCH.md) — the equations discussed (pilot-wave, entanglement distance, network jumps, Bell/CHSH), with attribution
+- [TRACE_VIDEO_NOTES.md](TRACE_VIDEO_NOTES.md) — assessment of the Trace Institute interview that started the session
+
+## Prior work this leans on
+
+- D. Bohm (1952); J. S. Bell, "Beables for quantum field theory" (1984/1986) — pilot-wave guidance and the network jump process used in Run 4.
+- C. Cao, S. M. Carroll, S. Michalakis, "Space from Hilbert space" (PRD 95, 024031, 2017) — distance from mutual information.
+- M. Van Raamsdonk (2010); J. Maldacena, L. Susskind, "Cool horizons for entangled black holes" (ER = EPR, 2013).
+- D. Dürr, S. Goldstein, T. Norsen, W. Struyve, N. Zanghì, "Can Bohmian mechanics be made relativistic?" (Proc. R. Soc. A, 2014) — a preferred foliation chosen by the wave function.
+- D. N. Page, W. K. Wootters (1983); E. Moreva et al. (2014) — time from entanglement with a clock.
+- H. Price, K. Wharton — retrocausal readings of Bell correlations.
+- A. Valentini — quantum non-equilibrium relics.
+- S. Bose et al.; C. Marletto, V. Vedral (2017) — gravity-induced entanglement tests.
+- V. Coffman, J. Kundu, W. K. Wootters (2000) — monogamy of entanglement.
+- E. H. Lieb, D. W. Robinson (1972) — finite propagation speed in lattice systems.
+
+Citations are from working knowledge and were not re-checked against the papers in this session. Check them before relying on them.
