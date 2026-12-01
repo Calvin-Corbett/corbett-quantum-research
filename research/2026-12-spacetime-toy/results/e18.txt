@@ -1,0 +1,29 @@
+start lam(loop reward) mu(valence) v seed -> result
+grid 0 0 4 0 links=12 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] moving
+grid 0 0 4 1 links=12 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] moving
+ring 0 0 2 0 RING SURVIVES settled
+random 0 0 4 0 links=12 pieces=2 deg=[2, 2, 2, 3, 2, 2, 1, 2, 2, 2, 2, 2] moving
+grid 2 0 4 0 links=4 pieces=8 deg=[0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0] moving
+grid 2 0 4 1 links=2 pieces=10 deg=[1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1] moving
+ring 2 0 2 0 links=1 pieces=11 deg=[0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0] moving
+random 2 0 4 0 links=1 pieces=11 deg=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1] moving
+grid 5 0 4 0 links=1 pieces=11 deg=[0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0] moving
+grid 5 0 4 1 links=1 pieces=11 deg=[1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0] moving
+ring 5 0 2 0 links=1 pieces=11 deg=[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] moving
+random 5 0 4 0 links=1 pieces=11 deg=[0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0] moving
+grid 0 0.3 4 0 VACUUM 55
+grid 0 0.3 4 1 VACUUM 54
+ring 0 0.3 2 0 links=3 pieces=9 deg=[0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 0] settled
+random 0 0.3 4 0 VACUUM 45
+grid 2 0.3 4 0 VACUUM 51
+grid 2 0.3 4 1 VACUUM 51
+ring 2 0.3 2 0 links=3 pieces=9 deg=[0, 1, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0] moving
+random 2 0.3 4 0 VACUUM 53
+grid 5 0.3 4 0 VACUUM 53
+grid 5 0.3 4 1 VACUUM 53
+ring 5 0.3 2 0 links=1 pieces=11 deg=[0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0] moving
+random 5 0.3 4 0 VACUUM 54
+grid 5 1.0 4 0 VACUUM 45
+grid 5 1.0 4 1 VACUUM 45
+ring 5 1.0 2 0 links=1 pieces=11 deg=[0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0] moving
+random 5 1.0 4 0 VACUUM 48

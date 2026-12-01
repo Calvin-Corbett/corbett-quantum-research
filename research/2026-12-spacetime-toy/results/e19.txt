@@ -1,0 +1,19 @@
+start lam mu seed -> result
+grid 0.05 0.3 0 links=12 kept=12 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] settled
+grid 0.05 0.3 1 links=12 kept=12 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] settled
+random 0.05 0.3 0 links=2 kept=0 pieces=10 deg=[0, 1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0] moving
+grid 0.05 1.0 0 VACUUM
+grid 0.05 1.0 1 VACUUM
+random 0.05 1.0 0 VACUUM
+grid 0.2 1.0 0 GRID SURVIVES moving
+grid 0.2 1.0 1 GRID SURVIVES moving
+random 0.2 1.0 0 VACUUM
+grid 0.2 3.0 0 GRID SURVIVES moving
+grid 0.2 3.0 1 GRID SURVIVES moving
+random 0.2 3.0 0 VACUUM
+grid 0.5 3.0 0 GRID SURVIVES settled
+grid 0.5 3.0 1 GRID SURVIVES settled
+random 0.5 3.0 0 VACUUM
+grid 0 1.0 0 VACUUM
+grid 0 1.0 1 VACUUM
+random 0 1.0 0 VACUUM

@@ -1,0 +1,13 @@
+k(entanglement weight) kick seed -> result
+0.0 0.1 0 GRID SURVIVES grid-link J mean=1.250 spread=0.250 settled=True
+0.0 0.1 1 GRID SURVIVES grid-link J mean=1.250 spread=0.250 settled=True
+0.0 0.3 0 VACUUM 
+0.0 0.3 1 VACUUM 
+4.0 0.3 0 VACUUM 
+4.0 0.3 1 VACUUM 
+4.0 0.3 2 VACUUM 
+4.0 0.5 0 VACUUM 
+4.0 0.5 1 VACUUM 
+4.0 0.5 2 VACUUM 
+2.0 0.1 0 GRID SURVIVES grid-link J mean=1.447 spread=0.140 settled=True
+8.0 0.1 0 VACUUM 
