@@ -1,0 +1,14 @@
+Ring was a fixed point but UNSTABLE (1% kick -> collapse to one link). Cause: dividing by the max = rich-get-richer.
+IDEA F: no normalization. J_ij = k * I_ij (entanglement directly sets coupling strength). Ising, field h=1.
+k= 0.5: kicked-ring it= 50 maxJ=0.000 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=0.000 far=0.0000
+        random     it=168 maxJ=0.000 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=0.000 far=0.0000
+k=   1: kicked-ring it= 51 maxJ=0.665 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=0.665 far=0.6653
+        random     it= 47 maxJ=0.665 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=0.665 far=0.6653
+k=   2: kicked-ring it= 66 maxJ=1.373 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=1.373 far=1.3732
+        random     it= 48 maxJ=1.373 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=1.373 far=1.3732
+k=   4: kicked-ring it=400 maxJ=2.659 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=2.659 far=2.6591
+        random     it=400 maxJ=2.649 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=2.649 far=2.6491
+k=   8: kicked-ring it=400 maxJ=3.524 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=3.524 far=3.5241
+        random     it=400 maxJ=4.120 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=4.120 far=4.1197
+k=  16: kicked-ring it=400 maxJ=4.104 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=4.104 far=4.1042
+        random     it=400 maxJ=4.534 links=45 pieces=1 deg=[9, 9, 9, 9, 9, 9, 9, 9, 9, 9] ring=4.534 far=4.5340

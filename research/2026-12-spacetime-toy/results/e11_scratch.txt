@@ -1,0 +1,8 @@
+TEST 1: can the winning rule BUILD space from scratch? (h=0.5, tau=1, k=4)
+ random start 0: settled=False links=9 pieces=4 deg=[1, 3, 3, 1, 1, 3, 1, 1, 1, 3]
+ random start 1: settled=False links=14 pieces=2 deg=[3, 3, 2, 3, 3, 3, 3, 2, 3, 3]
+ random start 2: settled=False links=8 pieces=4 deg=[2, 2, 2, 2, 1, 2, 1, 1, 1, 2]
+ random start 3: settled=False links=12 pieces=2 deg=[2, 3, 2, 2, 2, 3, 3, 2, 3, 2]
+ weak random start 0: settled=False maxJ=2.706 links=12 pieces=3 deg=[2, 3, 2, 2, 2, 3, 2, 2, 3, 3]
+ weak random start 1: settled=False maxJ=1.959 links=13 pieces=3 deg=[3, 3, 3, 3, 1, 3, 1, 3, 3, 3]
+ weak random start 2: settled=False maxJ=2.732 links=12 pieces=3 deg=[2, 2, 2, 2, 3, 2, 3, 3, 3, 2]

@@ -1,0 +1,10 @@
+FOUND: Ising h=2, beta=20: a ring is a FIXED POINT. Is it STABLE? Kick it and see if it comes back.
+h=1.5 beta=10: kick 0.01: breaks -> links=1 pieces=9 (it=48) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=1.5 beta=20: kick 0.01: breaks -> links=1 pieces=9 (it=48) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=1.5 beta=40: kick 0.01: breaks -> links=1 pieces=9 (it=47) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=2.0 beta=10: kick 0.01: breaks -> links=1 pieces=9 (it=48) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=2.0 beta=20: kick 0.01: breaks -> links=1 pieces=9 (it=47) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=2.0 beta=40: kick 0.01: breaks -> links=1 pieces=9 (it=47) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=3.0 beta=10: kick 0.01: breaks -> links=1 pieces=9 (it=48) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=3.0 beta=20: kick 0.01: breaks -> links=1 pieces=9 (it=47) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
+h=3.0 beta=40: kick 0.01: breaks -> links=1 pieces=9 (it=47) | kick 0.1: breaks -> links=1 pieces=9 (it=47) | kick 0.3: breaks -> links=1 pieces=9 (it=47)
