@@ -25,3 +25,9 @@ python3 e24.py gate     > ../results/e24_gate.txt
 python3 e24.py 6        > ../results/e24_p6.txt
 python3 e24.py 7        > ../results/e24_p7.txt
 python3 e24.py controls > ../results/e24_controls.txt
+echo "== e25"
+python3 e25.py 16 > ../results/e25_n16.txt
+python3 e25.py 20 > ../results/e25_n20.txt
+python3 -c "import e25; e25.main(20, (0.25, 0.75), ())" > ../results/e25_n20_single.txt
+python3 e25.py pairs 16 0.25 2,3,4,5,6,7,8 10 > ../results/e25_pairs_n16_h025.txt
+python3 e25.py pairs 16 0.0 2,3,4,5,6,7,8 10  > ../results/e25_pairs_n16_h0.txt

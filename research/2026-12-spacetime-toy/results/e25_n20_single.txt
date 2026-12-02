@@ -1,0 +1,15 @@
+e25  n=20 ring, background h=0.5, tau=1.0, k=4; defect field h_d at site 0; seeds (100, 101, 102)
+profile = relative change of ring couplings at distance r=0,1,2,3,4 links from the defect, vs no defect
+d(-2,+2) = emergent distance between the two sites 2 steps either side of the defect (relative change)
+
+no defect: ring J = 1.1569 (all seeds settle to the same ring: max spread 2.1e-08)
+
+(1) ONE DEFECT: settled loop vs one-shot response
+  h_d=0.25  ring alive 3/3 | loop profile [0.0704 0.0285 0.0104 0.0065 0.0023] (seed spread 5.8e-09) | d(-2,+2) -0.0402
+             one-shot profile [ 0.0125  0.0259 -0.0125 -0.0052  0.0002] | d(-2,+2) -0.0188 | loop/one-shot at r=0: 5.63
+  h_d=0.75  ring alive 3/3 | loop profile [-0.0237 -0.0129  0.0004 -0.0004 -0.    ] (seed spread 3.0e-09) | d(-2,+2) +0.0187
+             one-shot profile [-0.0768 -0.0851 -0.0001  0.0051 -0.    ] | d(-2,+2) +0.0490 | loop/one-shot at r=0: 0.31
+
+(2) TWO DEFECTS at sites 0 and s: distance between them, vs no defect and vs the two single effects added
+
+[total 182s]

@@ -120,10 +120,12 @@ def zz_energy(Jm):
 
 
 def _xrot_all(psi, n, theta):
-    """Apply exp(+i theta X_q) on every qubit, i.e. exp(-i dt (-h X)) with theta = h dt."""
-    c, s = math.cos(theta), math.sin(theta)
+    """Apply exp(+i theta_q X_q) on every qubit, i.e. exp(-i dt (-h_q X)) with theta_q = h_q dt.
+    theta: one number for all qubits, or one per qubit (site-dependent field, used by e25)."""
+    thetas = np.broadcast_to(np.asarray(theta, dtype=float), (n,))
     D = psi.size
     for q in range(n):
+        c, s = math.cos(thetas[q]), math.sin(thetas[q])
         stride = 1 << (n - 1 - q)
         if GPU:
             _xrot(np.int64(stride), c, s, psi, size=D // 2)
@@ -150,7 +152,7 @@ def burst(Jm, h, tau, n, dt=0.05):
     for _ in range(steps):
         for w in _S4:
             psi *= half[w]
-            _xrot_all(psi, n, h * w * d)
+            _xrot_all(psi, n, np.asarray(h, dtype=float) * w * d)
             psi *= half[w]
     return psi
 
