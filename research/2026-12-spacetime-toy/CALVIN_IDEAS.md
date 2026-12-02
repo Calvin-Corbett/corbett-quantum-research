@@ -78,7 +78,7 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's thread:** From I33 (neutrinos as non-disturbing probes). The qualitative answer was given — a probe that learns nothing causes no decoherence, and one that learns something causes some — but never as a number.
 
-**Status:** Open question, scoped: for a probe that extracts a given amount of information about a quantum state, what is the minimum disturbance it must cause, and does a neutrino probe sit anywhere near that bound? The known result to check is the information–disturbance tradeoff (Fuchs–Peres; Banaszek) — citation not yet sourced in this pass; do not cite it until verified. If the tradeoff's bound is far above what any neutrino interaction could reach, I33 stays closed; if a neutrino probe could in principle sit near the bound, the question reopens quantitatively.
+**Status:** Answered quantitatively — see [I41_TRADEOFF.md](I41_TRADEOFF.md). The tradeoff is real and now has numbers: Fuchs & Peres (Phys. Rev. A 53, 2038, 1996) and Banaszek (Phys. Rev. Lett. 86, 1366, 2001), both citations verified. For a qubit probe, Banaszek's bound gives F ≤ 1 − 6ε² where ε is the estimation-fidelity gain over random guessing — the forced disturbance is *second order* in the information gained, so a weak probe like a neutrino is nowhere near the bound. I33 stands: a neutrino probe is limited by its own interaction strength, not by the tradeoff. One step remains open: computing an actual ε needs a concrete neutrino–qubit interaction model, which is not specified here — no numerical ε is quoted.
 
 ## Attribution boundary
 

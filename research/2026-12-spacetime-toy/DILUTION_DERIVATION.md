@@ -62,7 +62,13 @@ suppression goes as cos(2θ)^(d−1) per coherence, and the drop from degree
 
 Sanity checks on the closed form: MI → 0 as θ → 0 (product state); all
 eigenvalues of ρ_ab are positive and Tr ρ_ab = 1 at the tabulated points
-(e.g. d = 2 eigenvalues 0.025, 0.134, 0.134, 0.707).
+(e.g. d = 2 eigenvalues 0.025, 0.134, 0.134, 0.707). Independent
+recomputation, 2 December 2026 (Jett, pass 3): the closed-form ρ_ab was
+rebuilt from the formula above and diagonalized directly — MI 0.285
+(d = 2), 0.055 (d = 4), 0.012 (d = 6) at τJ = 1.16, d = 2 eigenvalues
+0.025, 0.134, 0.134, 0.707 as stated, and MI = 0.0018 at θ = 0.01, d = 2,
+tending to 0. The tabulated numbers are confirmed, not taken on trust
+from the derivation pass.
 
 ## What this does and doesn't settle
 

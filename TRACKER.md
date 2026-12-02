@@ -52,6 +52,22 @@ PR #1 fixes verified already landed (see below); nothing pushed for them.
 | 2026-12-02 | Dilution mechanism, toy e15 (h=0 limit) | Jett, pass 2 | verified | Closed-form derivation in `research/2026-12-spacetime-toy/DILUTION_DERIVATION.md`, numerically checked from the closed form (MI 0.285 at degree 2, 0.055 at degree 4, 0.012 at degree 6, at τJ = 1.16). The h=0 limit reproduces the direction and size of e15's measured drop (0.220 ring vs 0.055 grid, h=0.5) — but it is the h=0 limit, not a derivation of e15's numbers. Still open: run e15 with h=0 and compare against the closed form (prediction I40). |
 | 2026-12-02 | New ideas I39–I41 filed (toy CALVIN_IDEAS.md) | Jett, pass 2 | verified | I39 (Lemma D "complete" reading), I40 (h=0 dilution prediction), I41 (I33 weak-measurement bound question; Fuchs–Peres/Banaszek tradeoff citation not yet sourced — do not cite until verified). |
 
+## Pass 3 — 2 December 2026, Jett (Muse Spark)
+
+Heartbeat pass: I41 tradeoff sourced and quantified, Lemma D adjacent
+literature, dilution numbers independently recomputed, Singh Zenodo dates
+resolved, Fernald flag closed.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | I41 Fuchs–Peres + Banaszek citations | Jett, pass 3 | verified | Fuchs & Peres, Phys. Rev. A 53, 2038–2045 (1996), DOI 10.1103/PhysRevA.53.2038, arXiv:quant-ph/9512023 (APS abstract + PubMed PMID 9913105); Banaszek, Phys. Rev. Lett. 86, 1366 (2001), DOI 10.1103/PhysRevLett.86.1366, arXiv:quant-ph/0003123 (arXiv journal ref + APS). Fuchs 1998, Fortschr. Phys. 46(4–5), 535–565, arXiv:quant-ph/9611010, also verified (author CV + SEP bibliography). |
+| 2026-12-02 | I41 quantitative answer (Banaszek d=2 bound) | Jett, pass 3 | verified | New file `research/2026-12-spacetime-toy/I41_TRADEOFF.md`. Bound endpoints checked from the formula: G=1/2 → F≤1; G=2/3 → F≤2/3. Small-ε expansion F ≤ 1−6ε² confirmed numerically (ε=10⁻³ → F≤0.999994). Forced disturbance is second order in information gain; a weak neutrino probe is nowhere near the bound. I33 stands quantitatively. No numerical ε invented for neutrinos — the result is parametric; computing an actual ε needs a concrete interaction model. |
+| 2026-12-02 | Dilution derivation numbers (DILUTION_DERIVATION.md) | Jett, pass 3 | verified | Independently recomputed from the closed-form ρ_ab: MI 0.285 (d=2), 0.055 (d=4), 0.012 (d=6) at τJ=1.16; d=2 eigenvalues 0.025, 0.134, 0.134, 0.707; MI→0 as θ→0 (0.0018 at θ=0.01). Pass 2's numbers confirmed, not taken on trust. |
+| 2026-12-02 | Lemma D adjacent literature (BGNP Thm 7) | Jett, pass 3 | verified | Beckman–Gottesman–Nielsen–Preskill, Phys. Rev. A 64, 052309 (2001), DOI 10.1103/PhysRevA.64.052309, arXiv:quant-ph/0102043, §VII Thm 7: semicausal unitary ⟺ tensor product (read in the paper's full text; the proof shows signaling in both directions for non-product unitaries). Unitary case of Lemma D follows as a corollary — written in lemma-D-proof.md. General-channel citation still open. |
+| 2026-12-02 | Lemma D adjacent literature (Eggeling et al.) | Jett, pass 3 | verified | Eggeling–Schlingemann–Werner, Europhys. Lett. 57, 782–788 (2002), DOI 10.1209/epl/i2002-00579-4, arXiv:quant-ph/0104027. Semicausal ⟹ semilocalizable. Does NOT imply Lemma D: semilocalizable operations may change B's marginal. Recorded as adjacent, not a citation for the lemma. |
+| 2026-12-02 | Singh Zenodo records 21858152 / 21795377 | Jett, pass 3 | verified | Both record pages read in the live browser (earlier 403s were fetcher-side): 21858152 is v5, published 9 Aug 2026, DOI 10.5281/zenodo.21858152; 21795377 is v1, published 4 Aug 2026, DOI 10.5281/zenodo.21795377; the v1 page lists v5 as the newer version. The "9 Aug 2026, v5" dating in the audit was correct. Flag in collapse_source_audit_2026-09-05.md corrected. |
+| 2026-12-02 | "Fernald 2006" | Jett, pass 3 | could-not-source | Repo-wide code search for "Fernald" returns 0 hits — the name appears nowhere in the repo — and a second web search finds no quantum-foundations paper of that name (nearest hits are unrelated: a Cognition 2006 citation list and a CS-education paper). Nothing in the repo to correct. Flag closed as unresolvable; do not invent a citation. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

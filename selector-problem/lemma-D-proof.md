@@ -1,8 +1,11 @@
 # Lemma D — proof
 
 **Status:** proved in-file, 2 December 2026 (Jett, pass 2). **No citation
-found** — three literature sweeps plus the December 2026 pass found no
-published source for it. **No machine check** — `lean/Corbett/LemmaD.lean`
+for the general-channel statement** — three literature sweeps plus the
+December 2026 pass found no published source for it. **The unitary case
+now has a source** (see §Adjacent literature below): it follows from
+Beckman–Gottesman–Nielsen–Preskill 2001, Theorem 7. **No machine check**
+— `lean/Corbett/LemmaD.lean`
 is deliberately empty; formalizing the Choi proof below needs Choi-state
 machinery in Lean and is out of scope for this pass. The statement lives in
 `selector-statement-v3.md` §4.
@@ -93,3 +96,29 @@ and still entangle — the hypothesis has to be checked on superpositions and
 entangled inputs. That is what "completely" buys, and it is also why the
 statement is worth writing down rather than assuming: the naive check (basis
 states only) does not establish it.
+
+## Adjacent literature — what the literature does and doesn't give
+
+Added 2 December 2026 (Jett, pass 3).
+
+**The unitary case is published.** Beckman, Gottesman, Nielsen &
+Preskill, "Causal and localizable quantum operations", Phys. Rev. A 64,
+052309 (2001), DOI 10.1103/PhysRevA.64.052309, arXiv:quant-ph/0102043,
+§VII, Theorem 7: "A bipartite unitary transformation U_AB is semicausal
+if and only if it is a tensor product, U_AB = U_A ⊗ U_B." The proof shows
+a non-product unitary allows signaling in *both* directions, so the
+theorem applies with A and B swapped as well. Corollary (unitary case of
+Lemma D): if a unitary U satisfies Tr_A[UρU†] = Tr_A[ρ] for all ρ, then
+B's marginal cannot depend on A's input at all, so by Theorem 7 (A↔B
+swapped) U = U_A ⊗ U_B; the hypothesis U†(I⊗Y)U = I⊗Y then forces
+U_B† Y U_B = Y for all Y, so U_B is a phase and U = U_A ⊗ I up to phase.
+The general-channel case is the new part: no published source found.
+
+**Semicausality is not the same statement.** Eggeling, Schlingemann &
+Werner, "Semicausal operations are semilocalizable", Europhys. Lett. 57,
+782–788 (2002), DOI 10.1209/epl/i2002-00579-4, arXiv:quant-ph/0104027,
+prove semicausal operations decompose as a local operation on A plus
+one-way quantum communication A→B. That decomposition *allows* B's
+marginal to change (the communication step acts on B), so it does not
+imply Lemma D, whose hypothesis freezes B's marginal exactly. Adjacent,
+not the same result.
