@@ -1,0 +1,52 @@
+REGRESSION GATE  engine=scaled.py  GPU=True  dt=0.1 (4th-order Suzuki)
+
+[e10] n=10 ring, h=0.5 tau=1 k=4, kicks 0.1/0.3, the 6 e10 seeds (100..105), 400 iterations
+  kick=0.1: Y Y Y Y Y Y   expected: Y Y Y Y Y Y   (dt-halving change 1.1e-05)
+  kick=0.3: Y Y Y Y Y Y   expected: Y Y Y Y Y Y   (dt-halving change 1.7e-05)
+
+[e12] n=12 3x4 torus, 36 settings, kick 0.1 seed 3, 150 iterations, tol 1e-6
+  h=0.2 tau=0.3 k=2: links=12 grid-kept=12/24 pieces=2 (old: links=12 pieces=2) same  dt-chk 1.9e-05
+  h=0.2 tau=0.3 k=4: links=9 grid-kept=9/24 pieces=5 (old: links=9 pieces=5) same  dt-chk 1.9e-05
+  h=0.2 tau=0.3 k=8: links=13 grid-kept=11/24 pieces=4 (old: links=13 pieces=4) same  dt-chk 7.5e-05
+  h=0.2 tau=0.6 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 3.9e-05
+  h=0.2 tau=0.6 k=4: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 3.9e-05
+  h=0.2 tau=0.6 k=8: links=21 grid-kept=13/24 pieces=2 (old: links=30 pieces=2) DIFFERENT  dt-chk 1.8e-04
+  h=0.2 tau=1.0 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 4.9e-05
+  h=0.2 tau=1.0 k=4: links=30 grid-kept=18/24 pieces=2 (old: links=30 pieces=2) same  dt-chk 4.9e-05
+  h=0.2 tau=1.0 k=8: links=10 grid-kept=5/24 pieces=5 (old: links=8 pieces=6) DIFFERENT  dt-chk 4.9e-05
+  h=0.5 tau=0.3 k=2: links=13 grid-kept=13/24 pieces=2 (old: links=13 pieces=2) same  dt-chk 2.4e-04
+  h=0.5 tau=0.3 k=4: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 2.4e-04
+  h=0.5 tau=0.3 k=8: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 2.4e-04
+  h=0.5 tau=0.6 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 6.1e-05
+  h=0.5 tau=0.6 k=4: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 6.1e-05
+  h=0.5 tau=0.6 k=8: links=12 grid-kept=12/24 pieces=4 (old: links=15 pieces=3) DIFFERENT  dt-chk 8.6e-05
+  h=0.5 tau=1.0 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 5.3e-05
+  h=0.5 tau=1.0 k=4: links=12 grid-kept=12/24 pieces=3 (old: links=12 pieces=3) same  dt-chk 5.3e-05
+  h=0.5 tau=1.0 k=8: links=14 grid-kept=10/24 pieces=4 (old: links=7 pieces=8) DIFFERENT  dt-chk 1.7e-04
+  h=1.0 tau=0.3 k=2: links=14 grid-kept=14/24 pieces=2 (old: links=14 pieces=2) same  dt-chk 5.2e-04
+  h=1.0 tau=0.3 k=4: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 5.2e-04
+  h=1.0 tau=0.3 k=8: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 5.2e-04
+  h=1.0 tau=0.6 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 1.6e-04
+  h=1.0 tau=0.6 k=4: links=5 grid-kept=5/24 pieces=7 (old: links=5 pieces=7) same  dt-chk 1.6e-04
+  h=1.0 tau=0.6 k=8: links=18 grid-kept=12/24 pieces=2 (old: links=18 pieces=2) same  dt-chk 2.6e-04
+  h=1.0 tau=1.0 k=2: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 8.0e-05
+  h=1.0 tau=1.0 k=4: links=14 grid-kept=10/24 pieces=4 (old: links=14 pieces=4) same  dt-chk 1.2e-04
+  h=1.0 tau=1.0 k=8: links=9 grid-kept=7/24 pieces=5 (old: links=6 pieces=6) DIFFERENT  dt-chk 3.0e-04
+  h=1.5 tau=0.3 k=2: links=16 grid-kept=16/24 pieces=2 (old: links=16 pieces=2) same  dt-chk 9.0e-04
+  h=1.5 tau=0.3 k=4: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 9.0e-04
+  h=1.5 tau=0.3 k=8: links=12 grid-kept=12/24 pieces=4 (old: links=12 pieces=4) same  dt-chk 9.0e-04
+  h=1.5 tau=0.6 k=2: links=30 grid-kept=18/24 pieces=2 (old: links=30 pieces=2) same  dt-chk 2.2e-04
+  h=1.5 tau=0.6 k=4: links=30 grid-kept=18/24 pieces=2 (old: links=30 pieces=2) same  dt-chk 3.4e-04
+  h=1.5 tau=0.6 k=8: links=9 grid-kept=9/24 pieces=5 (old: links=9 pieces=5) same  dt-chk 5.9e-04
+  h=1.5 tau=1.0 k=2: links=66 grid-kept=24/24 pieces=1 (old: links=66 pieces=1) same  dt-chk 8.8e-05
+  h=1.5 tau=1.0 k=4: links=66 grid-kept=24/24 pieces=1 (old: links=66 pieces=1) same  dt-chk 1.1e-04
+  h=1.5 tau=1.0 k=8: links=14 grid-kept=10/24 pieces=4 (old: links=14 pieces=4) same  dt-chk 6.2e-04
+  -> grid survives 0/36 (expected 0/36); same link count and pieces as old run in 31/36
+
+[e15] n=12, same J on every link, h=0.5 tau=1: neighbor MI
+  J=0.7: ring 0.160  grid 0.054
+  J=1.16: ring 0.220  grid 0.055
+  J=2.0: ring 0.171  grid 0.024
+  expected at J=1.16: ring 0.220, grid 0.055
+
+[total 104s]

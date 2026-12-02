@@ -8,3 +8,20 @@ for s in toy toy2 toy3 e1 e2 e3 e4 e5 e6 e7 e8 e9 e10 e12 e13 e14 e15 e16 e17 e1
 done
 python3 e11.py scratch > ../results/e11_scratch.txt
 python3 e11.py big     > ../results/e11_big.txt
+
+# e23 / e24: scaled runs.  e23 needs an NVIDIA GPU with cupy (pip install "cupy-cuda12x[ctk]");
+# without one it falls back to numpy and the 20/24-particle runs become impractically slow.
+# Timings on an RTX 3080: gate 2 min, n=16 3 min, n=20 8 min, n=24 about 4 h; fragility about 1 h.
+# e24 runs on the CPU: P=6 about 1 min, P=7 about 20 min (needs about 4 GB RAM), controls about 2 min.
+echo "== e23"
+python3 e23.py gate > ../results/e23_gate.txt
+for n in 16 20 24; do python3 e23.py size $n > ../results/e23_n$n.txt; done
+python3 e23.py fragility                         > ../results/e23_fragility.txt
+python3 e23.py fragility 20 0.3,0.5 10           > ../results/e23_fragility_n20.txt
+python3 e23.py fragility 10,12,16,20 0.3,0.5 10 fair > ../results/e23_fragility_fair.txt
+python3 e23.py fragility 24 0.3 3 fair           > ../results/e23_fragility_fair_n24.txt
+echo "== e24"
+python3 e24.py gate     > ../results/e24_gate.txt
+python3 e24.py 6        > ../results/e24_p6.txt
+python3 e24.py 7        > ../results/e24_p7.txt
+python3 e24.py controls > ../results/e24_controls.txt

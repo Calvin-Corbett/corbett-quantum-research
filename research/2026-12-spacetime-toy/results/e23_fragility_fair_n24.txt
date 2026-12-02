@@ -1,0 +1,10 @@
+RING FRAGILITY vs SIZE: h=0.5 tau=1 k=4, 3 seeds (100-102), 400 iterations
+SIZE-FAIR KICK: off-ring noise scaled by 7/(n-3), so stray coupling per particle equals the n=10 kick
+whole = e10 test (all ring links similar, off-ring < 10%); frac = fraction of ring links above 0.3 x max J;
+extra = non-ring links above that threshold.  ~ = not settled after 400 iterations
+  n=24 kick=0.3: whole 3/3  mean frac 1.000 (min 1.00)  | Y1.00 Y1.00 Y1.00
+
+summary (whole-ring survivals / mean fraction of ring links kept):
+  kick=0.3: n=24: 3/3, 1.000
+
+[total 304s]

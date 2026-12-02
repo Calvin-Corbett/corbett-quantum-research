@@ -1,0 +1,11 @@
+RING FRAGILITY vs SIZE: h=0.5 tau=1 k=4, 10 seeds (100-109), 400 iterations
+whole = e10 test (all ring links similar, off-ring < 10%); frac = fraction of ring links above 0.3 x max J;
+extra = non-ring links above that threshold.  ~ = not settled after 400 iterations
+  n=20 kick=0.3: whole 7/10  mean frac 0.985 (min 0.95)  | Y1.00 n0.95+2~ Y1.00 n0.95+2~ Y1.00 Y1.00 n0.95+2~ Y1.00 Y1.00 Y1.00
+  n=20 kick=0.5: whole 0/10  mean frac 0.590 (min 0.30)  | n0.55+4~ n0.55+12 n0.50+5~ n0.50+2~ n0.75+7~ n0.80+5~ n0.30+10~ n0.55+2~ n0.55+4~ n0.85+4~
+
+summary (whole-ring survivals / mean fraction of ring links kept):
+  kick=0.3: n=20: 7/10, 0.985
+  kick=0.5: n=20: 0/10, 0.590
+
+[total 1595s]

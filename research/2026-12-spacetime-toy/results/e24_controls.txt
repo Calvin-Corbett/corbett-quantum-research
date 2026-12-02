@@ -1,0 +1,76 @@
+TWO-PARTICLE ATTRACTION CONTROLS (particles distinguishable, no direct interaction)
+In e24 as first run, two particles COULD sit on the same point (no on-site term).
+
+=== P=4, U=0.5, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -1.13136
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.29479 (0.26 x the free spreading energy)   link 0-1 on 0.8162 vs additive guess 0.6489
+      HARD-CORE (no sharing): interaction energy +0.22907 (0.20 x the free spreading energy)   link 0-1 on 0.1968 vs additive guess 0.6489
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.2983, other points 0.2339-0.2339 (uniform 1/4 = 0.2500); interaction energy -0.56569 (0.50 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0027, other points 0.3324-0.3324 (uniform 1/4 = 0.2500); interaction energy +0.43814 (0.39 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 5.6e-17): P(B at point 0) = 0.3198, others 0.2267
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.3568, others 0.2144
+
+=== P=4, U=1.0, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -0.51313
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.05310 (0.10 x the free spreading energy)   link 0-1 on 0.3510 vs additive guess 0.2011
+      HARD-CORE (no sharing): interaction energy +0.06316 (0.12 x the free spreading energy)   link 0-1 on 0.0724 vs additive guess 0.2011
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.4031, other points 0.1990-0.1990 (uniform 1/4 = 0.2500); interaction energy -0.27695 (0.54 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0001, other points 0.3333-0.3333 (uniform 1/4 = 0.2500); interaction energy +0.17599 (0.34 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 1.1e-16): P(B at point 0) = 0.4109, others 0.1964
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.3523, others 0.2159
+
+=== P=5, U=0.5, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -1.38959
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.37863 (0.27 x the free spreading energy)   link 0-1 on 0.8104 vs additive guess 0.6369
+      HARD-CORE (no sharing): interaction energy +0.24104 (0.17 x the free spreading energy)   link 0-1 on 0.2094 vs additive guess 0.6369
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.2601, other points 0.1850-0.1850 (uniform 1/5 = 0.2000); interaction energy -0.65251 (0.47 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0072, other points 0.2482-0.2482 (uniform 1/5 = 0.2000); interaction energy +0.40764 (0.29 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 6.7e-16): P(B at point 0) = 0.2858, others 0.1786
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.3158, others 0.1710
+
+=== P=5, U=1.0, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -0.63746
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.05647 (0.09 x the free spreading energy)   link 0-1 on 0.3546 vs additive guess 0.1995
+      HARD-CORE (no sharing): interaction energy +0.06377 (0.10 x the free spreading energy)   link 0-1 on 0.0730 vs additive guess 0.1995
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.3746, other points 0.1564-0.1564 (uniform 1/5 = 0.2000); interaction energy -0.28466 (0.45 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0002, other points 0.2499-0.2499 (uniform 1/5 = 0.2000); interaction energy +0.16470 (0.26 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 5.4e-16): P(B at point 0) = 0.3832, others 0.1542
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.3126, others 0.1718
+
+=== P=6, U=0.5, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -1.63000
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.45826 (0.28 x the free spreading energy)   link 0-1 on 0.7928 vs additive guess 0.6232
+      HARD-CORE (no sharing): interaction energy +0.25059 (0.15 x the free spreading energy)   link 0-1 on 0.2263 vs additive guess 0.6232
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.2322, other points 0.1536-0.1536 (uniform 1/6 = 0.1667); interaction energy -0.71629 (0.44 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0143, other points 0.1971-0.1971 (uniform 1/6 = 0.1667); interaction energy +0.37638 (0.23 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 8.2e-15): P(B at point 0) = 0.2601, others 0.1480
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.2824, others 0.1435
+
+=== P=6, U=1.0, t=1, g=0.3, V=-2.0 ===
+  (c) one free particle, alone: energy saved by spreading out (vs not hopping) = -0.75328
+  (a) held pair, A at point 0, B at point 1:
+      sharing allowed      : interaction energy -0.06006 (0.08 x the free spreading energy)   link 0-1 on 0.3580 vs additive guess 0.1980
+      HARD-CORE (no sharing): interaction energy +0.06444 (0.09 x the free spreading energy)   link 0-1 on 0.0736 vs additive guess 0.1980
+  (a) B released (no dip for B), A held at point 0:
+      sharing allowed      : P(B at A's point 0) = 0.3502, other points 0.1300-0.1300 (uniform 1/6 = 0.1667); interaction energy -0.28866 (0.38 x free spreading energy)
+      HARD-CORE (no sharing): P(B at A's point 0) = 0.0004, other points 0.1999-0.1999 (uniform 1/6 = 0.1667); interaction energy +0.15717 (0.21 x free spreading energy)
+  (b) no A at all; links pinned to the occupancy A produced:
+      quantum links with per-link costs tuned to A's occupancy (match 3.9e-15): P(B at point 0) = 0.3595, others 0.1281
+      frozen classical links (hop amplitude t x occupancy): P(B at point 0) = 0.2818, others 0.1436
+
+[total 79s]

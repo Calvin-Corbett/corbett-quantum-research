@@ -1,0 +1,24 @@
+P=7 points, 21 link qubits, 14,680,064 basis states; t=1 g=0.3, V=-2 at point 0
+
+(a) U | particle at point 0 | links touching point 0 ON | other links ON | ratio | matter-geometry entanglement | Lanczos time
+U=0.0 | 0.328 | 0.748 | 0.659 | 1.13 | 0.190 | 124s
+U=0.5 | 0.685 | 0.394 | 0.218 | 1.80 | 0.489 | 147s
+U=1.0 | 0.921 | 0.134 | 0.073 | 1.83 | 0.312 | 131s
+U=2.0 | 0.990 | 0.029 | 0.021 | 1.35 | 0.069 | 152s
+
+(c) controls at U=1 (same as e22):
+  no holding dip (V=0): particle [0.143 0.143 0.143 0.143 0.143 0.143 0.143]  links ON min 0.132 max 0.132
+  no hopping (t=0):     particle [1. 0. 0. 0. 0. 0. 0.]  links ON min 0.071 max 0.071  (free-link value 0.071)
+
+(b) how fast does the thickening fall off?  Measured from the particle's actual position.
+    shell 0 = links touching it; shell 1 = the rest, split by whether a shell-0 link next to them is on
+  U=0.5 hopping t=1: shell0 0.3818  shell1 0.2229  [shell1 next to an on link 0.2375 | not 0.1986]
+      mean on-degree of points by emergent distance (w = expected number of points there): d=0:2.291(w1.00) d=1:2.215(w2.29) d=2:1.730(w1.41) d=3:1.360(w0.41) d=4:1.199(w0.08) d=5:1.094(w0.01) d=inf:0.445(w1.80)
+  U=0.5 control t=0: shell0 0.1799  shell1 0.1799  [shell1 next to an on link 0.1799 | not 0.1799]
+      mean on-degree of points by emergent distance (w = expected number of points there): d=0:1.079(w1.00) d=1:1.900(w1.08) d=2:1.667(w0.75) d=3:1.421(w0.32) d=4:1.244(w0.09) d=5:1.111(w0.02) d=6:1.000(w0.00) d=inf:0.694(w3.75)
+  U=1.0 hopping t=1: shell0 0.1328  shell1 0.0735  [shell1 next to an on link 0.0785 | not 0.0718]
+      mean on-degree of points by emergent distance (w = expected number of points there): d=0:0.797(w1.00) d=1:1.396(w0.80) d=2:1.276(w0.27) d=3:1.183(w0.06) d=4:1.114(w0.01) d=inf:0.301(w4.87)
+  U=1.0 control t=0: shell0 0.0713  shell1 0.0713  [shell1 next to an on link 0.0713 | not 0.0713]
+      mean on-degree of points by emergent distance (w = expected number of points there): d=0:0.428(w1.00) d=1:1.356(w0.43) d=2:1.276(w0.14) d=3:1.193(w0.03) d=4:1.120(w0.01) d=inf:0.326(w5.39)
+
+[total 1230s]
