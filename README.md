@@ -1,16 +1,36 @@
 # Corbett quantum research
 
-Calvin Corbett's physics research notebook. It holds ideas, the math and code used to test them, and an honest record of what failed. Most of it was produced by Calvin directing AI models.
+Calvin Corbett’s physics research notebook. It holds ideas, the math and code used to test them, and an honest record of what failed. Most of it was produced by Calvin directing AI models.
 
 **Nothing here is peer reviewed.** No physicist has checked any of it. Treat every claim as unverified until someone with the relevant background looks at it. Most of the machinery comes from published work, and each project credits its sources.
 
-## Projects
+## 1. NOVEL WORK AND IDEAS — Calvin’s original contributions only
 
-| When | Project | What it is | Where it stands |
+Nothing in this section is someone else’s result. Results and work actually done here by Calvin directing AI, plus the novel ideas developed into projects. Anything that turns out to be prior art moves to §2 with a source.
+
+| When | Project | Novel work | Where it stands |
 |---|---|---|---|
-| Aug 2026 | [The selector problem](selector-problem/README.md) | Whether anything outside standard quantum mechanics picks which measurement outcome happens. Working statement, verification scripts, draft Lean proofs | Two finite-dimensional claims with named open gaps; key witness is prior work (Beckman–Gottesman–Nielsen–Preskill) |
-| Sep 2026 | [Research catalog](research/2026-09-catalog/README.md) | Audits, follow-up models and corrections to the selector work, plus [Calvin's idea catalog](research/2026-09-catalog/CALVIN_IDEAS.md) (I01–I28) | Archive; several earlier claims narrowed or retracted |
-| Dec 2026 | [Spacetime-from-entanglement toy](research/2026-12-spacetime-toy/README.md) | Can entanglement fed back into the forces that create it build space? 23 numerical experiment scripts; ideas I29–I38 | Closed: only 1D survives, and the one 2D rescue came from graph rules, not entanglement |
+| Aug 2026 | [The selector problem](selector-problem/README.md) | CM-1: every no-signaling box is realizable by sequential A<B reading, proved exactly in-file; the BGNP E∧ witness identified as the non-localizable operation; exact-arithmetic verification suite | Two finite-dimensional claims with named open gaps; key witness is prior work (Beckman–Gottesman–Nielsen–Preskill). Dec 2026 sourcing pass: the graded-recovery Part D result was retracted as vacuous by construction, the "13/13 sabotages" audit claim was corrected, and the Bott-index check was fixed — see selector-problem/OPEN-ITEMS.md |
+| Sep 2026 | [Research catalog](research/2026-09-catalog/README.md) | Audits, follow-up models and corrections to the selector work | Archive; several earlier claims narrowed or retracted |
+| Dec 2026 | [Spacetime-from-entanglement toy](research/2026-12-spacetime-toy/README.md) | 23 numerical experiment scripts testing whether entanglement fed back into the forces that create it can build space | Closed: only 1D survives (ring survives 30% kicks 6/6 seeds, holds at n=12), and the one 2D rescue came from graph rules, not entanglement |
+
+## 2. STUFF PEOPLE ALREADY DID — prior art this repo builds on
+
+Every known result the repo builds on or references, with its real source. Existing math lives here, cited — never re-derived in §1. Full citations are in each project’s README (§2 there); the pillars are:
+
+- No-signaling boxes, PR box, Bell/CHSH/Tsirelson bounds, BGNP localizability — Barrett et al., PRA 71, 022101 (2005); Popescu & Rohrlich, Found. Phys. 24, 379 (1994); Bell (1964); Clauser et al. (1969); Cirel’son (1980); Beckman et al., PRA 64, 052309 (2001).
+- Pilot-wave theory, Bell jump processes, entanglement distance, emergent spacetime — Bohm (1952); Bell (1984/1987); Cao, Carroll & Michalakis, PRD 95, 024031 (2017); Van Raamsdonk (2010); Maldacena & Susskind (2013); Page & Wootters (1983); Lieb & Robinson (1972); Coffman, Kundu & Wootters, PRA 61, 052306 (2000).
+- Graphity / combinatorial quantum gravity — Konopka, Markopoulou & Severini (2008); Hamma et al. (2010); Wilkinson & Greentree (2014); Trugenberger (2017–2023).
+- Gravity-entanglement tests, collapse models, retrocausality — Bose et al. (2017); Marletto & Vedral (2017); Diósi (1989); Penrose (1996); Price & Wharton (2015).
+
+## 3. JUST IDEAS I HAVE — raw idea backlog, untested
+
+Calvin’s idea catalog, numbering I01–I38 so far, continuing in the latest CALVIN_IDEAS.md:
+
+- I01–I28: [research/2026-09-catalog/CALVIN_IDEAS.md](research/2026-09-catalog/CALVIN_IDEAS.md)
+- I29–I38: [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](research/2026-12-spacetime-toy/CALVIN_IDEAS.md)
+
+Ideas live here until they become projects; when one is developed, it moves to §1 with its results, and anything it turns out someone already did moves to §2 with a source. Ideas already developed: I10 (noise → toy N1/N2), I21/I22 (memory → toy M1/M2), I35 (light speed → toy speed-limit thread).
 
 ## Layout
 
