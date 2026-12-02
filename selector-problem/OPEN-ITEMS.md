@@ -43,7 +43,9 @@ This is the single cheapest thing a physicist could settle.
 
 *A channel whose restriction to a tensor factor is completely the identity
 factorizes as Λ ⊗ id.* Eight lines, dimension-free, presumed folklore,
-three literature sweeps found nothing. Not machine-checked either: Lean
+three literature sweeps found nothing. The statement itself is present in
+the working statement (§4) — what is missing is a citation and a machine
+check. Not machine-checked either: Lean
 statements were drafted for the adaptive-reduction lemma but **never
 compiled — no toolchain was available**, so `lean/` contains proof
 sketches in Lean syntax, not machine checks. `lean/Corbett/LemmaD.lean` is
@@ -56,9 +58,14 @@ Neither proved nor refuted. Explicitly walled off; nothing depends on it.
 
 ## 7. Unbuilt model space — never attempted
 
-Every existing collapse model has classical shared control. The framework
-permits a class with *quantum* shared control and nobody has written one
-down. Either answer is a result. Needs no laboratory and no physicist.
+The old blanket assertion that every existing collapse model has classical
+shared control is unsafe: the September catalog literature audit (R03)
+identifies relevant prior models with correlated-signal / shared-control
+structure — Tilloy & Diósi (2016), Appendix A.3, and their 2017 paper,
+Eqs. 6–9. The framework permits a class with *quantum* shared control;
+whether that class is already covered by those models needs precise
+translation into this project's resource and event definitions. Either
+answer is a result. Needs no laboratory and no physicist.
 
 ## 8. Scope limits on what was verified this revision
 
@@ -71,16 +78,21 @@ down. Either answer is a result. Needs no laboratory and no physicist.
   physics. It does not re-derive the theorem and cannot tell you the
   axioms are the right axioms.
 - **Objectivity rebuild**: two branches, qubit fragments, N ≤ 4.
-- Six of the thirteen original scripts remain floating-point regression
-  evidence only, never sabotage-tested.
+- The exact-arithmetic runner covers 8 scripts; the remaining originals
+  are floating-point regression evidence only, never sabotage-tested. (An
+  earlier version of this item said "six of the thirteen"; that count is
+  not reconcilable with the STATUS_DELTA.md ledger and is withdrawn — the
+  ledger there is authoritative.)
 
 ## 9. Standing methodological debt
 
 The audit rule — every numeric gets a control — was shown this revision to
 be **necessary but not sufficient**. A control can fire at the sampled
 points and still be blind where it matters: the narrow foliation control
-fired at Z and X, and its symbolic form vanishes at exactly those two
-angles. Every check in this codebase that was validated only at sampled
+was checked only at probe bases Z and X, and the symbolic form of the
+joint-cell difference it reports, −sin³(θ/2)·cos(θ/2)/4, vanishes at θ=0
+and θ=π — both the Z basis, labels swapped at π — and is nonzero at X
+(θ=π/2). Every check in this codebase that was validated only at sampled
 parameter values inherits that doubt. None have been re-examined under the
 stronger standard.
 
