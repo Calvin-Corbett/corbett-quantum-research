@@ -8,7 +8,7 @@
 - [Artifact inventory, provenance and hashes](artifact-manifest.json)
 - [Verification and reproduction guide](REPRODUCING.md)
 - [Source attribution and third-party data](SOURCES_AND_PROVENANCE.md)
-- [Original selector statement](../../selector-statement-v3.md)
+- [Original selector statement](../../selector-problem/selector-statement-v3.md)
 
 ## Current assessment
 

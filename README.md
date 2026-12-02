@@ -1,36 +1,37 @@
-# The Selector Problem
+# Corbett quantum research
 
-**December 2026:** [Spacetime-from-entanglement toy and numerical runs](research/2026-12-spacetime-toy/README.md) (only a 1D space survives; nothing new predicted).
+Calvin Corbett's physics research notebook. It holds ideas, the math and code used to test them, and an honest record of what failed. Most of it was produced by Calvin directing AI models.
 
-**September 2026 research archive:** [Findings and branch index](research/2026-09-catalog/README.md) · [Calvin’s idea catalog](research/2026-09-catalog/CALVIN_IDEAS.md) · [AI pattern-search proposal](research/2026-09-catalog/AI_PATTERN_SEARCH.md). Includes later audits, unsuccessful models, code and recorded results. The original statement below is historical; later notes do not constitute a solution of measurement.
+**Nothing here is peer reviewed.** No physicist has checked any of it. Treat every claim as unverified until someone with the relevant background looks at it. Most of the machinery comes from published work, and each project credits its sources.
 
-**Two claims, in three sentences.** Under a stated set of operational axioms plus a "readability" condition, every mechanism that could select a definite outcome from a quantum measurement turns out to be mathematically equivalent to ordinary quantum mechanics with hidden quantum parts — not something stranger (Claim 1). Those same axioms, even with readability, do not force outcome-selection events to be local: a specific channel is readable, no-signaling, and still has no local implementation (Claim 2). Both are finite-dimensional mathematical results with named open gaps, not verified physical theories — see [OPEN-ITEMS.md](OPEN-ITEMS.md).
+## Projects
 
-**This work is unreviewed.** No physicist has checked any of it. It was produced by one person directing an AI. Treat every claim here as unverified until someone with the relevant background looks at it.
+| When | Project | What it is | Where it stands |
+|---|---|---|---|
+| Aug 2026 | [The selector problem](selector-problem/README.md) | Whether anything outside standard quantum mechanics picks which measurement outcome happens. Working statement, verification scripts, draft Lean proofs | Two finite-dimensional claims with named open gaps; key witness is prior work (Beckman–Gottesman–Nielsen–Preskill) |
+| Sep 2026 | [Research catalog](research/2026-09-catalog/README.md) | Audits, follow-up models and corrections to the selector work, plus [Calvin's idea catalog](research/2026-09-catalog/CALVIN_IDEAS.md) (I01–I28) | Archive; several earlier claims narrowed or retracted |
+| Dec 2026 | [Spacetime-from-entanglement toy](research/2026-12-spacetime-toy/README.md) | Can entanglement fed back into the forces that create it build space? 23 numerical experiment scripts; ideas I29–I38 | Closed: only 1D survives, and the one 2D rescue came from graph rules, not entanglement |
 
-**Almost none of the machinery is original.** The Claim 2 witness is not a new construction — it is E_wedge, from Beckman, Gottesman, Nielsen and Preskill, section VI.B of [quant-ph/0102043](https://arxiv.org/abs/quant-ph/0102043) (PRA 64, 052309, 2001). Their paper supplies the channel, the non-localizability proof via the Tsirelson bound, and an implementation this project's own constructions resemble. This project's contribution, if any, is only the deployment of that channel as an axiom-independence witness. The ghost/selector constructions behind Claim 1 are Diósi's. Full attribution is in the statement below.
+## Layout
 
----
-
-## Read next
-
-- [selector-statement-v3.md](selector-statement-v3.md) — the working statement itself, including what has already been retracted (§2) and full derivations
-- [OPEN-ITEMS.md](OPEN-ITEMS.md) — everything unproved, unverified, or unattempted, ordered by how much damage each gap could do
-- [STATUS_DELTA.md](STATUS_DELTA.md) — the exact-arithmetic verification pass: which results moved from float regression to symbolic/exact proof, and the defects that pass found in the original scripts
-
-## Running the verification suite
-
-The scripts are independent — each one checks a single result and prints its own pass/fail. `verify_all_exact.py` runs the exact-arithmetic subset and prints a summary table.
-
-```bash
-pip install numpy sympy scipy toqito
-python verify_all_exact.py
+```
+README.md                 this index
+selector-problem/         August 2026 working statement, scripts, Lean drafts
+  README.md               claims, attribution, how to run the suite
+  selector-statement-v3.md / .pdf
+  OPEN-ITEMS.md           known gaps, worst first
+  STATUS_DELTA.md         exact-arithmetic verification pass
+  verify_all_exact.py     runs the exact-arithmetic checks
+  lean/                   draft Lean statements (do not compile yet)
+research/
+  2026-09-catalog/        September archive, audits, idea catalog I01–I28
+  2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I38
 ```
 
-`toqito` is used only as an independent cross-check in one script (`cm2_separability_exact.py`) and is optional — that check is skipped, not faked, if it isn't installed.
+New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
 
-Individual scripts can be run directly, e.g. `python ns_polytope.py` or `python cm2_separability_exact.py`.
+## Running things
 
-## Lean
-
-`lean/` contains draft Lean statements for two of the results (`AD1Prime.lean`, `LemmaD.lean`). Neither compiles yet — see the status table in STATUS_DELTA.md.
+- Selector suite: `cd selector-problem && python verify_all_exact.py` (needs numpy, sympy, scipy; toqito optional)
+- December toy: `cd research/2026-12-spacetime-toy/code && ./run_all.sh` (needs numpy, scipy)
+- September catalog: see [REPRODUCING.md](research/2026-09-catalog/REPRODUCING.md)
