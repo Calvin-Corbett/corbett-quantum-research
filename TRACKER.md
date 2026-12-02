@@ -68,6 +68,24 @@ resolved, Fernald flag closed.
 | 2026-12-02 | Singh Zenodo records 21858152 / 21795377 | Jett, pass 3 | verified | Both record pages read in the live browser (earlier 403s were fetcher-side): 21858152 is v5, published 9 Aug 2026, DOI 10.5281/zenodo.21858152; 21795377 is v1, published 4 Aug 2026, DOI 10.5281/zenodo.21795377; the v1 page lists v5 as the newer version. The "9 Aug 2026, v5" dating in the audit was correct. Flag in collapse_source_audit_2026-09-05.md corrected. |
 | 2026-12-02 | "Fernald 2006" | Jett, pass 3 | could-not-source | Repo-wide code search for "Fernald" returns 0 hits — the name appears nowhere in the repo — and a second web search finds no quantum-foundations paper of that name (nearest hits are unrelated: a Cognition 2006 citation list and a CS-education paper). Nothing in the repo to correct. Flag closed as unresolvable; do not invent a citation. |
 
+## Pass 4 — 2 December 2026, Jett (Muse Spark)
+
+Reality-check pass: I41's neutrino ε computed from a concrete interaction
+model; OPEN-ITEMS items 1, 3, 4, 5, 7 worked against real physics and
+literature; selector README idea range corrected.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | I41 neutrino ε (new file I41_NEUTRINO_EPSILON.md) | Jett, pass 4 | verified | Concrete model: 1 MeV neutrino on one electron, σ(ν_e e) ≈ 10⁻⁴⁴ cm² (LAMPF measured (10.0±1.5±0.9)×10⁻⁴⁵ cm²·E(MeV), Allen et al. PRD 47, 11 (1993); SM theory 9.5×10⁻⁴⁵ cm² from G_F²m_eE/2π×2.21; review Formaggio & Zeller RMP 84, 1307 (2012)). p = σ/w²; de Broglie limit w = ℏc/E gives p ≤ 2.6×10⁻²³, ε ≤ p/6 ≈ 4.3×10⁻²⁴, forced infidelity 6ε² ≤ 1.1×10⁻⁴⁶. Realistic w (1 Å–100 μm): ε ≲ 10⁻²⁹–10⁻³⁷. Reactor flux at 10 m computed 4.5×10¹³ cm⁻² s⁻¹ → one scatter per ~7×10²² yr; CνB (56 cm⁻³/species, 1.95 K) → one per ~10³³ yr. CEνNS robustness bound (COHERENT Science 357, 1123 (2017); CsI (165⁺³⁰₋₂₅)×10⁻⁴⁰ cm²) still negligible. I41's open step closed; I33 stands with ≥46 orders of magnitude of margin. |
+| 2026-12-02 | I41_TRADEOFF.md scope section | Jett, pass 4 | corrected | "No numerical ε" scope note replaced with a pointer to the companion file and the headline numbers. |
+| 2026-12-02 | CALVIN_IDEAS.md I41 status | Jett, pass 4 | corrected | "One step remains open" replaced with the closed result and numbers. |
+| 2026-12-02 | OPEN-ITEMS item 1 (continuum limit) | Jett, pass 4 | verified | Continuum machinery exists and is now cited: Hudson & Parthasarathy, Commun. Math. Phys. 93, 301–323 (1984), DOI 10.1007/BF01258530 (unitary dilations of QDSs; 1986 follow-up states it explicitly); Attal & Pautrat, Ann. Henri Poincaré 7, 59–104 (2006), DOI 10.1007/s00023-005-0242-8, arXiv:math-ph/0311002 (repeated interactions → continuous limit, quantum Langevin equation); continuous measurement theory as the record-resolved continuum analog. What is unattempted is the translation of R1/R2 and event-locality into that machinery. Triage still conjecture. |
+| 2026-12-02 | OPEN-ITEMS item 3 (R2 assumption) | Jett, pass 4 | verified | R2's physical content identified: the record must live in a QND observable for the dynamics (Braginsky, Vorontsov & Thorne, Science 209, 547–557 (1980), DOI 10.1126/science.209.4456.547). Still undefended whether nature's selector satisfies it, but the condition is now named. |
+| 2026-12-02 | OPEN-ITEMS item 4 (Claim 2 deployment novelty) | Jett, pass 4 | still-open | Targeted search found no prior deployment of BGNP's E_wedge (or any causal-but-not-localizable channel) as an axiom-independence witness in a trajectory axiomatization. Status stays "unknown", not "verified new". |
+| 2026-12-02 | OPEN-ITEMS item 5 (Lemma D citation) | Jett, pass 4 | still-open | Fourth targeted search found no general-channel citation. Adjacent, not implying: Mestoudjian et al., arXiv:2511.09494 (causal decomposition for one-way-signalling channels) — semicausal neighborhood, not the identity-marginal factorization. |
+| 2026-12-02 | OPEN-ITEMS item 7 (unbuilt model space) | Jett, pass 4 | verified | Tilloy & Diósi translated in full text (2016 App. A.3; 2017 Eqs. 6–9): realized system = matter + classical Φ; auxiliary = initially entangled probes; records = classical signal field ϱ_t(x). Verdict: shared control is classical, NOT the framework's quantum-shared-control class — the entanglement is in auxiliary probes consumed by measurement. Open question sharpened: a model where the mediator stays quantum. |
+| 2026-12-02 | Selector README idea range (I29–I38) | Jett, pass 4 | corrected | Stale after pass 3 (ideas now run to I41); corrected to I29–I41. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

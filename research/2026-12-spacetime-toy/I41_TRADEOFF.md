@@ -76,8 +76,4 @@ interaction strength (they learn little because they barely interact),
 not by the bound. If the tradeoff's bound were anywhere near a neutrino
 interaction, I33 would reopen quantitatively; it is not.
 
-**Scope — what was not done:** no numerical ε was computed for an actual
-neutrino interaction, because that needs a concrete neutrino–qubit
-interaction model, which is not specified here. The result above is
-parametric: for *any* probe with gain ε, the forced disturbance is at
-most ~6ε². Do not quote a neutrino ε from this file — none is in it.
+**Scope — what was not done, now done:** the open step above is closed in [I41_NEUTRINO_EPSILON.md](I41_NEUTRINO_EPSILON.md) (2 December 2026, reality-check pass): a concrete 1 MeV neutrino–electron model gives ε ≲ 4×10⁻²⁴ at the absolute de Broglie limit (realistically ≲ 10⁻²⁹), so the forced infidelity is ≲ 10⁻⁴⁶. The parametric result above stands for *any* probe; the neutrino number now exists in the companion file.

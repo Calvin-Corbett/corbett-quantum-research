@@ -16,6 +16,8 @@ the comb machinery and the reconstruction cascade look fragile. Nothing
 has been done. **A physicist could end this project in an afternoon here,
 and that would be a good outcome.**
 
+*Reality-check pass, 2 December 2026:* the continuum *machinery* exists — what is unattempted is the translation of this project's axioms into it. Hudson & Parthasarathy's quantum stochastic calculus gives unitary dilations of quantum dynamical semigroups (R. L. Hudson and K. R. Parthasarathy, "Quantum Itô's formula and stochastic evolutions", Commun. Math. Phys. 93, 301–323 (1984), DOI 10.1007/BF01258530; the 1986 follow-up states explicitly that these evolutions dilate quantum dynamical semigroups). Attal & Pautrat take the discrete repeated-interaction picture to the continuous limit and derive the quantum Langevin equation as the limit (S. Attal and Y. Pautrat, Ann. Henri Poincaré 7, 59–104 (2006), DOI 10.1007/s00023-005-0242-8, arXiv:math-ph/0311002). Continuous measurement theory (A. Barchielli and M. Gregoratti, Quantum Trajectories and Measurements in Continuous Time, Springer, 2009; H. M. Wiseman and G. J. Milburn, Quantum Measurement and Control, Cambridge Univ. Press, 2009) supplies the record-resolved conditional dynamics — the stochastic Schrödinger equation — as the continuum analog of a conditioned dilation, and Tilloy & Diósi (2016, 2017) build continuous-time collapse models on exactly that machinery. So "nothing has been done" now means: no one has translated R1/R2 and the event-locality conditions into continuous time and checked which of Claim 1, Claim 2, and the comb machinery survive. The triage above (independence robust, comb fragile) is still a conjecture, not a result. The restricted finite-dimensional continuous-time construction in the catalog (flagged_semigroup_note.md) is a first step in that translation, not a closure.
+
 ## 2. Claim 1 is weaker than it sounds — the gap is named but not closed
 
 With readability, every selector is a *conditioned dilation*. Tilloy–
@@ -31,13 +33,15 @@ leaving records that cannot be read without disturbance is simply outside
 the theorem. No argument is offered that nature's selector, if any,
 satisfies R2. The granularity clause in R1 is separately sketch-grade.
 
+*Reality-check pass, 2 December 2026:* R2's physical content can now be named. R2 holds exactly when the record is encoded in an observable that is quantum-nondemolition for the dynamics in question — readable repeatedly without disturbing the statistics that matter (V. B. Braginsky, Y. I. Vorontsov, and K. S. Thorne, "Quantum nondemolition measurements", Science 209, 547–557 (1980), DOI 10.1126/science.209.4456.547). A readout of a generic observable disturbs conjugate observables, and multi-time statistics involve non-commuting observables at different times, so R2 is not a generic fact about nature — but it is a precise condition: the selector's records must live in a QND observable for the subsequent evolution. Whether nature's selector, if any, satisfies that condition is still undefended; what changed is that the condition itself is identified, so the gap is now a concrete question (which observable, and does it commute with the dynamics?) rather than an unnamed assumption.
+
 ## 4. Whether the Claim 2 deployment is new — unknown
 
 The channel is BGNP's E_wedge (§VI.B, quant-ph/0102043) and we claim
 nothing about it. The claim is the *use*: importing a known causal-but-
 not-localizable channel as an axiom-independence witness in a trajectory
 axiomatization. Nobody with the relevant literature knowledge has looked.
-This is the single cheapest thing a physicist could settle.
+This is the single cheapest thing a physicist could settle. *Reality-check pass, 2 December 2026:* a targeted literature search found no prior deployment of BGNP's E_wedge — or any causal-but-not-localizable channel — as an axiom-independence witness in a trajectory axiomatization. Status remains "unknown", not "verified new"; the search narrows the question but does not settle it.
 
 ## 5. Lemma D — proved in-file; unitary case sourced, general-channel citation still open
 
@@ -56,7 +60,7 @@ What is still missing is a citation for the **general-channel** statement
 — no published source found — and a machine check.
 `lean/Corbett/LemmaD.lean` is still deliberately empty (see its header);
 formalizing the Choi proof in Lean needs Choi-state machinery and is out of
-scope for this pass.
+scope for this pass. *Reality-check pass, 2 December 2026 — citation sweep #4:* no general-channel citation found in a fourth targeted search. Adjacent, not implying: Mestoudjian, Wilson, Vanrietvelde & Arrighi, "Picturing causality and localisability on non-factor subsystems" (arXiv:2511.09494), prove a causal decomposition for one-way-signalling channels between general subsystems — the semicausal neighborhood again, not the identity-marginal factorization. General-channel citation still open.
 
 ## 6. Interactive completeness — quarantined conjecture
 
@@ -71,8 +75,14 @@ identifies relevant prior models with correlated-signal / shared-control
 structure — Tilloy & Diósi (2016), Appendix A.3, and their 2017 paper,
 Eqs. 6–9. The framework permits a class with *quantum* shared control;
 whether that class is already covered by those models needs precise
-translation into this project's resource and event definitions. Either
-answer is a result. Needs no laboratory and no physicist.
+translation into this project's resource and event definitions. Either answer is a result. Needs no laboratory and no physicist.
+
+*Reality-check pass, 2 December 2026 — translation done, in full text:* Tilloy & Diósi (2016), App. A.3, and Tilloy & Diósi (2017), Eqs. 6–9, translated into this project's definitions:
+
+- **Realized system:** the matter plus the classical Newtonian field Φ — the shared control.
+- **Auxiliary resource:** the hidden detectors/probes, initially entangled across spacetime points (non-diagonal monitoring kernel γ⁻¹; 2016 App. A.3: "initially entangled probes in the repeated interaction picture"; 2017: "the deviation of the kernel from a Dirac delta encodes the entanglement of the fictitious detectors").
+- **Accessible records:** the classical signal field ϱ_t(x) = ⟨ϱ̂(x)⟩_t + δϱ_t(x) (2017 Eq. 6) — a c-number stochastic field. The record is classical.
+- **Verdict: Tilloy & Diósi do NOT construct the framework's quantum-shared-control class.** The shared control (Φ, sourced by the classical signal) is classical by construction — that is the point of semiclassical gravity. The quantum entanglement lives in the auxiliary probes, which are measured (consumed) to produce the classical signal, and the probes are explicitly "fictitious" representation devices. So the old blanket claim ("nobody has constructed anything in this direction") is doubly dead, but the specific open question survives in sharpened form: is there a model where the mediator *stays* quantum — probes not measured, their quantum state carrying the correlation, records read only later or never? No such model was found in this pass. The test that would distinguish it from Tilloy–Diósi's class is the audit's §2 point: a record-resolved instrument whose conditional dynamics cannot be reproduced by any classically-correlated-signal model. These are Newtonian models; the relativistic/spacelike conditions of the selector framework are untouched by them.
 
 ## 8. Scope limits on what was verified this revision
 

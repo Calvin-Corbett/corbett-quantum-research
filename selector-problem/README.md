@@ -42,7 +42,7 @@ Full attribution for every borrowed piece is in [selector-statement-v3.md](selec
 
 ### 3. Just ideas I have — the raw backlog
 
-No raw idea backlog lives in this project. The idea catalog (I01–I28, continuing) is in the [September 2026 catalog](../research/2026-09-catalog/CALVIN_IDEAS.md), and the December ideas (I29–I38) are in [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](../research/2026-12-spacetime-toy/CALVIN_IDEAS.md). Open questions and gaps in the work above are in [OPEN-ITEMS.md](OPEN-ITEMS.md) — they are gaps, not results.
+No raw idea backlog lives in this project. The idea catalog (I01–I28, continuing) is in the [September 2026 catalog](../research/2026-09-catalog/CALVIN_IDEAS.md), and the December ideas (I29–I41) are in [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](../research/2026-12-spacetime-toy/CALVIN_IDEAS.md). Open questions and gaps in the work above are in [OPEN-ITEMS.md](OPEN-ITEMS.md) — they are gaps, not results.
 
 ---
 
