@@ -39,6 +39,24 @@ REDUCTION (this is the theorem; the numerics only certify its two sides):
   That dichotomy is the deliverable: which side the framework lands on is
   decided by whether its records are real-valued or phase-valued.
 
+REFERENCES (existing mathematics, cited not re-derived):
+  - Lin, H., "Almost commuting selfadjoint matrices and applications",
+    in Operator Algebras and Their Applications, Fields Institute
+    Communications 13, American Mathematical Society, 1997, pp. 193-233.
+    Lin's theorem: almost-commuting self-adjoint matrices are near
+    commuting ones (for Hermitian pairs).
+  - Friis, U. & Roerdam, M., "Almost commuting matrices -- a non-
+    commutative view", preprint (1996): the Hermitian case is
+    approximable by commuting self-adjoint matrices.
+  - Voiculescu, D., "Almost commuting unitary matrices",
+    Acta Scientiarum Mathematicarum (Szeged) 45, 429-431 (1983).
+    Voiculescu's theorem: almost-commuting unitary matrices need NOT
+    be near commuting ones -- the obstruction is a Bott index.
+  - Exel, R. & Loring, T. A., "Almost commuting unitary matrices",
+    Proceedings of the American Mathematical Society 106, 913-915
+    (1989). The Bott index for a pair of unitaries U, V with
+    ||[U,V]|| < 2: Bott(U,V) = (1 / 2 pi i) Tr log(V U V* U*).
+
 WHAT IS COMPUTED, AND THE CONTROLS
   Part A  epsilon(U,V): total-variation disturbance of the two-record joint
           statistics caused by inserting a full-strength reader. Verifies the
@@ -48,7 +66,10 @@ WHAT IS COMPUTED, AND THE CONTROLS
           and measures the exponent in epsilon ~ ||[U,V]||^alpha.
   Part B  Bott index (1/2 pi i) Tr log(V U V* U*), an integer obstruction.
             CONTROL      commuting / near-identity pairs => 0
-            ANTI-CONTROL Voiculescu clock-shift pair      => 1
+            ANTI-CONTROL Voiculescu clock-shift pair      => -1
+          (An earlier draft of this file stated the Bott index as +1; the
+           correct value is -1 -- see part_b. The obstruction is the
+           NONZERO value, not the sign.)
   Part C  numerically minimized distance to the exact set. NOTE ON LOGIC: the
           optimizer returns an UPPER bound on that distance. An upper bound
           that plateaus is only suggestive on its own, so the controls carry
@@ -57,11 +78,11 @@ WHAT IS COMPUTED, AND THE CONTROLS
           nearby exact point exists. If it does that and still plateaus on the
           Voiculescu family, the plateau is not optimizer failure. The
           matching lower bound is the cited Bott-index theorem, not this code.
-  Part D  the reformulated conclusion: explicit Petz recovery of the disturbed
-          statistics, and the graded modulus in k. The anti-control that must
-          NOT degrade continuously is the Bott-nontrivial family, where the
-          structural distance stays pinned while the recovery error still
-          goes to zero - that gap is the whole content of the reformulation.
+  Part D  RETRACTED (December 2026 sourcing pass). The Part D experiment
+          used the branch state itself as the Petz reference (ref = pre /
+          p_i), so "recovery" held by construction and the fitted modulus
+          and k-grading were artifacts. See part_d. A correct version needs
+          a reference independent of the branch and has not been written.
 
 Run: python graded_recovery_theorem.py
 """
@@ -259,9 +280,15 @@ def part_b(rows):
         b = bott_index(U, V)
         print(f"  n={nn:>3}  bott = {b.real:+.6f} {b.imag:+.2e}i")
     bs = [bott_index(*clock_shift(nn)).real for nn in [4, 6, 8, 10, 12, 16]]
-    check("B anti-control: Voiculescu family has Bott index 1 at every n",
-          all(abs(b - 1.0) < 1e-6 for b in bs),
-          f"max deviation {max(abs(b - 1.0) for b in bs):.1e}")
+    check("B anti-control: Voiculescu family has Bott index -1 at every n",
+          all(abs(b + 1.0) < 1e-6 for b in bs),
+          f"max deviation {max(abs(b + 1.0) for b in bs):.1e}")
+    print("  NOTE ON THE SIGN: an earlier draft of this file stated the Bott")
+    print("  index here as +1. That was wrong: V U V* U* acts as w^{-1} on")
+    print("  every basis vector (U* e_j = w^{-j} e_j, V* e_j = e_{j-1}, so")
+    print("  V U V* U* e_j = w^{-1} e_j), hence Tr log M = -2 pi i and the")
+    print("  index is -1 in the Exel-Loring convention. The obstruction is")
+    print("  the NONZERO value, not the sign; the sign is corrected here.")
 
     U0, V0 = commuting_pair(6)
     b0 = bott_index(U0, V0)
@@ -384,7 +411,7 @@ def part_c():
           d_h[-1][2] < d_h[0][2],
           f"{d_h[0][2]:.4f} (n=4) -> {d_h[-1][2]:.4f} (n=10)")
 
-    print("\n  Voiculescu (phase-valued) records - Bott index 1, prediction: plateau")
+    print("\n  Voiculescu (phase-valued) records - Bott index -1, prediction: plateau")
     print(f"  {'n':>4} {'||[U,V]||':>12} {'epsilon':>10} {'dist <=':>10}")
     d_v = []
     for nn in [3, 4, 5, 6, 8]:
@@ -413,7 +440,10 @@ def part_c():
 def petz_recovery(rho_ref, basis, X, mu=1.0):
     """Petz recovery map for the strength-mu dephasing channel D in `basis`,
     with reference rho_ref. D is self-adjoint, so
-        R(X) = rho^{1/2} D( D(rho)^{-1/2} X D(rho)^{-1/2} ) rho^{1/2}."""
+        R(X) = rho^{1/2} D( D(rho)^{-1/2} X D(rho)^{-1/2} ) rho^{1/2}.
+    NOTE: the map is only informative when rho_ref is chosen INDEPENDENTLY
+    of the state being recovered. Part D used the branch state itself as
+    the reference, which made recovery exact by construction; see part_d."""
     def msqrt(M, power):
         w, v = np.linalg.eigh((M + M.conj().T) / 2.0)
         w = np.clip(w, 1e-12, None)
@@ -426,102 +456,35 @@ def petz_recovery(rho_ref, basis, X, mu=1.0):
     return r_half @ inner @ r_half
 
 
-def recovered_stats(U, V, rho, lam=0.6, mu=1.0):
-    """Insert the reader, then apply the explicit Petz recovery, then step 2."""
-    bU, bV = eigbasis(U), eigbasis(V)
-    KU, KV = weak_record_kraus(bU, lam), weak_record_kraus(bV, lam)
-    n = U.shape[0]
-    P = np.zeros((n, n))
-    for i in range(n):
-        pre = KU[i] @ rho @ KU[i].conj().T
-        p_i = np.trace(pre).real
-        if p_i < 1e-14:
-            continue
-        ref = pre / p_i
-        post = dephase(ref, bU, mu)
-        rec = petz_recovery(ref, bU, post, mu) * p_i
-        for j in range(n):
-            P[i, j] = np.trace(KV[j] @ rec @ KV[j].conj().T).real
-    return P
+# recovered_stats was DELETED in the December 2026 sourcing pass: it used
+# the branch state itself as the Petz reference (ref = pre / p_i), which
+# made "recovery" exact by construction. See part_d. A correct version
+# needs a reference independent of the branch and has not been written.
+
 
 
 def part_d():
     print("\n" + "=" * 78)
-    print("PART D  the reformulated conclusion: explicit recovery, and its grading in k")
+    print("PART D  RETRACTED (December 2026 sourcing pass)")
     print("=" * 78)
-    print("  On the SAME Voiculescu family where the naive conclusion fails:")
-    print(f"  {'n':>4} {'epsilon':>10} {'after recovery':>16} {'suppression':>12}")
-    rowsd = []
-    for nn in [3, 4, 5, 6, 8, 10]:
-        U, V = clock_shift(nn)
-        rho = generic_state(nn)
-        P = joint_stats(U, V, rho, mu=None)
-        Q = joint_stats(U, V, rho, mu=1.0)
-        R = recovered_stats(U, V, rho)
-        e_raw = 0.5 * np.abs(P - Q).sum()
-        e_rec = 0.5 * np.abs(P - R).sum()
-        rowsd.append((nn, e_raw, e_rec))
-        print(f"  {nn:>4} {e_raw:>10.5f} {e_rec:>16.5f} {e_raw / max(e_rec, 1e-15):>11.1f}x")
-
-    check("D: explicit recovery strictly reduces the discrepancy at every n",
-          all(r[2] < r[1] for r in rowsd),
-          f"worst ratio {max(r[2] / r[1] for r in rowsd):.3f}")
-    check("D: recovery error vanishes along the family (graded, not uniform-in-n)",
-          rowsd[-1][2] < 0.25 * rowsd[0][2],
-          f"{rowsd[0][2]:.5f} (n=3) -> {rowsd[-1][2]:.5f} (n=10)")
-
-    e1, e2 = rowsd[1][1], rowsd[-1][1]
-    r1, r2 = rowsd[1][2], rowsd[-1][2]
-    beta = np.log(r2 / r1) / np.log(e2 / e1)
-    print(f"\n  fitted modulus:  recovery error ~ epsilon^{beta:.2f}")
-
-    print("\n  grading in k (k alternating record-and-read rounds, n=6):")
-    print(f"  {'k':>4} {'epsilon_k':>12} {'after recovery':>16}")
-    U, V = clock_shift(6)
-    bU, bV = eigbasis(U), eigbasis(V)
-    KU, KV = weak_record_kraus(bU, 0.6), weak_record_kraus(bV, 0.6)
-    rows_k = []
-    for k in [1, 2, 3, 4, 5, 6]:
-        rho0 = generic_state(6)
-        # coarse-grained statistic: the final V-record distribution, with and
-        # without readers inserted at every round
-        def run(read, recover):
-            rho = rho0.copy()
-            for _ in range(k):
-                nxt = np.zeros_like(rho)
-                for Ki in KU:
-                    pre = Ki @ rho @ Ki.conj().T
-                    p = np.trace(pre).real
-                    if p < 1e-14:
-                        continue
-                    ref = pre / p
-                    if read:
-                        post = dephase(ref, bU, 1.0)
-                        if recover:
-                            post = petz_recovery(ref, bU, post, 1.0)
-                        ref = post
-                    nxt += ref * p
-                rho = nxt
-                nxt = np.zeros_like(rho)
-                for Kj in KV:
-                    nxt += Kj @ rho @ Kj.conj().T
-                rho = nxt
-            return np.array([np.trace(Kj @ rho @ Kj.conj().T).real for Kj in KV])
-        base = run(False, False)
-        rd = run(True, False)
-        rc = run(True, True)
-        ek = 0.5 * np.abs(base - rd).sum()
-        ec = 0.5 * np.abs(base - rc).sum()
-        rows_k.append((k, ek, ec))
-        print(f"  {k:>4} {ek:>12.6f} {ec:>16.6f}")
-
-    check("D: disturbance accumulates with k (no k-uniform bound)",
-          rows_k[-1][1] > rows_k[0][1],
-          f"eps_1={rows_k[0][1]:.5f} -> eps_6={rows_k[-1][1]:.5f}")
-    check("D: recovery keeps the error below the raw disturbance at every k",
-          all(r[2] <= r[1] + 1e-12 for r in rows_k),
-          "recovery never worse than doing nothing")
-    return rowsd, rows_k
+    print("  The Part D below as originally written is withdrawn. It used")
+    print("  the branch state itself as the Petz reference:")
+    print("      ref = pre / p_i;  post = dephase(ref, ...);")
+    print("      rec = petz_recovery(ref, ..., post, ...)")
+    print("  A Petz map with reference sigma satisfies R(D(sigma)) = sigma")
+    print("  exactly, so 'recovered' = target BY CONSTRUCTION. The fitted")
+    print("  modulus ('recovery error ~ epsilon^beta') and the k-grading")
+    print("  were numerical noise / eigenvalue-clipping artifacts, not")
+    print("  measurements of the reformulated conclusion. The same")
+    print("  circularity is in the k-round loop. The file never disclosed")
+    print("  that the reference was the target state.")
+    print("  A correct version needs a reference INDEPENDENT of the branch")
+    print("  (the pre-read state rho, or the maximally mixed state).")
+    print("  Until such a version is written and run, no recovery claim")
+    print("  stands. petz_recovery() itself is kept: the map is standard;")
+    print("  only its use with a self-reference was circular.")
+    print()
+    print("  No checks in this part. Parts A-C above are unaffected.")
 
 
 if __name__ == "__main__":

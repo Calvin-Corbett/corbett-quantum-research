@@ -42,8 +42,8 @@ systems, keep solutions satisfying all 16 inequalities, and dedupe. This is
 a complete and exact enumeration, not a sample.
 
 Expected output: exactly 24 vertices -- 16 local deterministic + 8 PR-box
-variants (Barrett, Linden, Massar, Pironio, Popescu and Roberts, PRA 71
-032313 (2005)). This module PROVES that count rather than assuming it.
+variants (Barrett, Linden, Massar, Pironio, Popescu and Roberts, PRA 71,
+022101 (2005), DOI 10.1103/PhysRevA.71.022101). This module PROVES that count rather than assuming it.
 """
 from fractions import Fraction as F
 from itertools import combinations

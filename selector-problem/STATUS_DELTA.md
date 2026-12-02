@@ -14,12 +14,16 @@ numpy 2.2.6 -> 2.5.2; no regressions).
 | CM-2 cross-check | none | toqito `is_separable` agrees on all rows | `cm2_separability_exact.py` part D |
 | Task-5 ladder 2 / 2sqrt2 / 4 | float, MC alongside | **EXACT** (Q and Q(sqrt2)) | `task5_ladder_exact.py` |
 | AD-1, AD-1' | exact tree enumeration in float | Lean statements drafted, **UNCOMPILED** | `lean/Corbett/AD1Prime.lean` |
-| Lemma D | PROVED, no citation, no machine check | **unchanged** -- statement unavailable | `lean/Corbett/LemmaD.lean` (empty by design) |
+| Lemma D | PROVED, no citation, no machine check | **statement located** — it is present in `selector-statement-v3.md` §4; still no citation and no machine check | `lean/Corbett/LemmaD.lean` (empty by design) |
 
 Rows not listed are unchanged and remain floating-point regression
 evidence. Monte Carlo checks (C4, E4, M2, V1, V2, O2) validate an
 enumerator against sampling; they are not exactness claims and were not
 promoted.
+
+Count note: the exact-arithmetic runner covers 8 scripts; the per-result
+ledger above is authoritative for which results are exact and which remain
+float regression.
 
 ## Defects found in the existing scripts
 
@@ -77,8 +81,15 @@ Ordered by how much they affect what the ledger can claim.
    PEP 701, valid only on Python 3.12+. It compiles here (3.12.10) and
    is a SyntaxError on 3.11 and earlier -- the file will not even parse.
 
-7. **Duplicate file.** `adaptive_reduction (1).py` is byte-identical to
-   `adaptive_reduction.py`. Left in place, not deleted.
+7. **Duplicate file (withdrawn).** An earlier version of this note claimed
+   a byte-identical `adaptive_reduction (1).py` was left in place. No such
+   file exists in the directory listing; the note was stale and is withdrawn.
+
+8. **`randomized_adaptive.py` E2 is tautological.** `enum_rand` defines
+   `joint[c] = MU[c]·enum_det(...)`, so comparing `joint[c]/MU[c]` to
+   `enum_det(...)` returns 0 by construction and the check could never fail.
+   E2 carries no content; only E1 and the E3 coin-reading control do. E2 was
+   deleted in the December 2026 sourcing pass.
 
 ## New files
 
@@ -93,8 +104,11 @@ Ordered by how much they affect what the ledger can claim.
 
 ## Outstanding
 
-- **Lemma D**: statement not present in this directory and not referenced
-  by any script (grep returns nothing). Cannot be formalized without it.
+- **Lemma D**: the statement IS present in `selector-statement-v3.md` §4
+  ("a channel whose restriction to a tensor factor is completely the
+  identity factorizes as Λ ⊗ id"). It is not referenced by any script and
+  has no citation and no machine check. Formalization still needs the Lean
+  statement written from §4.
 - **Lean toolchain**: not installed, so `lean/` has never been through the
   kernel. The AD-1' proofs are drafts.
 - **`operative_threshold()`** in `cm2_separability_exact.py` is left as a
@@ -135,7 +149,7 @@ not supported by the code offered in its support.
 | `correlated_control.py` V3 | A6 violation w/ realizable control | sabotage: correlating the control moved it from 0.000000 to 0.046875 |
 | `gauge_empirical_split.py` L1-L4 | gauge/empirical split | pattern discriminates: 0 / 1.000 / 0 / 0.750 |
 | `adaptive_reduction.py` C1-C3 | AD-1 | own violating control fires: C3 = 0.106694 |
-| `randomized_adaptive.py` E1-E3 | AD-1' | own violating control fires: E3 = 0.128791 |
+| `randomized_adaptive.py` E1, E3 | AD-1' | own violating control fires: E3 = 0.128791 (E2 was tautological and is deleted; see defects) |
 | `entanglement_genesis.py` G2 | separable ceiling = 2 | genuine maximization over angles |
 | `pr_event_witness.py` V2 | exact no-signaling invariances | genuine exact computation |
 | `core_note_checks.py` M1, M2 | CPTP + record-resolved comb | genuine; M2 is MC-vs-exact |

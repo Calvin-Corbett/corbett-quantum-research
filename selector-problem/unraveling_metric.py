@@ -62,7 +62,8 @@ THE THEOREM BEING TESTED
     diam_k(Phi)  <=  C * sqrt(d_cb(Phi, unitaries)) * g(k),  g diverging.
 
 The sqrt is the Kretschmann-Schlingemann-Werner Stinespring modulus
-(IEEE TIT 54, 1708 (2008)) and the one-step lemma below shows it is
+(Kretschmann, Schlingemann & Werner, IEEE Trans. Inf. Theory 54,
+1708-1717 (2008), arXiv:quant-ph/0605009) and the one-step lemma below shows it is
 STRUCTURAL, not coincidence: for dephasing of strength eps, the record
 probabilities of mixed unravelings contain the interference term
 
@@ -75,16 +76,22 @@ modulus a square root. Meanwhile each single unraveling deviates from
 unitary behaviour only at order eps: the fiber's diameter is
 parametrically LARGER than any member's deviation.
 
-THE WALL (arXiv:2406.04869), addressed and not built around: unraveling-
-dependent entanglement transitions mean nonlinear/conditional-state
-observables differ at order one at ANY noise strength for k -> infinity.
-In this construction that is the divergence of g(k): at fixed eps > 0
+THE WALL (Eissler, Lesanovsky & Carollo, Phys. Rev. A 111, 022205 (2025),
+arXiv:2406.04869), addressed and not built around: in that paper's specific
+model (a noninteracting-fermion chain at fixed measurement rate), an
+unraveling parameter drives an entanglement phase transition, so
+nonlinear/conditional-state observables differ at order one across it.
+The repo's reading -- that they differ at order one at ANY noise strength
+for k -> infinity -- is an extrapolation of that result, not what the paper
+shows. In this construction that divergence is the divergence of g(k): at
+fixed eps > 0
 the per-step sqrt(eps) separation ACCUMULATES (two biased coins become
 perfectly distinguishable from many flips), so diam_k -> order 1 for
 every eps > 0. There is no k-uniform bound, and control C-3 CONFIRMS the
 growth rather than hiding it. The boundary between observables that
-stabilize and those that do not is exactly GP layer 1 (linear averages:
-distance 0 at every k) versus layer 2 (record-resolved: divergent). The
+stabilize and those that do not is exactly layer 1 of the gauge/empirical
+split (gauge_empirical_split.py) (linear averages: distance 0 at every k)
+versus layer 2 (record-resolved: divergent). The
 wall is the theorem's k-dependence, not its failure.
 
 CONTROLS (support across the range, not at points)
