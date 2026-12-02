@@ -62,6 +62,20 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Status:** Tested (`e16.py`, `e17.py`). Memory changed nothing; keeping the whole history turned every run into a blob; white noise made it worse; patterned noise was no better than none across 8 seeds. None built a 2D space or a single connected space from scratch. One finding worth keeping: in this toy, local space required each round to forget the last.
 
+*(I39–I41 are proposed in PR #5, `sourcing/pass-1`; numbering continues after them.)*
+
+### I42 — Scale it up to find out, not to confirm
+
+**Calvin's instruction (2 December 2026):** Rerun the key experiments on a local GPU (RTX 3080, 64 GB) at larger sizes and see whether the conclusions hold or change. Every claim needs a control or a seed count; if a result kills an idea, say so at the top.
+
+**Status:** Done (`e23.py`, `e24.py`, `e25.py`; README rows gate, S1–S5, Q2, Q3, M5, M5b). Nothing changed with size: 2D still dies at 16–24 particles, and random starts never connect. Two apparent effects died under controls Calvin asked for: the ring's "size fragility" (a kick artifact; per-link fractions and a size-fair kick removed it) and the two-particle "attraction" on quantum links (an artifact of shared points). A "matter" defect leaves only a local dent, and two defects do not attract.
+
+### I43 — Don't redo math someone already did; work at the frontier
+
+**Calvin's instruction (2 December 2026):** "We want to be at the front of where math is, not redoing work unless you think it could be wrong."
+
+**Status:** Adopted as a standing rule ([CLAUDE.md](../../CLAUDE.md); the same rule appears in the proposed `AI_README.md`, PR #5). Applied here: e24 turned out to overlap Hamma, Markopoulou et al. (2009), so it was not extended; a literature search ([LITERATURE_OPEN.md](LITERATURE_OPEN.md)) chose the next question, Q5, which was run as e25. A worked example of checking instead of re-deriving: PR #5's h = 0 dilution formula (I40) was tested against full simulation (`code/check_dilution_h0.py`). It matches exactly (0.2851 ring, 0.0549 degree-4) on graphs without triangles, and misses by about 6% on the 3×4 torus, whose short direction wraps into triangles that the formula assumes away.
+
 ## Attribution boundary
 
 Calvin supplied the questions, the push toward determinism, the light-speed idea and the instruction to iterate. The assistant supplied the pilot-wave and network equations, the specific feedback rules, the code and the readings of the results. Every physics ingredient is published work (see README).

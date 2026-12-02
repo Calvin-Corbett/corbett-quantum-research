@@ -2,6 +2,8 @@
 
 Calvin directs most of this work through AI models. These rules apply to every session.
 
+A fuller rulebook, `AI_README.md`, is proposed in PR #5. It overlaps these rules. It also says AI should never run repo code or use a local checkout, while this file's e23–e25 work was done that way at Calvin's request (GPU runs). Calvin decides which applies; until then, follow his instruction in the session.
+
 ## Work at the frontier, don't redo published work
 
 - **Check the literature before building or running anything new.** Search for the model and the
