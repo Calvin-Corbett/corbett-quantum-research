@@ -42,6 +42,8 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 | N1 | Calvin's I10 as **white noise** in the nudges | Worse: extra links, nothing clean | `e16.py`, `e17.py` |
 | G1 | **Quantum-graphity add-on** (Konopka–Markopoulou–Severini): reward links that close loops, penalize points with the wrong number of links | Multiplying the terms in (`e18.py`) collapses everything (implementation problem). Added properly (`e19.py`) with true 4-cycles: the **2D grid survives** at loop weight 0.5, valence weight 3; without the loop reward it goes to vacuum | `e18.py`, `e19.py` |
 | G2 | Same, **with entanglement switched off** | The grid **still survives** a 10% kick. The graph rules alone hold it; entanglement adds nothing, and at k=8 it breaks the grid. Every version dies at 30% kicks and none forms from random starts | `e20.py` |
+| B2 | Speed limit **plus** a per-particle connection budget (J = k·I / √(S_i S_j)), aimed at the dilution | Worse: the grid and even the 1D ring break; random starts give blob or fragments. Judging links against each particle's own total puts its links back in competition | `e21.py` |
+| Q1 | **Quantum links** (Hamma–Markopoulou style): every possible link is a qubit, one matter particle hops only along "on" links; 4 points, 10 qubits | Links touching the particle are on about **2× as often** as other links (41% vs 22% at link cost 0.5); matter and links become entangled. Controls (particle free to roam; no hopping) give uniform links. Shows the mechanism only; likely known in that literature, not checked | `e22.py` |
 | N2 | Calvin's I10 as **patterned noise** (smooth in space, slow in time) | Looked promising in one run (clean loops from random starts) but over 8 seeds it equals no noise: 2/8 stable clean loops either way, and never one connected piece | `e16.py`, `e17.py` |
 
 ## What it shows
@@ -53,6 +55,8 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 - **Locality needed forgetting.** Keeping the whole history (M2) destroyed locality the same way removing the speed limit did. In this toy, space stays local only if each round starts fresh. That's a property of these rules, not a claim about the universe.
 
 - **The 2D rescue was not entanglement's doing.** Loop and valence rules keep a grid alive, but they do so with the entanglement term set to zero. That hard-codes the geometry instead of growing it. This closes the "entanglement feedback builds space" line for this toy.
+
+- **Matter thickens space around itself (quantum links, 4 points).** When links are quantum and cost energy, they turn on where matter can use them. This is the only gravity-like behavior seen in any run, at the smallest possible size. Testing dimension this way needs ~21+ qubits for 6 points, past exact simulation here.
 
 ## Where the thread ends
 

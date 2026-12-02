@@ -1,0 +1,12 @@
+t=1 (hopping), g=0.3 (link flicker), V=-2 (particle held near point 0)
+U(link cost) | where particle is (p0..p3) | links touching point 0 ON | other links ON | matter-geometry entanglement
+U=0.0 | [0.62 0.13 0.13 0.13] | 0.808 | 0.672 | 0.134
+U=0.5 | [0.84 0.05 0.05 0.05] | 0.414 | 0.215 | 0.297
+U=1.0 | [0.96 0.01 0.01 0.01] | 0.136 | 0.073 | 0.165
+U=2.0 | [0.99 0.   0.   0.  ] | 0.029 | 0.021 | 0.035
+U=4.0 | [1. 0. 0. 0.] | 0.006 | 0.006 | 0.005
+
+control: no particle-holding dip (V=0), U=1
+[0.25 0.25 0.25 0.25] [0.211 0.211 0.211 0.211 0.211 0.211] 0.496
+control: no hopping (t=0), V=-2, U=1  (matter can't use links)
+[1. 0. 0. 0.] [0.071 0.071 0.071 0.071 0.071 0.071] -0.0
