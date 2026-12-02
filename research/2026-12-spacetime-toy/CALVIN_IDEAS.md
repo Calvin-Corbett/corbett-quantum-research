@@ -24,7 +24,7 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's idea:** Quantum mechanics predicts odds, but there should be rules underneath that decide each outcome.
 
-**Status:** This is the hidden-variable position. Bell tests (2022 Nobel) rule out *local* hidden rules. Two versions survive: pilot-wave theory (instant connection) and superdeterminism (settings correlated with the particles from the start). Calvin found superdeterminism natural ("isn't everything already set by rules?"). The objection discussed is that it needs a correlation tuned to fool every test, and no working theory of it exists yet.
+**Status:** This is the hidden-variable position. Bell tests (2022 Nobel) rule out *local* hidden rules. Three versions survive: pilot-wave theory (instant connection), superdeterminism (settings correlated with the particles from the start), and retrocausal models, in which later settings influence earlier hidden variables (Price & Wharton, *Entropy* 17, 7752 (2015)). Calvin found superdeterminism natural ("isn't everything already set by rules?"). The objection discussed is that it needs a correlation tuned to fool every test, and no widely accepted working theory of it exists yet.
 
 ### I33 — Neutrinos as non-disturbing probes
 
@@ -42,7 +42,7 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's idea:** Travelling at light speed changes how something moves through spacetime. Maybe "at that speed everything is everything", and that should be built into the theory.
 
-**Status:** The most productive idea of the session. Along a light ray the spacetime interval is exactly zero, so the two photons of a Bell pair are each zero interval from their common source (the Price–Wharton direction). Penrose's conformal cyclic cosmology uses the related fact that massless things carry no clock. Page–Wootters gives time from entanglement with a clock. In the numerical toy, a finite propagation time was the one ingredient that kept space local (see [README](README.md), Idea H). That is a toy-model result, not physics evidence.
+**Status:** The most productive idea of the session. Along a light ray the spacetime interval is exactly zero, so the two photons of a Bell pair are each zero interval from their common source (Calvin's zero-interval idea; the Price–Wharton direction is different — a retrocausal zigzag via the intersecting past light cones, not a zero-interval path). Penrose's conformal cyclic cosmology uses the related fact that massless things carry no clock. Page–Wootters gives time from entanglement with a clock. In the numerical toy, a finite propagation time was the one ingredient that kept space local (see [README](README.md), Idea H). That is a toy-model result, not physics evidence.
 
 ### I36 — Outsiders working with AI might crack it by asking naive questions
 
@@ -54,13 +54,13 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's instruction:** Iterate numerically until the ideas run out or the thread fails.
 
-**Status:** Followed. Twelve rule variants were tried (see README). Where it stopped: in these dynamics, pairwise entanglement per link drops sharply as particles gain neighbors, so only 1D survived; region-level glue needs simulations larger than exact methods allow. (An earlier draft credited this to the monogamy theorem; that theorem is about a different measure and doesn't establish it.)
+**Status:** Followed. Twenty-five runs are listed in the README table (see README). Where it stopped: in these dynamics, pairwise entanglement per link drops sharply as particles gain neighbors, so only 1D survived; region-level glue needs simulations larger than exact methods allow. (An earlier draft credited this to the monogamy theorem; that theorem is about a different measure and doesn't establish it.)
 
 ### I38 — Combine the toys: the September ideas inside the spacetime loop
 
 **Calvin's instruction:** Bring the earlier catalog ideas (I10 noise isn't random; I21/I22 the past as an index / the whole history underlies the present) into today's loop and see what happens.
 
-**Status:** Tested (`e16.py`, `e17.py`). Memory changed nothing; keeping the whole history turned every run into a blob; white noise made it worse; patterned noise was no better than none across 8 seeds. None built a 2D space or a single connected space from scratch. One finding worth keeping: in this toy, local space required each round to forget the last.
+**Status:** Tested (`e16.py`, `e17.py`). Memory changed nothing; keeping the whole history turned 7 of 9 runs into a blob; white noise made it worse; patterned noise was no better than none across 8 seeds. None built a 2D space or a single connected space from scratch. One finding worth keeping: in this toy, local space required each round to forget the last.
 
 ## Attribution boundary
 
