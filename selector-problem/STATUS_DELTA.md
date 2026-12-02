@@ -14,7 +14,7 @@ numpy 2.2.6 -> 2.5.2; no regressions).
 | CM-2 cross-check | none | toqito `is_separable` agrees on all rows | `cm2_separability_exact.py` part D |
 | Task-5 ladder 2 / 2sqrt2 / 4 | float, MC alongside | **EXACT** (Q and Q(sqrt2)) | `task5_ladder_exact.py` |
 | AD-1, AD-1' | exact tree enumeration in float | Lean statements drafted, **UNCOMPILED** | `lean/Corbett/AD1Prime.lean` |
-| Lemma D | PROVED, no citation, no machine check | **statement located** — it is present in `selector-statement-v3.md` §4; still no citation and no machine check | `lean/Corbett/LemmaD.lean` (empty by design) |
+| Lemma D | PROVED, no citation, no machine check | **proof written** — `selector-problem/lemma-D-proof.md` (Choi-state proof + dimension-free Heisenberg version); statement in `selector-statement-v3.md` §4; still no citation and no machine check | `lean/Corbett/LemmaD.lean` (empty by design; header now points at the proof) |
 
 Rows not listed are unchanged and remain floating-point regression
 evidence. Monte Carlo checks (C4, E4, M2, V1, V2, O2) validate an
@@ -106,9 +106,10 @@ Ordered by how much they affect what the ledger can claim.
 
 - **Lemma D**: the statement IS present in `selector-statement-v3.md` §4
   ("a channel whose restriction to a tensor factor is completely the
-  identity factorizes as Λ ⊗ id"). It is not referenced by any script and
-  has no citation and no machine check. Formalization still needs the Lean
-  statement written from §4.
+  identity factorizes as Λ ⊗ id"). The proof is now written in
+  `selector-problem/lemma-D-proof.md`; it is not referenced by any script
+  and has no citation and no machine check. Formalization still needs the
+  Lean statement written from §4 and the proof file.
 - **Lean toolchain**: not installed, so `lean/` has never been through the
   kernel. The AD-1' proofs are drafts.
 - **`operative_threshold()`** in `cm2_separability_exact.py` is left as a

@@ -39,17 +39,18 @@ not-localizable channel as an axiom-independence witness in a trajectory
 axiomatization. Nobody with the relevant literature knowledge has looked.
 This is the single cheapest thing a physicist could settle.
 
-## 5. Lemma D — no citation found
+## 5. Lemma D — proved in-file, citation still open
 
 *A channel whose restriction to a tensor factor is completely the identity
-factorizes as Λ ⊗ id.* Eight lines, dimension-free, presumed folklore,
-three literature sweeps found nothing. The statement itself is present in
-the working statement (§4) — what is missing is a citation and a machine
-check. Not machine-checked either: Lean
-statements were drafted for the adaptive-reduction lemma but **never
-compiled — no toolchain was available**, so `lean/` contains proof
-sketches in Lean syntax, not machine checks. `lean/Corbett/LemmaD.lean` is
-deliberately empty.
+factorizes as Λ ⊗ id.* The proof is now written out in
+`selector-problem/lemma-D-proof.md` (Choi-state proof for the
+finite-dimensional case; a Heisenberg-picture / multiplicative-domain
+version that runs dimension-free), with the hypothesis reading and the CNOT
+caveat spelled out. What is still missing is a citation — three literature
+sweeps plus the December 2026 pass found none — and a machine check.
+`lean/Corbett/LemmaD.lean` is still deliberately empty (see its header);
+formalizing the Choi proof in Lean needs Choi-state machinery and is out of
+scope for this pass.
 
 ## 6. Interactive completeness — quarantined conjecture
 

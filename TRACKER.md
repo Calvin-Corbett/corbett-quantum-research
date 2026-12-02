@@ -1,0 +1,60 @@
+# Tracker — what AI has checked in this repo
+
+A running log of every check an AI has made on this repo's math and sources:
+what was checked, who checked it, when, and the result. Anyone can see at a
+glance what has been verified and what hasn't.
+
+Results: **verified** (checked against the source; stands as written),
+**corrected** (was wrong; fixed in the same pass), **could-not-source**
+(looked, found nothing citable — do not invent a source for it),
+**still-open** (checked, not settled; needs more work or a decision).
+
+Rules: append new rows; never rewrite history. A row records the state of
+knowledge on its date — if a later pass overturns it, add a new row saying so.
+
+## Pass 1 — 2 December 2026, Jett (Muse Spark)
+
+Restructure + sourcing pass on branch `sourcing/pass-1` (commits d6af2c81–1aac4372).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | Top README structure | Jett, pass 1 | corrected | Restructured into novel / prior-art / ideas sections (d6af2c81). |
+| 2026-12-02 | Toy THEORY_SKETCH: Bell date, Wheeler attribution, Price–Wharton correction | Jett, pass 1 | corrected | Sources added (5bfce800). |
+| 2026-12-02 | Toy CALVIN_IDEAS I32/I35/I37/I38 wording and counts | Jett, pass 1 | corrected | (2c7e35a3). |
+| 2026-12-02 | Selector README structure + full sources | Jett, pass 1 | corrected | Restructured into novel / prior-art / ideas sections (619d9a9a). |
+| 2026-12-02 | Selector §3 citations; OCB use; "13/13 sabotages" claim; foliation-control wording | Jett, pass 1 | corrected | "13/13 sabotages" withdrawn (dfb976ce). |
+| 2026-12-02 | Lemma D status; OPEN-ITEMS item 7 blanket assertion, item 8 count, item 9 foliation wording | Jett, pass 1 | corrected | (25069e59). |
+| 2026-12-02 | Bott-index check; Part D graded-recovery result; E2; Barrett/HJW/KSW citations; foliation + OCB + GP wording; catalog bibliography | Jett, pass 1 | corrected | Part D retracted as vacuous by construction; E2 deleted (1aac4372). |
+
+## Pass 2 — 2 December 2026, Jett (Muse Spark)
+
+Solve pass: pull threads from Calvin's ideas, do the math, source everything.
+PR #1 fixes verified already landed (see below); nothing pushed for them.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | PR #1 README CKW downgrade (toy README, "Why only 1D survives") | Jett, pass 2 | verified | Already landed in commit 30db916d (1 Dec 2026, one minute after Codex's review) and merged to master 2 Dec 2026; the corrected text (CKW bounds squared concurrence, not mutual information; GHZ pairwise MI ln 2 at any size; reason open) is on master and on `sourcing/pass-1`. Nothing to push. |
+| 2026-12-02 | PR #1 toy3.py RUN 3 converged flag | Jett, pass 2 | verified | `converged=False` before the loop, set only on the actual `if key==prev:` break, printed as `fixed_point={converged}` — byte-identical on master, the PR branch, and `sourcing/pass-1`. Nothing to push. |
+| 2026-12-02 | Konopka–Markopoulou–Severini 2008 citation (toy README §2) | Jett, pass 2 | verified | Phys. Rev. D 77, 104029 (2008), DOI 10.1103/PhysRevD.77.104029, arXiv:0801.0861. The "not re-verified" flag is removed. |
+| 2026-12-02 | Trugenberger papers (toy README §2) | Jett, pass 2 | verified | JHEP 09, 045 (2017), DOI 10.1007/JHEP09(2017)045, arXiv:1610.05934; Diamantini & Trugenberger arXiv:1710.00221; Kelly & Trugenberger arXiv:1811.12905 (authors added — the repo named none); Universe 9, 499 (2023), DOI 10.3390/universe9120499, arXiv:2311.17526 (ID confirmed; review read at full-text level, abstract + introduction). |
+| 2026-12-02 | Tsirelson 1980 page numbers (catalog bibliography) | Jett, pass 2 | verified | B. S. Cirel'son, Lett. Math. Phys. 4(2), 93–100 (1980), DOI 10.1007/BF00417500. The repo's "93–100" was already right. |
+| 2026-12-02 | Kretschmann–Schlingemann–Werner 2008 (KMS) | Jett, pass 2 | verified | IEEE Trans. Inf. Theory 54(4), 1708–1717 (2008), DOI 10.1109/TIT.2008.917696, arXiv:quant-ph/0605009. Repo citation correct. |
+| 2026-12-02 | Lewis 1996 full citation (R06/R07 survival audit) | Jett, pass 2 | verified | A. S. Lewis, "Derivatives of Spectral Functions", Math. Oper. Res. 21(3), 576–588 (1996), DOI 10.1287/moor.21.3.576; Theorem 1.1, p. 577. Added to the catalog bibliography. |
+| 2026-12-02 | Palmer invariant set theory (I32 superdeterminism prior art) | Jett, pass 2 | verified | T. N. Palmer, Proc. R. Soc. A 465, 3165–3185 (2009), DOI 10.1098/rspa.2009.0080, arXiv:0812.1148. Pages resolved: 3165–3185 (Royal Society contents page: Palmer starts 3165, next article starts 3187). The arXiv journal-ref field "3187–3207" is wrong — it is the next article's range. |
+| 2026-12-02 | Tilloy & Diósi 2017 full citation (OPEN-ITEMS item 7) | Jett, pass 2 | verified | "Principle of least decoherence for Newtonian semi-classical gravity", Phys. Rev. D 96, 104045 (2017), DOI 10.1103/PhysRevD.96.104045, arXiv:1706.01856 (submitted 6 Jun 2017). |
+| 2026-12-02 | Feng, Vedral & Marletto v3 date (monitoring note) | Jett, pass 2 | corrected | arXiv:2503.19774v3 submitted 16 April 2026 (manuscript dated 17 April 2026); journal published 26 May 2026 (Phys. Rev. D 113, 104055). The earlier note's "24 August 2026" v3 header date is withdrawn — it appears nowhere in the v3 record (it matches the manuscript date of Wen arXiv:2509.19377v3, most likely a mix-up). |
+| 2026-12-02 | Wen §III pinpoint (collapse source audit) | Jett, pass 2 | verified | arXiv:2509.19377v3, §III.2 "Conditional dynamics and the innovation superoperator": "under the physical conditional measure the innovation has zero conditional mean" (Girsanov-type shift from the normalization step). §III as a whole shows the GKSL equation as the ensemble average of the collapse dynamics. v3 submitted 17 April 2026; manuscript dated 24 August 2026. |
+| 2026-12-02 | Piccione gloss, collapse-memory comparison §1 table + §4 | Jett, pass 2 | verified | Full text checked (arXiv:2607.08955v1): Eq. 13 defines the χ₀ initial-correlation object; §VI is "Flash Probabilities"; §VII is "Discussions and Conclusions"; Eq. 59 sits in §VII with the Markovian-limit discussion after it. The "finite-duration auxiliary interactions" are the τ_C collapse-point–qubit interactions (§II); the "initial correlations" are the generally entangled σ₀ of matter and future collapse-point qubits (§III). Gloss stands — no withdrawal. |
+| 2026-12-02 | Snoke & Maienshein in-text sentence (textbook-reopening note §7) | Jett, pass 2 | verified | Exact wording now quoted in the note (Entropy 25, 1489 (2023), §5, "Universal fluctuations from a novel source"): dark matter is one of three named candidate universal sources ("gravity noise, dark matter, or some other fundamental field"). The "verify before quoting" flag is removed. |
+| 2026-12-02 | Singh Zenodo follow-up records 21193650 / 21858152 (collapse source audit) | Jett, pass 2 | could-not-source | arXiv paper verified (arXiv:2605.29374v1, submitted 28 May 2026). The Zenodo dating is not resolved: record 21858152 is cited as "9 Aug 2026, v5", but a same-title record 21795377 dated 4 Aug 2026, v1, was found instead, and Zenodo record pages returned 403 in this pass. Still open — do not cite a date for the August follow-up until a Zenodo page loads. |
+| 2026-12-02 | "Fernald 2006" | Jett, pass 2 | could-not-source | No such citation exists anywhere in the repo, and no matching quantum-foundations paper by that name surfaced in search. Possibly a misremembered name. Left as an open flag — do not invent a citation. |
+| 2026-12-02 | Lemma D citation | Jett, pass 2 | could-not-source | No citation found in three earlier literature sweeps or this pass. The proof itself is now written out (`selector-problem/lemma-D-proof.md`): Choi-state proof (finite-dimensional) plus a Heisenberg-picture / multiplicative-domain version that runs dimension-free. Citation still open; no machine check yet. |
+| 2026-12-02 | Dilution mechanism, toy e15 (h=0 limit) | Jett, pass 2 | verified | Closed-form derivation in `research/2026-12-spacetime-toy/DILUTION_DERIVATION.md`, numerically checked from the closed form (MI 0.285 at degree 2, 0.055 at degree 4, 0.012 at degree 6, at τJ = 1.16). The h=0 limit reproduces the direction and size of e15's measured drop (0.220 ring vs 0.055 grid, h=0.5) — but it is the h=0 limit, not a derivation of e15's numbers. Still open: run e15 with h=0 and compare against the closed form (prediction I40). |
+| 2026-12-02 | New ideas I39–I41 filed (toy CALVIN_IDEAS.md) | Jett, pass 2 | verified | I39 (Lemma D "complete" reading), I40 (h=0 dilution prediction), I41 (I33 weak-measurement bound question; Fuchs–Peres/Banaszek tradeoff citation not yet sourced — do not cite until verified). |
+
+## How to add rows
+
+One row per check. Date it, name the file and the claim, name the checker,
+give the result, and say what happened — including the dead ends. A
+"could-not-source" row is a result, not a failure; it is what stops the next
+pass from inventing the same citation.

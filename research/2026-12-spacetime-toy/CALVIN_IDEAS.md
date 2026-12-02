@@ -24,7 +24,7 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Calvin's idea:** Quantum mechanics predicts odds, but there should be rules underneath that decide each outcome.
 
-**Status:** This is the hidden-variable position. Bell tests (2022 Nobel) rule out *local* hidden rules. Three versions survive: pilot-wave theory (instant connection), superdeterminism (settings correlated with the particles from the start), and retrocausal models, in which later settings influence earlier hidden variables (Price & Wharton, *Entropy* 17, 7752 (2015)). Calvin found superdeterminism natural ("isn't everything already set by rules?"). The objection discussed is that it needs a correlation tuned to fool every test, and no widely accepted working theory of it exists yet.
+**Status:** This is the hidden-variable position. Bell tests (2022 Nobel) rule out *local* hidden rules. Three versions survive: pilot-wave theory (instant connection), superdeterminism (settings correlated with the particles from the start), and retrocausal models, in which later settings influence earlier hidden variables (Price & Wharton, *Entropy* 17, 7752 (2015)). Calvin found superdeterminism natural ("isn't everything already set by rules?"). The objection discussed is that it needs a correlation tuned to fool every test, and no widely accepted working theory of it exists yet. Prior art for the superdeterministic branch: Palmer's invariant set theory proposes that physical states lie on a fractal invariant set, so measurement settings and hidden variables are correlated from the start — T. N. Palmer, "The Invariant Set Postulate: A New Geometric Framework for the Foundations of Quantum Theory and the Role Played by Gravity", *Proc. R. Soc. A* 465, 3165–3185 (2009), DOI 10.1098/rspa.2009.0080, arXiv:0812.1148 (developed further in arXiv:1507.02117). It is a concrete version of the "everything already set by rules" position; no widely accepted working theory exists yet.
 
 ### I33 — Neutrinos as non-disturbing probes
 
@@ -61,6 +61,24 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 **Calvin's instruction:** Bring the earlier catalog ideas (I10 noise isn't random; I21/I22 the past as an index / the whole history underlies the present) into today's loop and see what happens.
 
 **Status:** Tested (`e16.py`, `e17.py`). Memory changed nothing; keeping the whole history turned 7 of 9 runs into a blob; white noise made it worse; patterned noise was no better than none across 8 seeds. None built a 2D space or a single connected space from scratch. One finding worth keeping: in this toy, local space required each round to forget the last.
+
+### I39 — Does the selector's "restriction is the identity" need the full "completely" reading?
+
+**Calvin's thread:** The selector problem's Lemma D says a channel whose restriction to a tensor factor is completely the identity factorizes as Λ ⊗ id. The question is how much "completely" is doing — and whether checking the restriction on product inputs would already be enough.
+
+**Status:** Answered in the proof file ([lemma-D-proof.md](../../selector-problem/lemma-D-proof.md)). By linearity, product-input preservation and all-input preservation are the *same* hypothesis (product states span the operator space), so the "completely" reading costs nothing extra over product inputs. What it does rule out is the weaker check: basis states or classical distributions only. CNOT preserves the B-marginal on every computational-basis product state and still fails the hypothesis — on |+⟩_A ⊗ |0⟩_B it makes a Bell state. The proof is written out in the same file (Choi-state proof plus a dimension-free Heisenberg version). Citation still open: no published source found.
+
+### I40 — The dilution has a formula: test it at h = 0
+
+**Calvin's thread:** From the toy's e15 result (neighbor entanglement drops 3–10× when a particle gains neighbors). If the drop has a mechanism, the mechanism should give a number.
+
+**Status:** Derived in the h = 0 limit ([DILUTION_DERIVATION.md](DILUTION_DERIVATION.md)). For H = Σ J Z_i Z_j, initial |+⟩^⊗n, the pair coherences carry cos(2τJ)^(d−1) — one factor per extra neighbor — and at τJ = 1.16 the closed form gives MI 0.285 (degree 2), 0.055 (degree 4), 0.012 (degree 6), against e15's measured 0.220 vs 0.055 at h = 0.5. Testable prediction: run e15 with h = 0 and compare against those numbers exactly. If the h = 0 run disagrees, the derivation is wrong; if it agrees, the next question is how the transverse field deforms the scaling.
+
+### I41 — How much can a neutrino (or any weak probe) learn before it disturbs?
+
+**Calvin's thread:** From I33 (neutrinos as non-disturbing probes). The qualitative answer was given — a probe that learns nothing causes no decoherence, and one that learns something causes some — but never as a number.
+
+**Status:** Open question, scoped: for a probe that extracts a given amount of information about a quantum state, what is the minimum disturbance it must cause, and does a neutrino probe sit anywhere near that bound? The known result to check is the information–disturbance tradeoff (Fuchs–Peres; Banaszek) — citation not yet sourced in this pass; do not cite it until verified. If the tradeoff's bound is far above what any neutrino interaction could reach, I33 stays closed; if a neutrino probe could in principle sit near the bound, the question reopens quantitatively.
 
 ## Attribution boundary
 

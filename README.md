@@ -25,27 +25,30 @@ Every known result the repo builds on or references, with its real source. Exist
 
 ## 3. JUST IDEAS I HAVE — raw idea backlog, untested
 
-Calvin’s idea catalog, numbering I01–I38 so far, continuing in the latest CALVIN_IDEAS.md:
+Calvin’s idea catalog, numbering I01–I41 so far, continuing in the latest CALVIN_IDEAS.md:
 
 - I01–I28: [research/2026-09-catalog/CALVIN_IDEAS.md](research/2026-09-catalog/CALVIN_IDEAS.md)
-- I29–I38: [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](research/2026-12-spacetime-toy/CALVIN_IDEAS.md)
+- I29–I41: [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](research/2026-12-spacetime-toy/CALVIN_IDEAS.md)
 
-Ideas live here until they become projects; when one is developed, it moves to §1 with its results, and anything it turns out someone already did moves to §2 with a source. Ideas already developed: I10 (noise → toy N1/N2), I21/I22 (memory → toy M1/M2), I35 (light speed → toy speed-limit thread).
+Ideas live here until they become projects; when one is developed, it moves to §1 with its results, and anything it turns out someone already did moves to §2 with a source. Ideas already developed: I10 (noise → toy N1/N2), I21/I22 (memory → toy M1/M2), I35 (light speed → toy speed-limit thread), I40 (dilution mechanism → DILUTION_DERIVATION.md, h = 0 limit, awaiting an h = 0 run of e15).
 
 ## Layout
 
 ```
 README.md                 this index
+TRACKER.md                running log of what AI has checked (verified / corrected / could-not-source / still-open)
+AI_README.md              how AI interacts with this repo (sections, rules, tracker, approvals)
 selector-problem/         August 2026 working statement, scripts, Lean drafts
   README.md               claims, attribution, how to run the suite
   selector-statement-v3.md / .pdf
   OPEN-ITEMS.md           known gaps, worst first
   STATUS_DELTA.md         exact-arithmetic verification pass
+  lemma-D-proof.md        Lemma D proved in-file (Choi + Heisenberg versions); citation still open
   verify_all_exact.py     runs the exact-arithmetic checks
   lean/                   draft Lean statements (do not compile yet)
 research/
   2026-09-catalog/        September archive, audits, idea catalog I01–I28
-  2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I38
+  2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I41, DILUTION_DERIVATION.md
 ```
 
 New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
