@@ -4,7 +4,7 @@ Companion to *The Selector Problem, Working Statement v3*. Everything here
 is either unproved, unverified, or unattempted. Ordered by how much damage
 each could do.
 
-> **Catalog update, 6 September 2026:** This list records the original repository status. The [new catalog](research/2026-09-catalog/README.md) preserves subsequent work and corrections. In particular, “nothing has been done” in item 1 is now outdated: a [restricted finite-dimensional continuous-time construction](research/2026-09-catalog/artifacts/selector-extension/flagged_semigroup_note.md) exists, without closing the general continuum gap. The blanket novelty assertion in item 7 is unsafe in light of [relevant prior models identified by the literature audit](research/2026-09-catalog/artifacts/literature-audit/selector_literature_audit.md). The original text is retained below as history, not reaffirmed as current fact.
+> **Catalog update, 6 September 2026:** This list records the original repository status. The [new catalog](../research/2026-09-catalog/README.md) preserves subsequent work and corrections. In particular, “nothing has been done” in item 1 is now outdated: a [restricted finite-dimensional continuous-time construction](../research/2026-09-catalog/artifacts/selector-extension/flagged_semigroup_note.md) exists, without closing the general continuum gap. The blanket novelty assertion in item 7 is unsafe in light of [relevant prior models identified by the literature audit](../research/2026-09-catalog/artifacts/literature-audit/selector_literature_audit.md). The original text is retained below as history, not reaffirmed as current fact.
 
 ## 1. The continuum limit — unattempted, and the one that matters
 
