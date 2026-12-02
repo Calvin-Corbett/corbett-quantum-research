@@ -1,0 +1,10 @@
+h = 0, tau = 1: neighbor mutual information, closed form vs full simulation
+  J=0.7   ring n=12 (degree 2)                 closed form 0.0282  simulation 0.0282  diff +0.0000
+  J=0.7   4x4 torus (degree 4, no triangles)   closed form 0.0000  simulation 0.0000  diff +0.0000
+  J=0.7   3x4 torus (degree 4, HAS triangles)  closed form 0.0000  simulation 0.0000  diff +0.0000
+  J=1.16  ring n=12 (degree 2)                 closed form 0.2851  simulation 0.2851  diff -0.0000
+  J=1.16  4x4 torus (degree 4, no triangles)   closed form 0.0549  simulation 0.0549  diff -0.0000
+  J=1.16  3x4 torus (degree 4, HAS triangles)  closed form 0.0549  simulation 0.0585  diff +0.0036
+  J=2.0   ring n=12 (degree 2)                 closed form 0.2760  simulation 0.2760  diff -0.0000
+  J=2.0   4x4 torus (degree 4, no triangles)   closed form 0.0455  simulation 0.0455  diff -0.0000
+  J=2.0   3x4 torus (degree 4, HAS triangles)  closed form 0.0455  simulation 0.0484  diff +0.0029
