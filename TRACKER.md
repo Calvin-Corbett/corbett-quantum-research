@@ -102,6 +102,18 @@ unstated.
 | 2026-12-02 | OPEN-ITEMS item 7 — quantum mediator (BMV / Oppenheim) | Jett, pass 5 | verified | Bose et al., PRL 119, 240401 (2017), arXiv:1707.06050, and Marletto & Vedral, PRL 119, 240402 (2017), DOI 10.1103/PhysRevLett.119.240402, arXiv:1707.06036, verified (arXiv abstract pages + PRL records). Marletto–Vedral theorem: any mediator of entanglement must itself be quantum. Translated into the framework's definitions: mediator-stays-quantum half is realized (BMV), but not as a collapse model — no continuous records, no selection events; both are proposals, not performed experiments. Oppenheim, PRX 13, 041040 (2023), DOI 10.1103/PhysRevX.13.041040, verified as the classical-mediator foil. Remaining unbuilt piece is specifically a collapse model with a quantum mediator and continuous records. |
 | 2026-12-02 | OPEN-ITEMS item 9 — foliation F-1 control support | Jett, pass 5 | verified | Independent sympy check of f(θ) = −sin³(θ/2)·cos(θ/2)/4: f(π/2) = −1/16 = −0.0625 (matches statement); zeros only at θ = 0, π, 2π on [0, 2π]; max \|f\| = 3√3/64 ≈ 0.0812 at θ = 2π/3, 4π/3. F-2 (1/8) exceeds F-1 max, so the controls separate in magnitude. Named instance closed; the general sampled-only audit (MC checks C4, E4, M2, V1, V2, O2 + float-regression originals per STATUS_DELTA.md) still open. |
 
+## Pass 6 — 2 December 2026, Jett (Muse Spark)
+
+Reality-check pass: Kent 2017 examined as a selector under A0–A5+R
+(full text); the candidate separator is settled — Kent is not a selector.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 2 — Kent 2017 as a selector (new file kent-2017-selector-status.md) | Jett, pass 6 | verified | Kent read in full text (arXiv:1608.04805v3; PRA 96, 062121 (2017)). Verdict: NOT a selector under A0–A5+R — fails A0 (instrument choices are beables, hence functions of the theory's single random draw D, the late-time click distribution), A5 (beables at t defined by conditioning on late-time photodetection outcomes), R (only selection is D, realized at late time; nothing readable at t); structurally not a trajectory theory ("evolving expectation value beables, rather than sequences of orthogonal projective measurements", §VI). Kent demoted from candidate separator; reverse inclusion still open, no named candidate remains. Caveat recorded: Kent's late-time measurements are fictitious postulates, so A5's literal wording is arguable — verdict rests on the dependence structure. |
+| 2026-12-02 | Kent 2017 critical literature | Jett, pass 6 | verified | Butterfield & Marsh, J. Phys.: Conf. Ser. 1275, 012002 (2019), DOI 10.1088/1742-6596/1275/1/012002, arXiv:1902.01294 — confirms the final-boundary-condition reading ("Nature selects this final boundary condition with the orthodox late-time Born probability"). Marsh, arXiv:1811.08950 (2018) — introductory exposition (ABL rule, toy models). Neither addresses free choice or the selector question; Kent 2017 itself contains no discussion of free choice or retrocausation (verified by full-text search). |
+| 2026-12-02 | claim1-tw-comparison.md Kent bullet | Jett, pass 6 | corrected | "Unexamined" status replaced with the pass-6 verdict and a pointer to kent-2017-selector-status.md; DOI normalized to canonical case (10.1103/PhysRevA.96.062121). |
+| 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 6 | corrected | Pass-6 Kent verdict appended; item still open, now with no remaining named candidate separator. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

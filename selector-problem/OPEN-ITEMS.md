@@ -51,6 +51,34 @@ non-Markovian split — TW §6.3 states the construction "still works in
 the Markovian limit", so GRW/CSL are inside the TW class too. Item 2
 stays open, now precisely stated; Claim 1 remains weaker than the v2 iff.
 
+*Reality-check pass, 2 December 2026 — Kent examined as a selector, in
+full text (arXiv:1608.04805v3; full analysis in
+[kent-2017-selector-status.md](kent-2017-selector-status.md)):* Kent is
+**not** a selector under A0–A5+R, so it cannot serve as the separator. It
+fails A0 (instrument choices are beables, hence functions of the theory's
+single random draw D — the late-time click distribution — not independent
+of the noise), A5 (beables at time t are defined by conditioning on
+late-time photodetection outcomes, measurements not yet performed at t;
+Kent's restriction to clicks outside the point's future light cone removes
+dependence on its own future, not on future measurements), and R (the only
+"selection" is the single draw D, realized at late time; nothing is
+readable at time t). Structurally Kent is not a trajectory theory at all —
+one global draw fixes a field of conditional expectations for all spacetime
+at once; "the branching structure ... is most naturally described in terms
+of evolving expectation value beables, rather than sequences of orthogonal
+projective measurements" (Kent §VI). Caveat: Kent's late-time measurements
+are fictitious postulates, not applied instruments, so a defender can argue
+A5 does not literally apply — but the dependence structure A5 is about is
+present regardless. Kent is also not a conditioned dilation in the repo's
+sense (no trajectory of realized quantum states), so it is orthogonal to
+the framework, not a counterexample inside it. Finding: the axioms exclude
+final-boundary theories by design, so TW §6.5's question is broader than
+the repo's — within A0–A5+R the reverse inclusion remains open with no
+remaining named candidate separator. What would change the verdict is
+weakening the axioms (A5 → Kent's light-cone restriction, A0 → endogenous
+choices, R → retrospective readability) — a framework-scope decision,
+recorded as open, not pursued here.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.

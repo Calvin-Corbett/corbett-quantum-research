@@ -78,17 +78,23 @@ make the record a linear functional of the hidden variables?
   end of the universe and defining the beables for earlier times a
   posteriori; the beables' dynamics is not a Cauchy problem and depends
   on the future. A. Kent, "Quantum reality via late-time photodetection",
-  *Phys. Rev. A* 96, 062121 (2017), DOI 10.1103/physreva.96.062121.
+  *Phys. Rev. A* 96, 062121 (2017), DOI 10.1103/PhysRevA.96.062121.
   Critical literature: B. Marsh, "Depictions of quantum reality in
   Kent's interpretation of quantum theory", arXiv:1811.08950 (2018);
   J. Butterfield & B. Marsh, "Non-locality and quasiclassical reality in
   Kent's formulation of relativistic quantum theory", *J. Phys.: Conf.
   Ser.* 1275, 012002 (2019), DOI 10.1088/1742-6596/1275/1/012002.
   Whether Kent's theory is even a *selector* under this repo's axioms is
-  unexamined — A5 (no retrocausation) is the pressure point: beables at
-  time t depend on the wavefunction at future times, though the
-  wavefunction is fixed for all time rather than depending on instruments
-  not yet applied. Kent is a named candidate, not a settled separator.
+  now examined — see [kent-2017-selector-status.md](kent-2017-selector-status.md)
+  (pass 6, Kent read in full text, arXiv:1608.04805v3). Verdict: it is not
+  a selector. It fails A0 (instrument choices are beables, hence functions
+  of the theory's single random draw — the late-time click distribution),
+  A5 (beables at time t are defined by conditioning on late-time
+  photodetection outcomes), and R (the only "selection" is that single
+  draw, realized at late time; nothing is readable at time t); and
+  structurally it is not a trajectory theory at all. Kent is demoted from
+  candidate separator to outside the framework by axiom design, and the
+  reverse inclusion remains open with no remaining named candidate.
 - **What is NOT a separator: the Markovian / non-Markovian split.** A
   first-glance reading of the TW abstract ("foundational differences
   between 'true' (Markovian) collapse models and non-Markovian models")
