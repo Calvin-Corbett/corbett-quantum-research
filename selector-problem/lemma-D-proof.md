@@ -1,11 +1,14 @@
 # Lemma D — proof
 
-**Status:** proved in-file, 2 December 2026 (Jett, pass 2). **No citation
-for the general-channel statement** — three literature sweeps plus the
-December 2026 pass found no published source for it. **The unitary case
-now has a source** (see §Adjacent literature below): it follows from
-Beckman–Gottesman–Nielsen–Preskill 2001, Theorem 7. **No machine check**
-— `lean/Corbett/LemmaD.lean`
+**Status:** proved in-file, 2 December 2026 (Jett, pass 2). **No direct
+citation for the general-channel statement** — five literature sweeps
+found no published source stating it. **But the dimension-free proof is
+now anchored in a published theorem** (see below): Choi's 1974
+multiplicative-domain theorem, M.-D. Choi, *Illinois J. Math.* 18,
+565–574 (1974), DOI 10.1215/ijm/1256051007 — Lemma D is a short corollary
+of it plus the bicommutant step. **The unitary case has a source** (see
+§Adjacent literature below): it follows from Beckman–Gottesman–Nielsen–
+Preskill 2001, Theorem 7. **No machine check** — `lean/Corbett/LemmaD.lean`
 is deliberately empty; formalizing the Choi proof below needs Choi-state
 machinery in Lean and is out of scope for this pass. The statement lives in
 `selector-statement-v3.md` §4.
@@ -75,7 +78,13 @@ runs without any dimension assumption. In the Heisenberg picture the
 hypothesis is Φ†(I ⊗ Y) = I ⊗ Y for all Y ∈ B(H_B), where Φ† is the
 unital completely positive dual map. For a unital CP map, an operator A
 with Φ†(A\*A) = Φ†(A)\*Φ†(A) and Φ†(AA\*) = Φ†(A)Φ†(A)\* lies in the
-**multiplicative domain** — Φ† multiplies by it on both sides. Every
+**multiplicative domain** — Φ† multiplies by it on both sides. (This
+characterization is Choi's multiplicative-domain theorem: M.-D. Choi,
+"A Schwarz inequality for positive linear maps on C\*-algebras",
+*Illinois J. Math.* 18, 565–574 (1974), DOI 10.1215/ijm/1256051007 —
+for a unital CP map the multiplicative domain is exactly
+{a : Φ(a)\*Φ(a) = Φ(a\*a), Φ(a)Φ(a)\* = Φ(aa\*)}. Added 2 December 2026,
+citation sweep #5.) Every
 I ⊗ Y satisfies this (its image is itself), so for any X ∈ B(H_A),
 
 $$\Phi^\dagger(X \otimes I)\,(I \otimes Y) = \Phi^\dagger((X \otimes I)(I \otimes Y)) = \Phi^\dagger((I \otimes Y)(X \otimes I)) = (I \otimes Y)\,\Phi^\dagger(X \otimes I).$$
@@ -122,3 +131,21 @@ one-way quantum communication A→B. That decomposition *allows* B's
 marginal to change (the communication step acts on B), so it does not
 imply Lemma D, whose hypothesis freezes B's marginal exactly. Adjacent,
 not the same result.
+
+**Citation sweep #5 (2 December 2026, Jett, pass 5) — the proof's key step
+is published, the statement itself is not.** No paper stating Lemma D
+was found in a fifth targeted search (multiplicative-domain /
+fixed-point-algebra literature, Koashi–Imoto). But the dimension-free
+proof above is a short corollary of a published theorem: Choi's
+multiplicative-domain theorem, M.-D. Choi, "A Schwarz inequality for
+positive linear maps on C\*-algebras", *Illinois J. Math.* 18, 565–574
+(1974), DOI 10.1215/ijm/1256051007, characterizes the multiplicative
+domain of a unital CP map as {a : Φ(a)\*Φ(a) = Φ(a\*a),
+Φ(a)Φ(a)\* = Φ(aa\*)}; every I⊗Y satisfies this under the lemma's
+hypothesis, and the bicommutant step does the rest. Koashi–Imoto is
+about states, not channels fixing a factor, and does not imply it.
+Choi–Johnston–Kribs, "The multiplicative domain in quantum error
+correction", *J. Phys. A* 42, 245303 (2009),
+DOI 10.1088/1751-8113/42/24/245303, is the multiplicative-domain-in-QEC
+reference, adjacent. Status: the *statement* still has no direct
+citation; the *proof* is now grounded in a published theorem.

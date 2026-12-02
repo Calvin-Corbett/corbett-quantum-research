@@ -86,6 +86,22 @@ literature; selector README idea range corrected.
 | 2026-12-02 | OPEN-ITEMS item 7 (unbuilt model space) | Jett, pass 4 | verified | Tilloy & Diósi translated in full text (2016 App. A.3; 2017 Eqs. 6–9): realized system = matter + classical Φ; auxiliary = initially entangled probes; records = classical signal field ϱ_t(x). Verdict: shared control is classical, NOT the framework's quantum-shared-control class — the entanglement is in auxiliary probes consumed by measurement. Open question sharpened: a model where the mediator stays quantum. |
 | 2026-12-02 | Selector README idea range (I29–I38) | Jett, pass 4 | corrected | Stale after pass 3 (ideas now run to I41); corrected to I29–I41. |
 
+## Pass 5 — 2 December 2026, Jett (Muse Spark)
+
+Reality-check pass: OPEN-ITEMS items 2, 5, 6, 7, 9 worked — Tilloy &
+Wiseman read in full text, Lemma D citation sweep #5 (Choi 1974 anchor),
+BMV/Oppenheim quantum-mediator translation, foliation F-1 control
+verified symbolically, interactive-completeness conjecture found
+unstated.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 2 (Claim 1 gap) — Tilloy & Wiseman 2021 read in full text | Jett, pass 5 | verified | New file `selector-problem/claim1-tw-comparison.md`. TW Eq. (2) is conditioning on the bath's hidden configuration, so TW ⊆ conditioned dilation in the broad sense (modulo item 1's continuum scope). Reverse inclusion open — it is TW §6.5's own question restated, with Kent 2017 (PRA 96, 062121) as the candidate separator and linearity of the noise as a sub-question. Corrected a first-glance error in-run: Markovian models are NOT outside the TW class — TW §6.3 says the construction "still works in the Markovian limit". Gambetta & Wiseman 2003 (PRA 68, 062104) verified as the precursor mapping. Item 2 stays open, now precisely stated. |
+| 2026-12-02 | OPEN-ITEMS item 5 — Lemma D citation sweep #5 | Jett, pass 5 | still-open | No paper stating Lemma D found (new angles: multiplicative-domain / fixed-point-algebra literature, Koashi–Imoto — about states, not channels fixing a factor). Found instead: the dimension-free proof is a short corollary of Choi's multiplicative-domain theorem, M.-D. Choi, Illinois J. Math. 18, 565–574 (1974), DOI 10.1215/ijm/1256051007 — verified via multiple bibliographic sources. Proof file now cites Choi 1974 for that step. Choi–Johnston–Kribs 2009 (J. Phys. A 42, 245303) recorded as adjacent. Statement still without direct citation; proof now grounded in a published theorem. |
+| 2026-12-02 | OPEN-ITEMS item 6 (interactive completeness) | Jett, pass 5 | still-open | Repo-wide search returns only the name — no written statement of the conjecture exists anywhere in the repo. Cannot be attacked until stated. Quarantine stands. |
+| 2026-12-02 | OPEN-ITEMS item 7 — quantum mediator (BMV / Oppenheim) | Jett, pass 5 | verified | Bose et al., PRL 119, 240401 (2017), arXiv:1707.06050, and Marletto & Vedral, PRL 119, 240402 (2017), DOI 10.1103/PhysRevLett.119.240402, arXiv:1707.06036, verified (arXiv abstract pages + PRL records). Marletto–Vedral theorem: any mediator of entanglement must itself be quantum. Translated into the framework's definitions: mediator-stays-quantum half is realized (BMV), but not as a collapse model — no continuous records, no selection events; both are proposals, not performed experiments. Oppenheim, PRX 13, 041040 (2023), DOI 10.1103/PhysRevX.13.041040, verified as the classical-mediator foil. Remaining unbuilt piece is specifically a collapse model with a quantum mediator and continuous records. |
+| 2026-12-02 | OPEN-ITEMS item 9 — foliation F-1 control support | Jett, pass 5 | verified | Independent sympy check of f(θ) = −sin³(θ/2)·cos(θ/2)/4: f(π/2) = −1/16 = −0.0625 (matches statement); zeros only at θ = 0, π, 2π on [0, 2π]; max \|f\| = 3√3/64 ≈ 0.0812 at θ = 2π/3, 4π/3. F-2 (1/8) exceeds F-1 max, so the controls separate in magnitude. Named instance closed; the general sampled-only audit (MC checks C4, E4, M2, V1, V2, O2 + float-regression originals per STATUS_DELTA.md) still open. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

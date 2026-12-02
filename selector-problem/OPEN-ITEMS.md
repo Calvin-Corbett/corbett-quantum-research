@@ -25,6 +25,32 @@ Wiseman's class is *Bohmian-variable representations*. These are not shown
 to be the same object. Until someone closes that step, Claim 1 is not the
 iff v2 asserted, and the v3 wording should not be tightened back.
 
+*Reality-check pass, 2 December 2026 — Tilloy & Wiseman read in full text
+(arXiv:2105.06115v3; Quantum 5, 594 (2021)); full analysis in
+[claim1-tw-comparison.md](claim1-tw-comparison.md).* The inclusion
+TW ⊆ conditioned dilation holds in the broad sense: TW Eq. (2),
+|ψ_x(t)⟩ ∝ ⟨x(t)|Ψ(t)⟩, *is* conditioning the joint state on the bath's
+hidden configuration. Caveat: the repo's proved Claim 1 is
+finite-dimensional and discrete-event, while TW's bath is a continuum of
+oscillators in continuous time — the inclusion needs the continuum limit
+(item 1) to state precisely. The reverse inclusion is open, and it is
+TW's own §6.5 question restated: are there consistent laws for
+local-beable statistics that cannot be formulated with guiding laws
+derived from a quantum probability current (or, discretely, transition
+rates from quantum transition probabilities)? Two sub-questions: (a) a
+generic conditioned dilation conditions on an arbitrary projective
+measurement of the hidden ancilla, not necessarily a position-like one
+with a guidance equation; (b) in TW the noise is a *linear functional* of
+the hidden variables, while a generic record is an arbitrary function of
+the hidden outcome. Candidate separator: Kent's final-boundary-condition
+theory (A. Kent, Phys. Rev. A 96, 062121 (2017)) — beables fixed all at
+once from the wavefunction for all time, dynamics not a Cauchy problem —
+but whether Kent's theory is even a selector under A0–A5+R is unexamined
+(A5 is the pressure point). Not a separator: the Markovian /
+non-Markovian split — TW §6.3 states the construction "still works in
+the Markovian limit", so GRW/CSL are inside the TW class too. Item 2
+stays open, now precisely stated; Claim 1 remains weaker than the v2 iff.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
@@ -62,10 +88,35 @@ What is still missing is a citation for the **general-channel** statement
 formalizing the Choi proof in Lean needs Choi-state machinery and is out of
 scope for this pass. *Reality-check pass, 2 December 2026 — citation sweep #4:* no general-channel citation found in a fourth targeted search. Adjacent, not implying: Mestoudjian, Wilson, Vanrietvelde & Arrighi, "Picturing causality and localisability on non-factor subsystems" (arXiv:2511.09494), prove a causal decomposition for one-way-signalling channels between general subsystems — the semicausal neighborhood again, not the identity-marginal factorization. General-channel citation still open.
 
+*Reality-check pass, 2 December 2026 — citation sweep #5:* no paper
+stating Lemma D itself was found in a fifth targeted search (new angles:
+multiplicative-domain / fixed-point-algebra literature, Koashi–Imoto).
+What the sweep did find is the published anchor for the proof's key step:
+the dimension-free (Heisenberg) version in `lemma-D-proof.md` rests on
+the multiplicative-domain theorem of Choi — M.-D. Choi, "A Schwarz
+inequality for positive linear maps on C*-algebras", *Illinois J. Math.*
+18, 565–574 (1974), DOI 10.1215/ijm/1256051007 — which characterizes the
+multiplicative domain of a unital CP map as {a : Φ(a)\*Φ(a) = Φ(a\*a),
+Φ(a)Φ(a)\* = Φ(aa\*)}. Every I⊗Y satisfies that characterization under
+the lemma's hypothesis, so Lemma D is a short corollary of Choi 1974 plus
+the bicommutant step; the proof file now cites Choi 1974 for that step.
+Koashi–Imoto is about states, not channels fixing a factor, and does not
+imply it. Choi–Johnston–Kribs 2009 (*J. Phys. A* 42, 245303,
+DOI 10.1088/1751-8113/42/24/245303) is the multiplicative-domain-in-QEC
+reference, adjacent. Status: the *statement* still has no direct
+citation; the *proof* is now grounded in a published theorem.
+
 ## 6. Interactive completeness — quarantined conjecture
 
 The last open conjecture in the classical-mediation characterization.
 Neither proved nor refuted. Explicitly walled off; nothing depends on it.
+
+*Reality-check pass, 2 December 2026:* a repo-wide search returns only
+the name — no written statement of this conjecture exists anywhere in
+the repo (not in the statement, OPEN-ITEMS, or the catalog). It cannot
+be attacked, proved, or refuted until someone writes down what it
+claims. Quarantine stands; the next step is a statement, not a proof
+attempt.
 
 ## 7. Unbuilt model space — never attempted
 
@@ -83,6 +134,43 @@ translation into this project's resource and event definitions. Either answer is
 - **Auxiliary resource:** the hidden detectors/probes, initially entangled across spacetime points (non-diagonal monitoring kernel γ⁻¹; 2016 App. A.3: "initially entangled probes in the repeated interaction picture"; 2017: "the deviation of the kernel from a Dirac delta encodes the entanglement of the fictitious detectors").
 - **Accessible records:** the classical signal field ϱ_t(x) = ⟨ϱ̂(x)⟩_t + δϱ_t(x) (2017 Eq. 6) — a c-number stochastic field. The record is classical.
 - **Verdict: Tilloy & Diósi do NOT construct the framework's quantum-shared-control class.** The shared control (Φ, sourced by the classical signal) is classical by construction — that is the point of semiclassical gravity. The quantum entanglement lives in the auxiliary probes, which are measured (consumed) to produce the classical signal, and the probes are explicitly "fictitious" representation devices. So the old blanket claim ("nobody has constructed anything in this direction") is doubly dead, but the specific open question survives in sharpened form: is there a model where the mediator *stays* quantum — probes not measured, their quantum state carrying the correlation, records read only later or never? No such model was found in this pass. The test that would distinguish it from Tilloy–Diósi's class is the audit's §2 point: a record-resolved instrument whose conditional dynamics cannot be reproduced by any classically-correlated-signal model. These are Newtonian models; the relativistic/spacelike conditions of the selector framework are untouched by them.
+
+*Reality-check pass, 2 December 2026 — the mediator-stays-quantum
+question, answered in half:* the sharpened question above (a model where
+the mediator stays quantum) has a realized answer in the literature —
+but not as a collapse model. Bose et al., "A Spin Entanglement Witness
+for Quantum Gravity", *Phys. Rev. Lett.* 119, 240401 (2017),
+DOI 10.1103/PhysRevLett.119.240401, arXiv:1707.06050, and Marletto &
+Vedral, "Gravitationally Induced Entanglement between Two Massive
+Particles is Sufficient Evidence of Quantum Effects in Gravity", *Phys.
+Rev. Lett.* 119, 240402 (2017), DOI 10.1103/PhysRevLett.119.240402,
+arXiv:1707.06036, propose witnessing quantum gravity by entangling two
+masses through gravity alone. Marletto & Vedral prove the general
+theorem the framework needs: any system capable of mediating
+entanglement between two quantum systems must itself be quantum — "general
+and does not rely on any specific dynamics". Translated into this
+project's definitions: realized system = two masses + the gravitational
+field (the mediator); auxiliary resource = none — the field is the
+mediator itself, not an auxiliary; accessible records = the final
+entanglement witness (spin correlations), read once at the end. Verdict:
+the mediator-stays-quantum half is realized — a quantum mediator
+correlating spacelike-separated systems, with the LOCC argument (a
+classical mediator cannot entangle) as the test. But BMV is not a
+collapse model and not the framework's quantum-shared-control class:
+there are no continuous records, no stochastic selection events, no
+collapse dynamics — the "record" is a single final witness measurement.
+Both papers are proposals, not performed experiments ("we introduce an
+idea for such a test", Bose et al. abstract). The foil is Oppenheim's
+postquantum classical gravity (J. Oppenheim, "A Postquantum Theory of
+Classical Gravity?", *Phys. Rev. X* 13, 041040 (2023),
+DOI 10.1103/PhysRevX.13.041040, arXiv:1811.03116): classical spacetime
+coupled to quantum matter, CPTP and linear in the density matrix —
+shared control classical by construction, the Tilloy–Diósi side of the
+same question. So the quantum-vs-classical mediator question is now a
+live experimental program (BMV vs Oppenheim), and the framework's
+remaining unbuilt piece is specifically a *collapse model* with a quantum
+mediator and continuous records — not the mediator-stays-quantum idea in
+general.
 
 ## 8. Scope limits on what was verified this revision
 
@@ -111,6 +199,22 @@ joint-cell difference it reports, −sin³(θ/2)·cos(θ/2)/4, vanishes at θ=0
 and θ=π — both the Z basis, labels swapped at π — and is nonzero at X
 (θ=π/2). Every check in this codebase that was validated only at sampled
 parameter values inherits that doubt. None have been re-examined under the
+stronger standard.
+
+*Reality-check pass, 2 December 2026 — the named instance closed, the
+general audit still open:* the F-1 control's symbolic form
+f(θ) = −sin³(θ/2)·cos(θ/2)/4 was verified independently (sympy, this
+pass): f(π/2) = −1/16 = −0.0625, matching the statement; zeros only at
+θ = 0, π, 2π on [0, 2π]; |f| is maximal 3√3/64 ≈ 0.0812 at θ = 2π/3 and
+4π/3 (opposite signs) — so the control has support across the whole
+parameter range, not just at sampled bases. Further, the F-2 signaling
+control (frame difference 1/8 = 0.125) exceeds the F-1 maximum (0.0812),
+so the two controls separate in magnitude: a 1/8 frame difference cannot
+be mimicked by timelike reordering. The foliation control now meets the
+stronger standard. The general audit is untouched: per STATUS_DELTA.md,
+the Monte Carlo checks (C4, E4, M2, V1, V2, O2) and the remaining
+float-regression originals were validated only at sampled parameter
+values and inherit the doubt — none have been re-examined under the
 stronger standard.
 
 ---
