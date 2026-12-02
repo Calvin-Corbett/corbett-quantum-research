@@ -28,7 +28,7 @@ research/
   2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I38
 ```
 
-New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
+New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Check the literature before starting: don't redo published work unless there is a reason to think it is wrong (see [CLAUDE.md](CLAUDE.md) for the full working rules). Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
 
 ## Running things
 

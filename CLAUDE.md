@@ -1,0 +1,29 @@
+# Working rules for AI models in this repo
+
+Calvin directs most of this work through AI models. These rules apply to every session.
+
+## Work at the frontier, don't redo published work
+
+- **Check the literature before building or running anything new.** Search for the model and the
+  question first (arXiv, Semantic Scholar). If it is already answered, cite it and either move on or
+  design a variant that goes past it.
+- **Only re-derive or re-simulate a published result when there is a concrete reason to think it
+  could be wrong**, and say what that reason is.
+- Re-checking this repo's *own* earlier claims (regression gates, larger sizes, more seeds) is fine:
+  those are not in the literature.
+- If a result turns out to be known, say so plainly in the README and credit the source.
+
+Example: e24 (quantum links) turned out to be close to Hamma, Markopoulou et al., "A quantum
+Bose-Hubbard model with evolving graph as toy model for emergent spacetime" (arXiv:0911.5075), which
+already reports matter-geometry entanglement and discusses gravitational-attraction analogues. A search
+first would have pointed the work at what that paper leaves open.
+
+## Evidence
+
+- Every claim needs a control or a seed count. One good run is luck until repeated.
+- If a result kills an idea, say so plainly at the top.
+- Don't claim novelty.
+
+## Git
+
+- Work on a new branch, never on `master`. Open a pull request; Calvin reviews and merges.
