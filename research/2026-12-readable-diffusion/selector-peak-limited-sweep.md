@@ -47,4 +47,6 @@ Now allow any fixed positive extra observation time beyond a forward traversal o
 
 This gives $O(G^{-2})$ full error without losing excitation into the apparatus at the end. It matches the [physical monotone lower bound](selector-physical-sweep-action-accuracy.md), since the peak cap over a bounded observation time also gives total action $O(G\sqrt{L/R_L})$. Thus the fast-sweep $G^{-1}$ loss comes from the limited time available to build the initial reserve. The fixed extra time lets the detector supply that reserve with weak coupling while staying on the same ray.
 
+[The extra-time crossover](selector-peak-sweep-time-tradeoff.md) gives matching bounds for intermediate allowances, including those that shrink with the peak multiple.
+
 Standalone checks evaluated peak-capped reserve buildup and its residual early weight across four action multiples. A Fourier split-step check compared a rotation of angle $0.7$ with its ideal interaction-picture value. The finite-window gate error decreased to $0.00368$ for the moving window and $0.00325$ for the held window at age 65,536.
