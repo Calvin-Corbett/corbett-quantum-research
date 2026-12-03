@@ -826,3 +826,23 @@ $$
 \exp\!\left[-\frac{\alpha}{16}(x-x')^\top C_*^{-1}(x-x')\right].
 $$
 If $t_r/\Delta_r\to\infty$, distinct-sector blocks vanish instead. These limits follow directly from the same finite-block estimates. In particular, the limiting positive-duration family is discontinuous at zero as a memory instrument when distinct sectors are present. A time-regular continuum theory at the boundary must count the instantaneous projective operation explicitly or supply a different boundary construction.
+
+## 51. A time-regular informative meter at the boundary
+
+The instantaneous dephasing of Section 50 is a feature of the meter being taken to its squeezing limit. A different boundary instrument can keep the PR #11 quadratic covariation without that jump. Fix a setting pair and let $B$ be its boundary Brownian pair with covariance rate $C_*$ from the shared classical construction in the README. Independently, monitor each local probe by an ordinary local Gaussian meter. Under a common centered reference, let $U_A,U_B$ be the independent standard Brownian detector records of these meters. In sector $x$, the local detector mean is $gxt$ for a finite constant $g>0$. The joint Kraus density from the two independent meters is
+$$
+K_t(U)=\sum_x P_x\exp\!\left(\frac g2 x^\top U_t-\frac{g^2t}{4}|x|^2\right).
+$$
+At each site retain its own detector history to produce the public report
+$$
+Y_i(t)=B_i(t)+\kappa\int_0^t U_i(s)\,ds,\qquad \kappa>0 .
+$$
+The report map is local and causal. The full instrument is the product of the local detector operations and the independent shared classical noise, followed by that report map. It is CP and compatible with reporting refinements; continuation can retain the two local detector values for the drift update. The report diffusion covariation is exactly $[Y_i,Y_j]_t=(C_*)_{ij}t$ because the added integrals have finite variation. In sector $x$, the report mean is $\kappa gxt^2/2$, so distinct probe values can be distinguished statistically at every positive duration. The complete report law differs from Section 50's constant-drift law, since the integrated detector noise also contributes to its ordinary covariance.
+
+The reduced report instrument retains nonzero coherence between distinct probe sectors at every finite time. To see this on the centered joint reference, condition on the whole report through $t$. Let $m(Y)=\mathbb E[U_t\mid Y]$ and $V_t=\operatorname{Cov}(U_t\mid Y)$. Joint Gaussianity makes $V_t$ deterministic and $0\le V_t\le tI$. The density multiplying $P_x\eta P_{x'}$ is the conditional expectation of the product of the two corresponding amplitudes in $K_t(U)$. Gaussian conditional integration gives a positive factor equal to the geometric mean of the two diagonal report likelihoods times
+$$
+\exp\!\left[-\frac{g^2}{8}(x-x')^\top V_t(x-x')\right].
+$$
+For instance, this follows by applying the conditional moment-generating function to the vector $g(x+x')/2$ for the off-diagonal block, and to $gx$ and $gx'$ for the two diagonal terms. The factor lies between $\exp[-g^2t|x-x'|^2/8]$ and one. The average memory channel, obtained by discarding the entire report, dephases by $\exp[-g^2t|x-x'|^2/8]$ and tends to the identity as $t\downarrow0$.
+
+The boundary correlations here are carried by a supplied classical noise stream, and the probe information is carried by a finite-variation term sourced by independent local quantum measurements. Passive copying applies to the public report. The construction gives neither exact instantaneous sector readout from that report nor the boundary limit of the direct displacement meter. It shows that an informative, time-regular quantum instrument with the same boundary diffusion covariation is possible once the resource and readout architecture are changed.
