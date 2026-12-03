@@ -2142,4 +2142,55 @@ It is exactly the normalized constant mode of the enlarged interval. The complem
 
 At $T$ the receivers can compensate the stored modes using the public endpoints and run Section 104 with its fixed photon number one test. For any sufficiently small fixed $T>0$ this gives a strictly positive probability of an error-free mark with at most one additional transmitted bit. This probability depends on the fixed accumulation time and survives arbitrary refinement of the earlier reporting. One could instead use a sector-independent random deadline with support in such a range. A mark is available only upon readout of the accumulated modes after the necessary classical data are received.
 
-The short-time bound of Section 106 nevertheless applies to the entire prefix $[0,t]$ for a receiver starting with sector-independent memory and acting only on the outgoing field. Any causal protocol through $t$ gives a local receiver on the field emitted by $t$, including its private stored modes. The whole prefix again has only one sector-dependent temporal mode per site. The effect of the fixed silent transcript still factors into local effects, since there are no incoming hidden messages along it. Thus the same estimate bounds the probability of a declaration by $t$ in terms of the probability of any nondefault transmission by $t$ in a wrong sector. This applies to finite-round prefix receivers and to causal receivers specified by local instruments with that silent-transcript factorization. If the first transmission is strictly after time zero almost surely, this communication probability tends to zero, and the initial declaration rate is zero even with quantum storage. If the probability of transmission by $t$ is $O(t)$, the prefix declaration probability is $O(t^2\log(1/t))$. The rare-count construction attains this order for a family of fixed deadlines tending to zero. It leaves open whether a single running receiver can attain the order at all short times.
+The short-time bound of Section 106 nevertheless applies to the entire prefix $[0,t]$ for a receiver starting with sector-independent memory and acting only on the outgoing field. Any causal protocol through $t$ gives a local receiver on the field emitted by $t$, including its private stored modes. The whole prefix again has only one sector-dependent temporal mode per site. The effect of the fixed silent transcript still factors into local effects, since there are no incoming hidden messages along it. Thus the same estimate bounds the probability of a declaration by $t$ in terms of the probability of any nondefault transmission by $t$ in a wrong sector. This applies to finite-round prefix receivers and to causal receivers specified by local instruments with that silent-transcript factorization. If the first transmission is strictly after time zero almost surely, this communication probability tends to zero, and the initial declaration rate is zero even with quantum storage. If the probability of transmission by $t$ is $O(t)$, the prefix declaration probability is $O(t^2\log(1/t))$. The rare-count construction attains this order for a family of fixed deadlines tending to zero. Section 108 gives a single running receiver that attains the order at all short times.
+
+## 108. One running receiver attains the sparse-message order at every short horizon
+
+The upper bound of Sections 106–107 gives $O(t^2\log(1/t))$ probability of an exact declaration by time $t$ when the probability of any hidden transmission by $t$ is $O(t)$. The fixed-deadline family of Section 107 reaches this order when a separate receiver is chosen for each horizon. There is also a **single** causal receiver that reaches it for all short horizons at once, with one stored field mode per site and at most one additional transmitted bit per run. The fixed probes and full public side information are as in Section 107.
+
+### Choose and store until one deadline
+
+Use the time units of the detector, fix a sufficiently small $u_0<1$, and write $L(u)=\log(1/u)$ and $L_0=L(u_0)$. Draw a sector-independent shared deadline $\tau$ once at time zero. Its distribution on $(0,u_0]$ is
+$$
+\Pr(\tau\le u)=\frac{L_0}{L(u)},\qquad
+w(u)=\frac{L_0}{u\,L(u)^2}.
+$$
+This is an ordinary probability density, with no atom at zero. For example, the two sites can set $\tau=\exp(-L_0/U)$ from a pre-shared uniform variable $U$. Retain the constant temporal mode of $[0,\tau]$ at each site as in Section 107. Make the single readout at the selected deadline, with the public endpoints through that deadline. No earlier hidden message is sent.
+
+At deadline $u$, put $m(u)=\sigma uL(u)^2$ for a fixed $\sigma>0$ and take $u_0$ small enough that $0<m(u)<q$ throughout the range. Alice tests photon number
+$$
+n(u)=\left\lfloor\frac{\log(1/m(u))}{|\log q|}\right\rfloor .
+$$
+The geometric weight satisfies $q^{n(u)+1}<m(u)\le q^{n(u)}$, up to equality at a boundary. On this photon-number outcome, send the nondefault bit with independent probability $\eta(u)=m(u)/q^{n(u)}$. Otherwise remain silent. Bob uses the opposite-label null-space effects for this $n(u)$ and accepts only if the bit arrives. The extra random acceptance fixes the leading message probability despite the integer-valued photon threshold. The effects give an exact label in every conclusive branch. The public amplitudes remain those of the original detector when the hidden outcomes are discarded.
+
+### Message probability and declaration law
+
+Uniformly over the four prepared sectors, the divided count vector in Section 107 has squared norm $1+O(u(n(u)+1))$. Therefore the probability of transmitting at the selected deadline, conditional on $\tau=u$, is
+$$
+(1-q)m(u)(1+o(1)).
+$$
+Write $\alpha_n$ for the $n$th contribution to the initial declaration rate in Section 105 when that number alone is accepted. The uniform estimates of Section 107 give the declaration probability conditional on $\tau=u$ as
+$$
+\eta(u)\,u\,\alpha_{n(u)}(1+o(1)),\qquad
+\lim_{n\to\infty}\frac{\alpha_n}{n q^n}
+=C_*=\gamma_A\,\frac{(1-q)^2(1+q)}{1+q^2}.
+$$
+For the relative error in the first formula, the leading projected vector has norm of order $\sqrt{u(n+1)}$ after division by the geometric weight, while the error is $O(u(n+1))$. The ratio tends to zero for $n=n(u)$. The limit in the second formula is obtained directly from the summand in Section 105. Finally $n(u)/L(u)\to1/|\log q|$.
+
+Averaging over the one deadline, the probability of any hidden transmission by $t$ in every prepared sector satisfies
+$$
+\epsilon(t)\sim L_0(1-q)\sigma t.
+$$
+For either correct Alice label in its prepared sector, the probability of declaring it by $t$ satisfies
+$$
+p_{\rm declare}(t)
+\sim\frac{L_0\sigma C_*}{|\log q|}\int_0^t u L(u)\,du
+\sim\frac{L_0\sigma C_*}{2|\log q|}\,t^2\log(1/t).
+$$
+The averaged declaration-time law is absolutely continuous on $(0,u_0]$, with an additional no-declaration outcome. The same receiver is used for every horizon. Each run makes at most one attempt and sends at most one nondefault bit, and the initial probability of a hidden transmission has a finite linear slope. The rate of exact declarations at the fresh start is zero, with the sharp next order from Section 106.
+
+### Instrument and timing
+
+For each sampled deadline, the receiver acts only on modes that have already left the detector. At cut times earlier than the deadline, the declaration record is empty. At and after the deadline the conditional maps are the terminal maps of Section 107 followed by the fixed public evolution on later modes. They define a causally consistent family at all horizons, and integrating over the independent schedule preserves complete positivity. Summing the declaration labels and the inconclusive outcome recovers the full public path instrument. This is an independent classical choice of when to apply a local instrument with communication. [Chitambar et al.](https://arxiv.org/abs/1210.4583).
+
+The formulas take the reporting deadline to include the availability of the public endpoint data and the hidden bit. With a fixed delivery delay the physical declaration time is shifted and there are no Bob declarations before that delay. The matching asymptotic is for the unconditional law over the shared deadline. Conditional on its sampled value there is one scheduled attempt, with no continuous attempt clock within that run.
