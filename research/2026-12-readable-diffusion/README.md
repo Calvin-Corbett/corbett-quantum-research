@@ -218,4 +218,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp drift budget for waveform readout](selector-sharp-diffusive-readout-budget.md) bounds the hidden-label information in a continuous detector current with shared noise. A Gaussian observation dominates all such bounded-budget adaptive measurements, with equality attained by a nondemolition qubit monitor.
 
+[Two noncommuting readouts on a single homodyne current](selector-switched-noncommuting-homodyne.md) gives a quantitative instrument limit with feedback at completed cycles. Signed slot readouts converge to simultaneous $X,Z$ monitoring. Unsigned cycle totals retain exactly the vacuum law and give no information about the qubit output.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
