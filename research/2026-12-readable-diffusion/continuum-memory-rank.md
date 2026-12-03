@@ -2041,3 +2041,52 @@ $$
 \frac{n(n+1)q^n}{n+(n+1)q^2}.
 $$
 The sum-of-label-effects bound proves optimality and the branchwise half projections attain it. Photon counting loses at least the entire $n=0$ contribution to the globally optimal squared residual, since the branchwise projections can only decrease that residual. This contribution is a fraction $(1-q)^2/(1+q)$ of the global squared norm. The fraction in the displayed formula is strictly below one and equals $2q+O(q^2)=r^2/2+O(r^4)$ at weak correlation. Changing the local measurement basis removes the rate loss.
+
+## 106. A sparse-message bound for exact declarations from the original field
+
+Keep the fixed-setting squeezed detector of Sections 103–105. On a fresh reporting window of length $h$, allow an arbitrary finite-round local receiver on the outgoing hidden modes. It may communicate in either direction and have the full public waveform as side information. Condition on it and on any shared classical randomness. The default transcript is the fixed transcript in which neither party sends a nondefault message. A mark may be declared by Bob even on that transcript. Any additional receiver state is allowed if it is common to the sectors and appended independently of the signal pair.
+
+Fix a prepared sector $x$ and a sector $z$ on which the proposed declaration is wrong. Let $\epsilon_z(h)$ be the probability under $z$ of any nondefault message in the window. The receiver is required to give the declaration with probability zero under $z$. Then in sector $x$ its probability of giving that exact declaration obeys
+$$
+p_x(h)\ \le\ C h f\!\left(\min\{1,\epsilon_z(h)+C\sqrt{h\epsilon_z(h)}\}\right)+C h^2,
+\qquad
+f(p)=p(1+\log(1/p)),\quad f(0)=0.
+$$
+The constant depends on the fixed detector and the two sector values. In particular $\epsilon_z(h)\to0$ forces $p_x(h)=o(h)$. The message may carry an arbitrary classical measurement result when it is used.
+
+### The silent transcript gives local effect bounds
+
+Fix the public waveform $y$. In the compensated oscillator coordinates, undo the displacements for sector $z$. Its hidden state is now the two-mode squeezed state $|\Psi_\lambda\rangle$ of Section 104, with any other temporal modes and auxiliaries appended in a state common to the sectors. Denote the resulting joint vector by $\Psi$, using a purification of the auxiliary state if needed. The other sector has vector $\Psi+\delta_h$ where
+$$
+\delta_h=\sqrt h\,L\Psi+O(h),\qquad
+L=\ell_A(x-z)G_A+\ell_B(x-z)G_B .
+$$
+Here $G_i=a_i^\dagger-a_i$ acts on the indicated signal mode. The norm error is uniform in $y$ because the common public displacement has been removed and the squeezed signal vector has finite second derivatives under displacement.
+
+Along the fixed silent transcript the local decisions can be carried out separately, with each party seeing a prescribed incoming transcript. Summing over the parties' local private results gives a product effect $D_A\otimes D_B$ for silence. The conclusive effect on that transcript is $D_A\otimes E_B$ with $0\le E_B\le D_B$, since Bob may also condition on his private results. This is the product of local maps on a fixed no-message branch of a local measurement protocol. [Chitambar et al. on local instruments and classical communication](https://arxiv.org/abs/1210.4583).
+
+Put $a(y)=1-\langle\Psi,D_A\otimes D_B\,\Psi\rangle$, the conditional probability of a nondefault message in sector $z$. Each of the two local non-silence effects $I-D_A$ and $I-D_B$ has expectation at most $a(y)$. The conclusive effect on the active transcripts is bounded by $I-D_A\otimes D_B$, which in turn is bounded by $(I-D_A)\otimes I+I\otimes(I-D_B)$. On the silent transcript the wrong-sector expectation of $D_A\otimes E_B$ is zero. Therefore the expectation of $I\otimes E_B$ is the expectation of $(I-D_A)\otimes E_B$ and is also at most $a(y)$.
+
+Let $F$ be the total conclusive effect for the declaration. Error-free readout implies $F\Psi=0$ by positivity. Its probability in sector $x$ is $\langle\delta_h,F\delta_h\rangle$, bounded by the sum of the quadratic forms of $\delta_h$ against the three local effects just described. These bounds hold for almost every public waveform because its likelihood is positive in both sectors.
+
+### Small local effects also suppress the displacement derivative
+
+The signal marginal on either side is $\rho=(1-q)\sum_{n\ge0}q^n|n\rangle\langle n|$, with $q=\lambda^2\in(0,1)$. For any single-side effect $A$, let $p=\operatorname{tr}(A\rho)$ after averaging over the common auxiliary marginal. The reduced positive operator of $L\Psi$ on that side is bounded by a constant times $(N+1)\rho$ on the signal mode, with the auxiliary marginal tensored in. To check this on the signal, represent the two coefficients of $L\Psi_\lambda$ by $GT$ and $TG$ as in Section 105. Bounding the square of their linear combination by a constant times the sum of the two squares, and splitting each into raising and lowering terms, gives weighted number diagonals. For example $a^\dagger T(a^\dagger T)^*$ has diagonal $n q^{-1}\rho_{nn}$ and $aT(aT)^*$ has diagonal $(n+1)q\,\rho_{nn}$. For the products with $T$ on the left the diagonals are $n\rho_{nn}$ and $(n+1)\rho_{nn}$.
+
+At any integer cutoff $n_0\ge0$, the diagonal entries of $A$ are between zero and one, so
+$$
+\operatorname{tr}(A(N+1)\rho)\le(n_0+1)p+\frac{q^{n_0+1}}{1-q}.
+$$
+Take $n_0=\lfloor\log(1/p)/\log(1/q)\rfloor$ for $p>0$. This gives an upper bound of constant times $f(p)$, with zero at $p=0$. Applying the resulting derivative bound to each of the three effects above and using the $O(h)$ norm remainder in $\delta_h$ gives the conditional success bound $C h f(a(y))+C h^2$.
+
+### Passing to the public law and a communication budget
+
+Let $\nu_x,\nu_z$ be the public waveform laws. In the fixed setting they are equal-covariance Brownian drifts. The likelihood ratio $U=d\nu_x/d\nu_z$ has $\|U-1\|_{L^2(\nu_z)}=O(\sqrt h)$ by the Gaussian exponential moment. Since $0\le a(y)\le1$, Cauchy–Schwarz gives
+$$
+\mathbb E_{\nu_x}a\le \mathbb E_{\nu_z}a+C\sqrt{h\,\mathbb E_{\nu_z}a}.
+$$
+The same argument allows independent shared randomness. Now $\mathbb E_{\nu_z}a=\epsilon_z(h)$, and concavity and monotonicity of $f$ give the claimed bound on $p_x(h)$.
+
+As a consequence, consider the fresh-window architecture of Section 104 on $n=T/h$ windows through a fixed horizon $T$. Run each window's protocol on its own field modes and public record, with no earlier hidden data used in later windows. Set $\epsilon_j$ to its nondefault-message probability under the designated wrong sector. If $\sum_j\epsilon_j$ is bounded uniformly in $h$, then the shifted-law transfer terms have bounded sum as well, by $\sum_j\sqrt{h\epsilon_j}\le\sqrt{T\sum_j\epsilon_j}$. Jensen's inequality and the union bound give $O(h\log(1/h))$ probability of any exact declaration through $T$. More generally if the expected number of nondefault windows is $o(n)$ under the wrong sector, the probability of any exact declaration still tends to zero. A positive limiting probability in this architecture needs a nonvanishing density of windows with hidden communication.
+
+This identifies a communication resource in the continuum readout from the original field. The positive-rate receivers of Sections 103–105 use an exchange or a hidden message on a nonvanishing fraction of the fine windows. The bound concerns readout from those fresh outgoing windows, including arbitrary local processing within each one. A receiver that retains quantum field data across windows belongs to a different protocol class.
