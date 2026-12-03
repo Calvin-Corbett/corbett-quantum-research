@@ -93,3 +93,5 @@ $$
 This ensures $\epsilon\ge C_o^2 e^{-y^2/(2V_o)}/16$. At fixed packet, detector region and times, it gives $\log(1/\epsilon_*(A))\le (2V_d/(V_o-V_d))\log A+O(\sqrt{\log A})$ as $A$ grows. This is an explicit control-action bound for a spatial continuum, including when the detector has no earlier copy of the mark.
 
 Standalone numerical checks evaluated the midpoint witness at $T\ge t_0$, compared the lattice upper and lower bounds for packet ages up to 8,192, and reproduced the Gaussian overlap by quadrature with maximum error below $1.2\times10^{-12}$. The expressions bound the classical mark. Preserving or returning a designated conditional bath state imposes the additional constraints studied in the [marked-instrument comparison](selector-transported-label-locality.md#classical-report-versus-the-full-marked-state).
+
+The [full marked-instrument limit](selector-ballistic-instrument.md) gives the corresponding exact static optimization and the sharper radius law when the conditional bath state and its reference correlations are included.
