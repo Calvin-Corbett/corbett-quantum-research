@@ -120,6 +120,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Adaptive paths and randomized readout](selector-adaptive-detector-readout.md) proves the optimal label error is unchanged by feedback and certifies a full-instrument improvement from path randomization.
 
+[The full adaptive selector optimum](selector-adaptive-instrument-optimum.md) gives a moment SDP lower bound and proves that balanced path mixtures attain it, including the symmetric two-sweep lattice example.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
