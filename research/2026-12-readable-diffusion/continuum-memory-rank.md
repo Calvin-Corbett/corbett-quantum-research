@@ -464,3 +464,23 @@ Consequently for a sequence of grids or policies, sampled TV tends to zero exact
 A divergence of the maximum mismatch over possible histories is insufficient. For example, keep both policies identical in the first cell and let both follow one common schedule thereafter on histories where Alice's first increment is negative. On histories where it is positive, let the two policies choose opposite fixed correlation signs in every later cell, with Bob's setting held fixed at one. As the number of later cells diverges, the sign test of Section 29 separates the latter branch with probability tending to one. The initial sign is part of the observed record and has probability one-half under both policies. The full sampled TV therefore tends to one-half, although the squared mismatch grows linearly on the positive branch. This example uses only a local decision by Alice.
 
 The result extends the reporting criterion to cellwise feedback and gives a precise probability law under which accumulated covariance disagreement must be assessed. It does not cover feedback reacting to fresh observations *within* a reporting cell, where the conditional kernel may cease to be Gaussian.
+
+## 32. Local feedback within a cell defeats a covariance-only test
+
+Consider one cell $[0,h]$ with midpoint $s=h/2$, and use the local Brownian realization of Section 28 with $0<r\le1/\sqrt2$. Alice holds her setting at one. Bob holds his setting at zero until $s$, so the covariance rate is $r$ up to that time. Bob then reads only his own prefix and chooses the setting for the second half so that the covariance rate is $e\,r\,\operatorname{sign}(B_s)$, where $e\in\{+1,-1\}$ identifies two policies. Both are causal local policies. The value when $B_s=0$ is irrelevant because that event has probability zero.
+
+Both policies give standard Brownian marginals and the same endpoint covariance $rs$, since the expected signed covariance rate in the second half is zero. Even the terminal quadratic covariation has the same distribution: it is $rs+er(h-s)\operatorname{sign}(B_s)$, with a fair sign. But the two sampled endpoint laws differ. Let $U=A_h-A_s$ and $V=B_h-B_s$. Conditional on the prefix, $U,V$ are centered bivariate normal with variance $h-s$ and cross covariance $er(h-s)\operatorname{sign}(B_s)$. Expansion gives
+$$
+\mathbb E[A_h B_h^2\mid \mathcal F_s]
+=A_s(B_s^2+h-s)+2er(h-s)|B_s|.
+$$
+The first term has zero expectation by the centered Gaussian law before the midpoint. The normalized endpoint statistic therefore satisfies
+$$
+\mathbb E\!\left[(A_h/\sqrt h)(B_h/\sqrt h)^2\right]
+=e\,r/\sqrt{\pi}.
+$$
+Hence neither sampled pair is jointly Gaussian, and the sign of the mixed third moment distinguishes the two policies even though the means, variances, covariance, and marginal distribution of the terminal covariation agree.
+
+The difference can be witnessed with a bounded statistic. The normalized product $Z=(A_h/\sqrt h)(B_h/\sqrt h)^2$ has $\mathbb E[Z^2]\le\sqrt{315}$ by Cauchy–Schwarz and the respective standard normal fourth and eighth moments. Replacing $Z$ by its clipping to $[-L,L]$ changes either expectation by at most $\sqrt{315}/L$. Thus a fixed finite $L$ gives a strictly positive gap uniformly in $h$, and a corresponding positive TV lower bound by dividing that gap by $2L$. Repeating the policy on independent windows using each window's own midpoint increment gives independent clipped witnesses. Their empirical average distinguishes the two sampled laws with both errors tending to zero as the number of windows grows, even while each window shrinks.
+
+The distinction arises from the dependence of the covariance rate on Bob's local record inside the cell. A reporting criterion for this feedback class must use conditional output laws or further information about the coupling of the covariance rate with the observed process. Replacing each cell by a Gaussian with its mean covariance loses that information.
