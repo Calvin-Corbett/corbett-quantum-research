@@ -4,6 +4,8 @@ A detector can use the time saved by ending a sweep early to prepare a better qu
 
 Use the [peak-limited physical sweep model](selector-peak-sweep-time-tradeoff.md) on a positive regular ray band $[x,y]\subset(0,1)$, in units of the detector speed cap. The occupied packet is wholly in the band, with comparable regular bin weights and velocity density bounded above and below. The target is the full marked readout of the vacuum and occupied codewords. Use a monotone ray, with observation ending by $T_{\rm f}+\sigma$ in normalized age $T$, where $T_{\rm f}=1/(1-y)$ and $0\le\sigma\le\sigma_0$ is extra time in packet ages for a fixed sufficiently small $\sigma_0$. Different histories may stop at different rays and times. Freely propagate early outputs to the common horizon for comparison. Take the large-age limit at fixed $G,\sigma$ before comparing rates for large $G$.
 
+[Joint age and peak scaling](selector-joint-age-peak-scaling.md) gives an explicit simultaneous regime in which the same error law holds.
+
 ## The ideal output records can miss only a small mean tail
 
 Use the [velocity-cell compression](selector-physical-sweep-action-accuracy.md#compressing-spatial-control-to-neighboring-velocity-cells) at width $h\asymp R_L/L$. Neighboring overlaps occupy a fixed padded number of cells, and the comparison error vanishes at each fixed $G,\sigma$. Keep all classical records in a purified apparatus, including stop decisions and mark. The following estimates first concern the compressed model.
