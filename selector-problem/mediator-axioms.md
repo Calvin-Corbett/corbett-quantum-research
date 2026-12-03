@@ -63,7 +63,9 @@ which named this as the single best next step. Checks:
    - Proposition Z gives a sufficient condition in the strong-monitoring limit: no G-transition
      driven by both A and B. It is proved modulo the cited Zeno-limit theorem.
    - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
-     the other entangles transiently at every rate tested (WITNESS).
+     the other entangles transiently at every rate tested (WITNESS). For the threshold model,
+     entanglement at γ = 0.379 and separability for all time at γ = 1 are both PROVED
+     (computer-assisted).
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -606,7 +608,27 @@ det ρ_AB^{T_B} = −3.083 × 10⁻⁶. A rigorous bound on the remainder moves 
 γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The upper side (no
 entanglement at any time for γ ≳ 0.380) is still the floating-point result C8.
 
-*Attempted upper side, a dead end recorded.* Z_A and Z_B are conserved, so ρ_AB = I/4 + E, and
+**Threshold, upper side at γ = 1: PROVED (computer-assisted;
+[`mediator_threshold_upper.py`](mediator_threshold_upper.py)).** At γ = 1, ρ_AB(t) is
+separable for **all** t > 0. The time axis splits into three pieces:
+- **(0, ½]:** the exact determinant of the order-120 Taylor polynomial. Its first nonzero
+  coefficient is 4γ/135 at t⁹. The remainder is bounded rigorously, using ‖L‖ ≤ 2‖H‖ + γ ≤ 5.
+- **[½, 5]:** 868 grid points, each with an interval LDLᵀ certificate of PT(t_j) − c_j I ≻ 0,
+  stepped using Weyl's inequality and the Lipschitz bound ‖ρ̇‖_F ≤ 5.
+- **[5, ∞):** the generator is non-expanding in Frobenius norm and ρ_∞ is a fixed point.
+  ρ_∞^{T_B} = I/4 + (J − I)/36 exactly, with eigenvalues 2/9 (three times) and 1/3; exact
+  Sylvester minors certify it is above I/5; and √3·‖ρ(5) − ρ_∞‖_F ≤ 0.079 < 1/5.
+
+Control: the same certifier at γ = 3/10, which is below the threshold and entangling, fails near
+t ≈ 0.753, where the margin vanishes. Rigour note: the series tails are evaluated in 60-digit
+floating point, not interval arithmetic. They are about 10⁻³², more than 25 orders of magnitude
+below the margins they protect.
+
+So the threshold is now bracketed rigorously at two points: entangled at γ = 0.379, separable
+for all time at γ = 1. The location γ_c ≈ 0.380 and separability on (0.380, 1) remain
+floating-point results.
+
+*Earlier attempt at the upper side, a dead end (kept for the record).* Z_A and Z_B are conserved, so ρ_AB = I/4 + E, and
 ‖E‖_F < 1/4 would certify separability. Each coherence is the trace of a 9 × 9 G-sector block
 whose Frobenius norm never increases (the Hamiltonian part is anti-Hermitian, the dephasing
 part ≤ 0). But the resulting bound does not fall below 1/4: it plateaus at exactly

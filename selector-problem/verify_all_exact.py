@@ -65,6 +65,10 @@ EXACT = [
      "Monitoring threshold lower bound (mediator-axioms.md 4c)",
      "PROVED (exact rational + rigorous tail)",
      "qutrit model entangled at gamma=0.379 => gamma_c > 0.379; control at 0.4 not certified"),
+    ("mediator_threshold_upper.py",
+     "Monitoring threshold upper side (mediator-axioms.md 4c)",
+     "PROVED (computer-assisted)",
+     "qutrit model separable for ALL t at gamma=1; control gamma=3/10 fails near t~0.753"),
 ]
 
 STILL_FLOAT = [
