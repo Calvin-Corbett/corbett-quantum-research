@@ -12,6 +12,8 @@ $$
 $$
 Any strict deadline slack over this value suffices for vanishing full quantum readout error. The lower bound is necessary even for vanishing label error. At a fixed deadline above the fastest travel time, the minimum peak coefficient is obtained by solving this monotone relation for $U$.
 
+[Error just below the neutral deadline](selector-neutral-deadline-error.md) gives the leading constants for both label risk and full marked error when exact readout is out of reach.
+
 ## Contact time is a local cost in velocity
 
 Use $s=t/L$ and the detector ray $\xi(s)=c(s)/(1+s)$. At a regular ray $v$, the crossings $\xi(s_i)=v$ are transversal. The moving region of radius $R_L$ is in contact with that ray for time
