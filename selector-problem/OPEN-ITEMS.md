@@ -168,6 +168,32 @@ be attacked, proved, or refuted until someone writes down what it
 claims. Quarantine stands; the next step is a statement, not a proof
 attempt.
 
+*Reality-check pass, 2 December 2026 — statement written, naive form
+refuted; full analysis in
+[interactive-completeness-statement.md](interactive-completeness-statement.md):*
+the conjecture is reconstructed as: every no-signaling interactive
+behavior (ABNS — each party's full output string independent of the
+other's full input string) admits a sequential classical-mediation
+realization, generalizing CM-1 round by round. That naive form is
+**false**: an explicit two-round counterexample (round 1 independent
+uniform bits; round 2 a_2 = b_1 ⊕ y_2, b_2 = a_1 ⊕ x_2) satisfies ABNS
+and arrow-of-time exactly, yet no total order of the events admits a
+sequential realization — A_2 must come after B_2 (its rule would need
+y_2) and B_2 after A_2 (its rule would need x_2), a cycle. The
+mechanism is conditioning exposing future-setting dependence that the
+marginals hide (the one-round version: a PR box's P(a|x,y,b) depends on
+y while P(a|x,y) does not). The surviving sharpened claim is a proof
+sketch, not a conjecture: every **TONS** behavior (time-ordered
+no-signaling, Ramanathan–Liu–Wu 2025, Def. 1) admits a
+classical-mediation realization — TONS implies the conditional
+sequential no-signaling the construction consumes, and the round-by-round
+CM-1 argument (S1–S3 per step) goes through. Remaining: write the proof
+out (zero-support forcing per round; TONS ⇒ SNS as a lemma) and check
+the multipartite case, where Purves & Short (arXiv:1809.06620, 2018)
+show three-party NBTS does not imply a classical causal ordering. Item 6
+is no longer "unstated" — it is a refuted naive form plus a theorem
+sketch plus a multipartite open question.
+
 ## 7. Unbuilt model space — never attempted
 
 The old blanket assertion that every existing collapse model has classical

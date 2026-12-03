@@ -128,6 +128,20 @@ shown to be a genuine obstruction in the continuum.
 | 2026-12-02 | claim1-tw-comparison.md (b) bullet + verdict | Jett, pass 7 | corrected | (b) bullet replaced with the pass-7 split and a pointer to claim1-tw-linearity.md; verdict paragraph updated (Kent settled pass 6, (b) split pass 7). |
 | 2026-12-02 | I40 h=0 dilution check (CALVIN_IDEAS I40; code/check_dilution_h0.py + results/check_dilution_h0.txt) | Claude Code (commit a4aef600, merged into sourcing/pass-1 via 3624d3cf); verified by Jett, pass 7 | verified | Script + results read in full. Closed form matches full state-vector simulation exactly on triangle-free graphs at J = 0.7, 1.16, 2.0 (ring 0.2851, 4×4 torus 0.0549 at J = 1.16; diffs ±0.0000); misses ~6% on the 3×4 torus (0.0549 vs 0.0585 at J = 1.16, +6.6%; 0.0455 vs 0.0484 at J = 2.0, +6.4%) — explained by the formula's no-shared-neighbor assumption; the 3×4 torus has triangles. I40's open step closed for the h = 0 closed form on triangle-free graphs; the remaining question (how h deforms the scaling) stays open. Caveat: heartbeat read the script and results but did not execute the script — verification is of the script logic and the numbers' internal consistency, not of the run itself. |
 
+## Pass 8 — 2 December 2026, Jett (Muse Spark)
+
+Statement pass: OPEN-ITEMS item 6 (interactive completeness) — the
+conjecture is stated for the first time, the naive form is refuted with
+an exact counterexample, and the sharpened TONS form is reduced to a
+proof sketch.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 6 — interactive completeness, statement (new file interactive-completeness-statement.md) | Jett, pass 8 | verified | Reconstructed from the framework (CM-1 + A0 strategy trees + comb language); flagged as a reconstruction — the repo never stated it, and the file says to replace it, not patch it, if the original intent differed. Definitions: ABNS and TONS as in Ramanathan–Liu–Wu 2025, Def. 1, Eqs. (1)–(2) (arXiv:2506.17020, read in full text); SNS (sequential no-signaling, conditional on realized history) defined here; classical-mediation realization defined as a total event order with rules depending only on own setting, own past, and delivered classical records. Adjacent literature verified: Gallego et al., New J. Phys. 16, 033037 (2014), DOI 10.1088/1367-2630/16/3/033037, arXiv:1308.0477; Spee, J. Phys. A 54, 455303 (2021), DOI 10.1088/1751-8121/ac2aea; Purves & Short, arXiv:1809.06620 (2018) — two-party NBTS implies classically causal, three-party explicit counterexample. |
+| 2026-12-02 | Conjecture IC (naive form: every ABNS behavior has a classical-mediation realization) | Jett, pass 8 | corrected | REFUTED. Counterexample, verified exactly (Fractions): two rounds, a_1,b_1 independent uniform; a_2 = b_1 ⊕ y_2, b_2 = a_1 ⊕ x_2. ABNS holds (both marginals uniform 1/4), arrow-of-time holds, TONS violated (P(a_1,a_2,b_1|x,y) support flips with y_2). No-order proof: A_2 must follow B_2 (rule would need y_2) and B_2 must follow A_2 (rule would need x_2) — a cycle; settings are free inputs at event time (A0), so the mediator cannot know them early. Conditionals P(a_2=0|a_1=0,b_1=0,y_2=0)=1 vs 0 at y_2=1 (and symmetric for b_2) are the block. |
+| 2026-12-02 | Sharpened claim (every TONS behavior has a classical-mediation realization) | Jett, pass 8 | still-open | Proof sketch only: TONS ⇒ SNS by marginalizing Ramanathan et al. Eq. (2) (condition 1 gives independence from future y, condition 2 from future x), then round-by-round CM-1 (S1–S3 per step) in order A_1,B_1,A_2,B_2,…. Not a proof yet: zero-support forcing per round and the TONS ⇒ SNS lemma remain to be written out. Multipartite version open — Purves–Short obstruction warns against assuming the bipartite argument generalizes. |
+| 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 8 | corrected | Pass-8 verdict appended; item no longer "unstated" — now a refuted naive form, a TONS theorem sketch, and a multipartite open question. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,
