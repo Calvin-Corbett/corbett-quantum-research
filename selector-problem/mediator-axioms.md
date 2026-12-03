@@ -60,12 +60,14 @@ which named this as the single best next step. Checks:
      entangling A and B. This is a witness: negativity stays at 0.1036 as γ → ∞, while G's
      coherence falls as 1/γ. The mechanism is the commutator term surviving the Zeno
      projection.
-   - Proposition Z gives a sufficient condition in the strong-monitoring limit: no G-transition
-     driven by both A and B. It is proved modulo the cited Zeno-limit theorem.
+   - Proposition Z gives a sufficient condition for the strong-monitoring limit object, when
+     the first-order term P L₁ P vanishes: no G-transition driven by both A and B. The
+     limit-to-dynamics step is not proved here (SKETCH for that step).
    - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
      entanglement at γ = 0.379 and separability for all time at γ = 0.4 and γ = 1 are all
-     PROVED (computer-assisted).
+     PROVED (computer-assisted). Monotonicity in γ is not shown, so these are proved points,
+     not a proved bracket.
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -426,8 +428,8 @@ KTM 2014 state the same conclusion ("cannot create entanglement"). The argument:
 - In finite dimensions the separable states form a closed set, so a pointwise limit of
   separability-preserving maps preserves separability.
 
-The review's float scan (g ∈ [0.05, 3], t ≤ 3) found no negative determinant. That is regression
-evidence, not proof.
+The first review's float scan (g ∈ [0.05, 3], t ≤ 3; not committed to the repo) found no
+negative determinant. That is regression evidence, not proof.
 
 **Reading.** The discrete §4a placement survives the continuum limit in this model. What decides
 the outcome is joint versus local records, not discrete versus continuous time:
@@ -478,10 +480,13 @@ each record still steers only one side.
   - τ ≥ ½: an elementary bound (0.84 > 0.015).
 
   Control: the same certifier, applied to the joint-record model W3, refuses to certify (B > 0
-  there). Sanity: with c = 1 the formula reproduces W3's closed form.
+  there). This control is rejected at the certifier's first gate (sign of the leading coefficient),
+so the tail-bound, box and middle-interval stages are not exercised by a failing control.
+Sanity: with c = 1 the formula reproduces W3's closed form (checked by hand by the second review;
+not in the script).
 - For the rest of the family (WITNESS only): W6 covers leading order, and W7 and W8 cover two
-  points, one on the circle and one off it. The review's float scan (ε ∈ [−2, 2], g ∈ [0.05, 3],
-  t ≤ 3) found no negative determinant. A proof over the whole family is not attempted.
+  points, one on the circle and one off it. The first review's float scan (ε ∈ [−2, 2],
+  g ∈ [0.05, 3], t ≤ 3; not committed) found no negative determinant. A proof over the whole family is not attempted.
 
 Within measure-and-feedback models of this kind, records correlated with both masses are
 *necessary*, by the local-record argument above (Miki et al. 2026, Regime II, state the same for
@@ -532,38 +537,51 @@ not.
   Zeno limit) gives the same 0.1036. Meanwhile G's coherence in its record basis falls as 1/γ:
   γ times that coherence is 1.01. So a mediator that is classical up to O(1/γ) still produces
   order-one entanglement, over times of order γ/g².
-- **With Y- or Z-basis records, it vanishes** (control; below 10⁻⁶ at γ = 256).
+- **With Y- or Z-basis records, it vanishes in the limit γ → ∞** (control; below 10⁻⁶ at
+  γ = 256). C3's printed 0 comes from a coarse time grid; on a fine grid the transient at
+  γ = 256 is about 6.5 × 10⁻¹⁰. W9 proves the Z-record case entangles at every finite γ.
 - **With commuting couplings, there is never any entanglement** (control; H = g(Z_A Z_G +
   Z_G Z_B) at γ ∈ {0, 4, 64}). These are Ganardi et al.'s "classical interactions".
-- **Mechanism (exact).** [Z_A Z_G, Y_G Z_B] = −2i Z_A X_G Z_B is a genuine three-body term that
-  no circuit of A–G and B–G steps contains. Its G-part, X_G, is diagonal in the X record basis,
-  so the Zeno projection keeps it, as an effective Z_A Z_B coupling controlled by G's classical
-  record. In the Y or Z basis it is off-diagonal and is projected out. The general mechanism,
+- **Mechanism.** The identity [Z_A Z_G, Y_G Z_B] = −2i Z_A X_G Z_B is exact: a genuine
+  three-body term that no circuit of A–G and B–G steps contains. Its G-part, X_G, is diagonal in
+  the X record basis, so the Zeno projection keeps it. *Interpretation*, not a computed
+  statement: it acts as an effective A–B interaction controlled by G's record. The computed
+  effective generator is the dissipator with jumps K = Z_A ∓ iZ_B (Proposition Z's form). In the Y or Z basis it is off-diagonal and is projected out. The general mechanism,
   Zeno dynamics and strong-damping limits, is known: Facchi & Pascazio, PRL 89, 080401 (2002);
   Burgarth, Facchi, Nakazato, Pascazio & Yuasa, Quantum 3, 152 (2019).
 
-**Proposition Z: a sufficient condition in the strong-monitoring limit.** PROVED, modulo the
-cited Zeno-limit theorem.
+**Proposition Z: a sufficient condition for the strong-monitoring limit object.** PROVED for the
+limit generator below. The step from that generator to the actual dynamics at large γ is cited
+or sketched, not proved here.
 
-*Setting.* G is monitored completely in a basis {|g⟩} at rate γ → ∞, with time rescaled so that
-the second-order effects stay finite. By the strong-damping limit (Burgarth et al. 2019), the
-dynamics on G-diagonal states then has the generator
+*Setting.* G is monitored completely in a basis {|g⟩} at rate γ, and we assume **P L₁ P = 0**:
+the couplings have no diagonal part in the record basis. This holds for C7 and for the threshold
+model, where T₀₁ and T₁₂ have zero diagonals. Rescaling time by γ, second-order adiabatic
+elimination gives, on G-diagonal states, the generator
 
-L_eff = P L₁ P + (2/γ_c) Σ_{g≠g′} D[K_{g′g} ⊗ |g′⟩⟨g|],  K_{g′g} = (H_AG + H_BG)_{g′g} = A_{g′g} + B_{g′g}.
+L_eff = (2/γ) Σ_{g≠g′} D[K_{g′g} ⊗ |g′⟩⟨g|],  K_{g′g} = (H_AG + H_BG)_{g′g} = A_{g′g} + B_{g′g}.
 
-This form is checked numerically for X, Y and Z records (C6, relative residual about 10⁻¹⁶).
+The algebraic form, including the extra P L₁ P term when it is nonzero, is checked numerically for
+X, Y and Z records (C6, relative residual about 10⁻¹⁶). C6 checks the algebra only. That L_eff
+approximates the true dynamics on times of order γ needs a second-order strong-damping result.
+Burgarth et al. (Quantum 3, 152 (2019)) give the first-order limit e^{tPL₁P}; for the
+second-order statement this note relies on the standard adiabatic-elimination argument, which is
+not proved here. When P L₁ P ≠ 0 the two time scales mix, and the slow limit involves a secular
+average. The proposition is not claimed in that case. (The second review checked that the qubit
+Z-record example still stays separable after secular averaging, but no general claim is made.)
 
 *Condition: no shared transitions.* For every g ≠ g′, A_{g′g} = 0 or B_{g′g} = 0. That is, no
 transition of G is driven by both A and B.
 
 *Claim.* Under this condition, ρ_AB stays separable.
 
-*Proof.* P L₁ P is a Hamiltonian Σ_g (A_gg + B_gg) ⊗ |g⟩⟨g|: local unitaries on A and on B,
-switched by the classical label g. Under the condition, each jump term applies a local operator
-(on A or on B) and updates g. Each term's semigroup preserves the closed set of
-classical-quantum separable states Σ_g p_g ρ_A^g ⊗ ρ_B^g ⊗ |g⟩⟨g|, because it is a local
-instrument with a classical record. The Lie–Trotter product formula for Lindbladians (finite
-dimensions), together with closedness of that set, carries this over to the sum. ∎
+*Proof.* Let 𝒞 = {Σ_g σ_g ⊗ |g⟩⟨g| : each σ_g a separable positive operator on A ⊗ B}, a
+closed convex cone. Under the condition, each jump operator K_{g′g} acts on A alone or on B
+alone. Then each term's semigroup maps 𝒞 into itself: its no-jump part is a local operator in
+each sector, and its jump part moves a local image into sector g′, adding a separable operator.
+(The set with a single product per sector, Σ_g p_g ρ_A^g ⊗ ρ_B^g ⊗ |g⟩⟨g|, is *not* invariant;
+an earlier version of this proof used it.) The Lie–Trotter product formula for Lindbladians
+(finite dimensions), together with closedness of 𝒞, carries this over to the sum. ∎
 
 *Checks.*
 - Converse witness: the qubit X-record case has a shared transition (+ ↔ − is driven by both
@@ -574,18 +592,24 @@ dimensions), together with closedness of that set, carries this over to the sum.
   level-basis records it gives 0 at γ = 64 and 256.
 
 This is the continuum counterpart of "complete records after every step". In the
-strong-monitoring limit, a G jump may be caused by A or by B, but never by both together.
+strong-monitoring limit, a G jump may be caused by A or by B, but never by both together. It is
+a statement about the limit object only. W9 and C9 show that the qubit Z-record model satisfies
+"no shared transitions" yet entangles at every finite γ. (That model has P L₁ P ≠ 0, so it is
+outside the restricted proposition anyway.)
 
 **Finite monitoring rates are model-dependent** (WITNESS, float; C8, C9). Proposition Z is a
 statement about the limit γ → ∞ only.
 
-- *Qutrit, disjoint transitions:* a finite threshold, γ_c ≈ 0.380 g (by bisection). Below it,
-  A and B entangle (minimum partial-transpose eigenvalue −1.4 × 10⁻² at γ = 0.30). Above it they
-  never do, including at early times: the minimum stays above −2 × 10⁻¹⁶, numerical zero, at
-  γ = 0.38, 0.4, 1, 4, 16 and 64.
+- *Qutrit, disjoint transitions:* a finite threshold, γ_c ≈ 0.3797 g. Here γ_c means
+  sup{γ : entangled at some t}; the value comes from a bisection in uncommitted scratch runs.
+  The second review's float runs agree: γ = 0.379 goes negative first at t ≈ 1.14, while
+  0.3797 and 0.38 never do. Below it, A and B entangle (minimum partial-transpose eigenvalue
+  −1.4 × 10⁻² at γ = 0.30). Above it they did not entangle in uncommitted scans at γ = 0.38, 0.4,
+  1, 4, 16 and 64, including early times (minimum above −2 × 10⁻¹⁶). The committed check C8
+  tests only γ = 0.30 and 0.40.
 - *Qubit, Z records* (also no shared transition; A's coupling is diagonal in the record basis):
-  no threshold up to γ = 64. A transient entanglement appears at early times, t ≲ 1/γ, before the
-  monitoring takes hold; the minimum eigenvalue at γ = 64 is −1.65 × 10⁻⁷. It vanishes only in
+  no threshold up to γ = 64. A transient entanglement appears at early times: at γ = 64 the
+  minimum is near γt ≈ 2.75 and it stays negative up to γt ≈ 3.7; the minimum eigenvalue at γ = 64 is −1.65 × 10⁻⁷. It vanishes only in
   the limit.
 
 **Why the two models differ at early times (PROVED, exact short-time expansion; W9, W10).**
@@ -598,31 +622,42 @@ Expanding ρ(t) = Σ tⁿ Lⁿρ₀/n! exactly through t¹⁰ with γ symbolic g
   γ > 0 A and B start out separable, and whatever entanglement exists below γ_c appears only at
   later times. Control: at γ = 0 the t¹⁰ coefficient is −120/9720 < 0, entangling.
 
-Which comes first, the entangling order or the monitoring order, decides exactly whether there
-are early transients.
+In these two models, which comes first, the entangling order or the monitoring order, decides
+whether there are early transients. No general claim is made.
 
 **Threshold, lower side rigorous** ([`mediator_threshold_cert.py`](mediator_threshold_cert.py)).
 At γ = 379/1000 and t = 117/100, the exact rational series for ρ(t), summed to order 45, gives
 det ρ_AB^{T_B} = −3.083 × 10⁻⁶. A rigorous bound on the remainder moves it by at most
 9.9 × 10⁻¹². So A and B are provably entangled at γ = 0.379, and **γ_c > 0.379**. Control: at
-γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The upper side (no
-entanglement at any time for γ ≳ 0.380) is still the floating-point result C8.
+γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The remainder uses the
+closed bound x^{N+1}/(N+1)!·(N+2)/(N+2−x). Separability for all time is proved separately at
+γ = 0.4 and γ = 1 (below).
 
 **Threshold, upper side at γ = 1: PROVED (computer-assisted;
 [`mediator_threshold_upper.py`](mediator_threshold_upper.py)).** At γ = 1, ρ_AB(t) is
 separable for **all** t > 0. The time axis splits into three pieces:
 - **(0, ½]:** the exact determinant of the order-120 Taylor polynomial. Its first nonzero
-  coefficient is 4γ/135 at t⁹. The remainder is bounded rigorously, using ‖L‖ ≤ 2‖H‖ + γ ≤ 5.
+  coefficient is 4γ/135 at t⁹. The remainder is bounded rigorously, using ‖L‖ ≤ 2‖H‖ + γ = 4 + γ.
 - **[½, 5]:** 868 grid points, each with an interval LDLᵀ certificate of PT(t_j) − c_j I ≻ 0,
-  stepped using Weyl's inequality and the Lipschitz bound ‖ρ̇‖_F ≤ 5.
+  stepped using Weyl's inequality and the Lipschitz bound ‖ρ̇‖_F ≤ 4 + γ.
 - **[5, ∞):** the generator is non-expanding in Frobenius norm and ρ_∞ is a fixed point.
   ρ_∞^{T_B} = I/4 + (J − I)/36 exactly, with eigenvalues 2/9 (three times) and 1/3; exact
   Sylvester minors certify it is above I/5; and √3·‖ρ(5) − ρ_∞‖_F ≤ 0.079 < 1/5.
 
-Control: the same certifier at γ = 3/10, which is below the threshold and entangling, fails near
-t ≈ 0.753, where the margin vanishes. Rigour note: the series tails are evaluated in 60-digit
-floating point, not interval arithmetic. They are about 10⁻³², more than 25 orders of magnitude
-below the margins they protect.
+Controls, all of which must and do fail:
+- the same certifier at γ = 3/10, below the threshold and entangling, fails at the grid stage near
+  t ≈ 0.753 (float shows entanglement first at t ≈ 0.7545);
+- a short window T = 2 fails the long-time contraction margin;
+- the steady-state check with m = 1/4 > 2/9 fails its Sylvester minors.
+
+The det stage on (0, ½] has no failing control of its own.
+
+Rigour notes:
+- The series tails use the closed bound x^{N+1}/(N+1)!·(N+2)/(N+2−x). (The first version used
+  mpmath.nsum, a heuristic summation; the second review checked that its values were below the
+  closed bound.)
+- Scalar margin comparisons use 60-digit floating point without directed rounding. The margins
+  exceed rounding by tens of orders of magnitude.
 
 **Also at γ = 2/5: PROVED.** The same script, run as
 `python mediator_threshold_upper.py 2/5 12 300` (window T = 12, series order 300, about 13
@@ -635,9 +670,12 @@ minutes), certifies separability for all t > 0:
 Raw output: `research/2026-12-gravity-ideas/results/mediator_threshold_upper_gamma0.4.txt`.
 The run is too slow for the default suite, which certifies γ = 1 and runs the control.
 
-So the threshold is now bracketed rigorously: **entangled at γ = 0.379, separable for all time
-at γ = 0.4 and γ = 1**. The location γ_c ≈ 0.380 and separability on (0.380, 1) remain
-floating-point results.
+So, rigorously: **γ_c > 0.379**, and the model is **separable for all time at γ = 0.4 and at
+γ = 1**. This is not yet a rigorous bracket of a threshold. That needs separability for *every*
+γ ≥ 0.4 (only two points are proved), or a proof that the set of separable γ is upward-closed
+(monotonicity in γ), which is not shown. γ_c ≈ 0.3797 remains a floating-point estimate. The raw
+output file for γ = 0.4 was produced before a label fix: it prints "tau(5)", but the value shown
+is τ(12).
 
 *Earlier attempt at the upper side, a dead end (kept for the record).* Z_A and Z_B are conserved, so ρ_AB = I/4 + E, and
 ‖E‖_F < 1/4 would certify separability. Each coherence is the trace of a 9 × 9 G-sector block
@@ -656,7 +694,8 @@ done. *Scoping numbers for that proof* (γ = 1, float):
 
 So the late-time part should follow from an exact kernel projector plus a rational Lyapunov
 certificate for decay at rate ≈ ½. The early part is W10's series. Only the middle window needs
-interval stepping. This looks like a bounded computer-assisted proof, not attempted here.
+interval stepping. (This was later done by a different route, without the Lyapunov step; see
+the upper-side certificate above.)
 
 An early run of the threshold search skipped the first ten time steps and wrongly reported a
 threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit

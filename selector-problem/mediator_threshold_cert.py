@@ -13,8 +13,9 @@ entangled (det rho^{T_B} < 0 <=> entangled for two qubits; Augusiak et al. 2008)
 
   T1  gamma = 379/1000, t* = 117/100: certified entangled  => gamma_c > 0.379
   T2  control gamma = 2/5 at the same t*: NOT certified (det > 0 there)
-The upper side (no entanglement for gamma >= ~0.380 at all times) remains a float
-result (i67_mediator_zeno.py, C8).
+Here gamma_c means sup{gamma : rho_AB(t) entangled for some t}; T1 gives gamma_c > 0.379.
+Separability for all t is proved at gamma = 2/5 and gamma = 1 (mediator_threshold_upper.py);
+monotonicity in gamma is not shown, so this is not a full bracket of a threshold.
 """
 import sys
 from fractions import Fraction as F
@@ -99,7 +100,8 @@ def certify_entangled(gam, tstar, N=45):
     HF2=sum(x[0]**2+x[1]**2 for row in H for x in row)
     Lb=2*mpmath.sqrt(mpmath.mpf(HF2.numerator)/HF2.denominator)+mpmath.mpf(gam.numerator)/gam.denominator
     xm=Lb*mpmath.mpf(tstar.numerator)/tstar.denominator
-    tail=mpmath.nsum(lambda n: xm**n/mpmath.factorial(n),[N+1,mpmath.inf])
+    assert xm < N + 2
+    tail=xm**(N+1)/mpmath.factorial(N+1)*(N+2)/(N+2-xm)   # closed upper bound on sum_{n>N} xm^n/n!
     eps=12*tail
     A2=sum(x[0]**2+x[1]**2 for row in PT for x in row); A=mpmath.sqrt(mpmath.mpf(A2.numerator)/A2.denominator)
     ddet=(A+eps)**4-A**4

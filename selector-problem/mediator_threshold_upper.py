@@ -20,9 +20,12 @@ Claim (gamma = 1): rho_AB(t) is separable for ALL t > 0.  Three pieces:
              Sylvester minors; sqrt3 * (||S_N(5) - rho_inf||_F + tau(5)) = 0.079 < 1/5.
 Control: the same certifier at gamma = 3/10 (below the threshold, entangling) must FAIL; it stops
 near t ~ 0.753, where the margin vanishes.
-Rigour notes: the tail sums tau() are evaluated with mpmath.nsum at 60 digits (not interval);
-their values (about 1e-32) are smaller than the margins they protect by more than 25 orders of
-magnitude. Grid-point float eigenvalues only choose c_j; the certificate is the interval LDL^T.
+Rigour notes: ||L|| <= 4 + gamma is used throughout (tail, grid Lipschitz). The tail uses the
+closed bound x^{N+1}/(N+1)! (N+2)/(N+2-x). Scalar margin comparisons use 60-digit mpf
+without directed rounding; the margins exceed rounding by tens of orders of magnitude.
+Grid-point float eigenvalues only choose c_j; the certificate is the interval LDL^T.
+Controls (driver mode): gamma = 3/10 must fail (grid stage); a short window T = 2 must fail the
+long-time contraction margin; and the steady-state check with m = 1/4 (> 2/9) must fail.
 
 Run with no argument: certify gamma = 1 (must pass) and run the gamma = 3/10 control (must fail).
 """
@@ -33,8 +36,13 @@ if len(_sys.argv) == 1:
     r = subprocess.run([_sys.executable, __file__, "3/10"], capture_output=True, text=True)
     ok2 = r.returncode != 0 and "FAILED" in r.stdout
     print("control gamma=3/10:", (r.stdout.strip().splitlines() or ["(no output)"])[-1])
-    print("mediator_threshold_upper:", "ALL PASS" if (ok1 and ok2) else "FAILURES")
-    _sys.exit(0 if (ok1 and ok2) else 1)
+    r3 = subprocess.run([_sys.executable, __file__, "1", "2", "120"], capture_output=True, text=True)
+    ok3 = r3.returncode != 0 and "sqrt3 *" in r3.stdout and "CERTIFIED" not in r3.stdout
+    print("control window T=2:", [l for l in r3.stdout.splitlines() if "sqrt3 *" in l][-1:] or "(no output)",
+          "-> fails as required" if ok3 else "-> DID NOT FAIL")
+    allok = ok1 and ok2 and ok3
+    print("mediator_threshold_upper:", "ALL PASS" if allok else "FAILURES")
+    _sys.exit(0 if allok else 1)
 
 from fractions import Fraction as F
 import itertools, time, sys
@@ -150,10 +158,15 @@ mpmath.mp.dps = 60
 iv.dps = 60
 
 
+LB = mpf(4) + mpf(GAM.numerator) / GAM.denominator   # ||L||_{F->F} <= 2||H||_op + gamma, ||H||_op <= 2
+
+
 def tau(t):
-    """||rho(t) - S_N(t)||_F <= sum_{n>N} (5t)^n/n!   (||L|| <= 2||H|| + gamma <= 5, ||rho0||_F = 1)"""
-    x = mpf(5) * t
-    return mpmath.nsum(lambda n: x ** n / mpmath.factorial(n), [N + 1, mpmath.inf])
+    """||rho(t) - S_N(t)||_F <= sum_{n>N} x^n/n!, x = LB t (||rho0||_F = 1).
+    Closed upper bound: x^{N+1}/(N+1)! * (N+2)/(N+2-x), valid for x < N+2."""
+    x = LB * t
+    assert x < N + 2, "series order too small for this window"
+    return x ** (N + 1) / mpmath.factorial(N + 1) * (N + 2) / (N + 2 - x)
 
 
 def ddet_bound(t):
@@ -263,7 +276,7 @@ while t < fr(TMAX):
         print("FAILED at t =", float(t), "lam_float", lam)
         sys.exit(1)
     slack = c - SQ3 * TAU5
-    h = slack / (SQ3 * 5) * mpf("0.999")
+    h = slack / (SQ3 * LB) * mpf("0.999")
     if h < mpf("1e-6"):
         print("FAILED: margin vanishes near t =", float(t), "lam", lam); sys.exit(1)
     t = t + h
@@ -305,6 +318,9 @@ minors = [sp.nsimplify(sp.simplify(Msh[:k, :k].det())) for k in range(1, 5)]
 print("PT_inf:", PTinf.tolist())
 print("leading minors of PT_inf - I/5:", minors)
 assert all(sp.im(mn) == 0 and mn > 0 for mn in minors)
+minors_ctrl = [sp.nsimplify(sp.simplify((PTinf - sp.Rational(1, 4) * sp.eye(4))[:k, :k].det())) for k in range(1, 5)]
+assert not all(sp.im(mn) == 0 and mn > 0 for mn in minors_ctrl), "control m = 1/4 should fail"
+print("control: PT_inf - I/4 not positive definite (minors %s)" % minors_ctrl)
 
 diff2 = F(0)
 for key in keys:

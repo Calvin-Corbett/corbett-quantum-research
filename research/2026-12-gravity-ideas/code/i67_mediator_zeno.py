@@ -127,7 +127,7 @@ for gam in (0.0, 4.0, 64.0):
     ok &= m < 1e-9
 
 # C6  Structure of the Zeno-limit generator. On G-diagonal states it equals
-#     P L1 P + (2/gamma_c) sum_{g != g'} D[K_{g'g} (x) |g'><g|],  K_{g'g} = (H in record basis)_{g'g}
+#     P L1 P + (2/gamma) sum_{g != g'} D[K_{g'g} (x) |g'><g|],  K_{g'g} = (H in record basis)_{g'g}
 #     = A_{g'g} + B_{g'g}. Checked for X, Y, Z records (relative residual < 1e-10).
 def Dm(C):
     d = C.shape[0]
