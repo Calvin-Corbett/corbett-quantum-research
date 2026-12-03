@@ -65,7 +65,7 @@ which named this as the single best next step. Checks:
      limit-to-dynamics step is not proved here (SKETCH for that step).
    - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
-     entanglement at γ = 0.3796 and separability for all time at γ = 0.385, 0.4 and 1 are all
+     entanglement at γ = 0.3796 and separability for all time at γ = 0.381, 0.385, 0.4 and 1 are all
      PROVED (computer-assisted). Monotonicity in γ is not shown, so these are proved points,
      not a proved bracket.
    - A necessary-and-sufficient condition is open.
@@ -682,15 +682,23 @@ The m = 1/4 control fails as required. Raw output:
 `results/mediator_threshold_upper_gamma0.385.txt`. At this γ the exact rationals exceed Python's
 default 4300-digit string limit, so the script now lifts it.
 
+**And at γ = 381/1000 = 0.381: PROVED**, 0.0014 above the float estimate. The command is
+`python mediator_threshold_upper.py 381/1000 12 300` and the run takes about 46 minutes:
+- 8381 interval grid points on [½, 12];
+- contraction margin 0.099 < 1/5 after that.
+
+The m = 1/4 control fails as required. Raw output:
+`results/mediator_threshold_upper_gamma0.381.txt`.
+
 Raw output: `research/2026-12-gravity-ideas/results/mediator_threshold_upper_gamma0.4.txt`.
 The run is too slow for the default suite, which certifies γ = 1 and runs the control.
 
 (C10, a float scan over 18 values of γ in [0.38, 8], supports upward-closure but does not
 prove it.)
 
-So, rigorously: **γ_c > 0.3796**, and the model is **separable for all time at γ = 0.385, 0.4
+So, rigorously: **γ_c > 0.3796**, and the model is **separable for all time at γ = 0.381, 0.385, 0.4
 and 1**. This is not yet a rigorous bracket of a threshold. That needs separability for *every*
-γ ≥ 0.385 (only three points are proved), or a proof that the set of separable γ is upward-closed
+γ ≥ 0.381 (only four points are proved), or a proof that the set of separable γ is upward-closed
 (monotonicity in γ), which is not shown. γ_c ≈ 0.37965 remains a floating-point estimate. The raw
 output file for γ = 0.4 was produced before a label fix: it prints "tau(5)", but the value shown
 is τ(12).
