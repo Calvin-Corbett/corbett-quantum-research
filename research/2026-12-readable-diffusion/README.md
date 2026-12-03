@@ -220,4 +220,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Two noncommuting readouts on a single homodyne current](selector-switched-noncommuting-homodyne.md) gives a quantitative instrument limit with feedback at completed cycles. Signed slot readouts converge to simultaneous $X,Z$ monitoring. Unsigned cycle totals retain exactly the vacuum law and give no information about the qubit output.
 
+[Position and momentum on a switched homodyne field](selector-switched-canonical-homodyne.md) proves convergence of the full oscillator instrument uniformly over input states and cycle-boundary feedback. Perfect unsigned modes give vacuum reports. At nonzero leakage, a finite energy bound restores uniform readout accuracy.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
