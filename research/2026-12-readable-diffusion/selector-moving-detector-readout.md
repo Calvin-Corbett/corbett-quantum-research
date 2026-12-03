@@ -15,6 +15,8 @@ The denominator accounts for the time the packet had already been propagating be
 
 With subexponential total action, every such moving-region protocol has limiting equal-prior label error at least $q_J/2$ and limiting full half-diamond error at least $\mathcal F(q_J)$, the [static two-mode optimum](selector-ballistic-instrument.md#the-exact-static-optimization). With a sufficiently large action allowance of order $L/R_L$ both bounds are attainable in the limit. The model permits supported finite-rank controls on the local one-excitation modes and imposes no independent peak bound.
 
+[The control-action threshold](selector-moving-action-threshold.md) reduces the sufficient action to order $\sqrt{L/R_L}$ for fixed tolerance and shows that smaller order yields only an input-independent mark.
+
 ## Velocities missed throughout the trajectory
 
 Take compact momentum windows on which the group velocities lie strictly above or strictly below $J$. Construct a normalized outgoing mode from the corresponding components of $w$ using the Gaussian smoothing of the [outgoing-mode comparison](selector-outgoing-mode-bound.md#a-mode-with-exponentially-small-later-overlap-with-the-detector). At a detector point $x$ and time $t$, the free propagation age is $\tau=L+t$. The ray $x/\tau$ differs from $\xi(t/L)$ by at most $R_L/L$. Consequently the chosen velocity windows have a fixed positive margin from all such rays for large $L$.
