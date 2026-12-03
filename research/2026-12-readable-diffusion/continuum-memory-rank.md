@@ -1192,3 +1192,22 @@ $$
 \right)-1.
 $$
 This gives a continuously tunable family of hidden refinements, with the same public instrument and different record-assisted continuations. It also shows that the extra dephasing inferred from the public instrument cannot determine how much hidden sector information was created, even when the record has a causal construction compatible with every reporting refinement.
+
+## 68. The sharp two-sector tradeoff at a fixed public waveform
+
+Condition on a public waveform with positive likelihood in each of two sectors. Divide the two-sector Choi matrix of Section 65 by the respective square roots of those likelihoods on the two sides. The normalized matrix has diagonal entries one and off-diagonal entry $z$ with modulus $c\in[0,1]$. A compatible terminal mark splits it into positive matrices
+$$
+G_\ell=\begin{pmatrix}p_{0\ell}&z_\ell\\\overline{z_\ell}&p_{1\ell}\end{pmatrix},
+\qquad
+\sum_\ell p_{0\ell}=\sum_\ell p_{1\ell}=1,\qquad
+\sum_\ell z_\ell=z .
+$$
+Use equal conditional priors to quantify just the mark's extra sector information, and set $d=\tfrac12\sum_\ell|p_{0\ell}-p_{1\ell}|$. Let $v=\sum_\ell|z_\ell|$ be the normalized coherence recoverable by correcting the separate phase in each mark branch and then averaging. This correction is allowed to depend on the mark. The classical fidelity of the mark probabilities bounds $v$ because positivity gives $|z_\ell|\le\sqrt{p_{0\ell}p_{1\ell}}$. Applying Cauchy–Schwarz to the product $|\sqrt{p_{0\ell}}-\sqrt{p_{1\ell}}|(\sqrt{p_{0\ell}}+\sqrt{p_{1\ell}})$ yields the exact necessary region
+$$
+c\le v,\qquad d^2+v^2\le1 .
+$$
+The lower inequality is the triangle inequality applied to the uncorrected coherence. The upper is a conditional refinement version of the established [visibility and which-way information inequality](https://doi.org/10.1103/PhysRevLett.77.2154).
+
+Every point in that region is attained at the level of the two-sector instrument by a two-valued mark. Choose symmetric mark probabilities $p_{0,\pm}=(1\pm d)/2$ and $p_{1,\pm}=(1\mp d)/2$. Choose the two coherence terms to have modulus $v/2$, phases symmetric about the phase of $z$, and sum $z$, which is possible because $c\le v$. Their respective positivity bounds are $\sqrt{1-d^2}/2$, exactly the required upper inequality. Multiplying back by the sector likelihood factors gives a CP split of the original two-sector matrix. Such a split is implementable by a terminal measurement on the conditional meter vectors as in Section 65, with an arbitrary effect extension off that span. The construction can use a measurable waveform-dependent choice of the probabilities and phases. It does not guarantee a geographically local or early-time implementation.
+
+Thus at fixed public waveform the maximum possible hidden distinguishability is $\sqrt{1-c^2}$, and maximal distinguishability leaves no room to recover coherence above $c$. At the other extreme, a mark with zero sector information can permit recovery all the way to $v=1$. This is the sharp constraint imposed by preserving the public instrument, separate from any restrictions imposed by a particular hidden Gaussian refinement or an adapted local reader.
