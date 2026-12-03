@@ -11,9 +11,10 @@ rigorous Frobenius tail bound (||L|| <= 2||H||_F + gamma), propagated to the 4x4
 transpose by (||A||+eps)^4 - ||A||^4. If det(partial sum) + bound < 0, rho_AB(t*) is
 entangled (det rho^{T_B} < 0 <=> entangled for two qubits; Augusiak et al. 2008).
 
-  T1  gamma = 379/1000, t* = 117/100: certified entangled  => gamma_c > 0.379
+  T1  gamma = 3796/10000, t* = 117/100: certified entangled  => gamma_c > 0.3796
+      (an earlier version certified gamma = 0.379; superseded)
   T2  control gamma = 2/5 at the same t*: NOT certified (det > 0 there)
-Here gamma_c means sup{gamma : rho_AB(t) entangled for some t}; T1 gives gamma_c > 0.379.
+Here gamma_c means sup{gamma : rho_AB(t) entangled for some t}; T1 gives gamma_c > 0.3796.
 Separability for all t is proved at gamma = 2/5 and gamma = 1 (mediator_threshold_upper.py);
 monotonicity in gamma is not shown, so this is not a full bracket of a threshold.
 """
@@ -110,9 +111,9 @@ def certify_entangled(gam, tstar, N=45):
 
 
 if __name__ == "__main__":
-    D1, b1, ok1 = certify_entangled(F(379, 1000), F(117, 100))
+    D1, b1, ok1 = certify_entangled(F(3796, 10000), F(117, 100))
     D2, b2, ok2 = certify_entangled(F(2, 5), F(117, 100))
-    print("T1  gamma=0.379 t*=1.17: det(partial sum) = %.6e, bound %.2e, certified entangled: %s"
+    print("T1  gamma=0.3796 t*=1.17: det(partial sum) = %.6e, bound %.2e, certified entangled: %s"
           % (float(D1), float(b1), ok1))
     print("T2  control gamma=0.4  t*=1.17: det(partial sum) = %.6e, certified: %s (must be False)"
           % (float(D2), ok2))

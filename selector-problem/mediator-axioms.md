@@ -65,7 +65,7 @@ which named this as the single best next step. Checks:
      limit-to-dynamics step is not proved here (SKETCH for that step).
    - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
-     entanglement at γ = 0.379 and separability for all time at γ = 0.385, 0.4 and 1 are all
+     entanglement at γ = 0.3796 and separability for all time at γ = 0.385, 0.4 and 1 are all
      PROVED (computer-assisted). Monotonicity in γ is not shown, so these are proved points,
      not a proved bracket.
    - A necessary-and-sufficient condition is open.
@@ -629,9 +629,11 @@ In these two models, which comes first, the entangling order or the monitoring o
 whether there are early transients. No general claim is made.
 
 **Threshold, lower side rigorous** ([`mediator_threshold_cert.py`](mediator_threshold_cert.py)).
-At γ = 379/1000 and t = 117/100, the exact rational series for ρ(t), summed to order 45, gives
-det ρ_AB^{T_B} = −3.083 × 10⁻⁶. A rigorous bound on the remainder moves it by at most
-9.9 × 10⁻¹². So A and B are provably entangled at γ = 0.379, and **γ_c > 0.379**. Control: at
+At γ = 3796/10000 and t = 117/100, the exact rational series for ρ(t), summed to order 45, gives
+det ρ_AB^{T_B} = −2.451 × 10⁻⁷. A rigorous bound on the remainder moves it by at most
+9.9 × 10⁻¹². So A and B are provably entangled at γ = 0.3796, and **γ_c > 0.3796**, within
+0.00005 of the float estimate 0.37965. (A first version certified γ = 0.379, with det
+−3.083 × 10⁻⁶; that is superseded.) Control: at
 γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The remainder uses the
 closed bound x^{N+1}/(N+1)!·(N+2)/(N+2−x). Separability for all time is proved separately at
 γ = 0.4 and γ = 1 (below).
@@ -686,10 +688,10 @@ The run is too slow for the default suite, which certifies γ = 1 and runs the c
 (C10, a float scan over 18 values of γ in [0.38, 8], supports upward-closure but does not
 prove it.)
 
-So, rigorously: **γ_c > 0.379**, and the model is **separable for all time at γ = 0.385, 0.4
+So, rigorously: **γ_c > 0.3796**, and the model is **separable for all time at γ = 0.385, 0.4
 and 1**. This is not yet a rigorous bracket of a threshold. That needs separability for *every*
 γ ≥ 0.385 (only three points are proved), or a proof that the set of separable γ is upward-closed
-(monotonicity in γ), which is not shown. γ_c ≈ 0.3797 remains a floating-point estimate. The raw
+(monotonicity in γ), which is not shown. γ_c ≈ 0.37965 remains a floating-point estimate. The raw
 output file for γ = 0.4 was produced before a label fix: it prints "tau(5)", but the value shown
 is τ(12).
 
