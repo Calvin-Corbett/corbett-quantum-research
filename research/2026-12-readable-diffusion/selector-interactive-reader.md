@@ -65,3 +65,5 @@ $$
 The new protocol reduces the cost whenever the smaller occupation probability exceeds $1/3$, including $p=q=1/2$. The [certified lower bounds](selector-ppt-relaxation.md#a-certified-numerical-lower-bound) at the balanced cut still leave a gap to this upper bound.
 
 This is a reader at a specified cut of the continuously transported mode. In the branch with a reply, the stated ordering requires Alice's message to reach Bob and Bob's sign to reach Alice before she produces the mark. With distance $d$ and signalling speed at most $c$, that branch takes at least $2d/c$ from Alice's first readout, plus local operation time. The local bath modes must remain available over the relevant readout and correction windows. In the continuously moving model this condition requires a physical way to keep or track those modes during the delayed readout.
+
+The [two-site delayed construction](selector-delayed-moving-reader.md) gives bounded local loading and release pulses with the bath hopping active. When the hopping participates directly in the readout, it also gives an exact single-pointer reader with zero shared entanglement.
