@@ -71,3 +71,30 @@ $$
 This is a sufficient rate for this regular class. It is not an optimality assertion. It applies to the common path extension described in section 2. On a physical finite grid, only events defined on data actually returned by the grid are directly accessible.
 
 **Why bounded feedback alone gives no uniform rate.** For $T=1$ and any dyadic grid with $n\ge2$ and $h=1/n$, take $L=0$ and use the Wiener record without signal. Let $b$ be the sign of the bridge midpoint deviation $Y_{h/2}-Y_h/2$. By the end of the first cell it is available to the continuous controller. It is a fair bit independent of every sample on the chosen grid, including all samples after the first cell. Apply $H_t=b(\pi/2)Z$ from time $1/2$ to time $1$, starting the qubit in $|+\rangle$. The integrated rotation is $b(\pi/4)Z$, so the final states for the two signs are orthogonal $Y$ eigenstates. A tester comparing the final qubit with the sign from the full record succeeds with probability one. Any grid-only controller with independent internal randomness produces a final state independent of $b$ on the common reference extension, so its success on that same comparison is one half. There is an order-one difference on a joint record-and-system test even though the Hamiltonian norm is uniformly bounded over the examples. A finer grid eventually sees the midpoint for any **fixed** policy in this family. The obstruction is uniform over all bounded predictable policies, since the test policy changes with the grid spacing.
+
+## 6. Stopping with noncommuting feedback
+
+The [first-passage example](first-passage-record.md) used a constant monitoring operator before the trigger. The same event and finite-resolution instrument limit also work for the bounded predictable $H_t,L_t$ of section 4, without commutation between the operators or a memoryless reduced system. The coefficients may depend on the observed prefix until stopping. The finite experiment considered here stops the monitor at the first passage of a fixed positive level, applies a fixed unitary depending continuously on the hit time, and has a fixed deadline. It keeps a separate no-hit outcome.
+
+**Continuous interpolation of the CP split.** The split update of section 2 has an exact Itô interpolation. Given the sampled prefix, its cell matrices $H_k^h,L_k^h$ are fixed. For $u\in[0,h]$, define $U_u=\exp(-iH_k^hu)$ and interpolate the step by
+
+$$
+G_k(u)=U_u\exp\big(L_k^h(Y_{t_k+u}-Y_{t_k})-(L_k^h)^2u\big).
+$$
+
+The product rule gives a linear Itô equation with Hamiltonian $H_k^h$ and monitoring matrix $\widehat L_{t_k+u}=U_u L_k^h U_u^\dagger$. Its drift is exactly $-iH_k^h-\widehat L_{t_k+u}^2/2$. The endpoint equals the CP split update, and $\|\widehat L_{t_k+u}-L_k^h\|\le2\|H_k^h\|\|L_k^h\|h$. Thus the interpolated process solves an Itô equation with predictable bounded coefficients, and the rotated coefficients converge in the same $L^4(dt\,d\mathbb P_0)$ norm as the sampled coefficients in section 4. For this one-current self-adjoint split, the extra coefficient error from splitting is $O(h)$. This interpolation lives on the common reference space. A physical grid controller need not see intra-cell Wiener values.
+
+Using the integral difference equation, Doob's $L^2$ estimate for the stochastic integral and Grönwall's inequality gives $\mathbb E_0\sup_{t\le T}\|K^h_t-K_t\|^2\to0$. Indeed the inhomogeneous terms are controlled by the integrated squared coefficient differences times $\|K_t\|^2$. These tend to zero by Cauchy–Schwarz and the bounded fourth moments of the exact process. Standard moment estimates for bounded matrix coefficients also give a uniform fourth moment of the time supremum for the exact and interpolated processes. This provides a direct stability proof in place of invoking endpoint Euler convergence. It uses the usual composition of exactly solvable stochastic flows, as in [Misawa, A Lie Algebraic Approach to Numerical Integration of Stochastic Differential Equations](https://doi.org/10.1137/S106482750037024X).
+
+**Stop the instrument as well as observing the time.** Under the reference law the online and sampled times $\tau\wedge T,\tau_h\wedge T$ converge almost surely, with eventual agreement of the hit flag as in section 2 of the first-passage note. Those statements are about the common reference path, so they do not require that the physical observation has constant drift. Prefixes before the trigger follow the chosen feedback rule. The physical conditional operations are obtained by weighting the stopped Kraus maps, rather than comparing conditional drifts under two different physical measures.
+
+The split interpolation and path continuity give
+
+$$
+K^h_{\tau_h\wedge T}\ \longrightarrow\ K_{\tau\wedge T}
+\quad\text{in reference mean square}.
+$$
+
+For the part attributable to the differing evaluation times, continuity gives almost-sure convergence and the time-supremum moment bound gives uniform integrability. Boundedness and continuity of the applied hit unitary, together with eventual agreement of the hit flag, preserve the mean-square limit after the terminal correction. Optional stopping of $K_t^\dagger K_t$ and of its grid counterpart normalizes the respective CP instruments. The trace-norm inequality in section 2 proves convergence with a reference retained, uniformly over common path events, and convergence for fixed timestamp bins with boundaries of zero reference first-passage probability. Exact reported timestamp laws remain subject to the support distinction in the first-passage note.
+
+This extends the online-reader construction to feedback and noncommuting system–memory interactions before a record-defined stopping event. It does not give the sharp square-root rate from the constant-coefficient example for an arbitrary predictable policy, and it still presupposes an accessible emitted record.
