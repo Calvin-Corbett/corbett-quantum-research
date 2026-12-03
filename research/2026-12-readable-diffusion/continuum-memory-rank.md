@@ -1899,3 +1899,41 @@ $$
 0\le a_i\le1,\qquad (1-a_1)(1-a_2)\ge\kappa^2.
 $$
 The best equal fraction at the two sites is $1-|\kappa|$. When $|\kappa|=1$ and both responses are nonzero, neither site has a positive initial rate for an exact label, even though the individual changes of the hidden waveform are nonzero. At $\kappa=0$ the clocks of Section 101 are recovered. With two positive rates, the displayed construction declares both sectors through $t$ with probability $(1-e^{-t a_1 g_1})(1-e^{-t a_2 g_2})$ in every prepared joint sector. Each label can be used locally at its own click, and the full pair is available when the records can be compared.
+
+## 103. What the original hidden field can disclose without changing the detector
+
+Section 102 replaces the hidden part of the public instrument with local click channels and shared phases. Here keep the original four-channel squeezed detector of Section 47, with the fixed reported directions and $0<r<1/\sqrt2$ from Section 69. Only the emitted detector modes can be read. The system probes and their couplings stay fixed. A declaration must be error-free with both possible probe values allowed.
+
+### One receiving site with no hidden message
+
+At a fixed finite horizon $t>0$, condition on the entire public waveform at both sites. In the normalized increment coordinates of Section 69 the two constant temporal hidden modes are in a pure real Gaussian state with mean $m=HC^{-1}(y-tx)$ and position covariance $tS$, with $C=I+rJ$, $H=rJ$, and $S=(1-2r^2)C^{-1}$. The other temporal modes factor and have the same state for every sector at this public waveform. The reduced state of either constant hidden mode is **faithful**, meaning its density operator has zero kernel.
+
+To see this for Bob, trace Alice's mode in its position representation. This is a mixture over her position $a$ of pure Gaussian wavefunctions of a common width and means
+$$
+m_B+(S_{BA}/S_{AA})(a-m_A)=m_B-r(a-m_A).
+$$
+The mixing density has full support and the translation slope is nonzero. Translates of one such wavefunction span a dense subspace: its Fourier transform is a nonvanishing Gaussian. An effect of zero probability under the mixture has to annihilate almost every translate by positivity, hence all translates by continuity, and is zero. The argument for Alice exchanges the sites. Adding the common auxiliary modes preserves this conclusion for probabilities, since any effect on the signal mode and the common state induces a positive effect on the signal mode alone.
+
+The public path laws have positive likelihood under every sector at finite time. Therefore for any decision event obtained from the public path and just one site's hidden field, probability zero in one sector implies probability zero in every sector. This includes arbitrary local POVMs and read-only causal measurements on the outgoing modes. A declaration at a finite stopping time would give a conclusive event by some deterministic integer time with positive probability, so the same result excludes it. In this detector the restriction to one site's hidden field alone eliminates every positive-probability exact declaration, including declarations of that site's own probe value.
+
+### A real homodyne message certifies a local probe value at the other site
+
+Let Alice homodyne her constant temporal hidden mode and send the single real number $y_A-a$ to Bob. From the same conditional normal formula, and using $m_B+r m_A=r(y_A-tx_A)$, Bob's conditional wavefunctions are pure with position variance $t(1-2r^2)$ and mean
+$$
+r(y_A-a-tx_A).
+$$
+After removing the known offset, they depend on Alice's probe value alone for both values of Bob's probe. For Alice's two values separated by $\Delta x_A$, their overlap is $e^{-\gamma_A t}$ with
+$$
+\gamma_A=\frac{r^2(\Delta x_A)^2}{8(1-2r^2)}.
+$$
+A symmetric unambiguous binary measurement has success probability $1-e^{-\gamma_A t}$ on either value and otherwise reports inconclusive. For example, on the span of the two wavefunctions, use the effects proportional to projectors onto the two opposite-state orthogonal vectors, with common weight $1/(1+e^{-\gamma_A t})$. This conditional optical receiver is an example of unambiguous discrimination by local operations with communication. [Ji, Cao and Ying](https://arxiv.org/abs/quant-ph/0407120).
+
+Discarding the additional readout leaves every public CP map unchanged, since the protocol measures only hidden outgoing field modes. Its first-order probability $\gamma_A t$ attains the single-target slope of Section 102 for the original hidden matrix. Indeed the Schur complement of the other site's response in $D_{\rm hid}=\frac{r^2}{1-2r^2}C^{-1}$ is $\frac{r^2}{1-2r^2}$ before multiplying by the squared probe gap. Disjoint fixed-probe reporting intervals give another exact check. The first successful interval has the probabilities of an exponential clock of rate $\gamma_A$ rounded up to the reporting cuts, since the conditional failure in each fresh interval is $e^{-\gamma_A h}$ in either sector. The announced mark is at Bob after receiving the message and measuring. The bin law alone gives no disclosure time within the measured interval and no immediate read at Alice.
+
+### Countable messages in this homodyne receiver lose exactness
+
+Allow the sender to encode $a$ in any countable set of messages, possibly using the full public waveform and independent randomization. Give the receiver the full public waveform as side information. For any message with positive probability at a fixed public waveform, the posterior of $a$ has a density supported on a set of positive Lebesgue measure in each sector. Bob now sees a mixture of translated pure Gaussians. Although its support in $a$ can be small, the mixture is faithful. An effect having zero probability would annihilate the Gaussian translates almost everywhere on that support. The translated Gaussian vector is real analytic in $a$ in Hilbert norm, so vanishing on a set of positive measure implies vanishing for every $a$. The translation span is dense as before.
+
+Even if Alice's exact $a$ is revealed for the final classical decision after Bob has measured, it cannot recover a conclusive event. For each public waveform and each message, Bob uses a POVM independent of $a$ within the message. Apply the analytic outcome-density argument of Section 71 to each of the two sector families of translated Gaussians. Both have positive Bob outcome densities almost everywhere in the same dominating measure for almost every $a$. The slope is $-r\ne0$ and each family's translates span the signal space. The countable union of the exceptional sets over messages is still null. Thus the pooled distributions of $a$, the message and the receiver's outcome have the same null events in both sectors. This is an exactness obstruction for the stated position-first architecture, beyond the minimum-error precision bound of Section 73. It leaves other forms of distributed quantum measurements open.
+
+Together these results identify an access assumption for this realization of the continuum selector. The public instrument admits a local click implementation as in Section 102. Reading a conclusive label from the original unused channels requires additional physical access. In the receiver above, an exact analog value available before the measurement suffices and every countable encoding gives zero probability of an error-free declaration.
