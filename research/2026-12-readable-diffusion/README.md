@@ -52,4 +52,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Exact selection records](exact-selection-record.md) compares marked projective jumps and phase flips with identical system-only dynamics, and gives an exact event reader when the emitted mark is accessible.
 
+[Detector calibration](detector-calibration.md) derives when finite jump-rate maps can be recovered and gives a residual disturbance test for blind channels.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
