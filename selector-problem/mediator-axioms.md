@@ -614,7 +614,16 @@ part ≤ 0). But the resulting bound does not fall below 1/4: it plateaus at exa
 conserved. The true margin is comfortable (minimum partial-transpose eigenvalue ≥ 0.16 for
 t ≥ 2 at γ = 1), so a proof would need the exact spectral decomposition of the block generators
 (conserved part plus decay rates) together with interval enclosures on the middle window. Not
-done.
+done. *Scoping numbers for that proof* (γ = 1, float):
+- the 144-dimensional generator has a 16-dimensional kernel and no purely oscillating modes;
+- the slowest decaying mode has rate 0.5 (= γ/2);
+- the eigenvector condition number is 13.8;
+- ρ(t) converges to a steady state whose minimum partial-transpose eigenvalue is 0.2222
+  (apparently 2/9), so separable with a large margin.
+
+So the late-time part should follow from an exact kernel projector plus a rational Lyapunov
+certificate for decay at rate ≈ ½. The early part is W10's series. Only the middle window needs
+interval stepping. This looks like a bounded computer-assisted proof, not attempted here.
 
 An early run of the threshold search skipped the first ten time steps and wrongly reported a
 threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit
