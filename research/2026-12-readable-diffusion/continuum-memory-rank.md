@@ -2595,3 +2595,71 @@ $$
 To compute it, divide the coherent Gram determinant including the target by the Gram determinant of the wrong vectors. For $n$ distinct real $u_i$, the entries of that Gram matrix are $e^{-tu_i^2/2}e^{-tu_j^2/2}\sum_{l\ge0}t^l u_i^l u_j^l/l!$. Cauchy–Binet shows that its first nonzero determinant term has powers $0,\ldots,n-1$, and equals $t^{n(n-1)/2}$ times the squared Vandermonde determinant divided by $\prod_{l=0}^{n-1}l!$. Taking the ratio gives the formula. Coherent states with distinct real means are therefore linearly independent at every positive time, consistent with the pure-state unambiguous discrimination criterion. [Chefles](https://arxiv.org/abs/quant-ph/9807022).
 
 For the equal-gap binary probes of Section 105 the decoded response is proportional to $x_A+\lambda x_B$, with four distinct values. A full joint-sector label has three wrong values and maximum probability of order $t^3$. A declaration of Alice's label has two wrong values and probability of order $t^2$. Two half-weight complement effects attain the latter order simultaneously for both labels. If Bob's probe value is fixed and known, there is just one wrong value and the linear order survives. Thus a nonzero vacuum loss on one arm can retain finite-time exact labels, while removing the immediate positive declaration rate for the two-binary-probe task. With both arms attenuated the pure sector-dependent mode is lost and the support obstruction of the first part applies.
+
+## 118. A local one-bit receiver attains the one-arm loss order
+
+Keep the all-setting source of Section 47 and the oriented hidden modes of Section 110. Alice's hidden arm is perfect and Bob's has fixed vacuum transmissivity $0<\tau<1$ as in Section 117. The loss acts in the common oscillator normalization described below. Alice's and Bob's settings are fixed through a reporting window, known only locally. For equal nonzero binary probe gaps, a receiver using local public records and one bit from Alice attains an exact Alice-label probability of order $h^2$ in all four setting pairs. It uses local modes only, whereas the earlier upper bound allowed a joint measurement.
+
+### Projecting onto a coherent state before the flag
+
+Use the notation $\rho,\sigma,s_0$ from Section 110. The conditional hidden Gaussian is a real two-mode squeezed state up to common local position rescaling and local displacements. Its squeezing parameter has the sign of $\rho$, with square $q$ fixed by $r=2\sqrt q/(1+q)$. Choose Alice's projection variance and its corresponding regression parameter to be
+$$
+\omega_0=s_0\frac{1-q}{1+q},\qquad
+\eta_0=\frac{s_0}{s_0+\omega_0}=\frac{1+q}{2}.
+$$
+Rescale position by $1/\sqrt{2\omega_0}$ so that $\omega_0$ becomes the canonical vacuum variance $1/2$. In this normalization Alice's test is projection onto a real coherent state. Use the endpoint-dependent center of Section 110 with parameter $\eta_0$ and the chosen hypothesis for Bob's setting. On the matched hypothesis, Bob's conditioned position variance before loss is
+$$
+s_0(1-r^2\eta_0)=\omega_0 .
+$$
+His state is pure and real, so it too is coherent in the canonical normalization. Vacuum attenuation preserves that purity and multiplies its coherent amplitude by $\sqrt\tau$. The local projection and Bob's attenuation commute because they act on different sites. This is the Gaussian conditioning of Section 110 specialized to a coherent output. [Giedke and Cirac](https://arxiv.org/abs/quant-ph/0204085).
+
+Use two subintervals of length $s=h/2$, one for each hypothesized Bob setting. Alice projects in each using her own setting and the corresponding hypothesis, and sends a single success flag only if both projections succeed. Bob keeps the attenuated hidden mode from the subinterval for his actual setting. Conditional on the full public record and on both projections succeeding, its state depends only on his kept normalized public endpoint $z_B$ and the actual sector. The projection in the other subinterval contributes only a scalar amplitude. More precisely, for the actual pair $(a,b)$ Bob receives the coherent state with real amplitude
+$$
+\mu_{ab}(z_B)+\sqrt h\,v_{ab,x},
+$$
+where
+$$
+\begin{aligned}
+\mu_{ab}(z_B)&=
+ \frac{\sqrt\tau\,\sigma\rho(1-\eta_0)}{2\sqrt{\omega_0}(1-r^2)}\,z_B,\\
+v_{ab,x}&=
+ \frac{\sqrt\tau}{2\sqrt{2\omega_0}(1-r^2)}
+ \big[\sigma(1-r^2\eta_0)x_A-\sigma\rho(1-\eta_0)x_B\big].
+\end{aligned}
+$$
+The missing Alice public endpoint cancels by the center choice in Section 110. Bob can therefore construct all candidate wavefunctions using his own endpoint and setting. There are two possible baseline centers, one for each Alice setting, and they are opposite and distinct whenever $z_B\ne0$. For either fixed $a$, the ratio of the absolute probe response coefficients is
+$$
+\frac{|\partial_{x_B}v_{ab,x}|}{|\partial_{x_A}v_{ab,x}|}
+=\frac{r(1-\eta_0)}{1-r^2\eta_0}=\sqrt q<1.
+$$
+For equal nonzero gaps the four shifts $v_{ab,x}$ are therefore distinct at each setting pair. The construction also works for unequal gaps with the same noncollision property.
+
+### Rejection of the opposite label at second order
+
+For a proposed Alice label $e$ let $Q_{1-e}(h,z_B)$ be the projection onto the four candidate wrong-label wavefunctions, one for each pair of an Alice setting and a Bob probe value. Bob uses $(I-Q_{1-e})/2$ as the tentative effect for label $e$, and accepts only under the success flag. The two effects sum to at most identity. The wrong-label states are annihilated exactly at all window lengths.
+
+To see the small-window order, write $\psi(\mu)$ for the real coherent wavefunction as a function of its amplitude. At fixed $z_B\ne0$ the opposite-label span tends to
+$$
+\mathcal V=\operatorname{span}\{\psi(\mu_{0b}),\psi'(\mu_{0b}),
+                               \psi(\mu_{1b}),\psi'(\mu_{1b})\}.
+$$
+As in Section 110, replace one vector at each center by the divided difference of its two nearby wrong-label states. The two limiting pairs are independent because they are affine polynomials times Gaussians at distinct centers. Moreover $\psi''(\mu_{ab})$ does not belong to $\mathcal V$. It has a nonzero quadratic term at its own center, and a polynomial times the Gaussian at the other center cannot cancel that term identically.
+
+For the actual Alice setting $a$, let $v$ be the true shift and $v_1,v_2$ the wrong-label shifts with the two Bob probe values. Subtract from $\psi(\mu+\sqrt h\,v)$ the affine interpolation of the two wrong states at $v_1,v_2$. The constant and linear terms cancel, giving
+$$
+\tfrac h2(v-v_1)(v-v_2)\psi''(\mu)+O(h^{3/2})
+$$
+in Hilbert norm. Projecting off the wrong-label span gives conditional success with leading probability
+$$
+\frac{h^2}{8}(v-v_1)^2(v-v_2)^2
+  \big\|(I-P_{\mathcal V})\psi''(\mu)\big\|^2 .
+$$
+This coefficient is positive for almost every kept public endpoint. The detailed bound extends uniformly near coincident baseline centers: the interpolation remainder before projection is $O(h)$ in norm, independently of the common center by translation of the real coherent wavefunctions. Thus the conditional success probability is bounded by $O(h^2)$ for every public record.
+
+The Alice success probability conditional on both subintervals' public endpoints is a product of positive Gaussian overlaps. At normalized centered endpoints it has a positive limit as $h$ decreases. Integrating the conditional success with this factor and the public likelihood gives a positive finite coefficient of $h^2$ in each prepared sector. All local measurements and the vacuum loss act on the outgoing hidden modes, so summing their outcomes keeps the original public CP instrument. The two sites use their own settings and their own public records, with the bit as their only additional communication.
+
+### Comparison with the joint upper bound
+
+For each fixed setting pair, the collective pure signal mode of Section 117 has the same displacement direction as this heralded coherent mode, multiplied by $1/\sqrt{1-\tau q}$. Indeed a coherent projection on the first mode of the displaced squeezed pair leaves the second with displacement $d_B-\lambda d_A$ up to the known displacement from Alice's test. After attenuation it is multiplied by $\sqrt\tau$. The collective-mode formula divides this response by $\sqrt{1-\tau q}$. The joint upper bound therefore has two distinct wrong shifts for the binary label and is of order $h^2$ as well. The local receiver attains that order without the collective quantum operation.
+
+These are exact declarations at a nonzero accumulation time. If independent fresh windows with length $h$ are read this way through a fixed horizon, the probability of any declaration is $O(h)$ by summing the per-window bounds. The construction gives a local realization of the one-arm terminal capability, including the loss of a positive initial declaration rate in the two-binary-probe task.
