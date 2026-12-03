@@ -1117,3 +1117,29 @@ $$
 Take $p_\ell=b_\ell/\sum_k b_k$ where the denominator is positive, and any probabilities elsewhere. Because $\int|\sum_\ell b_\ell-w|\le\delta$, the marked Choi densities are within $2\sqrt{\delta}+2\delta$ in total trace-norm variation of the stochastic refinement $p_\ell wP$. Thus a Markov rule from the waveform approximates the proposed marking whenever the underlying rank-one instrument is nearly preserved. For finite input dimension $D$, the comparison extends to all inputs with references with an additional factor of at most $D$, by the normalized Choi compression estimate in Section 22.
 
 For the noisier instruments of Sections 47 and 51, the reported path density need not have rank one, and the unreported meter can carry genuine additional conditional information. The rank-one result explains why the proposed extra R1 mark in Section 63 cannot be assumed compatible with an already specified pure path instrument. It must either be part of the original selection record, or belong to a different, genuinely refined instrument with a separately verified disturbance condition.
+
+## 65. Best sector discrimination by a compatible terminal mark
+
+For the mixed Gaussian instrument of Section 47, fix two distinct probe sectors and a terminal duration $t$. Write $\ell_0(w),\ell_1(w)$ for their waveform densities relative to the common centered reference, and $z(w)$ for the scalar multiplier of the off-diagonal block. In this model
+$$
+|z(w)|=\sqrt{\ell_0(w)\ell_1(w)}\,
+\exp[-t(x_0-x_1)^\top(R\Gamma^{-1}R^\top-C^{-1})(x_0-x_1)/8].
+$$
+A terminal mark that preserves the complete public instrument is a CP refinement, as in Section 64. Restricted to two chosen input eigenvectors, every refinement splits the positive matrix
+$$
+G(w)=
+\begin{pmatrix}\ell_0(w)&z(w)\\ \overline{z(w)}&\ell_1(w)\end{pmatrix}
+$$
+into positive matrices that sum to $G(w)$. This representation follows from the Choi densities: the input–output supports lie in the span of the two sector-preserving matrix elements, and positivity forces the refined maps into the same support.
+
+Equivalently let $e_0(w),e_1(w)$ be two vectors of squared norms $\ell_0,\ell_1$ with Gram matrix $G$. The positive splittings are precisely the Gram matrices after inserting POVM effects between the vectors. For one direction this follows by taking the positive effects' square roots. For the converse, conjugate each split matrix by $G^{-1/2}$ on its support to obtain positive effects summing to the identity there. In the full Gaussian model the vectors may be taken to be the unreported conditional meter amplitudes, and an effect optimized for these two vectors extends to the entire meter by defining it arbitrarily on their orthogonal complement. A terminal measurement may depend measurably on the waveform already obtained.
+
+For equal sector priors, the optimum discrimination at each $w$ is the binary positive-part test between the two unnormalized pure states $|e_i(w)\rangle\langle e_i(w)|$. Their difference has trace norm $\sqrt{(\ell_0+\ell_1)^2-4|z|^2}$, as is seen by diagonalizing on their span. Thus the smallest possible misclassification probability among compatible terminal marks is
+$$
+P_{\rm err}^{\rm opt}
+=\frac12-\frac14\int
+\sqrt{(\ell_0(w)+\ell_1(w))^2-4|z(w)|^2}\,\nu(dw).
+$$
+For a rank-one instrument, $|z|^2=\ell_0\ell_1$, so the improvement over the waveform alone is zero. Exact zero error would instead require $z(w)=0$ wherever both sectors have positive likelihood. In the finite-time mixed Gaussian instrument the two likelihoods are positive and its extra dephasing factor is nonzero, so even the optimized compatible mark cannot read the sector perfectly. One also obtains the simple bound $P_{\rm err}^{\rm opt}\ge \tfrac14(\int |z|\,d\nu)^2$ by using $\sqrt{a^2-b}\le a-b/(2a)$ and then Cauchy–Schwarz with $a=\ell_0+\ell_1$.
+
+This is an optimization over terminal refinements of a fixed public instrument. The optimum may require a joint measurement of unreported channels and access to the full terminal waveform. It is therefore also a bound on any more constrained local, adapted reader, without a claim that the optimum can be attained by such a reader. The positive error isolates the role of residual coherence in the R1 question.
