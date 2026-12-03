@@ -62,7 +62,7 @@ $$
 \boxed{\quad
  S_B\ \ge\ \frac n2\log\frac1{1-2r^2}\quad}
 $$
-and the same estimate holds for Alice by symmetry. The argument combines incompatible choices of estimator through data processing, with one physical shared state throughout. It needs exact Gaussian independent local increments at each fixed setting. Approximation of the path in a weak topology alone does not guarantee these moment assumptions.
+and the same estimate holds for Alice by symmetry. The argument combines incompatible choices of estimator through data processing, with one physical shared state throughout. It needs exact Gaussian independent local increments at each fixed setting. Approximation of the path in a weak topology alone does not guarantee these moment assumptions. The [finite-accuracy comparison](selector-approximate-gaussian-memory.md) derives robust entropy bounds from total variation by first repairing the marginals locally.
 
 For a local resource supported on a space of dimension $d$, this gives $d\ge(1-2r^2)^{-n/2}$. For $m$ oscillator modes with total expected excitation $E$, the entropy is at most $m g(E/m)$, where $g(u)=(u+1)\log(u+1)-u\log u$, by the Gibbs variational bound. This yields
 $$
