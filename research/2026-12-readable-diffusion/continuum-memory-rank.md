@@ -2773,3 +2773,75 @@ $$
 This is a detection versus false-alarm calculation on the limiting measurement space. [Quantum operating characteristics](https://arxiv.org/abs/2012.08081).
 
 When $B=0$, the two response vectors are independent and $\chi=1$, giving an exact declaration. For the detector of Section 69 the Bob response $v$ has nonzero components along both one-photon axes. In the coordinates of Section 105 its components are proportional, up to common oscillator scaling, to $-(1+r\lambda)$ and $r+\lambda$. Therefore $vv^*+B$ is positive definite when either $\gamma_A$ or $\gamma_B$ is positive, and then $\chi<1$. This gives a sharp positive averaged false-to-correct ratio at critical loss, supplementing the qualitative obstruction of Section 119. The formula concerns an equal average over the two Bob values, while the preceding positive-matrix region also specifies the four separate sector rates.
+
+## 121. Worst-case declaration error when Bob's value is unknown
+
+Section 120 optimized the ratio after averaging equally over Bob's two probe values. A reader that must work for either value instead has to compare the largest false rate to the smallest correct rate. This section gives the exact worst-case optimum at critical optical loss and the condition under which it is optimal to use a measurement that removes the Bob response entirely.
+
+Use the one-photon responses $u,v$ and the noise matrix $B$ of Section 120. With Alice's proposed label plus, define
+$$
+M_{ab}=(1,au+bv)(1,au+bv)^*
+            +\begin{pmatrix}0&0\\0&B\end{pmatrix},
+\qquad a,b\in\{-1,+1\}.
+$$
+A positive matrix $K$ gives label rates $r_{ab}=\operatorname{tr}(KM_{ab})$. The optimal ratio is
+$$
+\omega_*=\inf_{K\succeq0,\ \min_b r_{+,b}>0}
+       \frac{\max_b r_{-,b}}{\min_b r_{+,b}} .
+$$
+The contraction constraint on the one-photon block of $K$ from Section 120 may be dropped for this ratio, since any such $K$ can be rescaled to obey it while retaining a positive minimum correct rate. An externally prescribed absolute rate would use the contraction constraint directly. This is a worst-case discrimination objective on the limiting measurement space. [D'Ariano, Sacchi and Kahn on minimax discrimination](https://arxiv.org/abs/quant-ph/0504048).
+
+### Exact dual and a rank-one optimal receiver
+
+The scale-free primal problem minimizes $\omega$ subject to $K\succeq0$, $r_{+,b}\ge1$ and $r_{-,b}\le\omega$ for both $b$. Its dual has an especially simple form. If $M_+(p)$ and $M_-(q)$ denote mixtures of the two matrices for each Alice value, with Bob means $p,q\in[-1,1]$, then
+$$
+\omega_*=\max_{p,q\in[-1,1]}\ \max\{\omega\in[0,1]: M_-(q)-\omega M_+(p)\succeq0\}.
+$$
+In fact, the multipliers on the two false constraints sum to one, and the multipliers on the correct constraints sum to the dual objective $\omega$. Normalizing each pair gives the two indicated mixtures. The primal is strictly feasible by taking a sufficiently large multiple of identity and a still larger slack. Thus the semidefinite dual has the same value. At nonzero critical loss, the sum of the two wrong matrices is positive definite for the detector: the two wrong vectors span their common vacuum-containing vector and the Bob response, and the noise has a one-photon direction outside that span. Bounded primal objective then bounds $\operatorname{tr}K$, so the primal optimum is also attained.
+
+To evaluate the dual, use coordinates in the basis $(u,v)$ of the one-photon space. Write the noise matrix in these coordinates as
+$$
+N=[u\ v]^{-1} B [u\ v]^{-*}
+=\begin{pmatrix}n_A&n_{AB}\\n_{AB}&n_B\end{pmatrix}.
+$$
+All data are real here and the transformation is a congruence on the two response matrices. For $0<\omega<1$ the vacuum entry of the dual slack is $L=1-\omega$. Its Schur complement has entries
+$$
+S_{11}=L n_A-\frac{4\omega}{L},\quad
+S_{22}=L(1+n_B)-\frac{(q-\omega p)^2}{L},\quad
+S_{12}=L n_{AB}+\frac{2\omega}{L}(q-p).
+$$
+Thus the dual reduces to positivity of this real $2\times2$ matrix. The value $\omega=1$ is infeasible since its vanishing vacuum entry leaves a nonzero vacuum to response block in the $u$ direction.
+
+Consider the receiver in these coordinates with rank-one vector $(\sqrt{1+n_A},1,0)$. It disregards the Bob response and attains the ratio
+$$
+\omega_0=\frac{\sqrt{1+n_A}-1}{\sqrt{1+n_A}+1}.
+$$
+This gives an upper bound on $\omega_*$. It is exactly the value where $S_{11}$ vanishes. If $\omega_*<\omega_0$, any optimal dual slack has $S_{11}>0$ and therefore rank at least two on the three-dimensional space. Complementary slackness puts the range of an optimal $K$ inside its null space, so the optimal $K$ has rank one. If $\omega_*=\omega_0$, the displayed Bob-insensitive vector is already optimal and rank one. At zero loss the same vector with $n_A=0$ gives perfect rejection. In all cases the rank-one matrix gives a physical small-window effect by the construction of Section 120.
+
+### When the receiver that cancels Bob's response attains the optimum
+
+For any fixed $\omega\in(0,\omega_0]$ let $d=|q-p|$. Choose its sign opposite to $n_{AB}$ to minimize the squared off-diagonal entry. For fixed $d\in[0,2]$, the feasible minimum of $|q-\omega p|$ is $(d-L)_+$, found by varying $p,q$ in their unit intervals with their difference fixed. Therefore the dual test is the existence of a $d\in[0,2]$ satisfying
+$$
+\begin{aligned}
+S_{11}&=L n_A-4\omega/L\ \ge0,\\
+L^2(1+n_B)&\ge(d-L)_+^2,\\
+S_{11}\left[L(1+n_B)-\frac{(d-L)_+^2}{L}\right]
+ &\ge\left[L|n_{AB}|-\frac{2\omega}{L}d\right]^2.
+\end{aligned}
+$$
+The last condition minimizes a convex piecewise quadratic in one variable on the interval given by the second. This gives an explicit small optimization for the exact worst-case value. At $\omega=\omega_0$, for $n_A>0$, the last inequality requires $d=2|n_{AB}|/n_A$. Hence the measurement that cancels Bob's response is optimal exactly when
+$$
+\frac{2|n_{AB}|}{n_A}
+\le \min\!\left\{2,\ (1-\omega_0)(1+\sqrt{1+n_B})\right\}.
+$$
+Otherwise a receiver that uses some Bob response improves on that measurement, while still guaranteeing its ratio at both Bob values.
+
+### The averaged optimum is strictly lower at this loss scale
+
+For any receiver the worst-case ratio is at least its equally averaged ratio. With positive loss the averaged optimal ratio of Section 120 is positive. Equality with the worst-case ratio would therefore require that both its false rates agree with one another and both its correct rates agree with one another, as well as attaining the averaged optimum. The latter forces the one-photon block of $K$ to be proportional to the projection in direction $R^{-1}u$, where $R=uu^*+vv^*+B$. But constancy in both pairs of rates requires $\operatorname{Re}(u^*Cv)=0$ for that block $C$, by subtracting the two within-pair rate differences. For the equal-gap detector write $u=-k(\lambda,1)$ and $v=-k(1,\lambda)$ with a common positive $k$ and diagonal $B$. Direct inversion gives
+$$
+u^*R^{-1}v=\frac{k^2\lambda\,\operatorname{tr}B}{\det R},
+$$
+which is nonzero for every positive critical optical loss in either arm. Thus the averaged optimal block cannot meet the two within-pair equalities. Attainment of the robust optimum makes the gap strict.
+
+For example, at $r=0.48$ take $\lambda=-r/(1+\sqrt{1-r^2})$, $u=(r+\lambda,-1-r\lambda)$ and $v=(-1-r\lambda,r+\lambda)$. With loss coefficients $(\gamma_A,\gamma_B)=(0.4,0)$ the averaged value is about $0.01016716$ and the robust value is $0.01019427$, attained by the measurement that cancels Bob's response. For $(0,0.6)$ the averaged value is about $0.00095861$, the robust value is $0.00097325$, and the upper bound from canceling Bob's response is $0.00101834$. The two examples differ in whether the exact worst-case receiver benefits from retaining some sensitivity to Bob's value.
