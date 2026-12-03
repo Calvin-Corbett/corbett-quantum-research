@@ -2305,4 +2305,63 @@ Write $g_{ab}(z)>0$ for the limiting probability of Alice's flag at centered nor
 
 The public path instrument is unchanged after discarding the hidden outcomes, since the measurements act on the outgoing unreported field. On each accepted face the normalized hidden coefficient matrix divided by $h$ tends pointwise almost surely to the common coefficient $\beta_{ab}(z_B)g_{ab}(z)$. The matching-wrong-vector bound and Cauchy–Schwarz give a uniform bound on all entries after division by $h$. Thus this convergence also holds in $L^1$ under the public reference. On repeated windows with fixed settings the cumulative centered terms converge uniformly in probability to zero by the maximal inequality used in Section 109. Summing the $L^1$ remainders over the windows gives $o(1)$ on bounded horizons. Products for no declaration and Riemann sums for the first declaration window therefore give the continuum jump instrument of Section 109 at rate $\alpha_{ab}$, jointly with the public waveform.
 
-The same rules can be used after a common reporting cut at which the parties choose fresh settings locally. At each finite mesh, these choices can depend on their own earlier public records. The exact window instrument and its public marginal then compose with the existing local setting procedure. The convergence statement applies on fixed-setting intervals and to finite concatenations on a prescribed schedule with settings held fixed between its cuts. As before the remote declaration is available only after the flag can arrive.
+The same rules can be used after a common reporting cut at which the parties choose fresh settings locally. At each finite mesh, these choices can depend on their own earlier public records. The exact window instrument and its public marginal then compose with the existing local setting procedure. The convergence statement applies on fixed-setting intervals and to finite concatenations on a prescribed schedule with settings held fixed between its cuts. Section 111 extends the convergence argument to predictable local setting feedback with a convergent selected-history approximation. As before the remote declaration is available only after the flag can arrive.
+
+## 111. Predictable local setting feedback for the exact declaration instrument
+
+Use the all-setting receiver of Section 110 on a finite-dimensional probe space. Each setting has a fixed bounded local binary probe and its spectral projectors. Probes for different settings at one site may fail to commute. The settings and any future switches use only the respective site's public waveform, so the subsequent public procedure is the same on branches with and without a declaration. We track the first accepted mark.
+
+Work on the common centered four-channel Brownian reference $Y$ of Section 48, with covariance $\Gamma$. Assume elementary private local controllers are implemented at common window boundaries using their own selected histories, and their setting processes converge in $dt\,d\nu_\Gamma$ measure to a predictable setting process realized by the limiting selected-history rule. This is a condition on the feedback approximation. A delayed threshold example below verifies it directly. No convergence in variation between different projected waveform covariances is needed.
+
+### A stochastic equation for the two parts of the instrument
+
+Write $R_t$ for the selected rows, $C_t=R_t\Gamma R_t^\top$, and $dZ_t=R_t\,dY_t$. Let $X_i(t)$ be the local probe chosen at time $t$, $T_t=R_t\Gamma^{-1}R_t^\top-C_t^{-1}$, and
+$$
+G_{j,t}=\tfrac12\sum_i(C_t^{-1})_{ji}X_i(t),\qquad
+D_t=\sum_{j,k}(C_t)_{jk}G_{j,t}G_{k,t}.
+$$
+The public drift and noise coefficients on a system operator $S$ are
+$$
+\begin{aligned}
+\mathcal L_t(S)&=\sum_{j,k}(C_t)_{jk}G_{j,t}S G_{k,t}
+       -\tfrac12\{D_t,S\}-\tfrac18\sum_{i,l}(T_t)_{il}[X_i(t),[X_l(t),S]],\\
+\mathcal B_{j,t}(S)&=\{G_{j,t},S\}.
+\end{aligned}
+$$
+The double commutator is the unreported Gaussian dephasing. On joint probe blocks it gives the factor of Section 47. For the actual pair $(a_t,b_t)$ write $\mathcal J_{d,t}(S)=\alpha_{a_t b_t}P_{A,d}(t)S P_{A,d}(t)$ for label $d$ as in Section 110.
+
+Let $U_t$ be the unnormalized output density for the public path and no declaration through $t$. For continuous bounded functions $f_d$ of the first-declaration time, let $V_t$ be the unnormalized output with that declaration weighted by $f_d$. Then
+$$
+\begin{aligned}
+dU_t&=\left(\mathcal L_t(U_t)-\sum_d\mathcal J_{d,t}(U_t)\right)dt
+          +\sum_j\mathcal B_{j,t}(U_t)\,dZ_j(t),\\
+dV_t&=\left(\mathcal L_t(V_t)+\sum_d f_d(t)\mathcal J_{d,t}(U_t)\right)dt
+          +\sum_j\mathcal B_{j,t}(V_t)\,dZ_j(t).
+\end{aligned}
+$$
+The initial densities are the input for $U$ and zero for $V$. Setting all $f_d$ to one gives the public density $U+V$ with drift $\mathcal L$ and the same noise coefficient. The equations use the reference-probability description of an unnormalized quantum filter. [Bouten, van Handel and James](https://arxiv.org/abs/math/0601741).
+
+### Convergence of the actual window receivers
+
+For one window of length $h$, let $\mathcal P_h$ be the total public density update and $\mathcal M_{h,d}$ its accepted-label refinement, under the four-channel Brownian reference with the fixed settings of that window. A common endpoint likelihood multiplies the hidden coefficient matrices of Section 110. The normalized hidden coefficients divided by $h$ are uniformly bounded and converge pointwise almost surely. They thus converge in conditional $L^2$, uniformly over the finite setting menu. The public Gaussian Kraus multiplier tends to the identity in every finite moment, uniformly on this menu. As a result the accepted update has the expansion
+$$
+\mathcal M_{h,d}=h\mathcal J_d+h\Xi_d+e_{h,d},
+\qquad
+\mathbb E[\Xi_d\mid\mathcal F_{\rm start}]=0,\qquad
+\|e_{h,d}\|_{L^2\mid\mathcal F_{\rm start}}=h\,o(1).
+$$
+Here $\Xi_d$ is the bounded mean-zero part of the coefficient $\beta_{ab}(z_B)g_{ab}(z)$ times the projection map for that label. Operator norms for these estimates may be taken on the finite-dimensional space of system superoperators. Conditional on the past the current normalized increments have the centered Gaussian law for the selected pair. The bound therefore holds as well for locally chosen settings at the start of the window.
+
+For constant selected probes the public update is the exact flow of $dS=\mathcal L(S)\,dt+\sum_j\mathcal B_j(S)\,dZ_j$ on the window. The public Gaussian multiplier and hidden dephasing commute in the joint sector representation on that window. Its Euler increment has conditional $L^2$ error $O(h)$ and conditional mean error $O(h^2)$, by one iteration of the Itô integral equation and the bounded coefficients. At grid cuts the exact no-declaration update is $\mathcal P_h-\sum_d\mathcal M_{h,d}$. The weighted declared part propagates by $\mathcal P_h$ and receives the influx $\sum_d f_d(t_{\rm end})\mathcal M_{h,d}$ applied to the no-declaration input.
+
+These recursions are Euler updates of the displayed equations, plus the window errors. For a positive input and nonnegative bounded weights, both parts are bounded in positive order by a constant times the total public density. That density has uniformly bounded second moments from the exact window flow with bounded coefficients. This also gives bounds for signed weights by linear decomposition. The accumulated conditional-mean errors are $o(1)$ in $L^2$. The centered errors, including $h\Xi_d$ applied to the history-dependent input at the left endpoint, have total conditional second moment of order at most the mesh after expectation. The martingale maximal inequality and discrete Gronwall therefore give convergence at the grid cuts in $L^2$, uniformly in time, to the equations with the step controllers. In this estimate the coefficients of the comparison equations are evaluated on the same reference history as those of the discrete receiver. Errors from evaluating the continuous $f_d$ at the right endpoints vanish by uniform continuity.
+
+For the passage from step controllers to the limiting controller, all coefficients, including the diffusion coefficients written against $dY$ via $R$, are bounded and converge in $dt\,d\nu_\Gamma$ measure. Itô isometry, the maximal inequality and Gronwall give $L^2$ stability of the two linear systems. For example the error terms containing coefficient differences applied to the limiting density tend to zero by boundedness and the finite second moment of that density. The public projections $Z$ converge uniformly in probability on the reference. Testing against a bounded continuous functional of the public path and the time test $f_d$ therefore gives convergence of the joint output “public path, first label and time, system state” on these tests, including the no-declaration branch. Trace-norm convergence of the tested maps and control of finite system matrix units extend the statement to arbitrary reference systems. Positivity and normalization follow from the exact instruments, as does recovery of the unmarked public procedure after discarding the first declaration.
+
+### A local threshold rule that satisfies the approximation condition
+
+For example, fix $\delta>0$ and let each site choose setting $1$ at $t$ when its own public coordinate at time $(t-\delta)_+$ exceeds its fixed threshold, and setting $0$ otherwise. The initial interval of length $\delta$ uses the deterministic start value. Solve for the two selected paths on successive intervals of length $\delta$ on the same four-channel reference. On each such interval the controls are already determined by the preceding histories, so the stochastic integrals define the next portions without an implicit feedback problem.
+
+On the window mesh, use the same delayed rule at left endpoints. Inductively, if the mesh paths converge uniformly in probability on the preceding delay interval, the delayed coordinates evaluated at the mesh cut converge in probability at each interior time of the next interval. This uses continuity of the limiting paths and the fact that the delay crosses only into already controlled times, apart from a boundary strip of length at most the mesh. Each local selected coordinate is a scalar Brownian motion under the centered reference, since its unit local row gives quadratic variation $t$. Thus at positive delayed times the probability of equality to the threshold is zero. The binary settings converge in $dt\,d\nu_\Gamma$ measure by bounded convergence. The stochastic-integral maximal inequality then gives uniform path convergence for the next portion, closing the induction. Such a threshold rule can have infinitely many switches after a crossing, and the marked instrument still has the continuum limit above.
+
+The construction uses only local public histories for the settings and the flag for the remote declaration. It keeps the fixed reporting-time convention of Section 110, including any flag delivery delay in the time of physical disclosure.
