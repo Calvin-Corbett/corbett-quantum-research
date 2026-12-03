@@ -846,3 +846,27 @@ $$
 For instance, this follows by applying the conditional moment-generating function to the vector $g(x+x')/2$ for the off-diagonal block, and to $gx$ and $gx'$ for the two diagonal terms. The factor lies between $\exp[-g^2t|x-x'|^2/8]$ and one. The average memory channel, obtained by discarding the entire report, dephases by $\exp[-g^2t|x-x'|^2/8]$ and tends to the identity as $t\downarrow0$.
 
 The boundary correlations here are carried by a supplied classical noise stream, and the probe information is carried by a finite-variation term sourced by independent local quantum measurements. Passive copying applies to the public report. The construction gives neither exact instantaneous sector readout from that report nor the boundary limit of the direct displacement meter. It shows that an informative, time-regular quantum instrument with the same boundary diffusion covariation is possible once the resource and readout architecture are changed.
+
+## 52. Exact information and hidden dephasing in the time-regular boundary meter
+
+In Section 51 set $V_t=\operatorname{Cov}(U_t\mid Y_{[0,t]})$ and $J_t=tI-V_t$. Orthogonally diagonalize the noise covariance $C_*$ and write its eigenvalues as $\lambda_+,\lambda_->0$. In those coordinates the two conditional estimation problems decouple. In one coordinate, write $\lambda$ for the noise variance rate and $dY_s=\kappa U_s\,ds+\sqrt{\lambda}\,dB_s$ with $U,B$ independent standard Brownian motions. The conditional mean of $U_t$ is the linear Gaussian projection $\int_0^t k_t(s)\,dY_s$. Orthogonality to every deterministic integral against $Y$ gives the equation
+$$
+\lambda k_t(s)+\kappa^2\int_0^t\min(s,u)k_t(u)\,du=\kappa s.
+$$
+Differentiating gives $k_t''=(\kappa^2/\lambda)k_t$ with $k_t(0)=0$ and $k_t'(t)=\kappa/\lambda$. The solution is $k_t(s)=\sinh(\kappa s/\sqrt\lambda)/[\sqrt\lambda\cosh(\kappa t/\sqrt\lambda)]$. This also verifies the integral equation, hence the estimator is the conditional mean by joint Gaussianity. At $s=t$ that equation gives the conditional error variance $\lambda k_t(t)/\kappa$. Accordingly the two eigenvalues of $V_t$ are
+$$
+v_\lambda(t)=\frac{\sqrt\lambda}{\kappa}\tanh\!\left(\frac{\kappa t}{\sqrt\lambda}\right), \qquad
+\lambda\in\{\lambda_+,\lambda_-\}.
+$$
+
+Let $m_t(Y)=\mathbb E[U_t\mid Y]$. It is centered Gaussian with covariance $J_t$ under the reference. In a probe sector $x$ the likelihood of the full public report is
+$$
+\ell_x(Y)=\exp\!\left(gx^\top m_t(Y)-\frac{g^2}{2}x^\top J_t x\right).
+$$
+This follows by conditioning the original detector likelihood on the report and applying the conditional Gaussian moment formula. The likelihood ratios depend on the public path only through $m_t(Y)$, so for distinguishing any pair $x,x'$ there is no loss in keeping just this statistic. Its two laws have the same covariance $J_t$ and respective means $gJ_t x$ and $gJ_t x'$. The exact TV distance of the report laws is therefore
+$$
+2\Phi\!\left(\frac g2\sqrt{(x-x')^\top J_t(x-x')}\right)-1.
+$$
+In particular it is strictly below one at every finite time.
+
+The two matrices $J_t$ and $V_t$ split the total detector effect. The affinity of the two public record laws is $\exp[-g^2(x-x')^\top J_t(x-x')/8]$. The additional coherence factor from the unreported detector variables is $\exp[-g^2(x-x')^\top V_t(x-x')/8]$. Their product gives the unconditional dephasing factor from Section 51. At small $t$, $t-v_\lambda(t)=\kappa^2t^3/(3\lambda)+O(t^5)$, so the first distinguishability in the public record is of order $t^{3/2}$ in TV, while unconditional dephasing starts at order $t$. At large $t$, $v_\lambda(t)$ tends to $\sqrt\lambda/\kappa$, leaving a bounded hidden exponent and a growing public information exponent. This gives an explicit calibration for the alternative boundary meter, without treating its public record as an exact sector label.
