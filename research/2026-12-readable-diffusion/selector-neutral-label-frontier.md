@@ -2,6 +2,8 @@
 
 The best label error can be computed at every prescribed deadline in the smooth neutral-meter model. The optimization has three parts: where to end the sweep, how to bias the final mark, and how to distribute the remaining time across rays. The allocation can be solved by a scalar time-price multiplier, including when the benefit of slowing is nonconvex.
 
+[The full neutral-meter frontier](selector-neutral-full-frontier.md) gives the exact matrix optimization for the returned quantum state and its mark, with converging exposure brackets.
+
 Use the [position-diagonal neutral-meter model](selector-neutral-sweep-optimization.md) with prescribed scaled trajectories, optional control feedback and no charged storage. The occupied packet has regular positive velocity density $f$ supported in a compact band or finite union $I\subset(0,b)$, where $b$ is the physical speed cap. Put $d\mu(v)=f(v)\,dv$ and let $\pi_0,\pi_1$ be the vacuum and occupied priors. The total normalized deadline is $\Gamma$. Write $g=4\kappa$ for balanced control of peak coefficient $\kappa$, and $g=2\kappa$ when the vacuum generator is zero. The result concerns the large-age limit.
 
 ## Reduce the path to contact time and a final ray
