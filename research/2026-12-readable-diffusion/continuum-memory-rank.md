@@ -1496,3 +1496,35 @@ $$
 Thus there is no explosion with positive probability. A transition into a node has probability zero because its incoming flux is zero there almost everywhere, and waiting into a node has already been excluded by the diverging hazard. The process consequently has mass one, and the comparison with the normalized $p_i$ forces equality of its marginal occupations. The successive holding-time construction fixes its law for the given rates and initial distribution.
 
 This gives an explicit existence check to pair with Section 83 on a common countable configuration space. In the Bell application the balance equation and fluxes must still come from the Hamiltonian and configuration projections. The argument does not derive integrability of those fluxes in a field limit or turn unitarily convergent repeated-interaction models into flux-convergent ones.
+
+## 85. Exact Bell timestamps in a one-excitation repeated interaction
+
+The within-cell current is visible in a standard fresh-ancilla model, even without an oscillating Hamiltonian sign. This calculation addresses the kind of bridge raised in PR #16 alongside [Attal and Pautrat's unitary repeated-interaction limit](https://arxiv.org/abs/math-ph/0311002). Start with one excitation in a two-level system and a chain of vacuum two-level ancillas. On each cell of length $h$ use a number-conserving rotation that couples only the system excitation and the current ancilla's excitation. With the natural configuration projection onto the location of the excitation, at elapsed time $u$ in a cell the two amplitudes on its live edge are proportional to $(\cos\theta(u),\sin\theta(u))$. Earlier ancillas no longer interact. If $\theta$ is nondecreasing from zero to a value below $\pi/2$, the signed current is nonnegative toward the fresh ancilla, and the minimal Bell exit rate from the system is
+$$
+q_h(u)=2\dot\theta(u)\tan\theta(u).
+$$
+Once the excitation jumps to that ancilla it cannot move again in the minimal process: the reverse current is zero and later couplings act only on the system and new ancillas. Conditional on entering a cell with the excitation still in the system, its survival probability up to age $u$ is $\cos^2\theta(u)$.
+
+For the constant exchange Hamiltonian $\theta(u)=\sqrt{\gamma/h}\,u$, take $h$ small enough that the angle stays below $\pi/2$. For $t=jh+u$ the first-jump density is
+$$
+f_h(t)=\bigl(\cos^2\sqrt{\gamma h}\bigr)^j
+       \sqrt{\gamma/h}\,\sin(2\sqrt{\gamma/h}\,u).
+$$
+The survival functions converge uniformly on bounded horizons to $e^{-\gamma t}$, and the system's cell-end channels have the corresponding amplitude-damping limit. But the density inside a cell satisfies
+$$
+f_h(t)=\gamma e^{-\gamma t}\frac{2u}{h}+O(h)
+$$
+uniformly on bounded horizons. The profile $2u/h$ has mean one, giving the exponential weak limit, while its absolute difference from one has cell average $1/2$. Integrating over the cells and including the no-jump atom gives the exact asymptotic distance
+$$
+\lim_{h\downarrow0}\operatorname{TV}\bigl(
+\text{observed jump time through }T,\,
+\text{rate-}\gamma\text{ exponential jump through }T
+\bigr)=\frac14(1-e^{-\gamma T}).
+$$
+Here a sample with no jump through $T$ is a separate outcome. If instead the readout records only the ancilla index, hence the cell of emission, the laws do converge in TV: the integrated first-jump probabilities agree with the exponential cell masses up to a vanishing total error. The physical first-jump timestamp and the recorded exit-cell index are different resolutions of the selection record.
+
+A pulse profile can remove the timing discrepancy. Take
+$$
+\theta(u)=\arccos(e^{-\gamma u/2})
+$$
+in each cell. The endpoint system channel now equals the amplitude-damping channel at duration $h$, and the Bell survival within the cell is exactly $e^{-\gamma u}$. The reported first-jump law is then exactly the exponential law through every horizon, for any mesh size. The coupling $\dot\theta(u)$ has an integrable $u^{-1/2}$ onset singularity, so this is not the constant Hamiltonian scaling above. The example supplies a concrete within-interaction current condition for exact-timestamp convergence in one model. It does not establish configuration-process convergence for general bosonic baths or general repeated-interaction dilations.
