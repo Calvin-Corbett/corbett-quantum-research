@@ -128,6 +128,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Shifted velocity bins](selector-shifted-bins-joint-scaling.md) widen the sharp simultaneous age and peak regime and identify faster direct tagging at stronger peaks.
 
+[The per-cell tagging threshold](selector-per-cell-tagging-threshold.md) gives exact direct tagging at action $\pi/4$ for balanced ordered bin gates, with matching full and label error orders below it.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
