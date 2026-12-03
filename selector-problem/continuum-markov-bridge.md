@@ -92,7 +92,28 @@ Gambetta, PRL 101, 140401 (2008), arXiv:0806.3101. Diósi, arXiv:0710.5489. Till
 §6.3. Searched: 2 queries; no paper stating the R2 ⇔ memoryless reading in these terms was found,
 and the ingredients are all standard.
 
+## Point 1 as a statement (by citation, unreviewed)
+
+**Proposed corollary.** Take a finite-dimensional system and a memoryless bath modeled by repeated
+interactions with fresh two-level ancillas, each measured after its step. Then:
+
+1. At every step size, the conditioned dilation has a Bell-type representation whose pointer
+   beables reproduce the record law exactly (the discrete result; no copy step is needed, because
+   each ancilla is touched once).
+2. As the step goes to zero, the record-conditioned state process converges in distribution to the
+   solution of the diffusive or the jump stochastic Schrödinger equation. This is Pellegrini's
+   theorem: Ann. Probab. 36, 2332 (2008), arXiv:0709.1703 (diffusive case), and arXiv:0709.3713
+   (Poisson case); with control, arXiv:0803.2643.
+
+So the continuum Markovian quantum trajectories are limits of models that each satisfy the discrete
+iff. **What this does not give:** a Bell-type process *in* the limit (the beable space has no
+limit object here), any non-Markovian statement, or more than two-level ancillas. Pellegrini's
+papers were checked at title and abstract level only. Whether (1)+(2) counts as "Claim 1 holds in
+the Markovian continuum" depends on how the continuum class is defined, which is item 1's real
+open question.
+
 ## Next step
 
-State point 1 as a limit theorem (general system, general Lindblad operators), or find where it
-fails. Separately, test point 3 against Diósi's retarded-observable counterexample.
+Decide the continuum definition of "selector" (records as a classical process adapted to a
+filtration, R2 as non-demolition in the Bouten–van Handel–James sense), then test point 3 against
+Diósi's retarded-observable counterexample.
