@@ -2663,3 +2663,58 @@ The Alice success probability conditional on both subintervals' public endpoints
 For each fixed setting pair, the collective pure signal mode of Section 117 has the same displacement direction as this heralded coherent mode, multiplied by $1/\sqrt{1-\tau q}$. Indeed a coherent projection on the first mode of the displaced squeezed pair leaves the second with displacement $d_B-\lambda d_A$ up to the known displacement from Alice's test. After attenuation it is multiplied by $\sqrt\tau$. The collective-mode formula divides this response by $\sqrt{1-\tau q}$. The joint upper bound therefore has two distinct wrong shifts for the binary label and is of order $h^2$ as well. The local receiver attains that order without the collective quantum operation.
 
 These are exact declarations at a nonzero accumulation time. If independent fresh windows with length $h$ are read this way through a fixed horizon, the probability of any declaration is $O(h)$ by summing the per-window bounds. The construction gives a local realization of the one-arm terminal capability, including the loss of a positive initial declaration rate in the two-binary-probe task.
+
+## 119. The sharp vanishing-loss condition for a positive declaration rate
+
+Keep the fixed-setting detector and binary probes of Sections 117–118, with nonzero gaps at both sites and both of Bob's values allowed. A fresh window has length $h$ and the two hidden arms have vacuum losses $\epsilon_A(h)=1-\eta_A(h)$ and $\epsilon_B(h)=1-\eta_B(h)$ in the standard oscillator normalization. The public readout is intact. Loss environments are unavailable to the receiver.
+
+Consider a receiver for one Alice label with probability at least $c h$ for some prepared sector bearing that label, and probability $o(h)$ on **both** prepared sectors bearing the other label. A necessary condition, even if the receiver sees the full public waveform and measures the surviving fields jointly, is
+$$
+\max\{\epsilon_A(h),\epsilon_B(h)\}=o(h).
+$$
+This condition also suffices to recover the positive-rate local receiver of Sections 109–110 and its controlled continuum instrument in the ideal limit. Exact correctness here concerns the limiting mark law. The finite-window loss can still give false outcomes.
+
+### An order-$h$ loss fills the one-excitation space needed for the label
+
+It suffices for the obstruction to analyze one lossy arm with loss $\gamma h$, $\gamma>0$ fixed, and the other arm perfect. Indeed, if along a subsequence either actual loss is at least $\gamma h$, the actual two-arm output is obtainable from this comparison output by further pure attenuation. Any receiver on the actual output could be used after this additional channel on the comparison output. The product law for vacuum attenuators multiplies their transmissivities. [Caruso and Giovannetti on bosonic Gaussian channels](https://arxiv.org/abs/quant-ph/0603257).
+
+Apply the collective-mode transformation of Section 117, exchanging the two arms when appropriate. For a fixed public record remove the known common displacement. In modes $c,d$ a prepared sector $x$ has a pure coherent state in $c$ and a displaced thermal state in $d$, with displacement amplitudes $\sqrt h\,u_x(h),\sqrt h\,v_x(h)$ in the two modes. The coefficients are uniformly bounded as $h$ tends to zero. The mean occupation of the centered thermal factor in $d$ is $\gamma h\,q/(1-q)$ with $q=\lambda^2>0$. Thus its vacuum weight is $1+O(h)$, its one-photon weight is $\gamma h\,q/(1-q)+O(h^2)$, and its remaining weight is $O(h^2)$. Let $w_{x,n}$ be the displaced vector obtained from the two-mode number vector $|0,n\rangle$ in this mixture. Then, uniformly over the finite sectors,
+$$
+w_{x,0}=|0,0\rangle+\sqrt h\big(u_x(h)|1,0\rangle+v_x(h)|0,1\rangle\big)+O(h),\qquad
+w_{x,1}=|0,1\rangle+O(\sqrt h).
+$$
+These are ordinary coherent displacement derivatives in Hilbert norm.
+
+Let $z_0,z_1$ be the two wrong-Alice sectors, with different Bob values, and let the declaration effect at the given public waveform be $E$. The two possible pure-mode shifts $u_{z_0}(h),u_{z_1}(h)$ have a difference bounded away from zero. For Bob-arm loss the shift is proportional to $x_A+\lambda x_B$ as in Section 117, and for Alice-arm loss the analogous shift is proportional to $x_B+\lambda x_A$. Both have a nonzero Bob response. Let $p_x(y),q_0(y),q_1(y)$ be the three conditional declaration probabilities at full public waveform $y$.
+
+The wrong probabilities bound $\|E^{1/2}w_{z_i,0}\|$ by $C\sqrt{q_i(y)}$. The one-photon thermal weight in the $z_0$ state also bounds $\|E^{1/2}w_{z_0,1}\|$ by $C\sqrt{q_0(y)/h}$. Thus
+$$
+\sqrt h\,\|E^{1/2}|0,1\rangle\|\le C(\sqrt{q_0(y)}+h).
+$$
+Subtract the two wrong vacuum vectors, apply $E^{1/2}$, and use their separated $u$ coefficients to get
+$$
+\sqrt h\,\|E^{1/2}|1,0\rangle\|\le C(\sqrt{q_0(y)}+\sqrt{q_1(y)}+h).
+$$
+Comparing the target vacuum vector to $w_{z_0,0}$ now bounds its tested norm by the same right-hand side. The target one-photon contribution is bounded using the first estimate, and its higher-photon weight is $O(h^2)$. In all,
+$$
+p_x(y)\le C(q_0(y)+q_1(y)+h^2).
+$$
+This holds for every effect, with a constant independent of the public waveform. It expresses the support obstruction at the first nontrivial order: the wrong-sector thermal state penalizes one excitation direction, and the variation between the two wrong Bob values penalizes the other.
+
+To average this inequality under the target's public law, use the equal-covariance Gaussian drift likelihood of each wrong sector. Its likelihood ratio for the target differs from one by $O(\sqrt h)$ in $L^2$ under the wrong law. For $0\le q_i(y)\le1$, Cauchy–Schwarz bounds the change in its expectation by $C\sqrt{h\,\mathbb E_{z_i}q_i(y)}$. Thus $\mathbb E_{z_i}q_i(y)=o(h)$ for both wrong sectors implies $\mathbb E_x p_x(y)=o(h)$. Applying the one-arm comparison on any subsequence with loss at least $\gamma h$ proves the necessity. A known Bob probe value removes the two-wrong-sector step, which is consistent with the linear-order exception of Section 117.
+
+### Loss smaller than the window preserves the limiting instrument
+
+For sufficiency apply the same readout used at zero loss, with the given attenuators immediately before measurement of the relevant hidden modes. The pure-loss channel of transmissivity $e^{-s}$ is the contraction semigroup on trace class with generator
+$$
+\mathcal D_a(A)=a A a^\dagger-\tfrac12\{a^\dagger a,A\}.
+$$
+For rank-one $A=|\psi\rangle\langle\phi|$ built from unit vectors in the domain of the number operator, the trace norm of $\mathcal D_a(A)$ is bounded by
+$$
+\|a\psi\|\|a\phi\|+\tfrac12(\|a^\dagger a\psi\|+\|a^\dagger a\phi\|).
+$$
+Integrating the generator and using trace-norm contractivity gives the linear-in-loss bound. These rank-one estimates can first be obtained with number-truncated vectors and passed to the limit in the graph norm of $a^\dagger a$. [De Palma, Trevisan and Giovannetti on the attenuator semigroup](https://arxiv.org/abs/1610.09967).
+
+In each subinterval of the local receiver the conditional signal vectors are fixed-covariance squeezed Gaussians displaced by an affine function of the normalized public endpoints and the bounded $\sqrt h$ sector shifts. The number-operator bound is therefore $C(1+|z_{\rm pub}|^2)$ on any cross-sector rank-one operator, where $z_{\rm pub}$ denotes the finitely many normalized public endpoints used by the receiver. The readout uses only those finitely many temporal modes. Telescoping the attenuators on them, the trace change on each hidden cross block is at most $C(\epsilon_A+\epsilon_B)(1+|z_{\rm pub}|^2)$ for sufficiently small losses. Measuring the modes contracts this error in the joint marked output norm. The public likelihood factors on a block are geometric means of two Gaussian drift densities. Their integrals against this polynomial bound are uniformly finite. Summing over the finite system blocks thus bounds the one-window public-and-mark instrument error, with arbitrary input references, by $C(\epsilon_A+\epsilon_B)$.
+
+For a bounded horizon, telescope these one-window instrument comparisons through the same controlled receiver on the same classical histories. Later setting decisions, storage and delayed delivery are physical conditional operations and contract the accumulated error. The bound is $C\lceil T/h\rceil(\epsilon_A+\epsilon_B)$, uniformly over the fixed finite setting menu. It tends to zero under the stated small-loss condition. In particular the local all-setting readout and its feedback limits of Sections 111–115 are recovered, with the same positive limiting rates and exact labels. The estimate allows actual loss, and possible false labels, at each finite mesh.
