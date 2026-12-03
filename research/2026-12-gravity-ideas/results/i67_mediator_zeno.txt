@@ -1,0 +1,11 @@
+A0  [Z_A Z_G, Y_G Z_B] = -2i Z_A X_G Z_B: True
+C1  gamma=0 max negativity: 0.500000
+    Zeno-limit (effective generator) max negativity: 0.1036
+C2  X records gamma=64: max neg 0.1036 ; C5 gamma*coherence 1.014
+C2  X records gamma=256: max neg 0.1036 ; C5 gamma*coherence 1.011
+C3  Y records gamma=256: max neg 0.00e+00
+C3  Z records gamma=256: max neg 0.00e+00
+C4  commuting couplings, X records, gamma=0: max neg 2.49e-16
+C4  commuting couplings, X records, gamma=4: max neg 2.22e-16
+C4  commuting couplings, X records, gamma=64: max neg 2.78e-16
+i67_mediator_zeno: ALL PASS

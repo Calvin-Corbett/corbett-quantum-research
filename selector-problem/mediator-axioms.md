@@ -257,8 +257,9 @@ GGS. That slice was already in Krisnanda et al. (2017).
   That is GGS's conclusion in quantum dress, and it is not new.
 - **Not touched.**
   - The continuum limit, in general. Simultaneous A–G and B–G couplings have no circuit form
-    until they are Trotterized. §4b settles one two-qubit feedback model exactly. The general
-    case remains the framework's largest gap, now with a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
+    until they are Trotterized. §4b settles one two-qubit feedback model exactly. §4c shows that
+    fast complete monitoring of G is not enough for simultaneous non-commuting couplings. The
+    general case remains the framework's largest gap, now with a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
     field. Nothing here does.
   - The Trillo–Navascués Diósi–Penrose entanglement is now placed in §4a.
 
@@ -479,6 +480,49 @@ mediator dimension d_M ≤ m. That is roughly log m for entanglement.
 efficiency. TN's continuum kernel and Gaussian wave packets are not modelled. The g² = k point is
 where the joint model's ZZ rate 2g√k equals its decoherence rate k + g² (AM–GM). That is the
 analogue of the minimal-decoherence condition, which is why both closed forms were taken there.
+
+## 4c. Simultaneous coupling: fast monitoring of G is not enough (pass of 3 December 2026)
+
+**Result: WITNESS (floating-point, with controls that fire) plus an exact algebraic mechanism.**
+Script: [`research/2026-12-gravity-ideas/code/i67_mediator_zeno.py`](../research/2026-12-gravity-ideas/code/i67_mediator_zeno.py),
+output in `results/i67_mediator_zeno.txt`, run by that folder's `run_all.sh`.
+
+Theorem M needs a *circuit*: A–G steps and B–G steps, with complete records between them. Real
+couplings act at the same time. The question here is whether monitoring G ever faster, which
+makes its records complete in the limit, recovers the theorem's conclusion. In general it does
+not.
+
+- **Model.** Qubits A, G, B. H = g(Z_A Z_G + Y_G Z_B), input |+++⟩. G is dephased at rate γ in
+  the X, Y or Z basis.
+- **With X-basis records, entanglement survives arbitrarily fast monitoring.** The maximum
+  negativity is 0.1036 at γ = 64 and at γ = 256. Second-order adiabatic elimination of G (the
+  Zeno limit) gives the same 0.1036. Meanwhile G's coherence in its record basis falls as 1/γ:
+  γ times that coherence is 1.01. So a mediator that is classical up to O(1/γ) still produces
+  order-one entanglement, over times of order γ/g².
+- **With Y- or Z-basis records, it vanishes** (control; below 10⁻⁶ at γ = 256).
+- **With commuting couplings, there is never any entanglement** (control; H = g(Z_A Z_G +
+  Z_G Z_B) at γ ∈ {0, 4, 64}). These are Ganardi et al.'s "classical interactions".
+- **Mechanism (exact).** [Z_A Z_G, Y_G Z_B] = −2i Z_A X_G Z_B is a genuine three-body term that
+  no circuit of A–G and B–G steps contains. Its G-part, X_G, is diagonal in the X record basis,
+  so the Zeno projection keeps it, as an effective Z_A Z_B coupling controlled by G's classical
+  record. In the Y or Z basis it is off-diagonal and is projected out. The general mechanism,
+  Zeno dynamics and strong-damping limits, is known: Facchi & Pascazio, PRL 89, 080401 (2002);
+  Burgarth, Facchi, Nakazato, Pascazio & Yuasa, Quantum 3, 152 (2019).
+
+**What this says about the continuum limit of M.** For simultaneous couplings, "G is monitored
+completely and arbitrarily fast" does **not** imply separability. A continuum version of Theorem
+M needs at least one more condition. In this model either of two conditions is enough:
+1. the couplings commute, [H_AG, H_BG] = 0;
+2. the records also remove the commutator term, meaning its G-part is off-diagonal in the record
+   basis.
+
+Whether one of these is also *necessary* in general is not shown. The Trotterized circuit, with
+complete records between each A–G and B–G sub-step, is separable by Theorem M for every step
+size. The two limits (Trotter step → 0 versus monitoring rate → ∞) do not commute here.
+
+One OpenAlex search found no paper stating this for mediated-entanglement tests. The nearest is
+Wang, Pedernales & Plenio, arXiv:2611.05044 (2026), on whether entanglement weakened by
+decoherence can be recovered, which is a different question. No novelty claimed.
 
 ## 5. Evidence
 
