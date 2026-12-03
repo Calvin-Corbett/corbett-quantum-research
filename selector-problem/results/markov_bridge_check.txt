@@ -14,3 +14,9 @@ eps (memory) | R2 violation | Bell mismatch, no copy
   0.00       | 9.3e-15      | 1.1e-04
   0.20       | 8.6e-15      | 1.0e-04
   0.80       | 2.6e-15      | 1.2e-04
+
+Mid-memory system state: purity with readable records only vs conditioned on R1's pointer
+eps (memory) | purity, readable records only | purity, conditioned on pointer (each value)
+  0.00       | 1.0000 (R1 readable, T=0)    | 1.0000, 1.0000
+  0.20       | 0.7744 (R1 not yet readable) | 1.0000, 1.0000
+  0.80       | 0.6654 (R1 not yet readable) | 1.0000, 1.0000

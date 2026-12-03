@@ -49,3 +49,22 @@ print("\nDelayed reading: R1 read after the memory window (no copy step)")
 print("eps (memory) | R2 violation | Bell mismatch, no copy")
 for eps in [0.0, 0.2, 0.8]:
     a, b = trial_delayed(eps, 5e-4); print(f"  {eps:4.2f}       | {a:.1e}      | {b:.1e}")
+
+# ---------- Part 3: pure vs mixed during the memory time ----------
+# Midway through the memory window R1 is not yet readable (R2(T)), so the selector-side conditioned
+# state uses only readable records and R1 is traced out. The TW-type single-time state conditions
+# on R1's current pointer value. Purity Tr(rho^2) of the system qubit for each.
+# Note: the mixedness is just entanglement with the unread record. At eps = 0 the record is readable
+# at once (T = 0), so the selector-side state is the conditioned (pure) one; that row is the control.
+from scipy.linalg import expm as _expm
+print("\nMid-memory system state: purity with readable records only vs conditioned on R1's pointer")
+print("eps (memory) | purity, readable records only | purity, conditioned on pointer (each value)")
+for eps in [0.0, 0.2, 0.8]:
+    v = _expm(-1j * (free(2) + write(0, 1, 2)) * 1.0) @ np.array([1, 0, 0, 0], complex)
+    v = _expm(-1j * (free(2) + eps * two(X, 0, X, 1, 2)) * 0.35) @ v
+    m = v.reshape(2, 2); rho = m @ m.conj().T; pur = np.trace(rho @ rho).real
+    cond = []
+    for k in (0, 1):
+        u = m[:, k] / np.linalg.norm(m[:, k]); r = np.outer(u, u.conj()); cond.append(np.trace(r @ r).real)
+    ro = "1.0000 (R1 readable, T=0)" if eps == 0 else f"{pur:.4f} (R1 not yet readable)"
+    print(f"  {eps:4.2f}       | {ro:28s} | {cond[0]:.4f}, {cond[1]:.4f}")

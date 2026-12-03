@@ -164,9 +164,32 @@ has passed; copy-and-freeze is the same thing done by hand at write time.
 - **Conditioned dilation.** The system state conditioned on the readable part of the history,
   {r_s : s ≤ t − T}. Pure when T = 0 and the records are complete; mixed in general.
 
+## Step 4: pure vs mixed during the memory time, and a lemma
+
+**Check (part 3 of `markov_bridge_check.py`).** Midway through the memory window, system purity:
+
+| ε (memory) | Readable records only (selector side) | Conditioned on R1's pointer (TW-type, single time) |
+|---|---|---|
+| 0 (control: R1 readable at once) | 1.0000 | 1.0000 |
+| 0.2 | 0.7744 | 1.0000 |
+| 0.8 | 0.6654 | 1.0000 |
+
+This is as expected and shallow: the mixedness is entanglement with a record that may not be read
+yet. It illustrates the split; it does not prove the classes differ, because a different choice of
+records might restore purity. Wiseman–Gambetta's argument is that in general none does.
+
+**Lemma (decoupled records are readable).** If no Hamiltonian term acts on register R after time
+s + T, then a projective reading of R at any t ≥ s + T, outcome ignored, changes neither the law of
+R's later values in that basis nor any statistics of the rest. *Proof.* The reading is a dephasing
+channel D on R. After s + T the evolution is U ⊗ 1_R, which commutes with D, and D preserves R's
+populations in the read basis and the reduced state of everything else. ∎
+
+So R2(T) holds automatically in any collision model whose bath units decouple after time T. The
+converse is false in general (a re-touch that commutes with the read basis does no harm), which is
+the same reason the copy-and-freeze converse was withdrawn.
+
 ## Next step
 
-Test the mixed-state claim directly: a model with two memory-coupled bath units where the record is
-not complete during the memory time, and check that the delayed-read conditional state is mixed
-while the single-time TW-type conditional state is pure. Then try to prove R2(T) from A0–A5 in the
-collision-model setting or find a counterexample.
+The definitions above need an expert's eye more than more code. Open technical questions: whether
+R2(T) with T > 0 still forces a dilation (does Claim 1's proof survive a delayed reader?), and
+whether some clever record choice restores pure states for a non-Markovian bath.
