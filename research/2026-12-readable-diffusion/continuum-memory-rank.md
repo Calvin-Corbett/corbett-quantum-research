@@ -2897,4 +2897,58 @@ $$
 \kappa_n(w)\le |w_A|^2|a_n|^2+|w_B|^2|b_n|^2,\qquad
 \sum_n|a_n|^2=\sum_n|b_n|^2=1 .
 $$
-It equals one for either coordinate direction and is strictly smaller for directions with both components nonzero. For a mixed direction, already the omitted $n=0$ term has positive weight in the upper bound. Thus photon counting can realize the optimal ratio while leaving a quantitative penalty in the rate scale. This scale result concerns photon-number conditioning and the specified rank-one direction. Optimization over other local measurements remains separate.
+It equals one for either coordinate direction and is strictly smaller for directions with both components nonzero. For a mixed direction, already the omitted $n=0$ term has positive weight in the upper bound. Thus photon counting can realize the optimal ratio while leaving a quantitative penalty in the rate scale. This scale result concerns photon-number conditioning and the specified rank-one direction. Section 123 bounds the rate of any binary local measurement for a mixed real direction.
+
+## 123. A one-bit receiver has a strict rate penalty for mixed signal directions
+
+Section 122 attains the optimal error ratio with a local bit and gives its rate for photon counting. There is also a limitation for **arbitrary** binary local measurements in that architecture. Fix the displaced two-mode signal pair with full public compensation, and let $w=(a,b)$ be a real unit one-photon direction with $ab\ne0$. If the limiting one-photon block of a declaration is $\kappa\,ww^*$, the coefficient $\kappa$ for a one-way one-bit receiver is bounded strictly below the joint value one. Bob may accept on either bit value. The statement allows additional fixed normal shared auxiliary states with no sector dependence. The gap need not be uniform over sequences of auxiliary states that vary with the reporting mesh.
+
+### Full strength would require perfect separation of three vectors
+
+Use the physical vectors $\Omega,e_A,e_B$ of Section 122 and write $e_w=a e_A+b e_B$ and $e_\perp=-b e_A+a e_B$. An Alice two-outcome measurement followed by Bob's decision gives a label effect of the form
+$$
+E=A_0\otimes B_0+A_1\otimes B_1,\qquad A_0+A_1=I,\quad 0\preceq A_j,B_j\preceq I .
+$$
+The operators may act on the local signal and the local auxiliary system. For an additional fixed shared state we may give a purification to Alice. The three vectors of interest then have that same shared pure factor. Local supports can be compressed to the Schmidt supports of that factor.
+
+A full-strength rank-one declaration would tend to accepting $e_w$ with certainty while rejecting $\Omega$ and $e_\perp$. To rule this out, represent the three bipartite vectors by their Hilbert–Schmidt coefficient operators from the conjugate Alice space to the Bob space. Write these as $T,L_w,L_\perp$, respectively. For the signal alone the number basis gives the identification with the ordinary complex-conjugate copy of Alice's space. A shared auxiliary state in its Schmidt bases tensors each operator with its auxiliary Schmidt operator. This is the operator version of the conditional-state orthogonality condition in one-way local discrimination. [Nathanson](https://arxiv.org/abs/1310.4220).
+
+Let $P_j$ be the support of $A_j^\top$ in the conjugate Alice space. Full acceptance of $e_w$ implies $\operatorname{ran}(L_wP_j)\subseteq\ker(I-B_j)$. Zero acceptance of $\Omega$ and $e_\perp$ requires $\operatorname{ran}(TP_j)$ and $\operatorname{ran}(L_\perp P_j)$ to lie in $\ker B_j$. This follows by taking the squared norms of the corresponding product effects applied to the three states, separately for both bit values. In particular $P_j L_\perp^* L_w P_j=0$.
+
+Even if the support projections of the two effects overlap, one can take the orthogonal decomposition $Q_1=P_1$ and $Q_0=I-P_1\preceq P_0$. The two vanishing compressions still hold for these smaller supports. For the self-adjoint part
+$$
+K=\tfrac12(L_\perp^*L_w+L_w^*L_\perp)
+$$
+this would give $Q_0KQ_0=Q_1KQ_1=0$, hence $(Q_0-Q_1)K(Q_0-Q_1)=-K$. In particular the trace of $K^3$ would have to vanish.
+
+### The squeezed-state coefficient operators violate that condition
+
+For the signal modes alone let $U_A,U_B$ be the maps for $e_A,e_B$. Their actions from Section 122 are
+$$
+U_A|n\rangle=(1-q)\sqrt n\,\lambda^{n-1}|n-1\rangle,\qquad
+U_B|n\rangle=(1-q)\sqrt{n+1}\,\lambda^n|n+1\rangle ,
+$$
+where $q=\lambda^2$ and the first term at $n=0$ is zero. Set $D=U_B^*U_B-U_A^*U_A$ and $O=U_A^*U_B+U_B^*U_A$. Then
+$$
+K=ab\,D+\tfrac12(a^2-b^2)O .
+$$
+Here $D$ is diagonal with entries $(1-q)^2[(n+1)q^n-nq^{n-1}]$, while $O$ changes the number by two. The two diagonal operators in $D$ have equal trace. In the detector $0<q<(\sqrt2-1)^2<1/2$, so the first diagonal of $D$ is positive and all the other entries are strictly negative. Their absolute values sum to the first entry. Therefore $\operatorname{tr}D^3>0$.
+
+The trace of $DO^2$ can be computed from the squared matrix element $(1-q)^4(n+1)(n+2)q^{2n+1}$ between $n$ and $n+2$. Each such element contributes its square times $D_{nn}+D_{n+2,n+2}$. The resulting geometric sums give
+$$
+\operatorname{tr}(DO^2)
+=\frac{2q(1-q)^9(1+q)}{(1-q^3)^4}>0 .
+$$
+Terms with one $O$ have zero trace, and $\operatorname{tr}O^3=0$ since three such number steps cannot return to the starting number. Thus
+$$
+\operatorname{tr}K^3
+=(ab)^3\operatorname{tr}D^3+
+3ab\left(\tfrac12(a^2-b^2)\right)^2\operatorname{tr}(DO^2)\ne0
+$$
+when $ab\ne0$. A fixed normal shared auxiliary factor replaces $K$ by $K\otimes \tau_A$ on the Schmidt supports, with $\tau_A$ its reduced density. It multiplies the cubic trace by $\operatorname{tr}\tau_A^3>0$. Hence the obstruction also holds there.
+
+### From perfect separation to a strict limiting gap
+
+For a fixed auxiliary resource, the tuple of three effects $(A_1,B_0,B_1)$ ranges over a weak-operator compact set on separable Hilbert spaces. Expectations of its product effects in fixed vectors are continuous there: approximate each vector by finite sums of product vectors and use the uniform operator-norm bound for the remainder. The maximum acceptance on $e_w$ among effects rejecting $\Omega,e_\perp$ is therefore attained. The obstruction above makes this maximum $\kappa_{\rm bit}(w)<1$. Compactness also shows that the maximum under $\langle\Omega,E\Omega\rangle+\langle e_\perp,E e_\perp\rangle\le\varepsilon$ tends to this value as $\varepsilon\downarrow0$.
+
+At critical loss, the rate reduction of Section 120 gives mean vacuum probability $O(h)$ for an order-$h$ label. A limiting one-photon block $\kappa ww^*$ also gives vanishing mean acceptance of $e_\perp$. For effects depending on the public waveform, the probability under the reference of violating the preceding $\varepsilon$ condition therefore goes to zero for each fixed $\varepsilon>0$. Applying the compact bound to the remaining waveforms and then letting $\varepsilon$ decrease gives $\kappa\le\kappa_{\rm bit}(w)<1$. Independent shared classical randomization obeys the same estimate after conditioning on its value. The positive-rate one-bit construction of Section 122 is thus consistent with a strict rate penalty for every mixed real direction in this model. The bound does not address increasing auxiliary entanglement with the mesh or more than two Alice messages.
