@@ -12,7 +12,7 @@ For finite lists of bounded functions $f_j,g_k$, the matrix with entries $\mathb
 
 Let $Z$ be uniform on $[-\pi,\pi]$. Draw it once, independently of freely chosen external controls and of standard Brownian motion $W$. Emit the current $Y_t=Zt+W_t$. The continuous emitted path can be copied passively, while the drift $Z$ is a persistent unobserved variable. To include a quantum port, tensor the record model with an independently controlled finite-dimensional quantum system. For fixed controls this is a completely positive record instrument, obtained by multiplying the ordinary quantum map by the classical event probability. It has compatible reporting grids and a passive reader at the granularity of the emitted current. It does not assert that the reader reveals the unobserved drift.
 
-Take two disjoint adjacent windows of length $\ell>0$ and let $X_1,X_2$ be their increments divided by $\ell$. Conditional on $Z$, they are independent normals with mean $Z$ and variance $1/\ell$. For indices $j,k=0,\ldots,r-1$, use $f_j(x)=e^{ijx}$ and $g_k(x)=e^{-ikx}$. The cut matrix is exactly
+Take two disjoint adjacent windows of length $\ell>0$ and let each window report its own increment divided by $\ell$, denoted $X_1$ and $X_2$. The second window reports changes relative to its own start, so its tester does not need the first window's observations as an input. Conditional on $Z$, they are independent normals with mean $Z$ and variance $1/\ell$. For indices $j,k=0,\ldots,r-1$, use $f_j(x)=e^{ijx}$ and $g_k(x)=e^{-ikx}$. The cut matrix is exactly
 
 $$
 C_{jk}=\mathbb E\!\left[e^{ijX_1}e^{-ikX_2}\right]
