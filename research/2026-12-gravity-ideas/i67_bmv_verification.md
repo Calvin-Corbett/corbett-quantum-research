@@ -4,21 +4,30 @@ Directed by Calvin: he wants something worth showing someone, i.e. a testable
 prediction that actually lands. This file checks the I67 claim from PR #7
 (`i67_bmv_dp.py`, `results/i67_bmv_dp.txt`, REPORT.md SURVIVES #2) from scratch.
 
-## Verdict: HOLDS
+## Verdict: the numbers HOLD; the conclusion is KNOWN (prior art found)
 
-Every number reproduces from scratch. The Trillo–Navascués caveat does not
-kill the "rule out" conclusion at this geometry — by Trillo–Navascués' own
-criterion, DP feedback entanglement is absent here for σ below ~0.52 mm, well
-above the threshold. The experimental bound is the current XENONnT 2026 value.
-This is the first verified statement in the repo about what a real, planned
-experiment would rule out.
+**Prior art, added 3 December 2026 (Claude, novelty audit, at Calvin's request).** The conclusion
+is already published: M. Aspelmeyer, "Quantum entanglement by gravity as tests of gravitational
+collapse models à la Diósi and Penrose", *Comptes Rendus. Physique* 27, 1–6 (online 13 January
+2026), DOI 10.5802/crphys.270. It compares the entangling rate Γe = (G/ħ)m²Δx²/d³ with the
+Diósi–Penrose rate, shows collapse wins under real table-top constraints (no overlap, d > 2R;
+shielding, Δx ≪ d/2), and states "Any observation of entanglement will therefore exclude a
+decoherence model." It treats the Trillo–Navascués regime as not realizable. It also notes that
+short-range gravity tests (Lee et al.) already bound a free smoothing length to about 50 µm; if so,
+the R₀ range this file says entanglement would exclude (below ~0.1–0.2 mm) is mostly excluded
+already. The paper was read as a fetched summary, not line by line; **check that bound against the
+paper before quoting it.**
 
-**Significance: Notable, Touching real physics.** It is a constraint
-calculation combining published pieces (BMV phase, DP collapse, the
-Trillo–Navascués criterion, experimental bounds), not a new theorem or a new
-experiment — but it is a genuine, checkable statement about the real world: if
-a BMV-type run at these parameters sees entanglement, standard Diósi–Penrose
-with R₀ below ~0.1–0.2 mm is dead.
+What is left as this repo's: a worked numerical example at one specific parameter set, which the
+paper does not give. That is a confirmation of a published argument. **Do not present it as a
+result. The earlier line "the first thing in the repo worth showing an outside physicist" is
+withdrawn.**
+
+Every number below reproduces from scratch. By Trillo–Navascués' own criterion, DP feedback
+entanglement is absent at this geometry for σ below ~0.52 mm. The experimental bound used is the
+XENONnT 2026 value.
+
+**Significance: a correct worked example of a published argument.**
 
 ## Recomputed numbers (setup m = 10⁻¹⁴ kg, dx = 250 µm, D = 450 µm, closest approach 200 µm)
 
