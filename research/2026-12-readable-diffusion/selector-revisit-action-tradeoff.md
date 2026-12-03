@@ -28,7 +28,7 @@ $$
 \sqrt{3/4}\sqrt{1-\Delta}-2\sqrt{\Delta}
  \ \le\ 8WK\sqrt{(2W-1)/n+\Delta}.
 $$
-For fixed $W$, large $K$, and $n$ large first, this gives $\Delta=\Omega_W(K^{-2})$. For example when $\Delta\le1/64$ it implies $\Delta\ge 1/(256 W^2K^2)-(2W-1)/n$. The one-pass reserve profile is also allowed in this larger class, giving $O(K^{-2})$. This extends the lower bound to a fixed amount of overlap between neighboring blocks. It leaves open general trajectories without an ordered moving front.
+For fixed $W$, large $K$, and $n$ large first, this gives $\Delta=\Omega_W(K^{-2})$. For example when $\Delta\le1/64$ it implies $\Delta\ge 1/(256 W^2K^2)-(2W-1)/n$. The one-pass reserve profile is also allowed in this larger class, giving $O(K^{-2})$. This extends the lower bound to a fixed amount of overlap between neighboring blocks. [The physical sweep bound](selector-physical-sweep-action-accuracy.md) gives the corresponding lower bound for finite-radius spatial controls with a ray lag bounded by a constant times $R_L/L$. General trajectories without an ordered moving front remain open.
 
 ## A set available across the sweep
 
