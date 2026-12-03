@@ -92,6 +92,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Number-changing dynamics during encoding](selector-number-changing-encoder.md) gives a conservation criterion for the fixed positive Fourier pulse and an exact transported coupling for a nonlinear two-mode bath.
 
+[Local access to transported labels](selector-transported-label-locality.md) gives an exact support criterion for positive binary encoding and a sharp distinction between classical report error and full marked-state error in a continuous-time walk.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
