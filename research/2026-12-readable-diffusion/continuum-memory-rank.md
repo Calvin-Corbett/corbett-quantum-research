@@ -1636,3 +1636,25 @@ This bright-state control shows that asymptotic preservation of the published em
 Let $Q_{0j},Q_{1j}$ be the outcome laws of the added meter conditioned on its two possible flags. Their TV distance $d_j$ is at most $\sqrt{1-|c_j|^2}\le\sqrt{2(1-\operatorname{Re}c_j)}$, by pure-state trace distance and contractivity under the meter measurement. Conditional on any previous added readouts, the current cell launches a fresh vacuum ancilla. Its emitted occupation at the inside-cell read is at most $\sin^2\theta_1=O(h)$, regardless of the conditioned system state. Tracing the flag gives a mixture of $Q_{0j}$ and $Q_{1j}$ with that occupation as the second weight. Thus the conditional law of the added readout differs from its vacuum baseline by at most $O(h)d_j$. By chaining these conditional comparisons, the law of the entire side transcript is within $O(\sum_j h d_j)$ of the product of vacuum baselines. Cauchy–Schwarz and the preceding bright-state test bound this by a constant times the square root of the emission-law disturbance, at fixed $T$ and $\alpha$.
 
 Accordingly, within this class of weak flag meters, weakening or varying the read strength cannot retain a detectable side transcript while removing the disturbance on the bright-state control. Background meter outcomes may still occur; the bound is on the information in their marginal transcript relative to the vacuum baseline. It is not a bound on information obtainable by later pooling with every other quantum output, and it does not rule out redesigned couplings, feedback compensation, or a different choice of what is read.
+
+## 92. No compatible CP reader can reveal the hidden returns of the original collision
+
+The obstruction for the particular inside-cell readers in Sections 90–91 can be made independent of the reader design, provided preservation means preservation of the **complete** cell-end instrument. Fix the interfering-source collision model of Section 88 through a reporting boundary $T>0$, and retain its ordinary frozen emission record and final system state. The no-emission branch is a one-Kraus map. Its operator is the identity on the dark state and stable sink, and multiplies the bright state by $e^{-\gamma T/2}$. More generally each full sequence of cell-end marks has one Kraus product. Hence Section 64 applies to any extra CP mark that preserves the original instrument upon discarding that mark, including a hypothetical extra mark reporting whether a Bell return occurred.
+
+Compare two initial preparations. The dark state has zero Bell current, no emitted record and no return. For the preparation $(2|0\rangle-|1\rangle)/\sqrt5$ of Section 88, the probability of no emitted mark is
+$$
+q=\frac{9+e^{-\gamma T}}{10},
+$$
+and the probability of a Bell return accompanied by that no-emission record is
+$$
+b=\frac{6(1-e^{-\gamma T/2})-(1-e^{-\gamma T})}{20}>0.
+$$
+A return always ends at source one, which has no outgoing minimal current in this experiment, so all returns are included in the no-emission branch. These are statements about the unmodified Bell process.
+
+If a compatible CP reader declares “return” with probability $p$ conditional on the no-emission record, rank-one refinement forces that $p$ to be the same for both preparations. Its joint probabilities for “return and no emission” are then $p$ and $qp$. The target probabilities are zero and $b$. For every $p\in[0,1]$, the larger of the two absolute probability errors is at least $b/(1+q)$, attained by balancing $p$ against $b-qp$. Thus no exactly compatible reader reproduces the two statistics, even one allowed arbitrary terminal quantum operations, joint access to the apparatus, and external randomness. This does not require restricting the reader to weak or sharp mid-cell flag monitors.
+
+The obstruction is also stable. If the reader after its extra outcome is discarded differs by at most $\delta$ in normalized Choi trace-norm variation from the original cell-end instrument, Section 64 compares its marked predictions with a stochastic refinement of the original to error at most $2D(\sqrt{\delta}+\delta)$ on any normalized input, where $D$ is the fixed input quantum dimension. If the joint-probability error relative to the two unmodified Bell histories is at most $\varepsilon$, it follows that
+$$
+\varepsilon+2D(\sqrt{\delta}+\delta)\ \ge\ \frac b{1+q}.
+$$
+The constants $b,q$ depend on $T$ and $\gamma$, not on the mesh. In particular, making both the read error and the coarse instrument disturbance vanish is impossible even along finer meshes. This is a failure of exact R1/R2 compatibility for the **original hidden return assignment** and the specified quantum instrument. A redesigned dilation can supply different exact marks, and preserving only final emission probabilities would be a weaker requirement than the CP-instrument preservation used here.
