@@ -1855,3 +1855,47 @@ Use these phases together with monitored jump operators $\sqrt{r_i}P_i$. Before 
 Distinct $F_i$ still give a strictly positive Gram matrix $C(t)$ at each fixed $t>0$. Indeed $v^*C(t)v$ is the expectation of the squared modulus of a sum of plane waves at frequencies $F_i/2$ against a nondegenerate Gaussian. If it vanishes, the sum vanishes everywhere by continuity and full Gaussian support. Restrict to a line on which the frequencies are distinct and take the first $n$ Taylor coefficients to obtain an invertible Vandermonde system. Thus a terminal joint declaration of any sector has positive probability, for example with common success weight $\lambda_{\min}(C(t))$.
 
 The orthogonal product case $u^\top w=0$, with $u,w\ne0$, gives a causal check of the quadratic behavior. Put $g_A=|u|^2/8$ and $g_B=|w|^2/8$. The hidden Gram matrix is a tensor product of two binary matrices with coherence factors $e^{-t g_A}$ and $e^{-t g_B}$. Its smallest eigenvalue, hence its largest common terminal success weight, is $(1-e^{-t g_A})(1-e^{-t g_B})$. Run the two binary instruments of Section 100 on the respective sites with independent clocks. A partial mark is emitted at the first local click, and the two frozen marks suffice to form a complete pair when both are available for comparison. The complete-pair success probability through $t$ equals that eigenvalue, with leading term $g_Ag_B t^2$. This example preserves the public instrument and needs two local clicks to obtain one full declaration. The condition of affine independence is specific to an immediate positive rate for every full-sector mark in this finite Gaussian model.
+
+## 102. Exact local declaration rates for an additive product meter
+
+Take $m\ge2$ sites with two fixed probe sectors per site. Index the joint sectors by $x\in\{0,1\}^m$ and write $F_x=F_0+\sum_{i=1}^m x_i u_i$, where $u_i$ is the change of hidden response from flipping the probe sector at site $i$. The normalized hidden Gram matrix is the one in Section 101, with $G_{xy}=|F_x-F_y|^2/8$. A declaration $(i,a)$ certifies only $x_i=a$, and must be error-free for every joint sector. Count at most the first declaration at each site. This allows a pair of sites to finish at different times and each emitted label to be frozen immediately.
+
+Put $M_{ij}=u_i^\top u_j$. The **attainable initial declaration rates**, with each site's rate depending on its own sector $a$ and with every public CP map preserved, are exactly the $r_{i,a}\ge0$ satisfying
+$$
+N=M-4\operatorname{diag}\big(r_{1,0}+r_{1,1},\ldots,r_{m,0}+r_{m,1}\big)\succeq0.
+$$
+In fact, the necessity proof allows an arbitrary joint CP refinement of the public instrument. When its first-order rates exist, even such a refinement has a rate for $(i,a)$ independent of the other sectors. Sufficiency uses only local probe projections, local click records and shared classical phase noise for the hidden part, in addition to the public Gaussian instrument.
+
+### Why even a joint reader has this rate bound
+
+Write $C(t)_{xy}=e^{-tG_{xy}}$ and work at a fixed public waveform after normalizing its nonzero likelihood amplitudes. An error-free outcome with a given declared label has its positive coefficient matrix supported on the face $\{x:x_i=a\}$. With two different sites declared it is supported on the intersection of the two faces. Given any one $x$ in that intersection, test its matrix on the vector supported on the four sectors obtained by toggling those two coordinates of $x$, with coefficients $(1,-1,-1,1)$ starting at $x$. The intersection contains only $x$ among those sectors, so this test equals the outcome's diagonal entry at $x$. The four-sector vector has zero sum and $\sum_y v_y F_y=0$. Its expectation against $C(t)$ is $O(t^2)$ by Taylor expansion. Positivity of each outcome and of its complement bounds the entry by that same $O(t^2)$, uniformly in the public waveform. Summing the finitely many declared pairs gives an $O(t^2)$ probability of two or more sites declaring through $t$.
+
+Now group all histories in which **exactly one** site declares through $t$ by their sole label $(i,a)$, and denote their positive matrices by $A_{i,a}(t,y)$. Their sum is bounded by $C(t)$. Comparing a diagonal on the declared face with an opposite-sector diagonal in the complementary matrix gives the same principal-minor estimate as in Section 101. Every entry of $A_{i,a}$ is $O(t)$ uniformly in the public waveform, using positivity for the off-diagonals. Average these matrices under a single prepared sector's public law. The $O(\sqrt t)$ TV between public drift laws makes the error of using this average in place of the actual sector average $O(t^{3/2})$ in each entry to which the probability comparison applies. The averaged matrices divided by $t$ are bounded and any sequence of times tending to zero has a subsequence along which they converge to positive matrices $K_{i,a}$.
+
+Take any vector $v$ with $\sum_x v_x=0$ and $\sum_x x_j v_x=0$ for all $j$. Additivity gives $v^*C(t)v=O(t^2)$, so every limit $K_{i,a}$ annihilates $v$. On the face $x_i=a$, the restrictions of such vectors include every zero-sum vector on the face: extend it to the opposite face by putting the negative of its coefficient at the corresponding sector. Thus $K_{i,a}$ must be $r_{i,a}\mathbf1_{i,a}\mathbf1_{i,a}^{\top}$, where $\mathbf1_{i,a}$ is the indicator of the face. Its diagonal is constant on that face, proving the claimed independence at first order. Dropping histories with two or more declaring sites changes the probabilities only at order $t^2$.
+
+For any $v$ with $\sum_x v_x=0$, set $p_i=\sum_x x_i v_x$. The face sums of $v$ are $p_i$ and $-p_i$. Apply the inequality $\sum_{i,a}A_{i,a}\preceq C(t)$ to $v$, divide by $t$ and pass to the selected limit. Section 101 gives
+$$
+\sum_i (r_{i,0}+r_{i,1})|p_i|^2\le \tfrac14\,p^* M p.
+$$
+Every vector $p$ is reachable by placing $p_i$ at sector $e_i$ and $-\sum_i p_i$ at the all-zero sector. This gives exactly the claimed positive matrix bound.
+
+### A local realization attaining the bound
+
+Choose real vectors $\widetilde u_i$ with Gram matrix $N$. Give site $i$ its local projectors $P_{i,a}$ and monitor the jump operators $\sqrt{r_{i,a}}P_{i,a}$. In each joint sector the sites can use independent jump noises. On the block $x,y$, discarding site $i$'s jump record contributes the factor $\exp[-t(r_{i,0}+r_{i,1})(x_i-y_i)^2/2]$. A shared standard Brownian motion $W$, independent of those noises and of the public meter, supplies the remaining dephasing by applying to sector $x_i$ the local phase $\exp(i x_i\widetilde u_i^\top W_t/2)$. The expectation of the product relative phase is $\exp[-t(x-y)^\top N(x-y)/8]$. These are the usual Gaussian random-unitary dephasing factors for commuting diagonal probes. [Primary reference on correlated dephasing](https://www.nature.com/articles/s41534-024-00842-9).
+
+The discarded marks and phases together leave exactly $e^{-tG_{xy}}$. Each site records its own declared value at an exponential first-click time of rate $r_{i,a}$ in prepared sector $a$, with no click if that rate is zero, and the same construction applies on every subdivision. With fixed settings in Section 47, the public amplitude can be implemented by the pure squeezed stream of Section 44, followed on each interval by these commuting operations. This gives a spatially local implementation of the refined fixed-setting instrument with shared resources. It is a new realization of the fixed-setting public instrument. Availability of this readout in the original unreported channels or with one apparatus for every setting schedule would require a further construction.
+
+### What the correlation changes
+
+For a single targeted site $i$, the largest rate common to its two outcomes is
+$$
+\tfrac18\operatorname{dist}\!\left(u_i,\operatorname{span}\{u_j:j\ne i\}\right)^2 .
+$$
+This follows by setting all other rates to zero and minimizing the quadratic bound at $p_i=1$. Positive rates for all sites and outcomes exist exactly when the response increments $u_i$ are linearly independent. This uses the $m$ local response increments, whereas Section 101 tests affine independence of all $2^m$ full-sector response vectors.
+
+For two sites with nonzero responses, put $\kappa=u_1^\top u_2/(|u_1||u_2|)$. Let $g_i=|u_i|^2/8$ be the single binary rate when the other response is orthogonal. If site $i$ uses a rate $a_i g_i$ common to its two labels, the exact region is
+$$
+0\le a_i\le1,\qquad (1-a_1)(1-a_2)\ge\kappa^2.
+$$
+The best equal fraction at the two sites is $1-|\kappa|$. When $|\kappa|=1$ and both responses are nonzero, neither site has a positive initial rate for an exact label, even though the individual changes of the hidden waveform are nonzero. At $\kappa=0$ the clocks of Section 101 are recovered. With two positive rates, the displayed construction declares both sectors through $t$ with probability $(1-e^{-t a_1 g_1})(1-e^{-t a_2 g_2})$ in every prepared joint sector. Each label can be used locally at its own click, and the full pair is available when the records can be compared.
