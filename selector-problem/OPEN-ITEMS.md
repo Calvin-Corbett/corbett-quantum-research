@@ -141,6 +141,33 @@ ingredient is known, so do not claim novelty. Item 2 now reduces to item 1
 (continuum), plus two caveats: unrecorded hidden parts leave the system state
 mixed, and TW's linearity sub-question (b) has no discrete analog.
 
+*Continuum run, 3 December 2026 — sub-question (a) closed in the continuum
+in the regular scope; full analysis in
+[claim1-tw-subquestion-a-continuum.md](claim1-tw-subquestion-a-continuum.md):*
+every regular continuous conditioned dilation — bath with a configuration
+representation, joint Hamiltonian generating a well-defined
+probability-current flow — admits a Tilloy–Wiseman-class formulation: the
+beable is the bath (+pointer) configuration, the dynamics is the
+current-derived guidance law (flow plus Bell jumps where the Hamiltonian
+has a jump part), the record is a functional of the beable trajectory, and
+the conditional state is the conditional wavefunction, i.e. the SSE solution
+(Gambetta–Wiseman 2003). Machine-checked exactly (19 checks: continuity /
+equivariance for the free Gaussian and for pass 7's oscillator, Gaussian-Bayes
+record matching, sabotage controls, diffusive scaling of the repeated weak
+measurement). The flow's existence is a theorem for Schrödinger operators
+(Berndl et al. 1995; Teufel & Tumulka 2005) and for the Bell-type QFT models
+Dürr et al. exhibit (2004, 2005). Two gaps remain, named not foggy: (1) flow
+existence for general interacting fields is open, so (a) is open outside the
+regular scope; (2) convergence of the discrete Bell-jump beable processes as
+the step goes to zero is open (Attal–Pautrat prove the unitary dynamics
+converges, not the beable processes) — check E verifies the scaling mechanism,
+not the theorem. Readability note: the TW record is a beable functional; for
+non-Markovian baths it is not a measurement record (Wiseman–Gambetta 2008;
+Diósi's reply salvages true single-system trajectories only of a retarded
+functional, with delay and retrodiction, generically mixed-state) — so (a)'s
+closure does not restore readability, and (b) still obstructs the iff in the
+continuum. Item 2's continuum remainder is now (b) alone, plus (a)'s two gaps.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
