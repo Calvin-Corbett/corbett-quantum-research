@@ -1,6 +1,6 @@
 # Delayed selector readout with an always-on bath
 
-The [interactive two-lab reader](selector-interactive-reader.md) specifies a mark and conditional bath state at a fixed cut. A delayed physical implementation must also specify what the bath does while messages travel and which state is returned at delivery. In a two-site continuous-time walk, bounded local pulses can load the cut into isolated memories and release the result later while the bath hopping stays on. The occupied state returned at delivery can be the state that the free bath would have reached by that time. The required entanglement then depends on both the input and delivery weights.
+The [interactive two-lab reader](selector-interactive-reader.md) specifies a mark and conditional bath state at a fixed cut. A delayed physical implementation must also specify what the bath does while messages travel and which state is returned at delivery. In a two-site continuous-time walk, bounded local pulses can load the cut into isolated memories and release the result later while the bath hopping stays on. The occupied state returned at delivery can be the state that the free bath would have reached by that time. The required entanglement then depends on both the input and delivery weights. The same finite bath also admits a single local pointer protocol with zero shared entanglement when the hopping is used coherently during the readout itself.
 
 ## What changes if the excitation is left in the bath
 
@@ -77,3 +77,24 @@ $$
 Each tail bound also gives a binary entropy lower bound by Schmidt majorization. In particular as both cut weights vanish, the leading entanglement cost for this architecture is $h_2(q_1)$, even when the input and delivery tails vanish at different rates.
 
 A standalone finite-dimensional check verified the loading and release maps and the delivery transport for five hopping rates, with maximum residual below $10^{-15}$. The optimized coherent-test formula agreed with numerical minimization over 1,156 input and delivery splits. These results concern the two-site always-on bath and the specified isolated-memory architecture. Implementing the same capture for a transported orbital in an interacting field requires a physical control on that orbital throughout the loading and release windows.
+
+## A live-bath exact reader with one local pointer
+
+When the bath hopping can participate coherently during encoding, the same two-site model admits an exact reader with zero pre-shared entanglement. The excitation can stay in the bath throughout the pulse. Alice uses one local pointer qubit in the state $|+\rangle$, with $Z_{\rm ptr}$ its Pauli $Z$. Apply the Hamiltonian
+$$
+H(t)=H_b\otimes I_{\rm ptr}+\kappa(t)n_A\otimes Z_{\rm ptr},\qquad
+n_A=|10\rangle\langle10|
+$$
+on the vacuum and one-excitation space. The controlled potential is local to Alice's site and pointer. The hopping $g$ remains active. In a pointer $Z$ sector $z=\pm1$, the Hamiltonian on the one-excitation bath is
+$$
+H_z=z\kappa I/2+gX+z\kappa Z/2.
+$$
+
+Use two constant pulses with durations $t_j=\pi x_j/g$ and strengths $\kappa_j=2g\,y_j/x_j$, where
+$$
+x_{1,2}=\frac12\pm\frac{3\sqrt3}{4\sqrt{13}},\qquad
+y_{1,2}=\frac34\mp\frac{\sqrt3}{2\sqrt{13}} .
+$$
+These positive values satisfy $x_j^2+y_j^2=1$, $x_1+x_2=1$ and $y_1+y_2=3/2$. For each pulse the traceless term evolves by a Pauli rotation with exponential angle $\pi$, so its propagator is $-I$ in either pointer sector. The scalar phase of that pulse is $\exp(-iz\pi y_j)$. Hence after both pulses the occupied sector has pointer evolution $\exp(-i3\pi Z_{\rm ptr}/2)=iZ_{\rm ptr}$ and its bath vector is unchanged. The vacuum sector instead leaves the pointer unchanged. Since the total pulse duration is $\pi/g$, the free bath also returns every one-excitation state to itself up to the common factor $-1$.
+
+Measuring the pointer in $\{|+\rangle,|-\rangle\}$ therefore implements the exact marked instrument followed by the free bath evolution, up to an irrelevant phase on the occupied Kraus operator. This holds on the entire vacuum and one-excitation space with arbitrary reference extensions. It uses the finite revival of the two-site bath. In this construction the cross-cut bath Hamiltonian participates in the readout, whereas the isolated-memory lower bounds count only protocols whose information-bearing memories exchange classical messages. A numerical calculation checked the full marked Choi matrices for 17 hopping strengths, with maximum residual below $1.1\times10^{-15}$.
