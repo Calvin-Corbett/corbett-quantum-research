@@ -64,8 +64,25 @@ These form a valid excitation-preserving local instrument. In fact $\beta_j\ge0$
 
 Select the two paths with equal probability and discard the path choice. The local instrument then has exactly the two-by-two code moments $a_j,b_j,d_j$. The cross terms with the orthogonal occupied mode cancel between mirror paths, because that mode reverses sign. Its remaining population is $e_j$, and local excitation loss contributes $\ell_j/2=z_j-e_j$ with the occupied reference. Both contribute as orthogonal error blocks on the optimal reference tests. As the mixed instrument is number-phase covariant, its full diamond error is exactly the maximization used in the lower bound.
 
-The local instruments are realizable by the [coherent moving pulse construction](selector-moving-detector-readout.md#one-coherent-meter-for-a-sequence-of-local-pulses). If a loss branch is present, the local dilation includes a charged storage state for the apparatus. Controlled occupation of each visited mode rotates to a temporary meter or storage state on that mode. For the numerical optimum below the losses vanish, so the neutral-meter construction in that note suffices.
+The local instruments are realizable by the [coherent moving pulse construction](selector-moving-detector-readout.md#one-coherent-meter-for-a-sequence-of-local-pulses). Use the same neutral meter state for a surviving excitation in every visited bin. In a dilation with excitation loss, give each bin a distinct charged storage slot with the required mark amplitudes. The gate for a bin mixes the selected one-excitation bath mode with its own storage slot, and acts as identity on the other bath modes and the earlier charged slots. The surviving bath components therefore share a meter state across bins, while an absorbed excitation stays in the slot where it was transferred. The apparatus is read only after the pulses. To see that spatial truncation still works, write a bin gate as $I+W(S-I)W^\dagger$, where $W$ embeds the selected bath mode and its charged slot and $S$ is a unitary on that subspace. Replacing the bath mode by its normalized local truncation changes the gate by at most $4\|W-\widetilde W\|$. The local gauge pulse construction applies to the resulting number-preserving gate with the slot included in the apparatus. At the numerical solution the losses vanish, so the neutral meter alone suffices.
 
 Thus the optimal adaptive full-instrument limit in this example is precisely $\mathcal G(1/2)$. The optimized fair mixture attains it, and further feedback cannot improve it. Numerically the local mark-one parameters are approximately $(\alpha_1,\beta_1,\delta_1)=(0.307409,0.882439,0.520836)$, and the local zero-mark coherence is approximately $\delta_0=-0.285344$. The negative zero-mark coherence reduces unwanted coherence in the mixed output. The earlier quoted mirror-mixture value $0.546327$ was for the subclass with local zero-mark coherence set to zero. With that restriction removed, the moment SDP and an independent direct mirror SDP give approximately $0.525426$ and agree within $5\times10^{-11}$.
 
-The moment inversion and its trace constraints were also checked on 300 local instruments with both excitation loss and arbitrary real coherence. Other trajectory families can cover different components with unequal frequencies. The argument gives a general lower bound there, and saturation requires an additional way to cancel cross terms with their missed components.
+The moment inversion and its trace constraints were also checked on 300 local instruments with both excitation loss and arbitrary real coherence.
+
+## A sufficient condition for other path families
+
+Let $p=p_*$ and $q=q_*$. Assume maximizing prescribed paths have reachable projections $P_i$ in the ballistic limit and can implement the local-mode instruments above. A sufficient geometric condition for saturation is a fixed finite path mixture with probabilities $w_i$ such that
+$
+\|P_i u\|^2=p,\qquad \sum_i w_i P_i u=p u.
+$
+For velocity-band projections the latter identity means that the mixture includes each occupied velocity with the same probability $p$, almost everywhere in the velocity measure of $u$.
+
+For any feasible moments put $e_j=(q/p)(a_j+b_j-2d_j)$ and use the same local instrument on each path,
+$
+\alpha_j=a_j,\qquad
+\beta_j=\frac{b_j+q^2a_j-2q d_j}{p^2},\qquad
+\delta_j=\frac{d_j-q a_j}{p},\qquad
+\ell_j=\frac{z_j-e_j}{p}.
+$
+Here $\beta_j\ge0$, $\alpha_j\beta_j-\delta_j^2=(a_jb_j-d_j^2)/p^2$, and $b_j+e_j=q a_j+p\beta_j$. These imply positivity and normalization. For a fine branch with local neutral amplitudes $s$ on vacuum and $\lambda$ on the reachable occupied mode, its code amplitude is $x=q s+p\lambda$. The orthogonal occupied component is $(\lambda-s)(P_i u-pu)$. Its squared weight sums to $e_j$ for mark $j$, and its cross terms with the code cancel by the second projection identity. The loss contribution is $p\ell_j$, so the error equals the objective in the SDP. The mirror pair satisfies this condition. How much feedback can improve the full instrument when this balance is unavailable remains open.
