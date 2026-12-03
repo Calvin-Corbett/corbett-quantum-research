@@ -54,4 +54,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Detector calibration](detector-calibration.md) derives when finite jump-rate maps can be recovered and gives a residual disturbance test for blind channels.
 
+[Spacelike order independence](spacelike-record-order.md) gives a continuous-time marked control and shows why testing outcome-resolved maps is stronger than testing averaged channels.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
