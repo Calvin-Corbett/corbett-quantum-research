@@ -329,6 +329,19 @@ feedback, I67) is therefore refined:
   claim.
 - No novelty is claimed. TN identify the correlated instruments themselves. This section only
   writes their diagnosis in the M / P / M-C / I vocabulary.
+- **Closest prior art for this whole section, found after it was written:** Miki, Li, Ma, Liu &
+  Chen, "Linear monitoring-feedback model for linearized gravity", arXiv:2611.17642 (November
+  2026). They sort monitoring-feedback models of gravity by ancilla correlations:
+  - Regime II (local sensing) "is LOCC even when each ancilla is internally squeezed or
+    correlated" and "cannot produce gravity-induced entanglement" (Secs. II.1, IV.3.1);
+  - Regime III (cross-object quantum correlations in the ancilla inputs) "lies outside" LOCC and
+    can generate entanglement, reproducing linearized quantum gravity (Sec. VI.1).
+
+  §4a's two readings are their Regime III in this framework's words. Their DP discussion
+  (Sec. V.1.1) treats DP as single-body monitoring (Regime I) and, in the part read verbatim
+  (about 60% of the paper), does not discuss TN. On N1's reading, TN's two-body cross-kernel would
+  sit in their Regime III. That is a consistency remark, not a correction of their paper; their
+  Sec. VII and appendix were not read verbatim.
 
 ## 4b. The same split in continuous time (pass of 3 December 2026, second follow-up)
 
@@ -389,9 +402,12 @@ None of this physics is new.
 - The local-record case is KTM 2014.
 - The DP instance is TN 2025.
 
-Whether the literature already draws the link between DP gravitationally induced entanglement
-and feedback spin squeezing was **not searched properly** (one OpenAlex query only). It is listed
-as a search to do, not as a finding.
+Three OpenAlex queries for a paper linking DP gravitationally induced entanglement to
+feedback spin squeezing found none. The nearest work is Miki et al. 2026 (above), whose
+local/non-local ancilla regimes contain §4b's local/joint split; that paper does not mention spin
+squeezing in the part read. Also relevant: Tilloy, "General quantum-classical dynamics as
+measurement based feedback", SciPost Phys. 17, 083 (2024), which writes general hybrid dynamics
+in exactly this measurement-plus-feedback form.
 
 **Record correlation is necessary but not sufficient (W6–W7).** Two channels:
 c₁ = √k (Z_A + ε Z_B), fed back as F₁ = g Z_B, and c₂ = √k (Z_B + ε Z_A), fed back as
@@ -410,7 +426,8 @@ each record still steers only one side.
   g ∈ [0.05, 3], t ≤ 3) found no negative determinant.
 
 Within measure-and-feedback models of this kind, records correlated with both masses are
-*necessary*, by the local-record argument above. They are not *sufficient*: W7 proves that at one
+*necessary*, by the local-record argument above (Miki et al. 2026, Regime II, state the same for
+their linear models). They are not *sufficient*: W7 proves that at one
 point. Necessity outside measure-and-feedback models is not shown. In this family, entanglement
 appeared only with one joint record that steers **both** masses (W1/W3). That is the DP structure: the field Φ_c sourced
 by the records acts on every mass. Section 4a's placement refines accordingly. The non-classical

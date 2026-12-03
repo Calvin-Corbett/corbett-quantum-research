@@ -213,6 +213,7 @@ Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact chec
 
 *Second follow-up, same day:* the placement survives continuous time in a two-qubit Wiseman–Milburn feedback model ([mediator-axioms.md §4b](mediator-axioms.md#4b-the-same-split-in-continuous-time-pass-of-3-december-2026-second-follow-up), checks W1–W5, exact). With a joint record of Z_A+Z_B plus feedback, A and B entangle for every nonzero feedback strength (the t⁴ coefficient is negative, symbolically). With local records plus cross feedback, the Kafri–Taylor–Milburn structure, they never entangle (closed form at the boundary point; Trotter argument plus KTM in general). Known physics: Thomsen–Mancini–Wiseman 2002 feedback spin squeezing; KTM 2014. The general continuum limit stays open.
 Further refinement (W6–W7, exact): correlated records are necessary but not sufficient. When both records read the summed mass but each steers only one side, the model never entangles (closed form, all t). Entanglement needs a joint record fed back to *both* masses, which is the DP structure. Related: Ganardi et al., PRX Quantum 5, 010318 (2024), quantify "non-decomposability" of mediated interactions; read at abstract level only.
+Closest prior art for §4a/§4b, found afterwards: Miki, Li, Ma, Liu & Chen, arXiv:2611.17642 (2026). In linear monitoring-feedback models of gravity, local sensing is LOCC and cannot entangle; cross-object ancilla correlations can. Now cited in the note.
 
 ## 8. Scope limits on what was verified this revision
 
