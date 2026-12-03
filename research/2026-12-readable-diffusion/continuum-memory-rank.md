@@ -32,3 +32,21 @@ $$
 $$
 
 The bound concerns this fixed rank test and is not an optimal memory–accuracy law. It identifies a missing uniformity premise in any reconstruction of a fixed finite auxiliary memory from compatible finite-grid records. The process itself has a continuum realization with an unbounded classical memory, and the example does not obstruct conditioned dilation when such memory is admitted.
+
+## 4. Finite-horizon approximation
+
+Fix a duration $T>0$. The scaled endpoint is $Y_T/\sqrt T=\sqrt T Z+N$, with $N$ standard normal and independent of $Z$. The bridge $(Y_t-(t/T)Y_T)_{0\le t\le T}$ is independent of both the endpoint and the drift. Thus the waveform law is recovered from the endpoint law by adding a common independent bridge. Total variation between any two such waveform laws equals total variation between their endpoint laws, by contraction in each direction.
+
+For fixed $T$, Theorem 1 of [Ma, Wu, and Yang, *On the best approximation by finite Gaussian mixtures*](https://arxiv.org/abs/2404.08913) applies to the mixing law on $[-\pi\sqrt T,\pi\sqrt T]$. It gives a discrete mixing law on that interval with $O_T(\log(1/\varepsilon)/\log\log(1/\varepsilon))$ atoms for sufficiently small $\varepsilon$, achieving endpoint TV at most $\varepsilon$. Dividing those atoms by $\sqrt T$ gives a finite classical drift register of that size, and the same TV error over the full observed path. If the conditional quantum output is given by a common measurable state kernel of the path, then the same bound holds in trace distance for the joint classical–quantum output, by applying that kernel to both path laws. This step presumes the controller has no direct access to the latent drift beyond the path.
+
+## 5. Long-horizon error with fixed memory
+
+Let total duration be $2\ell$. Divide the support of $Z$ into $r$ equiprobable bins, extending the outer bins to infinity, and assign each normalized window increment to a bin. Under the target, couple both labels to the bin containing $Z$. Both normalized increments tend to $Z$ in probability as $\ell$ increases. Since $Z$ has zero mass on the finitely many bin boundaries, the binned target is within $\delta_{r,\ell}$ in TV of the uniform diagonal law, with $\delta_{r,\ell}\to0$ for fixed $r$.
+
+For any model with persistent Hilbert space dimension $D$ across the cut, write the probability that both labels equal $i$ as $q_i=\operatorname{tr}(\sigma_i E_i)$, where $\sigma_i$ is the subnormalized cut state for the first label and $E_i$ is the second-window effect. As in the rank test, all persistent memory is counted, including any stored labels or feedback across the cut. With $p_i=\operatorname{tr}\sigma_i$, positivity gives $q_i\le p_i\operatorname{tr}E_i$. Since $\sum_i p_i=1$ and $\sum_i E_i=I_D$, the overlap of the binned model with the uniform diagonal law obeys
+$$
+\sum_i\min(1/r,q_i)
+\le \frac1{\sqrt r}\sum_i\sqrt{p_i\operatorname{tr}E_i}
+\le \sqrt{D/r}.
+$$
+TV is one minus overlap for these finite laws. Contraction under binning and the triangle inequality give a waveform TV lower bound of $1-\sqrt{D/r}-\delta_{r,\ell}$. For each fixed $D$, first choose $r$ arbitrarily large and then take $\ell\to\infty$. The best achievable waveform TV error tends to one, even if the realization is optimized separately at each horizon. A selector requiring uniformly accurate records over unbounded horizons therefore needs memory that can grow with the horizon or a premise excluding records with persistent continuous drift.
