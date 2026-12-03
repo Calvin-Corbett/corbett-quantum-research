@@ -1,0 +1,25 @@
+e25  n=16 ring, background h=0.5, tau=1.0, k=4; defect field h_d at site 0; seeds (100, 101, 102)
+profile = relative change of ring couplings at distance r=0,1,2,3,4 links from the defect, vs no defect
+d(-2,+2) = emergent distance between the two sites 2 steps either side of the defect (relative change)
+
+no defect: ring J = 1.1569 (all seeds settle to the same ring: max spread 2.3e-08)
+
+(1) ONE DEFECT: settled loop vs one-shot response
+  h_d=0.0   ring alive 3/3 | loop profile [-0.0152  0.0189 -0.0201 -0.0018 -0.0032] (seed spread 2.5e-01) | d(-2,+2) +0.0518
+             one-shot profile [-0.0174 -0.0165 -0.0355 -0.0105  0.0005] | d(-2,+2) +0.0172 | loop/one-shot at r=0: 0.88
+  h_d=0.25  ring alive 3/3 | loop profile [0.0704 0.0285 0.0104 0.0065 0.0023] (seed spread 3.3e-09) | d(-2,+2) -0.0402
+             one-shot profile [ 0.0125  0.0259 -0.0125 -0.0052  0.0002] | d(-2,+2) -0.0188 | loop/one-shot at r=0: 5.63
+  h_d=0.75  ring alive 3/3 | loop profile [-0.0237 -0.0129  0.0004 -0.0004 -0.    ] (seed spread 6.0e-09) | d(-2,+2) +0.0187
+             one-shot profile [-0.0768 -0.0851 -0.0001  0.0051 -0.    ] | d(-2,+2) +0.0490 | loop/one-shot at r=0: 0.31
+  h_d=1.0   ring alive 3/3 | loop profile [-0.0615 -0.0256  0.0002 -0.001  -0.0002] (seed spread 5.2e-09) | d(-2,+2) +0.0459
+             one-shot profile [-2.313e-01 -1.882e-01 -1.270e-02  9.900e-03  1.000e-04] | d(-2,+2) -0.1053 | loop/one-shot at r=0: 0.27
+  h_d=1.5   ring alive 0/3 | loop profile [-0.1435 -0.2908 -0.075  -0.0535 -0.0208] (seed spread 5.1e-09) | d(-2,+2) +0.2931
+             one-shot profile [-0.6583 -0.3163 -0.0654  0.018   0.0007] | d(-2,+2) -0.1205 | loop/one-shot at r=0: 0.22
+
+(2) TWO DEFECTS at sites 0 and s: distance between them, vs no defect and vs the two single effects added
+  h_d=0.0 sep=4: ring alive 3/3 | change in d(0,4) +0.0154 vs additive -0.2052 (excess +0.2207, seed spread 2.0e-01) | direct link J(0,4) 0.0105 vs no defect 0.0014
+  h_d=0.0 sep=8: ring alive 3/3 | change in d(0,8) -0.3326 vs additive -0.4777 (excess +0.1452, seed spread 2.2e-02) | direct link J(0,8) 0.0000 vs no defect 0.0000
+  h_d=0.25 sep=4: ring alive 3/3 | change in d(0,4) -0.1585 vs additive -0.0481 (excess -0.1104, seed spread 8.9e-02) | direct link J(0,4) 0.0086 vs no defect 0.0014
+  h_d=0.25 sep=8: ring alive 3/3 | change in d(0,8) -0.3049 vs additive -0.2952 (excess -0.0097, seed spread 4.2e-16) | direct link J(0,8) 0.0000 vs no defect 0.0000
+
+[total 355s]

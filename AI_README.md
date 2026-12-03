@@ -48,10 +48,13 @@ and re-present content, don't move directories, unless clearly needed.
 - **Never invent a source, URL, DOI, or citation.** If a claim cannot be
   sourced, flag it in the tracker log as could-not-source and leave it open.
   A missing citation is a result; a fabricated one is damage.
-- **Never execute repo code, clone the repo, or run git commands on a local
-  checkout.** All edits go through the GitHub connector. Reads use the
-  connector's read tools; writes go through `push_files` (stacked) or
-  `create_or_update_file`, each asking Calvin's approval.
+- **Don't execute repo code, clone the repo, or run git commands on a local
+  checkout unless Calvin asks for it in the session.** By default, edits go
+  through the GitHub connector: reads use the connector's read tools; writes
+  go through `push_files` (stacked) or `create_or_update_file`, each asking
+  Calvin's approval. Calvin decided on 2 December 2026 that local and GPU
+  runs are allowed when he asks; see "Running code locally" in
+  [CLAUDE.md](CLAUDE.md) for the rules those runs follow.
 - **Never present an unverified claim as verified.** Builder reports and
   secondhand summaries are not confirmation. Say what was actually checked
   and how.

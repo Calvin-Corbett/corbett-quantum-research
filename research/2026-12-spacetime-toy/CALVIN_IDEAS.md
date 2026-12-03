@@ -74,11 +74,25 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Status:** Derived in the h = 0 limit ([DILUTION_DERIVATION.md](DILUTION_DERIVATION.md)). For H = Σ J Z_i Z_j, initial |+⟩^⊗n, the pair coherences carry cos(2τJ)^(d−1) — one factor per extra neighbor — and at τJ = 1.16 the closed form gives MI 0.285 (degree 2), 0.055 (degree 4), 0.012 (degree 6), against e15's measured 0.220 vs 0.055 at h = 0.5. Testable prediction: run e15 with h = 0 and compare against those numbers exactly. If the h = 0 run disagrees, the derivation is wrong; if it agrees, the next question is how the transverse field deforms the scaling.
 
+**Tested (2 December 2026, `code/check_dilution_h0.py` → `results/check_dilution_h0.txt`):** the closed form matches full state-vector simulation exactly (0.2851 ring, 0.0549 4×4 torus) on graphs without triangles, and misses by about 6% on the 3×4 torus used in e12/e15, whose short direction wraps into triangles that the formula assumes away.
+
 ### I41 — How much can a neutrino (or any weak probe) learn before it disturbs?
 
 **Calvin's thread:** From I33 (neutrinos as non-disturbing probes). The qualitative answer was given — a probe that learns nothing causes no decoherence, and one that learns something causes some — but never as a number.
 
 **Status:** Answered quantitatively — see [I41_TRADEOFF.md](I41_TRADEOFF.md). The tradeoff is real and now has numbers: Fuchs & Peres (Phys. Rev. A 53, 2038, 1996) and Banaszek (Phys. Rev. Lett. 86, 1366, 2001), both citations verified. For a qubit probe, Banaszek's bound gives F ≤ 1 − 6ε² where ε is the estimation-fidelity gain over random guessing — the forced disturbance is *second order* in the information gained, so a weak probe like a neutrino is nowhere near the bound. I33 stands: a neutrino probe is limited by its own interaction strength, not by the tradeoff. Closed 2 December 2026 (reality-check pass): the concrete model is in [I41_NEUTRINO_EPSILON.md](I41_NEUTRINO_EPSILON.md) — for a 1 MeV neutrino on one electron, ε ≲ 4×10⁻²⁴ at the absolute de Broglie limit (realistically ≲ 10⁻²⁹), forced infidelity ≲ 10⁻⁴⁶. A qubit next to a reactor is hit once per ~10²² years; in the relic background, once per ~10³³ years.
+
+### I42 — Scale it up to find out, not to confirm
+
+**Calvin's instruction (2 December 2026):** Rerun the key experiments on a local GPU (RTX 3080, 64 GB) at larger sizes and see whether the conclusions hold or change. Every claim needs a control or a seed count; if a result kills an idea, say so at the top.
+
+**Status:** Done (`e23.py`, `e24.py`, `e25.py`; README rows gate, S1–S5, Q2, Q3, M5, M5b). Nothing changed with size: 2D still dies at 16–24 particles, and random starts never connect. Two apparent effects died under controls Calvin asked for: the ring's "size fragility" (a kick artifact; per-link fractions and a size-fair kick removed it) and the two-particle "attraction" on quantum links (an artifact of shared points). A "matter" defect leaves only a local dent, and two defects do not attract.
+
+### I43 — Don't redo math someone already did; work at the frontier
+
+**Calvin's instruction (2 December 2026):** "We want to be at the front of where math is, not redoing work unless you think it could be wrong."
+
+**Status:** Adopted as a standing rule ([CLAUDE.md](../../CLAUDE.md); the same rule appears in [AI_README.md](../../AI_README.md)). Applied here: e24 turned out to overlap Hamma, Markopoulou et al. (2009), so it was not extended; a literature search ([LITERATURE_OPEN.md](LITERATURE_OPEN.md)) chose the next question, Q5, which was run as e25. A worked example of checking instead of re-deriving: PR #5's h = 0 dilution formula (I40) was tested against full simulation (`code/check_dilution_h0.py`). It matches exactly (0.2851 ring, 0.0549 degree-4) on graphs without triangles, and misses by about 6% on the 3×4 torus, whose short direction wraps into triangles that the formula assumes away.
 
 ## Attribution boundary
 

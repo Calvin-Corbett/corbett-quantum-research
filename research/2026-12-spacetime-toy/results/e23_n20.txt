@@ -1,0 +1,37 @@
+e23  n=20  ring and 4x5 torus (40 grid links)  GPU=True  dt=0.1
+Rule: time burst tau, H=-sum J ZZ - h sum X from |+>^n, J_new = k*I on all pairs, mix 0.3
+dt-chk = largest relative MI change (links with I > 1% of max) when dt is halved, at the start and final couplings of that run; must be < 1e-2
+
+(a) 1D RING survives kicks? h=0.5 tau=1.0 k=4, seeds 100-102, 400 iterations
+  kick=0.1 seed=100: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0318  iters=65 settled=True dt-chk=1.6e-05 (8s)
+  kick=0.1 seed=101: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0318  iters=66 settled=True dt-chk=1.1e-05 (8s)
+  kick=0.1 seed=102: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0318  iters=65 settled=True dt-chk=1.5e-05 (8s)
+  kick=0.3 seed=100: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0318  iters=63 settled=True dt-chk=4.1e-05 (8s)
+  kick=0.3 seed=101: ring dies  ring J=1.196 [0.000-2.677] off-ring=0.0376  iters=400 settled=False dt-chk=7.1e-05 (45s)
+  kick=0.3 seed=102: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0318  iters=66 settled=True dt-chk=2.9e-05 (7s)
+
+(b) 2D TORUS 4x5 survives? tau=1.0, 10% kick, seeds 3 and 4, 300 iterations
+  h=0.5 k=2 seed=3: grid fails  links=13 grid-kept=11/40 pieces=9 deg=[1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2, 1, 1, 2, 1, 1] maxJ=2.34 iters=63 settled=True dt-chk=5.0e-05 (7s)
+  h=0.5 k=2 seed=4: grid fails  links=8 grid-kept=8/40 pieces=12 deg=[1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 1] maxJ=2.34 iters=114 settled=True dt-chk=5.0e-05 (14s)
+  h=0.5 k=4 seed=3: grid fails  links=22 grid-kept=13/40 pieces=4 deg=[2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2] maxJ=1.18 iters=300 settled=False dt-chk=5.0e-05 (34s)
+  h=0.5 k=4 seed=4: grid fails  links=30 grid-kept=20/40 pieces=5 deg=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxJ=1.25 iters=300 settled=False dt-chk=5.0e-05 (34s)
+  h=0.5 k=8 seed=3: grid fails  links=25 grid-kept=13/40 pieces=7 deg=[3, 3, 1, 4, 4, 3, 3, 1, 0, 1, 3, 3, 1, 1, 1, 4, 3, 3, 4, 4] maxJ=4.11 iters=300 settled=False dt-chk=2.0e-04 (33s)
+  h=0.5 k=8 seed=4: grid fails  links=21 grid-kept=12/40 pieces=8 deg=[1, 0, 3, 4, 1, 1, 1, 3, 4, 1, 1, 1, 3, 4, 1, 1, 1, 3, 4, 4] maxJ=4.11 iters=300 settled=False dt-chk=2.1e-04 (33s)
+  h=1.0 k=2 seed=3: grid fails  links=62 grid-kept=28/40 pieces=3 deg=[7, 7, 3, 7, 7, 7, 7, 3, 7, 7, 7, 7, 3, 7, 7, 7, 7, 3, 7, 7] maxJ=0.91 iters=74 settled=True dt-chk=1.5e-04 (9s)
+  h=1.0 k=2 seed=4: grid fails  links=30 grid-kept=20/40 pieces=5 deg=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxJ=0.91 iters=80 settled=True dt-chk=1.5e-04 (10s)
+  h=1.0 k=4 seed=3: grid fails  links=26 grid-kept=18/40 pieces=6 deg=[3, 3, 3, 1, 3, 3, 3, 3, 1, 3, 3, 3, 3, 1, 3, 3, 3, 3, 1, 3] maxJ=2.36 iters=300 settled=False dt-chk=1.5e-04 (34s)
+  h=1.0 k=4 seed=4: grid fails  links=26 grid-kept=18/40 pieces=6 deg=[3, 3, 3, 3, 1, 3, 3, 3, 3, 1, 3, 3, 3, 3, 1, 3, 3, 3, 3, 1] maxJ=2.36 iters=252 settled=True dt-chk=1.5e-04 (29s)
+  h=1.0 k=8 seed=3: grid fails  links=15 grid-kept=11/40 pieces=9 deg=[3, 1, 2, 1, 1, 3, 1, 2, 1, 1, 3, 1, 2, 1, 1, 3, 0, 1, 1, 1] maxJ=3.66 iters=300 settled=False dt-chk=2.3e-04 (33s)
+  h=1.0 k=8 seed=4: grid fails  links=13 grid-kept=9/40 pieces=9 deg=[1, 2, 1, 1, 2, 0, 2, 1, 1, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2] maxJ=3.91 iters=300 settled=False dt-chk=4.3e-04 (33s)
+
+(c) DILUTION: same J on every link, h=0.5 tau=1.0: mean neighbor MI, ring (deg 2) vs grid (deg 4)
+  J=0.7: ring 0.1602  grid 0.0470  ratio 3.4x
+  J=1.16: ring 0.2200  grid 0.0382  ratio 5.8x
+  J=2.0: ring 0.1714  grid 0.0202  ratio 8.5x
+
+(d) RANDOM START (J uniform 0..1 on all pairs), h=0.5 tau=1.0 k=4, seeds 0-2, 300 iterations
+  seed=0: links=20 pieces=6 deg=[2, 2, 1, 2, 3, 2, 1, 2, 3, 2, 2, 1, 2, 2, 2, 3, 1, 3, 2, 2] maxJ=2.72 -> not space-like  iters=300 settled=False dt-chk=6.7e-04 (34s)
+  seed=1: links=22 pieces=5 deg=[2, 3, 2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2] maxJ=1.76 -> not space-like  iters=300 settled=False dt-chk=6.0e-04 (34s)
+  seed=2: links=24 pieces=5 deg=[3, 3, 2, 2, 2, 2, 2, 2, 3, 2, 3, 2, 3, 2, 2, 2, 3, 3, 2, 3] maxJ=1.40 -> not space-like  iters=222 settled=True dt-chk=5.0e-04 (24s)
+
+[total 481s]

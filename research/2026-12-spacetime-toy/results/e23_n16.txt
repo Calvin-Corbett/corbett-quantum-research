@@ -1,0 +1,37 @@
+e23  n=16  ring and 4x4 torus (32 grid links)  GPU=True  dt=0.1
+Rule: time burst tau, H=-sum J ZZ - h sum X from |+>^n, J_new = k*I on all pairs, mix 0.3
+dt-chk = largest relative MI change (links with I > 1% of max) when dt is halved, at the start and final couplings of that run; must be < 1e-2
+
+(a) 1D RING survives kicks? h=0.5 tau=1.0 k=4, seeds 100-102, 400 iterations
+  kick=0.1 seed=100: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0415  iters=69 settled=True dt-chk=1.2e-05 (3s)
+  kick=0.1 seed=101: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0415  iters=63 settled=True dt-chk=1.3e-05 (3s)
+  kick=0.1 seed=102: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0415  iters=62 settled=True dt-chk=1.2e-05 (3s)
+  kick=0.3 seed=100: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0415  iters=59 settled=True dt-chk=2.7e-05 (3s)
+  kick=0.3 seed=101: ring dies  ring J=1.125 [0.000-2.677] off-ring=0.0570  iters=400 settled=False dt-chk=7.1e-05 (17s)
+  kick=0.3 seed=102: RING SURVIVES  ring J=1.157 [1.157-1.157] off-ring=0.0415  iters=54 settled=True dt-chk=3.1e-05 (3s)
+
+(b) 2D TORUS 4x4 survives? tau=1.0, 10% kick, seeds 3 and 4, 300 iterations
+  h=0.5 k=2 seed=3: grid fails  links=5 grid-kept=5/32 pieces=11 deg=[1, 1, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1, 1] maxJ=2.34 iters=146 settled=True dt-chk=5.6e-05 (7s)
+  h=0.5 k=2 seed=4: grid fails  links=6 grid-kept=6/32 pieces=10 deg=[0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0] maxJ=2.34 iters=126 settled=True dt-chk=5.5e-05 (5s)
+  h=0.5 k=4 seed=3: grid fails  links=16 grid-kept=12/32 pieces=6 deg=[1, 1, 1, 1, 3, 3, 1, 1, 3, 3, 3, 3, 1, 1, 3, 3] maxJ=2.61 iters=300 settled=False dt-chk=5.6e-05 (15s)
+  h=0.5 k=4 seed=4: grid fails  links=20 grid-kept=14/32 pieces=5 deg=[3, 1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 3] maxJ=2.61 iters=300 settled=False dt-chk=5.5e-05 (13s)
+  h=0.5 k=8 seed=3: grid fails  links=16 grid-kept=11/32 pieces=5 deg=[2, 3, 0, 1, 3, 1, 3, 3, 3, 0, 1, 3, 2, 3, 1, 3] maxJ=4.06 iters=300 settled=False dt-chk=1.2e-04 (14s)
+  h=0.5 k=8 seed=4: grid fails  links=24 grid-kept=14/32 pieces=4 deg=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxJ=4.09 iters=300 settled=False dt-chk=1.3e-04 (14s)
+  h=1.0 k=2 seed=3: grid fails  links=56 grid-kept=24/32 pieces=2 deg=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] maxJ=0.56 iters=54 settled=True dt-chk=1.7e-04 (3s)
+  h=1.0 k=2 seed=4: grid fails  links=56 grid-kept=24/32 pieces=2 deg=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7] maxJ=0.56 iters=49 settled=True dt-chk=1.7e-04 (3s)
+  h=1.0 k=4 seed=3: grid fails  links=36 grid-kept=18/32 pieces=4 deg=[7, 7, 3, 3, 7, 7, 3, 3, 7, 7, 1, 1, 7, 7, 1, 1] maxJ=2.20 iters=300 settled=False dt-chk=1.7e-04 (13s)
+  h=1.0 k=4 seed=4: grid fails  links=24 grid-kept=16/32 pieces=4 deg=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] maxJ=1.08 iters=194 settled=True dt-chk=1.7e-04 (8s)
+  h=1.0 k=8 seed=3: grid fails  links=12 grid-kept=9/32 pieces=6 deg=[1, 1, 1, 2, 1, 1, 2, 2, 2, 1, 2, 2, 1, 2, 1, 2] maxJ=3.25 iters=300 settled=False dt-chk=7.2e-04 (12s)
+  h=1.0 k=8 seed=4: grid fails  links=14 grid-kept=10/32 pieces=5 deg=[1, 2, 2, 1, 2, 2, 2, 3, 2, 2, 1, 1, 2, 2, 1, 2] maxJ=3.17 iters=300 settled=False dt-chk=2.0e-04 (14s)
+
+(c) DILUTION: same J on every link, h=0.5 tau=1.0: mean neighbor MI, ring (deg 2) vs grid (deg 4)
+  J=0.7: ring 0.1602  grid 0.0475  ratio 3.4x
+  J=1.16: ring 0.2200  grid 0.0401  ratio 5.5x
+  J=2.0: ring 0.1714  grid 0.0219  ratio 7.8x
+
+(d) RANDOM START (J uniform 0..1 on all pairs), h=0.5 tau=1.0 k=4, seeds 0-2, 300 iterations
+  seed=0: links=16 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] maxJ=1.49 -> not space-like  iters=300 settled=False dt-chk=4.3e-04 (14s)
+  seed=1: links=16 pieces=4 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] maxJ=2.66 -> not space-like  iters=300 settled=False dt-chk=2.4e-04 (13s)
+  seed=2: links=15 pieces=6 deg=[3, 2, 2, 2, 1, 2, 0, 3, 1, 2, 3, 3, 2, 2, 0, 2] maxJ=2.75 -> not space-like  iters=300 settled=False dt-chk=2.0e-04 (14s)
+
+[total 191s]
