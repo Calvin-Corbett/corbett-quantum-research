@@ -86,6 +86,13 @@ What this does not show:
 
 ## Prior art
 
+**Added by the 3 December novelty audit:** Krönke & Strunz, "Non-Markovian quantum trajectories,
+instruments and time-continuous measurements", arXiv:1109.1338, derive a necessary criterion in the
+instrument framework for a measurement reading of non-Markovian trajectories and find their
+examples realizable only in the Markovian limit. The split described in this note is therefore
+known in substance. What is ours is the R2(T) vocabulary and the toy checks. (Abstract verified;
+paper not read.)
+
 Attal & Pautrat, Ann. Henri Poincaré 7, 59 (2006), arXiv:math-ph/0311002. Ciccarello et al.,
 "Quantum collision models", arXiv:2106.11974. Gambetta & Wiseman, PRA 68, 062104 (2003). Wiseman &
 Gambetta, PRL 101, 140401 (2008), arXiv:0806.3101. Diósi, arXiv:0710.5489. Tilloy & Wiseman 2021
