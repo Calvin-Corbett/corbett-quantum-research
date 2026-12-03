@@ -22,5 +22,7 @@ W5   PASS  control: each closed form fails against the other model's det (the id
 W6   PASS  cross-talk family (k=1): det = (epsilon**2 + g**2 - 1)**2*(epsilon**4 + 2*epsilon**2*g**2 + 6*epsilon**2 + g**4 + 6*g**2 + 1) t^4 + O(t^5) >= 0 for every eps, g
 W7   PASS  eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2][2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, never entangles (control: differs from the joint closed form W3)
 W8   PASS  circle point eps=3/5, g=4/5: B = -640000/3 tau^6 + ..., certified B < 0 on (0, oo) (series + tail bound, interval boxes, tau >= 1/2 bound): separable for all t. Control: certifier refuses the joint model W3
+W9   PASS  qubit, Z records: det = -1 t^8 + 7*gamma/5 t^9 + ... : entangled at short times for EVERY gamma (entangling order t^8 precedes the first monitoring term) -> no threshold
+W10  PASS  qutrit, disjoint transitions: det = 4*gamma/135 t^9 + (-(371*gamma**2 + 120)/9720) t^10 + ... : for every gamma > 0 the monitoring term (t^9, > 0) precedes the entangling term, so no early transient; control gamma = 0: t^10 coefficient -120/9720 < 0 (entangling)
 
-mediator_axioms_exact: ALL PASS (24 checks)
+mediator_axioms_exact: ALL PASS (26 checks)

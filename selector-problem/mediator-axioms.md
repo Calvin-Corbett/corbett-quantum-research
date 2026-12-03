@@ -586,6 +586,19 @@ statement about the limit γ → ∞ only.
   monitoring takes hold; the minimum eigenvalue at γ = 64 is −1.65 × 10⁻⁷. It vanishes only in
   the limit.
 
+**Why the two models differ at early times (PROVED, exact short-time expansion; W9, W10).**
+Expanding ρ(t) = Σ tⁿ Lⁿρ₀/n! exactly through t¹⁰ with γ symbolic gives:
+- qubit, Z records: det ρ_AB^{T_B} = −t⁸ + (7γ/5) t⁹ + O(t¹⁰). The entangling term arrives at
+  order t⁸, before the monitoring can act (t⁹). So A and B are entangled at short times for
+  **every** γ, and there is no threshold.
+- qutrit, disjoint transitions: det = (4γ/135) t⁹ − ((371γ² + 120)/9720) t¹⁰ + O(t¹¹). Here the
+  monitoring term (t⁹, positive for γ > 0) comes *before* the entangling term. So for every
+  γ > 0 A and B start out separable, and whatever entanglement exists below γ_c appears only at
+  later times. Control: at γ = 0 the t¹⁰ coefficient is −120/9720 < 0, entangling.
+
+Which comes first, the entangling order or the monitoring order, decides exactly whether there
+are early transients. The threshold value γ_c ≈ 0.380 itself remains a numerical result.
+
 An early run of the threshold search skipped the first ten time steps and wrongly reported a
 threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit
 threshold survived the same re-check.
@@ -604,7 +617,7 @@ decoherence can be recovered, which is a different question. No novelty claimed.
 
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 24 checks (M1–M9, N1–N5, W1–W8), sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 26 checks (M1–M9, N1–N5, W1–W10), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
 Every claimed zero (M2, M3 at p = ½, M5b, M9) comes with a nonzero control from the same code

@@ -74,6 +74,10 @@ the AB marginal is still 2x2, so the same certificate applies.
   W8  circle point eps=3/5, g=4/5 (W6 leading coefficient zero): separable
       for all t, computer-assisted (series + tail bound + interval arithmetic
       + large-t bound). Control: certifier refuses the joint model.
+  W9-W10 short-time order counting under finite monitoring: qubit Z-record
+      model det = -t^8 + ..., entangled at short times for every gamma; qutrit
+      disjoint-transition model det = (4 gamma/135) t^9 + ..., no early
+      transient for gamma > 0 (gamma = 0 control entangling at t^10).
 """
 import sys
 import sympy as sp
@@ -567,6 +571,73 @@ check("W8", tmpl_ok and pattern_ok and okC and large_ok and b6 == sp.Rational(-6
       "circle point eps=3/5, g=4/5: B = %s tau^6 + ..., certified B < 0 on (0, oo) "
       "(series + tail bound, interval boxes, tau >= 1/2 bound): separable for all t. "
       "Control: certifier refuses the joint model W3" % b6)
+
+# W9-W10  Short-time order counting for simultaneous coupling with G monitored at rate gam
+#     (mediator-axioms.md 4c). rho(t) = sum_n t^n L^n rho0 / n!, exact through t^10.
+gam_ = sp.symbols("gamma", positive=True)
+tS = sp.symbols("tS", positive=True)
+
+
+def kpn(*ms):
+    out = ms[0]
+    for m in ms[1:]:
+        out = sp.kronecker_product(out, m)
+    return out
+
+
+def L_app(Hm, Ls, r):
+    out = -sp.I * (Hm * r - r * Hm)
+    for C in Ls:
+        out += C * r * C.H - (C.H * C * r + r * C.H * C) / 2
+    return out.expand()
+
+
+def det_series(Hm, Ls, r0, dA, dG, dB, N=10):
+    terms, r = [r0], r0
+    for n in range(1, N + 1):
+        r = L_app(Hm, Ls, r) / n
+        terms.append(r)
+    rho = sum((tS ** n * terms[n] for n in range(N + 1)), sp.zeros(*r0.shape))
+    d = dA * dB
+    R = sp.zeros(d, d)
+    for a in range(dA):
+        for b in range(dB):
+            for a2 in range(dA):
+                for b2 in range(dB):
+                    R[a * dB + b, a2 * dB + b2] = sum(rho[(a * dG + g) * dB + b, (a2 * dG + g) * dB + b2]
+                                                      for g in range(dG))
+    PT = sp.Matrix(d, d, lambda i, j: R[(i // dB) * dB + (j % dB), (j // dB) * dB + (i % dB)])
+    dt = sp.expand(PT.det(method="berkowitz"))
+    return [sp.factor(dt.coeff(tS, n)) for n in range(N + 1)]
+
+
+Ys = sp.Matrix([[0, -sp.I], [sp.I, 0]])
+pl2 = sp.Matrix([1, 1]) / sp.sqrt(2)
+psiQ = kpn(pl2, pl2, pl2)
+cQ = det_series(kpn(Z, Z, I2) + kpn(I2, Ys, Z), [sp.sqrt(gam_ / 2) * kpn(I2, Z, I2)],
+                psiQ * psiQ.H, 2, 2, 2)
+check("W9", cQ[:8] == [0] * 8 and cQ[8] == -1 and sp.simplify(cQ[9] - sp.Rational(7, 5) * gam_) == 0,
+      "qubit, Z records: det = %s t^8 + %s t^9 + ... : entangled at short times for EVERY gamma "
+      "(entangling order t^8 precedes the first monitoring term) -> no threshold" % (cQ[8], cQ[9]))
+
+
+def trq(i, j, ph):
+    m = sp.zeros(3, 3)
+    m[i, j] = ph
+    m[j, i] = sp.conjugate(ph)
+    return m
+
+
+uq = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
+psiT = kpn(pl2, uq, pl2)
+cT = det_series(kpn(Z, trq(0, 1, 1), I2) + kpn(I2, trq(1, 2, sp.I), Z),
+                [sp.sqrt(gam_) * kpn(I2, sp.diag(*v), I2) for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])],
+                psiT * psiT.H, 2, 3, 2)
+check("W10", cT[:9] == [0] * 9 and sp.simplify(cT[9] - sp.Rational(4, 135) * gam_) == 0
+      and sp.simplify(cT[10].subs(gam_, 0) + sp.Rational(120, 9720)) == 0,
+      "qutrit, disjoint transitions: det = %s t^9 + (%s) t^10 + ... : for every gamma > 0 the "
+      "monitoring term (t^9, > 0) precedes the entangling term, so no early transient; control "
+      "gamma = 0: t^10 coefficient -120/9720 < 0 (entangling)" % (cT[9], cT[10]))
 
 print()
 allok = all(ok for _, ok in results)
