@@ -10,9 +10,9 @@ tool, Bell jump rates. The two were done separately and agree. This note adds tw
 
 1. **It removes PR #8's pointer-stability assumption.** PR #8 assumes the measured ancilla's beable
    "stays at its outcome value", and its exact check uses only fresh ancillas that are never touched
-   again. If a dilation touches a written ancilla again, the assumption fails. Bell's process then
-   gives record statistics that differ from the Lüders ones by 0.03–0.10 (control C1 below), and
-   R2 is not "trivially satisfied for beables". Copy-and-freeze repairs this for every dilation.
+   again. If a dilation touches a written ancilla again, the assumption can fail. Bell's process can
+   then give record statistics that differ from the Lüders ones (by 0.03–0.10 in control C1 below),
+   so R2 is not automatically "trivially satisfied for beables". Copy-and-freeze repairs this for every dilation.
 2. **It checks the actual jump process end to end.** The joint record law is computed by integrating
    Bell's master equation on (configuration, memory), not assembled from per-event pieces.
 
@@ -49,11 +49,16 @@ Bell's minimal rates for the projector family {P_c}:
 4. **TW form.** Conditioning Ψ(t) on the beable configuration is conditioning on the records. That
    is the selector's conditioned state, in TW Eq. (2) form.
 
-**Sharpness: freezing is what separates the two classes.** A Bell-type model whose record beables
-keep moving gives multi-time record statistics that no quantum read-out reproduces. In the control
-below, a register touched again after writing has a two-time law P(0,0) of 0.676 under Bell's rates,
-against 0.485 for quantum sequential reading. So, within A0–A5+R, conditioned dilations correspond
-exactly to Bell-type models whose record beables freeze.
+**Why the copy step is needed (corrected 3 December 2026 after Codex review on PR #10).** Freezing is
+*sufficient*. It is not shown to be *necessary*. What the control shows is narrower: if a written
+register is touched again and no copy is made, Bell's rates can stop matching the read-at-write
+statistics. In the control, a re-touched register's two-time law P(0,0) is 0.676 under Bell's rates,
+against 0.485 for quantum sequential reading. A moving beable does not always break agreement: a
+register rotated deterministically from |0⟩ to |1⟩ moves, and still matches readings at both ends.
+C1 also compares with one read-out protocol (read at write time), not every possible read-out. An
+earlier version of this note claimed an exact characterization ("conditioned dilations correspond
+exactly to Bell-type models whose record beables freeze"). **That converse is withdrawn as
+unsupported.** Whether a clean necessary condition exists is open.
 
 ## Numerical check
 
@@ -121,7 +126,7 @@ result.
 - **Local clocks only** (one clock per party, no shared time). The history state is path-consistent
   for local events; the control, where two "local" events share a qubit, breaks it, as it should. An
   optimizer over local events found CHSH up to 2.828427, the Tsirelson bound.
-- **Claim 2 witness** (the BGNP E∧ / PR-box channel). It has operator Schmidt rank 2 across A|B and
+- **Claim 2 witness** (the BGNP E∧ / PR-box channel). *Corrected after Codex review:* the first version built only the PR *correlation table*. It used an entangled Φ+ as shared randomness, which gives a different channel (Choi difference 0.5). With inputs and outputs dephased and a classical shared bit, the circuit equals the E∧ of `pr_event_witness.py` exactly (Choi difference 1e-16). The Toffoli it uses has operator Schmidt rank 2 across A|B and
   CHSH 4. It needs one clock tick shared by both parties. Controls: a signaling gate is detected.
 - **Reading.** Event locality can be phrased as "every selection event has a reading on some party's
   own clock". This is a reformulation, not a derivation: "only local clocks" assumes locality.
