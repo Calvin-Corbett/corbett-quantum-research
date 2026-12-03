@@ -1,0 +1,61 @@
+# Continuous sample paths with passive records and a Bell witness
+
+## 1. Work on the selector continuum question
+
+There is a continuous-path analogue of one operational feature of the [flagged jump example](../2026-09-catalog/artifacts/selector-extension/flagged_semigroup_note.md). Classical path records can be read without disturbing their joint law, each site's entire record is independent in law of the remote setting, and one local read per site can still attain CHSH 4. The construction concerns fixed classical settings and classical pointer paths. It is a check on proposed assumptions for the continuum problem in [OPEN-ITEMS item 1](../../selector-problem/OPEN-ITEMS.md).
+
+Choose bits $x,y$ before the run. For independent standard Brownian motions $W,V$ starting at zero, let $s=(-1)^{xy}$ and, for $0\le r\le1$, set
+
+$$ A_t=W_t,\qquad B_t=srW_t+\sqrt{1-r^2}\,V_t. $$
+
+At fixed settings the pair is a time-homogeneous Markov diffusion with additive independent increments. The increment covariance over duration $t$ is $t$ times the matrix with diagonal entries $1$ and off-diagonal entries $sr$. The heat semigroup is Feller on the classical pointer space $\mathbb R^2$, including the degenerate endpoint $r=1$. Both local processes are standard Brownian motions for every setting pair, so no measurable test on a site's own path up to any finite time detects the other setting. The sign $s$ parameterizes the joint law. The representation by $W,V$ does not give each side a local algorithm with access only to its own setting.
+
+Take the selected records to be the pointer paths themselves. Reading any finite collection of past values copies classical data into an auxiliary register without updating the pointers or the increment law. This yields exact readout at any sampled resolution and leaves all joint cylinder probabilities unchanged when the copy outcomes are ignored and the experimental controls are held fixed. Rational-time values determine the full continuous path. These are restricted operational analogues of R1 and R2, with access to the local classical history. They do not construct A2 readers for arbitrary quantum systems or establish R1 at a finer hidden granularity.
+
+At any fixed $T>0$ let each side output the sign of its own endpoint. At $r=1$ the outputs agree for $xy=0$ and disagree for $xy=1$, with fair marginals and no discarded runs. The correlators are $(1,1,1,-1)$, giving CHSH 4. At $r=0$ the paths are independent and the same test gives CHSH 0. For intermediate $r$ the two endpoint signs disagree exactly when the two projection directions give opposite signs on an isotropic planar Gaussian. The disagreement wedges occupy a fraction $\arccos(sr)/\pi$ of the angle, so the CHSH score is $8\arcsin(r)/\pi$. At $r=\sqrt{3}/2$ the covariance is strictly positive definite and the score is $8/3$. The witness exceeds $2\sqrt{2}$ for $r>\sin(\pi\sqrt{2}/4)$, including nondegenerate cases. This threshold is for this readout.
+
+The result isolates joint noise as a locality assumption. Continuity, passive readability, and setting-independent local path laws allow the correlation to sit in the joint quadratic covariation, $[A,B]_t=sr t$. A quantum-local realization with entanglement shared before the settings are chosen would give a quantum binary Bell behavior under the same endpoint test, and therefore obey the Tsirelson bound. The example leaves open a continuous quantum selector with endogenous records, quantum interventions, or spacetime-local dynamics.
+
+## 2. Prior work
+
+- Ketterer, Laversanne-Finot and Aolita already establish supraquantum Gaussian no-signalling behaviors with continuous outputs. The step used here is to specify consistent Brownian path laws and passive history reads for the repository's continuum question. Priority for that path formulation has not been established. [Physical Review A 97, 012133 (2018)](https://doi.org/10.1103/PhysRevA.97.012133).
+- Continuous quantum filtering supplies a genuine output-nondemolition framework. That framework makes structural assumptions about the observation algebra and system dynamics beyond the classical path-law assumptions tested here. [Bouten, van Handel and James, An Introduction to Quantum Filtering](https://arxiv.org/abs/math/0601741).
+- The repository's flagged jump construction addresses complete two-way no-signalling for a finite-dimensional quantum channel. This note uses classical diffusions and does not extend the full quantum-channel proposition.
+
+## 3. The locality assumption and its exact threshold
+
+A quantum-local reader should be part of a **local realization of the record process**. Prepare one bipartite state independently of the settings. At each site generate the record using local instruments, local settings and local history, with no exchange between sites during the experiment. For a fixed finite schedule, each site's entire instrument sequence, including decisions based on earlier local outcomes, composes into a local POVM for its transcript. This premise constrains the joint law. Requiring a separate valid Gaussian covariance matrix for each pair of settings constrains only each experiment in isolation.
+
+**Necessary test.** For each setting pair, pick the same time interval of duration $h>0$ and use the raw increments divided by $\sqrt h$. Suppose these outcomes have a shared-state local realization. The standard quantum moment argument supplies a single real positive semidefinite Gram matrix for the two centered, unit-variance observables per side. Its diagonal entries are $1$, and its cross-party entries are the four normalized increment covariances. For continuous outcomes, take the first-moment operators of the clipped local POVMs on a purification of the shared state. The norm of each operator applied to the state is at most the square root of the corresponding classical second moment, by the POVM Schwarz inequality (or its projective dilation). The Gram vectors converge as the clip goes to infinity, by the same inequality applied to differences and the finite marginal second moments. Their cross-party inner products are the raw product moments, by local commutation and convergence in $L^2$. The resulting vectors have norms at most $1$ and can be padded to unit norm with private orthogonal components, leaving cross-party entries unchanged.
+
+For this family those cross entries are $r,r,r,-r$. The usual vector CHSH bound applied to them gives $4r\le 2\sqrt2$. This bound concerns the **unbinned** covariance and holds for every $h>0$. In particular, the $r=\sqrt3/2$ control from section 1 passes the sign-based Tsirelson check while failing the raw moment test. An arbitrarily short interval has the same normalized obstruction because the increment law rescales exactly. This argument uses the same moment-positivity principle as macroscopic locality and Tsirelson's correlator characterization, cited below.
+
+**Sufficient construction in the Brownian family.** Let $W_1,W_2,V_0,V_1$ be independent standard Brownian streams distributed as shared classical randomness, independently of the settings. Alice uses $A_0=W_1$ or $A_1=W_2$, while Bob uses
+$$
+B_0=r(W_1+W_2)+\sqrt{1-2r^2}\,V_0,\qquad
+B_1=r(W_1-W_2)+\sqrt{1-2r^2}\,V_1 .
+$$
+For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting pair reproduces the original law on entire paths, since the Gaussian processes have independent increments and the prescribed cross covariance. The independent-stream control is $r=0$. At $r=1/\sqrt2$ the two private-noise coefficients vanish, but every selected pair still has a positive definite covariance. Thus $r\le 1/\sqrt2$ is exactly the shared-state local realizability range of this family. Entanglement cannot enlarge it and shared randomness already attains it.
+
+**Scope of the adaptive extension.** For settings chosen at deterministic grid times as functions of each site's own past transcript, hold the settings fixed until the next grid time and use the fresh increments of the four shared streams on that interval. Conditional on the full past of the source streams and controls, the next increments have the specified joint Gaussian law for the current settings. Concatenation therefore realizes the piecewise-controlled process locally throughout this range. This is an explicit adaptive construction in the classical model. The general quantum selector would need compatible local record instruments across refinements and a controlled continuum limit. A single positive second-moment matrix for bare records does not supply that structure or prove it follows from A0–A5 and readability.
+
+### References for the moment test
+
+- Cleve, Høyer, Toner and Watrous give Tsirelson's vector characterization and CHSH consequences in [Consequences and Limits of Nonlocal Strategies, Theorem 4](https://cs.uwaterloo.ca/~watrous/Papers/NonlocalGames.pdf). The norm bound for real-valued records above is its second-moment formulation.
+- Navascués and Wunderlich use positive semidefinite completion of the joint covariance for macroscopic Gaussian currents in [A glance beyond the quantum model, Eq. (4) and Appendix C](https://arxiv.org/abs/0907.0372). The calculation here applies that established criterion to the selector's raw increments and pairs it with a causal Brownian realization.
+
+## 4. Open ideas
+
+[Time-grid consistency and adapted readers](time-grid-consistency.md) establishes a terminal path instrument under CP marginal consistency and gives a control that rules out inferring an online reader from it.
+
+[An adapted quantum reader](adapted-quantum-reader.md) gives an explicit qubit monitoring instrument with passive output copying, compatible grids and a two-site Bell control.
+
+[Exact selection records](exact-selection-record.md) compares marked projective jumps and phase flips with identical system-only dynamics, and gives an exact event reader when the emitted mark is accessible.
+
+[Detector calibration](detector-calibration.md) derives when finite jump-rate maps can be recovered and gives a residual disturbance test for blind channels.
+
+[Spacelike order independence](spacelike-record-order.md) gives a continuous-time marked control and shows why testing outcome-resolved maps is stronger than testing averaged channels.
+
+[A local Weyl record instrument](weyl-record-instrument.md) applies the spacelike ordering and adapted reader tests to two regions of a common scalar field.
+
+Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
