@@ -72,6 +72,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A continuum dilation from delayed selector records](delayed-selector-dilation.md) builds one Hilbert-space model from positive, compatible marked data with causal birth times. It allows unbounded memory and makes each original label readable from its birth in the equivalent model.
 
+[A Bell-pair test for positive marked data](selector-marked-choi-test.md) identifies the operational equivalence needed to use delayed labels in the reconstruction. It gives a contextual record example that passes passive readout and fails equivalence on the named system ports.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
