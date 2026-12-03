@@ -76,6 +76,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
 
+[Real and record-triggered interventions from dense grids](selector-stopping-time-grids.md) extends compatible marked grid data to real times and bounds the joint record-and-system error of rounding a finite adaptive strategy. A Brownian model reaches the square-root timing exponent.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
