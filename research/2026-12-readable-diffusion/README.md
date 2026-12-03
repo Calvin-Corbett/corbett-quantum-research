@@ -96,6 +96,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Distributed readout of a transported label](selector-distributed-label-reader.md) identifies the shared entanglement needed for exact separate couplings with delayed meter pooling, and gives sharp coherence loss with a partially entangled pair.
 
+[Communication and the cost of exact readout](selector-distributed-feedback-cost.md) proves that one-way bath feedback still needs one ebit at a distributed cut, and bounds the smaller cost possible with two-way feedback after the record exchange.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
