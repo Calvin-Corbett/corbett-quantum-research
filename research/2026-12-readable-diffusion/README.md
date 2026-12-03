@@ -230,4 +230,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Coulomb dynamics and the point-density readout](selector-coulomb-density-point-limit.md) gives an energy-controlled switched reader at fixed smearing. As the smearing shrinks at finite nonzero strength, compact tests retain only the fraction $e^{-nsT}$ of the Coulomb-evolved state. Divergent strength removes all compact-test weight.
 
+[Point-density counts with local particle removal](selector-point-density-count-and-removal.md) identifies the escaping weight as the first-count probability. Removing the particle in the resolved region yields trace-norm convergence of the position and time record together with the state of the Coulomb-interacting survivors.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
