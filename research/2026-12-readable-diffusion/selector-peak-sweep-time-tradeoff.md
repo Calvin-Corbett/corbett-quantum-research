@@ -6,7 +6,7 @@ $$
 $$
 The large-age limit is taken at fixed $G,\sigma$. The order is uniform for large $G$ and $0\le\sigma\le\sigma_0$, for a fixed small $\sigma_0>0$. This interpolates between $G^{-1}$ with vanishing extra time on the scale $G^{-2}L$ and $G^{-2}$ with any fixed positive time allowance.
 
-Use the [peak-limited detector](selector-peak-limited-sweep.md) with $R_L=L^\alpha$, $1/2<\alpha<1$. The seed is wholly supported in a regular positive ray band $[x,y]\subset(0,1)$ in units of the detector speed cap $b$. Its velocity density is bounded above and below there, and the occupied bin weights on regular windows are comparable. The target is the full marked readout of vacuum and the occupied packet. The detector starts at the origin, the fastest normalized arrival at $y$ is $1/(1-y)$, and the ray is monotone. The lower bound allows feedback under the requirement that every trajectory completes the geometric traversal. It also holds for a prescribed monotone path that may stop short, as shown below. [The early-stopping bounds](selector-peak-early-stopping.md) extend the lower bound to history-dependent stops and give a faster randomized construction at zero extra time.
+The lower bound allows feedback under the requirement that every trajectory completes the geometric traversal. It also holds for a prescribed monotone path that may stop short, as shown below. [Early stopping](selector-peak-early-stopping.md) gives the sharp tradeoff when trajectories may end at different rays. In that model the zero-extra-time rate is $G^{-4/3}$ and the crossover is at extra time of order $G^{-4/3}L$.
 
 ## The time available near the start
 
