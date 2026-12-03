@@ -3,6 +3,15 @@
 
   STATUS: NOT STARTED. This file deliberately contains no theorem.
 
+  UPDATE (Dec 2026): the informal proof is now written in
+  `selector-problem/lemma-D-proof.md` (Choi-state proof for the
+  finite-dimensional case, plus a Heisenberg-picture / multiplicative-domain
+  version that runs dimension-free). Items 1-3 above are answered there;
+  item 4 (the setting decision) still stands - the proof is about channels
+  on Hilbert space, so the Mathlib cost note still applies. This file stays
+  empty until someone formalizes that proof; do not write a theorem here
+  from memory of it.
+
   Why it is empty rather than guessed
   -----------------------------------
   Lemma D is identified in the work order as the only PROVED result in the

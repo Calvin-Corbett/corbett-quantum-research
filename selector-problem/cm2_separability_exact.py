@@ -8,7 +8,8 @@ le_certification_attack.py and entanglement_genesis.py test CM-2 with two
 quantities that are not the claim:
 
   concurrence == 0     For 2 qubits this IS equivalent to separability
-                       (Wootters), so it is not a proxy -- but it is
+                       (Wootters 1998; full cite in References below), so
+                       it is not a proxy -- but it is
                        computed there from np.linalg.eigvals of the
                        NON-Hermitian product rho.(YY rho* YY), whose
                        eigenvalues are only guaranteed real in exact
@@ -23,7 +24,8 @@ quantities that are not the claim:
                        while the script reports "no genesis".
 
 The actual claim is separability. For 2 (x) 2 the Peres-Horodecki PPT
-criterion is necessary AND sufficient (Horodecki-Horodecki-Horodecki 1996),
+criterion is necessary AND sufficient (Horodecki et al. 1996; Peres 1996;
+full cites in References below),
 so separability is exactly decidable here -- and decidable in RATIONAL
 arithmetic, because the states in question have rational entries.
 
@@ -58,6 +60,21 @@ WHAT THIS FILE ESTABLISHES
      criterion is unsound over a wider range than X2 reported.
 
 Exact arithmetic via sympy; toqito used only as an independent float check.
+
+REFERENCES (existing results, cited not re-derived):
+  - Peres, Phys. Rev. Lett. 77, 1413-1415 (1996),
+    DOI 10.1103/PhysRevLett.77.1413 (PPT criterion); Horodecki,
+    Horodecki & Horodecki, Phys. Lett. A 223, 1-8 (1996) (PPT necessary
+    and sufficient for 2x2 and 2x3).
+  - Sanpera, Tarrach & Vidal, Phys. Rev. A 58, 826-830 (1998)
+    (at most one negative eigenvalue of the partial transpose for 2x2).
+  - Augusiak, Demianowicz & Horodecki, Phys. Rev. A 77, 030301(R) (2008)
+    (det(rho^{T_B}) >= 0 iff separable for 2x2).
+  - Horodecki, Horodecki & Horodecki, Phys. Lett. A 200, 340-344 (1995)
+    (CHSH criterion: max CHSH = 2 sqrt(l1 + l2)).
+  - Wootters, Phys. Rev. Lett. 80, 2245-2248 (1998),
+    arXiv:quant-ph/9709029 (concurrence; concurrence = 0 iff separable
+    for 2 qubits).
 """
 import numpy as np
 import sympy as sp
@@ -168,7 +185,7 @@ def is_separable_exact(rho):
     """Exact PPT decision for 2 (x) 2.
 
     For 2 (x) 2 the partial transpose has AT MOST ONE negative eigenvalue
-    (Sanpera, Tarrach and Vidal, PRA 58 826 (1998)), so
+    (Sanpera, Tarrach & Vidal 1998; full cite in References below), so
 
         separable  <=>  det(rho^{T_B}) >= 0
 
@@ -360,7 +377,8 @@ def part_D():
 
 # ========================================== E. red-team sharpening: CHSH is late
 def chsh_max_exact(rho):
-    """Horodecki: max CHSH = 2 sqrt(l1 + l2), l_i top eigenvalues of T^T T."""
+    """Horodecki et al. (1995): max CHSH = 2 sqrt(l1 + l2), l_i top
+    eigenvalues of T^T T. Full cite in the module References."""
     S = [X, Y, Z]
     T = sp.Matrix(3, 3, lambda i, j: sp.re(sp.simplify(
         sp.trace(rho * kron(S[i], S[j])))))

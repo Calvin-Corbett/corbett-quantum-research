@@ -40,10 +40,12 @@ K-1 and K-2 are what make a "both orders work" reading of the
 no-signaling rows informative: they show the test CAN return one order.
 
 NOVELTY. None claimed. That no-signaling correlations are compatible with
-either causal order is standard -- see Oreshkov, Costa and Brukner,
-Nat. Commun. 3, 1092 (2012) on correlations with no causal order, and the
-one-way-signaling decompositions of the bipartite no-signaling polytope.
-This file settles it inside the project's own machinery, exactly.
+either causal order is proved in this file by the one-way decompositions
+above; Oreshkov, Costa and Brukner, Nat. Commun. 3, 1092 (2012), is cited
+only for indefinite causal order (process matrices), which is a different
+claim -- an earlier draft of this file credited the either-order result to
+OCB, which was wrong. This file settles it inside the project's own
+machinery, exactly.
 """
 from fractions import Fraction as F
 
@@ -192,7 +194,7 @@ if __name__ == "__main__":
     print("  no-signaling set and EMPIRICAL off it -- the boundary is the")
     print("  no-signaling condition itself, which is axiom A4.")
     print()
-    print("  Same shape as GP's gauge/empirical split, one level up: order")
-    print("  plays for A4 the role the Kraus frame plays for the record set.")
-    print("  It adds no new empirical content and it is not novel")
-    print("  (Oreshkov-Costa-Brukner 2012).")
+    print("  Same shape as the gauge/empirical split")
+    print("  (gauge_empirical_split.py), one level up: order plays for A4")
+    print("  the role the Kraus frame plays for the record set.")
+    print("  It adds no new empirical content and it is not novel.")

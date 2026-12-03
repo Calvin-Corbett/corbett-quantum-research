@@ -74,6 +74,8 @@ Limits of the argument:
 
 Consensus surfaced [Piccione's July 2026 preprint](https://arxiv.org/html/2607.08955v1). It describes a different event-based construction and stresses that initial system–auxiliary correlations cannot generally be discarded at short times. Its stated effective results apply well beyond the memory timescale. This is relevant prior art, not evidence that the SUV problem is solved or that initial correlations automatically solve it.
 
+Dec 2026 sourcing pass: the §1 table's Piccione pinpoints were checked against the full text (arXiv:2607.08955v1) and all stand — Eq. 13 defines the χ₀ initial-correlation object; §VI is "Flash Probabilities"; §VII is "Discussions and Conclusions"; Eq. 59 sits in §VII with the Markovian-limit discussion after it. The "finite-duration auxiliary interactions" are the τ_C collapse-point–qubit interactions of §II; the "initial correlations" are the generally entangled σ₀ of matter and future collapse-point qubits (§III). The gloss stands; no withdrawal.
+
 ## 5. Next research gate
 
 The next admissible theoretical proposal must specify a physical preparation and joint evolution for device plus memory, including what is a real event and how a later intervention is represented. It must handle arbitrary entangled inputs and compare distant outcome probabilities between allowed local choices. Merely specifying an initial marginal quantum state or separately correct single-time distributions is insufficient.

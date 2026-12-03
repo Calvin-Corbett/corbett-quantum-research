@@ -13,10 +13,11 @@ Checks (exact tree enumeration unless noted):
   E1  reduction identity, legitimate c-blind rules (dephasing E2; then
       depolarizing E2): P_rand(h) == sum_c mu(c) * P_hardcoded[g(k1(h),c)](h).
       Expect 0 exactly. (Composes deterministic AD-1 with mu-mixing.)
-  E2  independence certificate, legitimate rule: P(h | c) == P_det[S_c](h)
-      -- conditioning on the experimenter's coin returns exactly the
-      deterministic-strategy prediction. Expect 0 exactly. This is the
-      explicit A0 calculation made load-bearing.
+  E2  DELETED (December 2026 sourcing pass). It compared joint[c][h]/MU[c]
+      against enum_det(...), but enum_rand DEFINES joint[c] = MU[c] *
+      enum_det(...) -- so the comparison returned 0 by construction and
+      could never fail. A tautology, not a check. Only E1 and E3 carry
+      content (E4 is a Monte Carlo validation, not an exact check).
   E3  COIN-READING CONTROL: rule(c) = dephasing if c=0 else depolarizing
       (theory kernel reads the experimenter's coin: an A0 violation).
       P_viol(h | c=1) vs the c-blind dephasing account P_det[S_1](h):
@@ -113,14 +114,10 @@ for name, rule, Ks in (("dephasing", legit_deph, K_deph),
         worst = max(worst, abs(marg[h] - mix))
     print(f"E1  reduction identity, {name:>12} E2, max |diff|: {worst:.6f}")
 
-# E2: independence certificate (legitimate rule)
-joint = enum_rand(legit_deph)
-worst = 0.0
-for c in (0, 1):
-    det = enum_det(K_deph, {0: G[(0, c)], 1: G[(1, c)]})
-    for h in HIST:
-        worst = max(worst, abs(joint[c][h] / MU[c] - det[h]))
-print(f"E2  independence certificate P(h|c) vs P_det[S_c](h), max |diff|: {worst:.6f}")
+# E2: DELETED (December 2026 sourcing pass). It compared joint[c][h]/MU[c]
+# against enum_det(...), but enum_rand defines joint[c] = MU[c]*enum_det(...),
+# so the comparison returned 0 by construction and could never fail.
+# A tautology, not a check. Only E1 and E3 carry content.
 
 # E3: coin-reading control
 joint_v = enum_rand(coin_reading)

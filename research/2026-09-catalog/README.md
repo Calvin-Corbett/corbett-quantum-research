@@ -16,6 +16,31 @@ The original ambition remains an account of one actual outcome and a search for 
 
 **Numerical agreement checks algebra in a model; it is not an experiment or independent expert review.** “Proof draft” means an argument is supplied for review, not that the catalog has certified it. “Unverified novelty” never means “new.” Many calculations intentionally reuse established work and are labeled accordingly.
 
+## How this catalog is organized
+
+This catalog is split into three sections, per the repo structure:
+
+### 1. Novel work and ideas — Calvin's original contributions
+
+Candidate-novel work in this catalog, each with its honest status (none peer reviewed, priority unverified unless stated):
+
+- R01 — the restricted finite-dimensional continuous-time semigroup construction (proof draft).
+- R04 — the correction candidate for Feng, Vedral & Marletto's Eq. 13 (the printed negativity is nonnegative and cannot be a negativity; corrected conditional mean derived). The error identified is in a third-party paper; the correction itself is this project's candidate contribution, unreviewed.
+- R11 — the absorbing two-outcome prototype with its beta-law outcome formula and pause identity (conditional toy model).
+- R29/R30 — the noise-revival obstruction and coupled-noise derivations (scoped proof candidates).
+- R15/R16 — the joint-state and gravity-clock calculations (toy-model results).
+- The research-novelty gate itself (R24): a methodological correction, not a physics result.
+
+Everything else in the findings table is an application, audit, or benchmark of known methods — see §2.
+
+### 2. Stuff people already did — prior art
+
+The consolidated bibliography for this catalog is in [SOURCES_AND_PROVENANCE.md](SOURCES_AND_PROVENANCE.md). The load-bearing prior work includes: Lewis (1996) spectral optimization (R06/R07); Tilloy & Wiseman (2021) Bohmian recasting of non-Markovian collapse models (R03/R28); Tilloy & Diósi (2016) shared-control structure (R03); Feng, Vedral & Marletto (2026) monitoring calculation (R03/R04); the Ye et al. figure dataset (R19); and the collapse-model, filtering, and stochastic-electrodynamics literature cited per-note. When a note's result turned out to be established mathematics, that narrowing is recorded in the findings table (notably R06/R07) rather than hidden.
+
+### 3. Just ideas I have — the raw backlog
+
+Calvin's 28 ideas, questions and research instructions (I01–I28) are in [CALVIN_IDEAS.md](CALVIN_IDEAS.md). Ideas live here until developed: when one becomes a project it moves to §1 with its results (e.g. I10/I21/I22 developed into the December spacetime toy), and anything that turns out to be someone else's result moves to §2 with a source (e.g. the shared-control novelty premise, narrowed by R03).
+
 ## Findings and branch outcomes
 
 | ID | Branch | Status | What it establishes or leaves unresolved |

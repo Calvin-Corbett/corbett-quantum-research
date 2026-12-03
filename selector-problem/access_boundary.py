@@ -1,8 +1,10 @@
 """
-Theorem GP-3 (access-relativity of the gauge layer) -- exact verification,
+Theorem 3 (access-relativity of the gauge layer) -- exact verification,
 and the consilience check against Schroedinger/HJW steering.
 
-GP said sub-record Kraus-frame freedom is gauge. HJW says any decomposition
+The gauge/empirical split (gauge_empirical_split.py) says sub-record
+Kraus-frame freedom is gauge. HJW (Hughston, Jozsa & Wootters, Phys. Lett.
+A 183, 14-18 (1993), DOI 10.1016/0375-9601(93)90880-9) says any decomposition
 of a density matrix can be realized by measuring the purifier. Both are true
 because the gauge layer is gauge RELATIVE TO THE ACCESSIBLE RECORD SET. This
 script draws that boundary explicitly.
@@ -13,7 +15,7 @@ identical instruments {E_j} and identical average channel.
 
 Access levels, each an exact joint distribution:
   A1  system only                       -- expect TVD 0
-  A2  system + record register j        -- expect TVD 0   (GP gauge claim)
+  A2  system + record register j        -- expect TVD 0   (gauge claim)
   A3  system + record + sub-branch i    -- expect TVD > 0  (HJW regime)
 Plus the physical signature at level A3: correlation between the sub-branch
 label i and the system's Z outcome (1.000000 for MP_Z; cos^2(theta)-suppressed

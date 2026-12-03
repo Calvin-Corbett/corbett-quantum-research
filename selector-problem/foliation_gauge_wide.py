@@ -344,15 +344,17 @@ if __name__ == "__main__":
 # L-1  A CONTROL THAT FIRES AT SAMPLED POINTS HAS NOT ESTABLISHED THAT
 #      IT FIRES WHERE IT MATTERS.
 #      The narrow predecessor (foliation_gauge_check.py) tested probe
-#      bases Z and X only. Its F-1 control fired at both, so the null
-#      looked controlled. But the symbolic form of that control is
+#      bases Z and X only. The symbolic form of the joint-cell difference
+#      its F-1 control reports is
 #
 #          -sin(theta/2)**3 * cos(theta/2) / 4
 #
-#      which VANISHES at theta = 0 and theta = pi -- exactly Z and X.
-#      The control fired there by luck of those being the extremes of a
-#      quantity that is largest in between. A frame-dependence living at
-#      intermediate theta would have passed the narrow test undetected.
+#      which VANISHES at theta = 0 and theta = pi -- both the Z basis,
+#      labels swapped at pi -- and is nonzero (~ -0.0625) at X
+#      (theta = pi/2). The narrow test's two sampled bases therefore did
+#      not establish that the control has support across the parameter
+#      range. A frame-dependence living at intermediate theta would have
+#      passed the narrow test undetected.
 #      This is the fake-check failure in a form that survives every rule
 #      previously written down: the check HAD a control, the control DID
 #      fire, and it was still not evidence. The rule "every numeric gets
