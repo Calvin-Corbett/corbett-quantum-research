@@ -60,4 +60,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Field-only readability](field-only-readability.md) gives a faithfulness obstruction to exact recovery of an unrecorded Gaussian selection and a sharp-read control.
 
+[Record memory and nondisturbance](record-memory-compatibility.md) gives an exact future-tester criterion and shows that controlled feedback from a retained record is compatible with a passive read.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
