@@ -148,8 +148,10 @@ Marletto & Vedral (PRD 102, 086012 (2020)) and Di Biagio et al. (arXiv:2305.0564
 in full text for I67 (literature note D, §2b and §4.14). Those reads found no quantum-restricted
 statement in this form. Marletto & Vedral work in constructor theory, and Di Biagio et al. derive
 circuit locality from microcausality. Both are cited here only for definitions. This pass
-verified Krisnanda et al. and Pal et al. against their arXiv full text. It did not reach the
-GGS 2022 reference list, so whether GGS themselves cite Krisnanda et al. is unchecked.
+verified Krisnanda et al. and Pal et al. against their arXiv full text. The GGS 2022 reference
+list (Quantum journal page) cites Bose et al. 2017 [18], Marletto–Vedral 2017 [19] and Krisnanda,
+Tham, Paternostro & Paterek, npj QI 6, 12 (2020) [17]. It does **not** cite Krisnanda et al.
+PRL 2017.
 
 ## 3. R2 versus GGS classicality (question 2)
 
@@ -269,8 +271,16 @@ feedback, I67) is therefore refined:
 - The model is discrete: two-level masses and parity records rather than TN's Gaussian records
   and 1/|x−y| kernel. N1 is the exact bridge, and it holds for Gaussian Kraus operators with any
   2 × 2 kernel. It is not a derivation of TN's master equation from a circuit.
-- TN's Eqs. 10–11 were read verbatim. Their appendices were not, so whether they derive the
-  Hamiltonian term as Wiseman–Milburn-type feedback is unverified here.
+- TN's arXiv LaTeX source (v2) was read. Their master equation is the measurement-plus-feedback
+  construction:
+  - the mass density is measured continuously by devices with "prior correlations between the
+    measurement devices", with noise ∝ ∇²δ, citing Tilloy & Diósi 2016;
+  - the outcomes source the classical Φ_c, and a local back-reaction Ŵ_G is applied;
+  - then "after tracing out the classical field, one arrives at" Eqs. 10–11.
+  They cite this derivation (TD16) rather than re-derive it in an appendix. The "commutes with
+  local operations" remark in their Appendix B is a symmetry of the Lindbladian under local
+  position-diagonal maps, used to reduce to canonical input states. It is not a locality or LOCC
+  claim.
 - No novelty is claimed. TN identify the correlated instruments themselves. This section only
   writes their diagnosis in the M / P / M-C / I vocabulary.
 
