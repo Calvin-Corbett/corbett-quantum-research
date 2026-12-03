@@ -779,3 +779,28 @@ $$
 By Itô isometry and the maximal inequality, approximating $R$ in $L^2$ gives uniform path convergence in probability of these projected records under the reference. Meanwhile the full Kraus densities converge in integrated trace norm uniformly over normalized inputs and references. For a bounded Lipschitz test of the report, add and subtract the expectation using the limiting Kraus density and the approximating report. The first difference is bounded by the full instrument error. The second tends to zero by Cauchy–Schwarz, the uniform fourth-moment bound on the Kraus process, and bounded convergence in probability for the test difference. This proves weak convergence of the reported path instrument against such tests, with trace-norm convergence of the tested output states. It does not require comparing the different two-channel laws against one another as if they had the same covariance. If the setting process is the same in all approximations, the projection is a common measurable map, so the stronger full-instrument variation bound contracts under reporting.
 
 For deterministic settings with different cumulative cross covariations, the reported full waveform laws can still be mutually singular. Each quantum law is absolutely continuous with respect to its own pushed-forward reference law, and the reference quadratic-covariation events have probability one under the corresponding physical law as well. In particular, a switch-time displacement can preserve the strong four-channel instrument convergence and give the weak projected convergence just proved, while projected waveform TV stays one. This separates the resource used for the continuum construction from the operational topology of the setting-dependent reports.
+
+## 49. The energy cost of approaching the covariance boundary
+
+Consider one temporal mode, with four canonical oscillator pairs and units $[q_i,p_j]=i\delta_{ij}$. Require the reported setting table to be obtained from four commuting position quadratures, one per site and setting, with a common physical position variance $v>0$. Divide by $\sqrt v$ to give normalized outputs. Leave the within-site correlations and position–momentum cross covariances arbitrary, and suppose the cross-site correlations have the PR #11 form $(r,r,r,-r)$. This is the simultaneous quadrature-table architecture used in Sections 42 and 47, after a local orthogonal change of Bob's output coordinates. It is narrower than arbitrary local quantum instruments.
+
+Write $c=\sqrt2r$ and $O=2^{-1/2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}$. The physical position covariance is
+$$
+Q=v\begin{pmatrix}A&cO\\cO^\top&B\end{pmatrix},
+\qquad \operatorname{tr}A=\operatorname{tr}B=2.
+$$
+Use the two orthogonal subspaces of vectors $(u,\pm O^\top u)/\sqrt2$. The traces of the restricted position covariances are $2v(1+c)$ and $2v(1-c)$. At $c=1$ the second subspace therefore has zero variance, by positivity. Every direction in it has a canonical conjugate momentum, so the uncertainty inequality rules out a normal preparation with finite second moments. More quantitatively, for $0<c<1$, the inequality between the diagonal entries of a positive matrix and its inverse in any orthonormal basis gives
+$$
+\operatorname{tr}Q^{-1}\ge \frac{2}{v(1+c)}+\frac{2}{v(1-c)}
+=\frac{4}{v(1-c^2)}.
+$$
+Indeed, use a basis adapted to the two subspaces, apply $\langle u,Q^{-1}u\rangle\ge1/\langle u,Qu\rangle$ for unit $u$, and sum the reciprocal bounds within each pair. If the momentum covariance is $P$, then $\operatorname{tr}P\ge \tfrac14\operatorname{tr}Q^{-1}$: choose an orthonormal eigenbasis of $Q$, and apply the scalar canonical uncertainty inequality to each position and its rotated conjugate momentum. Nonzero first moments can only increase the excitation cost.
+
+The total mean oscillator excitation of the four modes is therefore at least
+$$
+\frac{\operatorname{tr}Q+\operatorname{tr}P-4}{2}
+\ \ge\ 2v+\frac{1}{2v(1-c^2)}-2.
+$$
+Minimizing over the common calibration $v$ gives $2/\sqrt{1-c^2}-2$. This is attained by the two independent squeezed pairs with $A=B=I$ and $c=\tanh(2s)$, whose total mean excitation is $4\sinh^2s$. Hence the four-mode resource cost is sharp in this architecture, regardless of Gaussianity of the proposed competing state. For the specific informative instrument of Section 47, the extra dephasing exponent also diverges as $r\uparrow1/\sqrt2$ for any fixed positive duration and distinct probe sectors: $C$ remains nonsingular, but the factor $r^2/(1-2r^2)$ diverges. The reduced record law stays well defined while those conditional coherences are lost in that limit.
+
+This calculation does not give an energy lower bound for arbitrary quantum entanglement and arbitrary measurements, or preclude the classical white-noise realization at the endpoint. It isolates why the exact boundary cannot be reached by scaling up the same commuting quadrature-table meter at finite energy.
