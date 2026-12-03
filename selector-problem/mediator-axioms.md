@@ -63,7 +63,9 @@ which named this as the single best next step. Checks:
    - Proposition Z gives a sufficient condition for the strong-monitoring limit object, when
      the first-order term P L₁ P vanishes: no G-transition driven by both A and B. The
      limit-to-dynamics step is not proved here (SKETCH for that step).
-   - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
+   - At finite rates, behaviour depends on the model. The threshold model's ρ_AB(t; γ) is
+     explicit (one shared characteristic polynomial), and its threshold is the tangency point
+     γ_c = 0.3796530067… (40-digit numerics). One model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
      entanglement at γ = 0.3796 and separability for all time at γ = 0.381, 0.385, 0.4 and 1 are all
      PROVED (computer-assisted). Monotonicity in γ is not shown, so these are proved points,
@@ -696,10 +698,39 @@ The run is too slow for the default suite, which certifies γ = 1 and runs the c
 (C10, a float scan over 18 values of γ in [0.38, 8], supports upward-closure but does not
 prove it.)
 
+**The threshold as a tangency point** (high-precision numerical, 40 digits, *not*
+interval-verified; [`research/2026-12-gravity-ideas/code/i67_threshold_tangency.py`](../research/2026-12-gravity-ideas/code/i67_threshold_tangency.py)).
+
+All 16 sector generators share one characteristic polynomial, for every γ:
+
+λ(λ + γ)(λ² + γλ + 2)((λ + γ)² + 2)(λ³ + 2γλ² + (γ² + 8)λ + 6γ).
+
+The factors (λ + γ)((λ + γ)² + 2) cancel from every ρ_AB entry. So each entry is an explicit sum of
+residues over the roots of λ(λ² + γλ + 2)·(cubic): the conserved part, a pair decaying at rate γ/2
+with frequency √(8 − γ²)/2, and the three roots of the cubic. The Laplace transforms are derived
+exactly (sympy, symbolic γ).
+
+The threshold is where min_t det ρ_AB^{T_B} first touches zero, i.e. the tangency system
+det = 0, ∂_t det = 0. Solved at 40 digits:
+
+**γ_c = 0.37965300672820561237833…**, at t\* = 1.16860298306245727938…
+
+Checks:
+- K1: the closed form reproduces the exact-rational certificate value −2.450946 × 10⁻⁷ to 12
+  digits.
+- K2: it is a minimum (∂²_t det = 0.0055 > 0), and the other three partial-transpose eigenvalues
+  are 0.19, 0.37 and 0.44.
+- K3: the local minimum near t\* is −1.79 × 10⁻⁹ at γ_c(1 − 10⁻⁶) and +1.79 × 10⁻⁹ at
+  γ_c(1 + 10⁻⁶) (control pair), and a full scan of (0, 60] at γ_c(1 + 10⁻⁶) stays positive.
+- K4: consistent with the rigorous points, 0.3796 < γ_c < 0.381.
+
+This pins the value but does not prove it. That needs an interval-Newton (Krawczyk) enclosure of
+the tangency, plus the monotonicity question below.
+
 So, rigorously: **γ_c > 0.3796**, and the model is **separable for all time at γ = 0.381, 0.385, 0.4
 and 1**. This is not yet a rigorous bracket of a threshold. That needs separability for *every*
 γ ≥ 0.381 (only four points are proved), or a proof that the set of separable γ is upward-closed
-(monotonicity in γ), which is not shown. γ_c ≈ 0.37965 remains a floating-point estimate. The raw
+(monotonicity in γ), which is not shown. γ_c = 0.3796530067… is known to 40 digits numerically (tangency, above), not rigorously. The raw
 output file for γ = 0.4 was produced before a label fix: it prints "tau(5)", but the value shown
 is τ(12).
 

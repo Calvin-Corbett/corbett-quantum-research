@@ -1,0 +1,7 @@
+K1 det(1.17, 0.3796) = -2.45094555657e-7  (exact-rational certificate: -2.450946e-07)
+K2 gamma_c = 0.3796530067282056123783322   t* = 1.168602983062457279380019
+   d2/dt2 det at tangency = 0.00554572 ; PT eigenvalues ['-7.53124e-41', '0.185585', '0.373298', '0.441117']
+K3 local min of det near t*: at gamma_c(1-1e-6) -1.7873e-9 (t=1.1686039) ; at gamma_c(1+1e-6) 1.78729e-9 (t=1.1686021)
+   full scan of (0, 60] at gamma_c(1+1e-6): min det 4.27409e-26 (> 0; the smallest values are the t^9 onset near t = 0)
+K4 0.3796 < gamma_c < 0.381: True
+i67_threshold_tangency: ALL PASS
