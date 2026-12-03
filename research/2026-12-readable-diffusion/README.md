@@ -116,6 +116,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Coherent readout with a moving detector](selector-moving-detector-readout.md) determines which velocity weights a prescribed moving region can read and gives an explicit shared-meter pulse construction.
 
+[Optimal speed-limited readout paths](selector-speed-limited-detector.md) gives the exact reachable velocity intervals, when a reversal helps, and the resulting time and error laws.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
