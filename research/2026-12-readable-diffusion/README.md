@@ -94,6 +94,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Local access to transported labels](selector-transported-label-locality.md) gives an exact support criterion for positive binary encoding and a sharp distinction between classical report error and full marked-state error in a continuous-time walk.
 
+[Distributed readout of a transported label](selector-distributed-label-reader.md) identifies the shared entanglement needed for exact separate couplings with delayed meter pooling, and gives sharp coherence loss with a partially entangled pair.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
