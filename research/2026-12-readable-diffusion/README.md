@@ -66,4 +66,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A first-passage record](first-passage-record.md) constructs a readable stopping event and separates finite-grid convergence from convergence of exact timestamp laws.
 
+[Physical record storage](record-storage-resolution.md) separates an exact classical continuum from a normal quantum meter and gives finite-energy bounds for readable bins.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
