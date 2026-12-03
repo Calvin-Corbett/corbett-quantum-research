@@ -421,9 +421,24 @@ each record still steers only one side.
   first has all Taylor coefficients positive: the t^{2n} coefficient is 12^{2n} − 2·8^{2n} for
   odd n and 12^{2n} for even n, checked for n ≤ 6 and true in general since (3/2)² > 2. So
   det > 0 for all t > 0, and **at this point** the model never entangles (PROVED).
-- For the rest of the family (WITNESS only): W6 is leading order, and its coefficient vanishes on
-  the circle ε² + g² = 1, which nothing here settles. The review's float scan (ε ∈ [−2, 2],
-  g ∈ [0.05, 3], t ≤ 3) found no negative determinant.
+- W8 (ε = 3/5, g = 4/5, an interior point of the circle ε² + g² = 1 where W6's leading
+  coefficient vanishes): **separable for all t**, by a computer-assisted proof. Every state in
+  §4b has the pattern ρ = ¼[[1,u,u,w],[ū,1,c,ū],[ū,c,1,ū],[w,u,u,1]] with u = r e^{−iφ}, and
+  exactly det ρ^{T_B} = −B/256, where
+  B = −(1−c)(1−w)[(1+c)(1+w) − 4r²] + 8r² sin²φ [(c+w) − 2r² cos²φ]
+  (a symbolic identity, checked). At the circle point, in units τ = 4t/5, r² = e^{−10τ},
+  φ = 4τ, c = e^{−4τ} and w = e^{−16τ}. The proof that B < 0 on (0, ∞) has three pieces:
+  - small τ ≤ 0.02: exact Taylor coefficients b₀ … b₅ = 0 and b₆ = −640000/3, a rigorous tail
+    bound (B is a sum of 13 exponentials, Σ|α| = 24, |z| ≤ 40), and interval arithmetic on
+    B/τ⁶;
+  - 0.02 ≤ τ ≤ ½: interval arithmetic with adaptive bisection (mpmath.iv, 50 digits);
+  - τ ≥ ½: an elementary bound (0.84 > 0.015).
+
+  Control: the same certifier, applied to the joint-record model W3, refuses to certify (B > 0
+  there). Sanity: with c = 1 the formula reproduces W3's closed form.
+- For the rest of the family (WITNESS only): W6 covers leading order, and W7 and W8 cover two
+  points, one on the circle and one off it. The review's float scan (ε ∈ [−2, 2], g ∈ [0.05, 3],
+  t ≤ 3) found no negative determinant. A proof over the whole family is not attempted.
 
 Within measure-and-feedback models of this kind, records correlated with both masses are
 *necessary*, by the local-record argument above (Miki et al. 2026, Regime II, state the same for
@@ -450,7 +465,7 @@ analogue of the minimal-decoherence condition, which is why both closed forms we
 
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 23 checks (M1–M9, N1–N5, W1–W7), sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 24 checks (M1–M9, N1–N5, W1–W8), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
 Every claimed zero (M2, M3 at p = ½, M5b, M9) comes with a nonzero control from the same code

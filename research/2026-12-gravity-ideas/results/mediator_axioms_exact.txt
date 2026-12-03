@@ -21,5 +21,6 @@ W3   PASS  joint, g^2 = k: det = -e^{-8t} sin^2(4t) [1 + e^{-16t} - 2 e^{-8t} co
 W5   PASS  control: each closed form fails against the other model's det (the identity tests in W3/W4 can fail)
 W6   PASS  cross-talk family (k=1): det = (epsilon**2 + g**2 - 1)**2*(epsilon**4 + 2*epsilon**2*g**2 + 6*epsilon**2 + g**4 + 6*g**2 + 1) t^4 + O(t^5) >= 0 for every eps, g
 W7   PASS  eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2][2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, never entangles (control: differs from the joint closed form W3)
+W8   PASS  circle point eps=3/5, g=4/5: B = -640000/3 tau^6 + ..., certified B < 0 on (0, oo) (series + tail bound, interval boxes, tau >= 1/2 bound): separable for all t. Control: certifier refuses the joint model W3
 
-mediator_axioms_exact: ALL PASS (23 checks)
+mediator_axioms_exact: ALL PASS (24 checks)
