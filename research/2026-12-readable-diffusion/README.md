@@ -212,6 +212,10 @@ This is the local realizability range with an abstract shared classical resource
 
 [Exact readability and hidden marks](continuum-memory-rank.md#63-a-drift-only-diffusion-cannot-be-an-exact-finite-time-label-reader) explains why passive access to a noisy waveform does not establish R1 for a hidden label. [The hybrid continuum example](continuum-memory-rank.md#74-a-hybrid-continuum-selector-with-explicitly-readable-local-marks) combines diffusive trajectories with local jumps whose separate marks can be read exactly and passively.
 
+[Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
+
+[Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
+
 [The sharp drift budget for waveform readout](selector-sharp-diffusive-readout-budget.md) bounds the hidden-label information in a continuous detector current with shared noise. A Gaussian observation dominates all such bounded-budget adaptive measurements, with equality attained by a nondemolition qubit monitor.
 
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
