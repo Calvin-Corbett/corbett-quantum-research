@@ -56,14 +56,18 @@ EXACT = [
      "Event order gauge on the NS set",
      "EXACT (rational)",
      "both orders realize every NS box; signaling picks exactly one"),
+    ("item9_c4_e4_exact.py",
+     "Item 9: C4/E4 exact validation",
+     "PROVED (symbolic) + EXACT (rational)",
+     "closed form proved symbolically vs direct Kraus path; branch enumerator == closed form on exact grids incl. q=0,1; S3 blind-spot sabotage exhibited"),
 ]
 
 STILL_FLOAT = [
     ("pr_event_witness.py", "PR-event witness (V1 MC, V3 CHSH MC)"),
     ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo)"),
     ("correlated_control.py", "A6 correlated control (V1, V2, V2b MC)"),
-    ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC)"),
-    ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC)"),
+    ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
+    ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("objectivity_tier.py", "OB-1 / OBJ (O2 samples 20000 isometries)"),
     ("objectivity_redteam.py", "OBJ red team"),
     ("gauge_empirical_split.py", "GP gauge/empirical split"),
@@ -102,11 +106,14 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (C4, E4, M2, V1, V2, O2) are validations of an")
+    print("Monte Carlo checks (M2, V1, V2, O2) are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
-    print("correctly recorded as regression evidence.")
+    print("correctly recorded as regression evidence. C4 and E4 have been")
+    print("promoted: the enumerator they validated is now validated exactly")
+    print("(item9_c4_e4_exact.py); their MC lines remain regression evidence.")
     return 0 if allok else 1
 
 
 if __name__ == "__main__":
     sys.exit(main())
+

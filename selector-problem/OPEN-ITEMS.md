@@ -342,7 +342,35 @@ float-regression originals were validated only at sampled parameter
 values and inherit the doubt — none have been re-examined under the
 stronger standard.
 
+*Reality-check pass, 3 December 2026 — C4 and E4 promoted to exact,
+the general audit's first two entries closed; full analysis in
+[item9-c4-e4-audit.md](item9-c4-e4-audit.md), checks in
+[item9_c4_e4_exact.py](item9_c4_e4_exact.py):* the AD-1/AD-1' joint
+distribution now has a closed form in (prep angle α, dephasing q,
+M2 angles θ₀, θ₁) — P(k₁,k₂,k₃) = P_Z(k₁)·P_θ(k₂|k₁)·P₃(k₃|k₁,k₂) with
+P₃ = 1/2 + (−1)^{k₂+k₃}(1−2q)·sin θ_{k₁}/2 — proved symbolically
+against the direct Kraus/Lüders computation (no diagonalization), and
+an exact reimplementation of the spectral-jump enumerator equals it on
+an exact grid spanning the range (α ∈ {π/8, π/6, π/4},
+q ∈ {0, 1/4, 1/2, 3/4, 1}, θ₀, θ₁ ∈ {0, π/4, π/2}),
+including the degenerate endpoints q = 0, 1 and θ = 0; the randomized
+case (E4) likewise over (α, q, μ). Sabotage controls have support
+across the range: dropping the small E2 branch fires on (0,1); E2
+using q/2 fires on (0,1]; and the q ↔ 1−q swap in E2 — the blind spot
+exhibited, not hypothesized — is *exactly invisible* at the repo's
+sampled point q = 1/2 (the two channels coincide there) and fires
+everywhere else with TVD |2q−1|·Σ P_Z|sin θ|. The shipped C4/E4 could
+never have seen that sabotage. C4 and E4 are promoted; the Monte Carlo
+lines in the original scripts stay as float regression evidence, but
+are no longer what the enumerator stands on. Still open: M2
+(`core_note_checks.py`, MC-vs-exact comb), V1/V2
+(`correlated_control.py`, MC vs exact), O2 (`objectivity_tier.py`,
+20000 sampled isometries), and the remaining float-regression
+originals. Naming note: item 9's "V2" is `correlated_control.py`'s V2;
+`pr_event_witness.py`'s V2 is already exact per STATUS_DELTA.md.
+
 ---
 
 **Nothing above is a plan.** Work stopped here by decision, not because
 these closed.
+

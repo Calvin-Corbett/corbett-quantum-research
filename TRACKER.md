@@ -197,9 +197,37 @@ pass-10 run log.
 | 2026-12-03 | selector-statement-v3.md §1, §4, §6 | Jett, pass 10 | corrected | §1 "What is not proved" now records the discrete-scope closure with the continuum caveat; §4 named gap updated (discrete done, continuum open); §6 question 3 answered yes in the discrete scope, open in the continuum. |
 | 2026-12-03 | Selector README idea range (I29–I41) | Jett, pass 10 | corrected | Stale after the I42–I43 additions (Claude Code 5953553594a0, on this branch); corrected to I29–I43. Gravity ideas I44–I71 live on PR #7's branch (claude/gravity-ideas-2026-12-02), not on this branch; that branch already updates the indexes to I71. |
 
+## Pass 11 — 3 December 2026, Jett (Muse Spark)
+
+Item-9 audit, part 1: C4 and E4 promoted from single-point Monte Carlo
+to exact validation over the full parameter range (new files
+`selector-problem/item9-c4-e4-audit.md` and
+`selector-problem/item9_c4_e4_exact.py`; `verify_all_exact.py` updated).
+Branch head before this pass verified at 779b5daa (Pass 10). Master has
+moved since pass 10 (PR #7 and PR #10 merged; head c7cc2251); this
+branch's PR #8 conflict surface grows accordingly — merge/rebase
+decision stays Calvin's at review time. Cross-check recorded below:
+PR #12's withdrawal of copy-and-freeze's converse does not touch
+pass 10's sub-question (a) result.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Closed form for the AD-1/AD-1' joint distribution (item9-c4-e4-audit.md) | Jett, pass 11 | verified | P(k1,k2,k3) = Pz(k1)·Pt(k2\|k1)·P3(k3\|k1,k2), P3 = 1/2 + (-1)^(k2+k3)(1-2q)·sin(theta_k1)/2. Derived by hand in the audit note (E1 output diagonal in Z; M2 overlaps; E2 mixes basis vector with its Z-flip). Proved symbolically against the direct Kraus/Luders path, which never diagonalizes anything — check A in item9_c4_e4_exact.py. |
+| 2026-12-03 | Exact branch enumerator vs closed form, deterministic case (item9_c4_e4_exact.py check B) | Jett, pass 11 | verified | Own exact reimplementation of the spectral-jump enumerator (sympy eigendecomposition, all branches kept) equals the closed form on 135 exact grid points x 8 histories, all differences exactly 0. Grid spans alpha, q in {0,1/4,1/2,3/4,1}, theta0/theta1 in {0,pi/4,pi/2}, including degenerate endpoints q=0,1 (pure channel output, one zero eigenvalue) and theta=0. |
+| 2026-12-03 | Exact branch enumerator vs closed form, randomized case (item9_c4_e4_exact.py check C) | Jett, pass 11 | verified | Coin table g and mu; enumerator == closed form on 45 exact grid points x 8 histories, all differences exactly 0. |
+| 2026-12-03 | Sabotage S1: drop the smaller E2 eig-branch (item9_c4_e4_exact.py check D1) | Jett, pass 11 | verified | Exact TVD vs closed form nonzero for every q in (0,1); exactly 0 at q=0,1 where there is no small branch to drop. Support is the whole open interval. |
+| 2026-12-03 | Sabotage S2: E2 uses q/2 (item9_c4_e4_exact.py check D2) | Jett, pass 11 | verified | Exact TVD nonzero for every q in (0,1]; exactly 0 only at q=0, where E2 is the identity either way. |
+| 2026-12-03 | Sabotage S3: E2 uses 1-q — the shipped check's blind spot (item9_c4_e4_exact.py checks D3-D5) | Jett, pass 11 | verified | Exact TVD is EXACTLY 0 at the repo's sampled point q=1/2 (E_q = E_{1-q} there), so the shipped C4/E4 MC check could never see this sabotage; TVD nonzero everywhere else in [0,1], equal to \|2q-1\|·sum_k1 Pz(k1)\|sin theta_k1\| in closed form (verified exactly at q=1/4). At q=1/2 the k3 conditional is 1/2 identically, so the shipped TVD is insensitive to the whole E2 dephasing strength there. |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 11 | corrected | C4/E4 verdict appended: promoted to exact; M2, V1, V2, O2 and the float-regression originals still open. Naming clarified: item 9's "V2" is correlated_control.py's V2 (pr_event_witness.py's V2 is already exact). |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 11 | corrected | item9_c4_e4_exact.py added to EXACT ("PROVED (symbolic) + EXACT (rational)"); adaptive_reduction.py / randomized_adaptive.py STILL_FLOAT rows annotated (C4/E4 now exact-validated; the MC lines remain regression); footer updated to exclude C4/E4 from the MC-only set. |
+| 2026-12-03 | PR #10 / PR #12 cross-check (copy-and-freeze vs pass 10) | Jett, pass 11 | verified | PR #10 (merged 2026-12-03, Claude Code) closed the discrete reverse inclusion by a second route (copy-and-freeze); PR #12 (open) fixes its E-wedge check (Choi-matrix comparison; the old circuit differed by 0.5 while matching the Z-basis table) and withdraws its converse ("exactly the frozen Bell-type models" — freezing sufficient, not necessary). Pass 10's sub-question (a) file makes no frozen-models converse claim (grep: no "frozen"/"necessary" claim; the iff is via Bell jump rates), so the withdrawal does not touch it. The two routes are independent closures of the same discrete-scope result. |
+| 2026-12-03 | PR #8 conflict surface (master drift) | Jett, pass 11 | still open | Master moved 56c0df92 -> 86cc234b (PR #7) -> c7cc2251 (PR #10) since this branch's base. PR #8 (passes 8-10) was dirty on TRACKER.md; PR #10 also touched OPEN-ITEMS items 2/8, TRACKER.md and README index lines, so the conflict surface is wider now. Resolution needs a merge of master into sourcing/pass-1 at review time; not attempted here — merges wait for Calvin's review, and the MCP push path cannot create a merge commit. |
+| 2026-12-03 | PR #9 (mediator axioms) and PR #11 (draft, diffusion) | Jett, pass 11 | noticed, not acted on | Claude Code work on other threads: PR #9 (mediator axioms, following I67; refutes R1+R2 separability claim, cites GGS 2022 Thm 1) touches item 7's territory; PR #11 (draft) adds a classical diffusion example for item 1. Neither touched here; this pass's item-9 work is independent of both. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,
 give the result, and say what happened — including the dead ends. A
 "could-not-source" row is a result, not a failure; it is what stops the next
 pass from inventing the same citation.
+
