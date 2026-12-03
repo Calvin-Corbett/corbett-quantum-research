@@ -156,6 +156,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Resonant transmission below the ray deadline](selector-resonant-fixed-radius-deadline.md) constructs a fixed-radius regime where two smooth transmission resonances deliver the full mark at the geometric reach deadline. The ray deadline is strictly later in this regime.
 
+[The sharp stationary scattering peak](selector-stationary-scattering-peak.md) proves that below the paired-resonance peak every stationary matrix potential leaves a nonzero vacuum-to-packet coherence, even with reflection and noncommuting meter couplings.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
