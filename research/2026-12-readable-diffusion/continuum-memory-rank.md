@@ -405,3 +405,22 @@ $$
 and the analogous inequality for Bob. Consequently any approximation of the controls with a vanishing expected disagreement time gives uniform path convergence in probability under this coupling, and weak convergence of the path laws. The same result applies when approximate controls are realized by feedback and their disagreement time has been shown to vanish. Convergence of arbitrary discontinuous feedback decisions does not follow from the path estimate alone.
 
 Full waveform TV need not converge even for deterministic controls. Fix Bob's setting at $1$ and let Alice switch from $0$ to $1$ at $\theta\in(0,T)$, then compare a distinct switch time $\theta'$. The terminal quadratic covariations are the two deterministic values $r(2\theta-T)$ and $r(2\theta'-T)$. Each is measurable from the pair of waveforms using the same dyadic covariation sums. For these piecewise deterministic controls the increments on deterministic grid cells are jointly Gaussian and independent across cells. The sum of increment products has the correct expected covariation and variance $O(2^{-k})$ at dyadic level $k$. Chebyshev and summability give almost sure convergence under both laws. The disjoint covariation events therefore have probabilities one and zero, so waveform TV equals one for every distinct $\theta,\theta'$. Dyadic time rounding thus has strong path convergence under the shared coupling while its waveform laws remain mutually singular. This difference matters for the continuum selector whenever controls change diffusion covariance; the drift-only TV estimates earlier in the note do not extend to such switches.
+
+## 29. A sharp timing scale for sampled Brownian records
+
+Fix Bob's setting at one and let Alice switch once from zero to one at $\theta$. Compare a simulator that switches at $\theta'$ using a uniform reporting grid of cell width $h$. The simulator and target are sampled on the same grid, regardless of where the switches occur. Let $\delta=|\theta-\theta'|$, and for cell $j$ let $\ell_j$ be its overlap length with the interval between the switch times. In either model the normalized cell increments are independent centered Gaussian pairs with unit marginal variances. Their correlations in cell $j$ differ in absolute value by $2r\ell_j/h$, because the instantaneous covariance rates differ by $2r$ on the overlap and agree elsewhere.
+
+Write $P_h,Q_h$ for the two sampled laws. The KL divergence for one Gaussian pair with correlations $a,b\in[-r,r]$ is at most $C_r(a-b)^2$, since it is smooth there and vanishes to second order at $a=b$. This uses $r<1$, including the entire local range. Add over the cells, use Pinsker's inequality and $\sum_j\ell_j^2\le\delta^2$, and obtain a constant $C'_r$ such that
+$$
+\operatorname{TV}(P_h,Q_h)\le \min\{1,C'_r\delta/h\}.
+$$
+
+For a lower bound use only the pair of signs in a single cell. As in the README, the sign-agreement probability at correlation $a$ is $1/2+\arcsin(a)/\pi$. The derivative of $\arcsin$ is at least one on $(-1,1)$, so the change in that event's probability is at least $2r\ell_j/(\pi h)$. There is a cell with $\ell_j\ge \tfrac12\min(\delta,h)$: if the interval contains a full cell this is immediate, and otherwise it intersects at most two cells. Thus
+$$
+\frac r\pi\min\{1,\delta/h\}
+\le \operatorname{TV}(P_h,Q_h)
+\le \min\{1,C'_r\delta/h\}.
+$$
+For every fixed $r>0$, sampled TV tends to zero exactly when the timing error is $o(h)$. An error of order a nonzero fraction of the report width can therefore remain visible even though both mesh and timing error go to zero.
+
+If $\delta/h\to\infty$, the TV tends to one. The disagreement interval then contains a diverging number of entire cells. On these cells, the signs agree with probabilities $1/2+\arcsin(r)/\pi$ in one model and $1/2-\arcsin(r)/\pi$ in the other, or the reverse. Averaging the independent agreement indicators and testing against $1/2$ distinguishes the models with both errors tending to zero by Chebyshev's inequality. The result identifies the joint reporting and control-resolution requirement for this example. Section 28's exact-waveform singularity remains even in the regime where sampled TV vanishes.
