@@ -15,7 +15,7 @@ README:
    else's result.
 2. **Stuff people already did** — prior art, every known result with its
    real source. Existing math lives here, cited.
-3. **Just ideas I have** — the raw idea backlog (I01–I41 so far, continuing
+3. **Just ideas I have** — the raw idea backlog (I01–I71 so far, continuing
    in the latest `CALVIN_IDEAS.md`). An idea moves to §1 when it is
    developed, and anything that turns out to be prior work moves to §2 with
    a source.

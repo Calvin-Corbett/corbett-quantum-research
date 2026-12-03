@@ -114,6 +114,45 @@ Reality-check pass: Kent 2017 examined as a selector under A0–A5+R
 | 2026-12-02 | claim1-tw-comparison.md Kent bullet | Jett, pass 6 | corrected | "Unexamined" status replaced with the pass-6 verdict and a pointer to kent-2017-selector-status.md; DOI normalized to canonical case (10.1103/PhysRevA.96.062121). |
 | 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 6 | corrected | Pass-6 Kent verdict appended; item still open, now with no remaining named candidate separator. |
 
+## Pass 7 — 2 December 2026, Claude (Opus 5.5)
+
+Gravity-ideas pass on branch `claude/gravity-ideas-2026-12-02`: Calvin's I44–I71 run (literature + code). Full detail in `research/2026-12-gravity-ideas/REPORT.md`; how each source was checked is in its `literature/` notes. Local runs at Calvin's request (CLAUDE.md).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | I44 time = process count (relational time) | Claude (Opus 5.5), pass 7 | verified | RESTATEMENT of Barbour / Rovelli / Page–Wootters (records + abstracts). Non-uniform-slowdown variant bounded by Lange et al. PRL 126, 011102 (2021), arXiv:2010.06620 (abstract/summary). |
+| 2026-12-02 | I45 GPS +45 / −7 µs/day; local-density reading | Claude (Opus 5.5), pass 7 | verified / corrected | Computed: +45.72, −7.21, net +38.51 µs/day (`i45_clocks.py`). Ashby's printed decimals could-not-source (full text blocked). Local-energy-density reading killed by Bothwell et al. Nature 602, 420 (2022) (abstract; gradient value not read). |
+| 2026-12-02 | I46 arrow of time | Claude (Opus 5.5), pass 7 | verified | KNOWN: past hypothesis (Albert 2000, catalog only); Carroll & Chen hep-th/0410270 (abstract). Penrose Weyl-curvature sources not tool-verified. |
+| 2026-12-02 | I47 Margolus–Levitin 5.4e50 ops/s/kg; Lloyd 2000 attribution | Claude (Opus 5.5), pass 7 | verified | 5.426e50 recomputed; Lloyd Nature 406, 1047 (2000) read in full text (ar5iv): 1 kg laptop, black-hole computer, ops per light-crossing ~ bits. |
+| 2026-12-02 | I47 peak r_s/R = 2/3, M = 4.5e26 kg, 1.4e77 ops/s, ratio ~10 | Claude (Opus 5.5), pass 7 | corrected | Peak and numbers confirmed; ratio is exactly pi^2. GR-consistent counting moves the peak to 0.671 (interior Schwarzschild) or removes it (Killing energy). Nearest prior art Hsu PLB 641, 99 (2006) (record). |
+| 2026-12-02 | I47 'gravity from the speed limit' literature | Claude (Opus 5.5), pass 7 | still-open | Lloyd quant-ph/0501135, Jacobson 1995, Verlinde 2011/2017, Padmanabhan 2010, Ng 2008, Pikovski et al. 2015 checked at record/abstract level; no derivation of redshift from Margolus–Levitin found. |
+| 2026-12-02 | I48 zero-energy universe | Claude (Opus 5.5), pass 7 | verified | Tryon 1973, Vilenkin 1982 (records). Faraoni & Cooperstock 2003 SUPPORTS E=0 (brief had it as a critique; corrected). Specific peer-reviewed critique: could-not-source. |
+| 2026-12-02 | I49 kugelblitz (Alvarez-Dominguez et al. PRL 133, 041401 (2024)) | Claude (Opus 5.5), pass 7 | still-open | Full text: Schwinger effect prevents formation for radii 1e-29 to 1e8 m (no mass range). Page PRL 135, 261402 (2025) contests in idealized cases. Crude Schwinger-field estimate here gives ~1e9 m upper scale. |
+| 2026-12-02 | I50 photon 'in just space' | Claude (Opus 5.5), pass 7 | verified | KILLED as stated; null geodesics. Twistors (Penrose 1967), causal sets (Bombelli et al. 1987) records. 'Photon point of view' paper: could-not-source. |
+| 2026-12-02 | I52 classical gravity status (Oppenheim 2023; Janse et al. PRR 6, 033076 (2024)) | Claude (Opus 5.5), pass 7 | still-open | Records/abstracts. No BMV experiment performed. Decisive 2025-26 constraint on Oppenheim: could-not-source. |
+| 2026-12-02 | I53 smallest gravity source | Claude (Opus 5.5), pass 7 | corrected | 90 mg (Westphal 2021) superseded by 7.6 mg Si wafers, An et al. Nat. Commun. 17, 11425 (2026) (journal page). |
+| 2026-12-02 | I53 equivalence principle (MICROSCOPE) | Claude (Opus 5.5), pass 7 | verified | Touboul et al. PRL 129, 121102 (2022): eta = [-1.5 ± 2.3 ± 1.5]e-15 (arXiv abstract). |
+| 2026-12-02 | I53 fact 6 'gravity only adds up' | Claude (Opus 5.5), pass 7 | corrected | Caveat: negative-pressure dark energy makes gravity repulsive at cosmic scales. |
+| 2026-12-02 | I54 two 80 kg people touch in 2-3 h | Claude (Opus 5.5), pass 7 | corrected | 3.0 h as points; 2.4-2.8 h to contact for finite bodies (`i54_drift.py`, analytic vs numeric agree). |
+| 2026-12-02 | I55 person 6e-26, Earth 7e-10, clocks 1e7 short | Claude (Opus 5.5), pass 7 | corrected | 6e-26 and 7e-10 confirmed; best clocks now ~1e-19 (Lu+, Nature 658, 60 (2026), journal page), so 1.7e6 short. No optical-clock lab-mass proposal found (could-not-source). |
+| 2026-12-02 | I56 Planck/weak ~1e17 | Claude (Opus 5.5), pass 7 | verified | 1.5e17 vs W mass; 4.2e16 vs 1/sqrt(G_F). |
+| 2026-12-02 | I57 heaviest superposition ~25 kDa (Fein 2019) | Claude (Opus 5.5), pass 7 | corrected | Superseded: >170 kDa Na clusters, Pedalino et al. Nature 649, 866 (2026), arXiv:2507.21211. Gap now 16.4 orders. Chart + straight-line guess (~2158-2174) labelled as a guess. |
+| 2026-12-02 | I58 Diósi–Penrose status (Donadi et al. Nat. Phys. 17, 74 (2021)) | Claude (Opus 5.5), pass 7 | verified | Full text: R0 > 0.54e-10 m, Penrose prescription ruled out in white-noise form; XENONnT PRL 136, 120201 (2026) improves ~5x (numeric R0 from Curceanu et al. arXiv:2610.35608). Colored-noise / dissipative / criterion-only versions survive. |
+| 2026-12-02 | I59 'cosmological constant 1e120' range | Claude (Opus 5.5), pass 7 | corrected | Planck cutoff 1e123 (1e120 reduced), TeV 1e59, EW 1e55 (Martin 2012 full text), QCD 1e43-1e45 (brief said 1e41-1e44). |
+| 2026-12-02 | I59 Calvin's 'vacuum has no processes so doesn't gravitate' rule | Claude (Opus 5.5), pass 7 | verified | Written via Margolus–Levitin's E - E0; direct form killed (ground-state matter gravitates; MICROSCOPE); repaired form = unimodular gravity. |
+| 2026-12-02 | I60 Verlinde emergent gravity | Claude (Opus 5.5), pass 7 | verified | Hees, Famaey & Bertone PRD 95, 064019 (2017) (brief had MNRAS 470, 1; corrected): perihelia off by 1e7. Ettori et al. is MNRAS Lett. 470, L29 (corrected). Chaichian et al. reply is PLB 702, 419 (corrected). |
+| 2026-12-02 | I61 'player and stage' | Claude (Opus 5.5), pass 7 | verified | RESTATEMENT of background independence; Isham gr-qc/9210011, Kuchar IJMPD 20, 3 (2011 reprint; 1992 original could-not-source). |
+| 2026-12-02 | I62 electron force ratio 1e42; Cold Atom Lab | Claude (Opus 5.5), pass 7 | verified | 4.166e42 computed; Aveline et al. Nature 582, 193 (2020); Williams et al. Nat. Commun. 15, 6414 (2024). Calogero PLA 228, 335 (1997): DOI suffix is 00107-2 (corrected). |
+| 2026-12-02 | I63 fusion vs star | Claude (Opus 5.5), pass 7 | verified | Solar core from Yang & Tian 2024 (arXiv:2405.10472); NIF PRL 132, 065102 (2024); TFTR triple-product record 7.9e20 (Wurzel & Hsu). Solar triple product: could-not-source. |
+| 2026-12-02 | I64 Penrose 10^(10^123); CMB 1e-5 | Claude (Opus 5.5), pass 7 | verified | S_BH = 7.4e122 k recomputed; COBE 30 µK rms (Smoot 1992) / 2.72548 K. Penrose book page: could-not-source. |
+| 2026-12-02 | I65 Bell / no-signalling citations | Claude (Opus 5.5), pass 7 | corrected | GRW 1980 no-signalling DOI is 10.1007/BF02817189 (brief's DOI was another paper). |
+| 2026-12-02 | I66 selector ↔ spacetime merge | Claude (Opus 5.5), pass 7 | verified | Only link is CM-2 = LO + shared randomness cannot entangle (LOCC theorem); toy receives nothing. |
+| 2026-12-02 | I67 selector vs BMV definitions (21 papers, full text) | Claude (Opus 5.5), pass 7 | still-open | Table in REPORT.md. Same on LOCC core; weaker on mediation; sharper only in noise/records/feedback split. Kent & Pitalúa-García is arXiv:2109.02616 (brief had 2109.09813; corrected). Anastopoulos–Hu v2 withdrawn by arXiv; v1 used. Christodoulou et al. journal ref and 'Hanif, Das, Bose 2024': could-not-source. |
+| 2026-12-02 | I67 DP self-decoherence vs BMV entangling phase | Claude (Opus 5.5), pass 7 | still-open | New calculation (`i67_bmv_dp.py`): 0.012 s vs 8 s at 1e-14 kg; DP survives a positive BMV result only if R_eff > ~0.2 mm. One search found no published side-by-side; uniform-sphere simplification. |
+| 2026-12-02 | I68 fully quantum links | Claude (Opus 5.5), pass 7 | still-open | No J <- f(MI) model with quantum links found; not built (nonlinearity argument; Gisin 1990, Polchinski 1991). |
+| 2026-12-02 | I69 magic numbers | Claude (Opus 5.5), pass 7 | verified | No power relations among 1e17, 4.2e42, 1e120; random baseline 31%. 4.2e42 = alpha (M_P/m_e)^2 identity. Weyl 1919 1e40 remark and Zel'dovich 1967: could-not-source. |
+| 2026-12-02 | I70 3 October 1999 | Claude (Opus 5.5), pass 7 | could-not-source | No physics event found that day; 1999 Nobel announced 12 Oct 1999. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

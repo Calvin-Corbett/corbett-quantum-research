@@ -1,0 +1,6 @@
+m1 = m2 = 80.0 kg, start at rest, centres 1.0 m apart
+point masses to zero separation                      t =   10748 s = 2.99 h   (numeric control:     nan s)
+water-density spheres touch (centres 0.535 m)        t =    8550 s = 2.38 h   (numeric control:    8550 s)
+people facing, centres 0.35 m                        t =    9680 s = 2.69 h   (numeric control:    9680 s)
+people facing, centres 0.25 m                        t =   10129 s = 2.81 h   (numeric control:   10129 s)
+relative speed at sphere contact: 0.136 mm/s

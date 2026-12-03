@@ -1,0 +1,30 @@
+=== Part 1: GPS ===
+gravitational term: +45.72 us/day   (prompt: +45)
+velocity term:      -7.21 us/day   (prompt: -7)
+net:                38.51 us/day  (standard quoted value ~ +38.6; Ashby 2003)
+
+optical clock: fractional shift per metre of height = g/c^2 = 1.093e-16 /m
+  a 1e-18 clock resolves 0.92 cm of height
+
+=== Part 2: potential rule vs local-energy-density rule ===
+GR (weak field): rate = 1 + Phi/c^2. Depends on the potential, which is nonzero in empty space near mass.
+Alternative literal rule: rate = 1 - kappa * u_local (u = energy density AT the clock).
+Test: Bothwell et al. 2022 compared parts of one atomic sample separated by ~1 mm vertically.
+Both parts sit in the same vacuum chamber with the same local energy density (the atoms themselves).
+  GR prediction for 1 mm: 1.093e-19 (the measured gradient agreed with GR)
+  local-density rule prediction: 0 (same density at both heights) -> KILLED by that measurement.
+  Same for GPS: satellites sit in near-vacuum, yet their clocks run fast relative to ground by the
+  POTENTIAL difference; a density rule cannot give +45 us/day with the right altitude dependence.
+
+=== Part 3 (I55): how much a person slows nearby processes ===
+80 kg person at 1 m:  Phi/c^2 = 5.941e-26   (conversation: 6e-26)
+Earth's surface:      Phi/c^2 = 6.961e-10   (conversation: 7e-10)
+clocks at ~1e-19: short by a factor 1.68e+06   (conversation used 1e-18 clocks -> ~1e7)
+
+Caution: a clock measures a DIFFERENCE of potential (two clocks, or one clock with and without the
+person). Required averaging time if the clock instability is sigma_1/sqrt(tau):
+  sigma_1 = 4.8e-16 /sqrt(Hz): tau = 6.53e+19 s = 2.07e+12 years
+  sigma_1 = 1.0e-16 /sqrt(Hz): tau = 2.83e+18 s = 8.98e+10 years
+  sigma_1 = 9.7e-18 /sqrt(Hz): tau = 2.67e+16 s = 8.45e+08 years
+  sigma_1 = 1.0e-18 /sqrt(Hz): tau = 2.83e+14 s = 8.98e+06 years
+(4.8e-16: Lu+ 2026; 9.7e-18: Zheng et al. 2022 multiplexed Sr; 1e-16, 1e-18 for scale.)

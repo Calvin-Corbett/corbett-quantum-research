@@ -1,0 +1,35 @@
+=== Gas pedal: Margolus-Levitin, 2E/(pi hbar) ===
+max ops/s per kg of energy (E = mc^2): 5.426e+50   (conversation: 5.4e50)
+
+=== (a) Conversation's rate M*sqrt(1 - 2GM/(R c^2)) at fixed R ===
+d/dM [M sqrt(1-aM)] = 0  ->  aM = 2/3, i.e. r_s/R = 2/3 (analytic)
+R = 1 m: M_peak = R c^2/(3G) = 4.489e+26 kg = 0.790 Saturn masses
+         ops/s at peak = 1.406e+77   (conversation: ~1e77)
+         numeric argmax r_s/R = 0.666667  (control: must be 0.666667)
+
+=== Lloyd comparison: ops/s x light-crossing time of r_s, vs Bekenstein-Hawking entropy ===
+N_ops = (4/pi) (M/m_P)^2 = 1.2732 (M/m_P)^2   (conversation: ~1.3)
+S_BH/k = 4 pi (M/m_P)^2 = 12.5664 (M/m_P)^2
+ratio S/N = pi^2 = 9.8696  -> the 'factor of about 10' is exactly pi^2, a product of the
+   pi in Margolus-Levitin and the 4 pi in the horizon area; it carries no extra physics.
+check with one solar mass: N = 1.063e+76, S/k = 1.050e+77
+
+=== Buchdahl vs the 2/3 peak ===
+Buchdahl (1959): static fluid ball needs R >= (9/8) r_s, i.e. r_s/R <= 8/9 = 0.8889.
+The 2/3 peak is inside the allowed range (R = 1.5 r_s), so Buchdahl does not forbid it.
+
+=== (c) GR version: each piece slowed by its own lapse N(r), uniform-density star ===
+ r_s/R   surface lapse   central lapse   (c) fraction of Mc^2 rate   (a) fraction
+ 0.0010        0.9995         0.9992                    0.9997        0.9995
+ 0.1000        0.9487         0.9230                    0.9682        0.9487
+ 0.3000        0.8367         0.7550                    0.8906        0.8367
+ 0.5000        0.7071         0.5607                    0.7843        0.7071
+ 0.6667        0.5774         0.3660                    0.6548        0.5774
+ 0.8000        0.4472         0.1708                    0.4944        0.4472
+ 0.8500        0.3873         0.0809                    0.4074        0.3873
+ 0.8800        0.3464         0.0196                    0.3423        0.3464
+ 0.8889        0.3333         0.0000                    0.3204        0.3333
+control: at r_s/R -> 0 the (c) fraction must -> 1 (no gravity, no slowdown).
+(c) rate at fixed R (proportional to s * fraction) peaks at r_s/R = 0.6714 (grid step 0.00022); value at the Buchdahl edge = 0.6523 of the peak
+(a) control on the same grid peaks at r_s/R = 0.6667 (must be ~0.6667)
+(b) Killing energy: rate = 2Mc^2/(pi hbar) grows with M all the way to the Buchdahl limit; no peak.

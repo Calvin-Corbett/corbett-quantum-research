@@ -1,0 +1,10 @@
+M = 1e80 m_p = 1.67e+53 kg;  S_BH/k = 7.42e+122  (Penrose: ~1e123)
+log10(S_BH/k) = 122.87  -> odds ~ 1 in 10^(10^122.5)
+CMB photon entropy in observable universe: S/k ~ 5.3e+89  (literature ~1e88-1e89)
+so today's entropy is ~10^33 times below the black-hole maximum.
+
+'Only two ingredients' check: the entropy of an ideal gas depends on how many particles and how
+spread out they are, not on how many SPECIES. Mixing a second species adds at most ~ln 2 per particle:
+  ideal mixing entropy for a 92:8 H:He number mix = 0.279 k per particle
+  versus ~1e9 photons per baryon (~1e9 k per baryon in CMB photons). The species count is a rounding error.
+What made the start low-entropy is gravitational smoothness (delta T/T ~ 1e-5), not the ingredient count.

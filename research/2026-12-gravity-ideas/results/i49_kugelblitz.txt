@@ -1,0 +1,17 @@
+Schwinger critical field E_S = 1.323e+18 V/m
+     R (m)   E needed (J)  mass equiv (kg)    u (J/m^3)    E_rms/E_S
+     1e-35      6.051e+08        6.733e-09   1.445e+113    9.653e+43
+     1e-20      6.051e+23        6.733e+06    1.445e+83    9.653e+28
+     1e-15      6.051e+28        6.733e+11    1.445e+73    9.653e+23
+     1e-10      6.051e+33        6.733e+16    1.445e+63    9.653e+18
+     1e-05      6.051e+38        6.733e+21    1.445e+53    9.653e+13
+     1e+00      6.051e+43        6.733e+26    1.445e+43    9.653e+08
+     1e+03      6.051e+46        6.733e+29    1.445e+37    9.653e+05
+     1e+06      6.051e+49        6.733e+32    1.445e+31    9.653e+02
+     1e+09      6.051e+52        6.733e+35    1.445e+25    9.653e-01
+     1e+12      6.051e+55        6.733e+38    1.445e+19    9.653e-04
+
+field needed equals E_S when R = 9.65e+08 m. Below that radius the needed fields exceed the
+Schwinger field (pair production expected); above it they are below E_S on average.
+So a crude field estimate only threatens kugelblitzes smaller than ~this size; the 2024 PRL's
+claim covers a range set by its own dissipation calculation; see report.

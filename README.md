@@ -13,6 +13,7 @@ Nothing in this section is someone else’s result. Results and work actually do
 | Aug 2026 | [The selector problem](selector-problem/README.md) | CM-1: every no-signaling box is realizable by sequential A<B reading, proved exactly in-file; the BGNP E∧ witness identified as the non-localizable operation; exact-arithmetic verification suite | Two finite-dimensional claims with named open gaps; key witness is prior work (Beckman–Gottesman–Nielsen–Preskill). Dec 2026 sourcing pass: the graded-recovery Part D result was retracted as vacuous by construction, the "13/13 sabotages" audit claim was corrected, and the Bott-index check was fixed — see selector-problem/OPEN-ITEMS.md |
 | Sep 2026 | [Research catalog](research/2026-09-catalog/README.md) | Audits, follow-up models and corrections to the selector work | Archive; several earlier claims narrowed or retracted |
 | Dec 2026 | [Spacetime-from-entanglement toy](research/2026-12-spacetime-toy/README.md) | 26 numerical experiment scripts testing whether entanglement fed back into the forces that create it can build space; GPU rerun at 16–24 particles; matter-defect test | Closed: only 1D survives, and the one 2D rescue came from graph rules, not entanglement. Rechecked at 16–24 particles (e23, e24): nothing changes with size. A matter defect leaves a local dent but no attraction (e25). Open questions in its [LITERATURE_OPEN.md](research/2026-12-spacetime-toy/LITERATURE_OPEN.md) |
+| Dec 2026 | [Calvin's gravity ideas, I44–I71](research/2026-12-gravity-ideas/REPORT.md) | 28 ideas from one conversation, each checked against the literature and, where possible, computed (11 scripts). Includes a line-by-line comparison of the selector's "classical go-between" with the two-mass gravity-test papers (I67) | Killed: I50, I62, I64 and the literal forms of I45 and I59. Most others known or restatements. Open: I52, I67, I68. No novelty claimed |
 
 ## 2. STUFF PEOPLE ALREADY DID — prior art this repo builds on
 
@@ -25,10 +26,11 @@ Every known result the repo builds on or references, with its real source. Exist
 
 ## 3. JUST IDEAS I HAVE — raw idea backlog, untested
 
-Calvin’s idea catalog, numbering I01–I43 so far, continuing in the latest CALVIN_IDEAS.md:
+Calvin’s idea catalog, numbering I01–I71 so far, continuing in the latest CALVIN_IDEAS.md:
 
 - I01–I28: [research/2026-09-catalog/CALVIN_IDEAS.md](research/2026-09-catalog/CALVIN_IDEAS.md)
 - I29–I43: [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](research/2026-12-spacetime-toy/CALVIN_IDEAS.md)
+- I44–I71: [research/2026-12-gravity-ideas/CALVIN_IDEAS.md](research/2026-12-gravity-ideas/CALVIN_IDEAS.md)
 
 Ideas live here until they become projects; when one is developed, it moves to §1 with its results, and anything it turns out someone already did moves to §2 with a source. Ideas already developed: I10 (noise → toy N1/N2), I21/I22 (memory → toy M1/M2), I35 (light speed → toy speed-limit thread), I40 (dilution mechanism → DILUTION_DERIVATION.md, h = 0 limit, checked against simulation: exact without triangles, ~6% off on the 3×4 torus; see code/check_dilution_h0.py).
 
@@ -49,6 +51,7 @@ selector-problem/         August 2026 working statement, scripts, Lean drafts
 research/
   2026-09-catalog/        September archive, audits, idea catalog I01–I28
   2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I43, DILUTION_DERIVATION.md
+  2026-12-gravity-ideas/  gravity ideas I44–I71: REPORT.md, code/, results/, literature/
 ```
 
 New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Check the literature before starting: don't redo published work unless there is a reason to think it is wrong (see [CLAUDE.md](CLAUDE.md) for the full working rules). Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
