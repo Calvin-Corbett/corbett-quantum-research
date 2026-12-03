@@ -202,6 +202,13 @@ general.
 
 *Definitions pass, 2 December 2026 (I67):* the selector's versions of a classical go-between (C′ classical control, CM-1, CM-2, R1/R2, A6-L) are compared line by line with Bose et al., Marletto–Vedral, Galley–Giacomini–Selby, Kent–Pitalúa-García, Trillo–Navascués and the 2025 replies in [research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results). Summary: same on the LOCC core; weaker on mediation (the framework has no mediator-as-system); sharper only in separating shared noise, records and feedback. Name clash recorded: the framework's "event locality" (A6-L) is Martín-Martínez–Perche's *system* locality.
 
+*Mediator pass, 3 December 2026:* the mediation premise is now stated inside the framework in [mediator-axioms.md](mediator-axioms.md). G is a third system with its own selection events. Mediation (M) is a circuit of AG and BG steps, which is GGS Condition 2 and circuit locality. Results:
+- **REFUTED:** R1 + R2 on G's events plus M do *not* keep a product input separable. Records that are readable and non-disturbing but coarse leave a quantum block that still mediates entanglement (witness M5, det −1/16).
+- **PROVED, prior art:** with complete (rank-one) records after every interaction step and a product start, A and B stay separable, record-conditioned states included. This is the quantum case of GGS 2022 Thm 1. Krisnanda et al., PRL 119, 120402 (2017), proved it in a stronger discord form.
+- **R2 vs GGS:** R1 + R2 ⇔ a block-diagonal (reducible) G. Adding complete records gives a commutative, simplex G, which is GGS Def. 1 restricted to quantum theory. R2 alone is strictly weaker.
+
+Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact checks, in `verify_all_exact.py`. Still open: the continuum (simultaneous coupling) form of mediation, and placing the Trillo–Navascués feedback Hamiltonian in this circuit language.
+
 ## 8. Scope limits on what was verified this revision
 
 - **Foliation result**: two regions, one event, probes one per site. The

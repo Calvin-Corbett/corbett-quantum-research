@@ -1,0 +1,12 @@
+M1   PASS  no G events: det(rho_AB^TB) = -1/16  (< 0, entangled)
+M2   PASS  rank-1 records interleaved: det = 0  (>= 0, separable)
+M3   PASS  det(p) = -(2*p - 1)**4/16 ; negative exactly on Interval.Ropen(0, 1/2)
+M4   PASS  record only after S3: det = -1/16  (< 0, entangled)
+M5a  PASS  block records perfectly readable (orthogonal branch supports)
+M5b  PASS  reader is non-disturbing on every post-event state (symbolic, with ancilla)
+M5c  PASS  R1+R2 block records interleaved: det = -1/16  (< 0, ENTANGLED)
+M6   PASS  G classical throughout; AB det 0 -> -1/16  (separable -> entangled)
+M7   PASS  direct CZ(A,B), G classical: det = -1/16  (< 0, entangled)
+M8   PASS  rank-1 reader non-disturbing on post-event states; disturbs coherence (control fires); Choi(id) rank = 1
+
+mediator_axioms_exact: ALL PASS (10 checks)

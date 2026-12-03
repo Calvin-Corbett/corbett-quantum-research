@@ -1,0 +1,226 @@
+# The mediator as a system: stating "mediation" inside the selector framework
+
+*Pass of 3 December 2026 (Claude, Opus 5.5), following I67 in
+[research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results),
+which named this as the single best next step. Checks:
+[`mediator_axioms_exact.py`](mediator_axioms_exact.py), run by `verify_all_exact.py`.*
+
+## Result first
+
+1. **REFUTED, the statement as posed.** "If G's selection events satisfy R1 + R2 and the A–G and
+   G–B interactions are the only cross-cut dynamics, a product input stays separable" is false.
+   Witness M5: G is a qutrit whose records say only "in the {0,1} block, or in |2⟩". The records
+   are perfectly readable (R1) and reading them disturbs nothing (R2), symbolically, with an
+   ancilla. A and B still end up maximally entangled (det ρ_AB^{T_B} = −1/16). R1 + R2 leave a
+   quantum block inside each record value, and that block does the mediating.
+2. **PROVED, the corrected statement, and it is not new.** It needs three more premises:
+   records that are *complete* (rank-one updates), a record event after *every* interaction
+   step, and a product start. With these, A and B stay separable. So does every record-conditioned
+   A–B state. This is the quantum-theory version of a published result. Galley, Giacomini and Selby
+   (GGS 2022) prove their Theorem 1 by inserting a resolution of the identity on G in each round.
+   Krisnanda et al. (2017) prove a stronger quantum statement with discord in place of complete
+   records. **Cited, not claimed.** Each of the three extra premises has a control that fires
+   (M3, M4, M6). So does the mediation premise itself (M7).
+3. **The comparison: R2 is weaker than GGS classicality.** In finite-dimensional quantum theory,
+   R1 + R2 on G hold exactly when G's state after each event is block-diagonal. GGS 2023 calls
+   such a system *reducible*. R1 + R2 plus complete records hold exactly when G's state after
+   each event lies in a commutative algebra. That is GGS 2022 Definition 1 restricted to quantum
+   theory: a simplex of states with a non-disturbing complete measurement. A one-line corollary:
+   for a reader acting on G right after the event, R1 already implies that a non-disturbing
+   reader exists. So R2 adds content only when the reader is restricted.
+
+No novelty is claimed anywhere in this note. The contribution is a translation into the
+selector framework, and it turns the I67 definitions table into statements that can be checked.
+
+---
+
+## 1. Definitions
+
+All of this is finite-dimensional, as in `selector-statement-v3.md` §4. Axioms A0–A5, R1, R2
+and A6 (L, H, C′) are used as stated there.
+
+**Systems.** There are two regions, A and B, and a **mediator G**, a third system with its own
+Hilbert space H_G. G may be spatially extended. §4 already makes spatially extended composites
+licit systems. G is **inaccessible**: experimenters apply instruments to A and B only. This is
+the GGS assumption ("unless one performs measurements directly on G (which we assume is not
+possible)", GGS 2022 p. 5). A1 (completeness) applies to G as to any system: its dynamics is
+defined when it is entangled with anything.
+
+**Selection events of G.** The theory may supply selection events on G alone. Each one is an
+instrument {K_r} on H_G ⊗ id_AB with a record r. R1 and R2 apply to G's events in the §4
+wording. The reader is an instrument within the A2 class, in principle, even though no
+experimenter in the BMV setting holds one.
+
+**Mediation (M): "A and B interact only through G."** Between preparation and the final readout,
+the joint evolution of A, B and G is an ordered circuit. Each step is one of the following:
+
+- (a) a channel on AG ⊗ id_B;
+- (b) a channel on BG ⊗ id_A;
+- (c) an instrument or selection event local to A, or local to B (A6-L);
+- (d) a selection event of G alone.
+
+No step acts jointly on A and B. This is GGS Condition 2 word for word: "the circuit decomposes
+into a sequence of transformations on AG and BG" (GGS 2022, p. 4). It is the *circuit locality*
+of Di Biagio et al. (arXiv:2305.05645) and the "subsystem locality" in their p. 1 wording.
+
+> **Name clash, recorded again (I67).** The framework's A6-L, called "event locality", is what
+> Martín-Martínez & Perche (PRD 108, L101702 (2023)) call **system locality**. Their "event
+> locality" is relativistic causality, which is a different property. M is also a system-locality
+> statement. Nothing in M refers to spacelike separation. GGS (p. 5) make the same point: the
+> theorem "does not require that A and B are space-like separated". Spacelike separation is how
+> an experiment would *enforce* M, not part of M.
+
+**Product start (P).** The input is ρ_AB ⊗ γ_G with ρ_AB separable.
+
+**Complete records (M-C).** Every selection event of G has rank-one updates, K_r = |φ_r⟩⟨χ_r|.
+This is an extra axiom. Neither R1 nor R2 implies it. It is a condition on the event itself,
+not on reading it. The granularity clause in R1 ("at the granularity of the theory's own
+selection structure") does not supply it either: a coarse selection structure read at its own
+granularity passes R1.
+
+**Interleaving (I).** A G event of type (d) occurs after every type-(a) or type-(b) step, before
+G takes part in its next interaction.
+
+## 2. The refutation and the theorem
+
+**Proposition 1 (REFUTED as posed; WITNESS).** M + P + R1 + R2 on G, with G events after every
+step, do not imply that ρ_AB stays separable.
+
+*Witness (M5).* G = ℂ³. The record events are the Lüders instrument {P₀₁, P₂}. The coupling is a
+CNOT from A into the {0,1} block, then a CZ from that block onto B, then the CNOT again, with a
+record event after each step. The checks show:
+
+- M5a: the branches have orthogonal supports, so R1 holds;
+- M5b: inserting the reader leaves every post-event state of G ⊗ ancilla unchanged
+  (symbolic, 36 free entries), so R2 holds;
+- M5c: det ρ_AB^{T_B} = −1/16, so A and B are maximally entangled.
+
+**Theorem M (PROVED; prior art, cited below).** M + P + M-C + I imply three things. The state of
+A, G and B stays fully separable (A | G | B) after every step. Hence ρ_AB is separable. So is
+every A–B state conditioned on any history of G's records.
+
+*Proof.* The set of fully separable states is preserved by type-(c) steps and type-(d) steps.
+Take a fully separable state Σ_k α_k ⊗ γ_k ⊗ β_k and apply a type-(a) step. It becomes
+Σ_k X_k ⊗ β_k, where each X_k is an arbitrary A–G state. By I, a complete-record event follows.
+Under M-C its average channel is E(Y) = Σ_r ⟨χ_r|Y|χ_r⟩ |φ_r⟩⟨φ_r|, which is a measure-and-prepare,
+entanglement-breaking channel (Horodecki, Shor & Ruskai, Rev. Math. Phys. 15, 629 (2003)).
+Then (id_A ⊗ E)(X_k) = Σ_r Tr_G[(1 ⊗ |χ_r⟩⟨χ_r|) X_k] ⊗ |φ_r⟩⟨φ_r| is A | G separable, so the
+whole state is fully separable again. Each record-conditioned branch is one term of the sum and is
+separable too. Type-(b) steps work the same way with A and B swapped. P supplies a fully
+separable start. ∎
+
+**Controls, one per premise.** Each one breaks exactly one premise of Theorem M, and each one fires.
+
+| check | premise broken | result |
+|---|---|---|
+| M1 | no records on G at all | det = −1/16, entangled |
+| M2 | none: rank-one Z-records after every step | det = 0, separable (the theorem) |
+| M3 | M-C weakened: dephasing of strength p, so records are incomplete for p < ½ | det = −(1−2p)⁴/16. Negative on all of [0, ½), zero only at p = ½. The control has support across the whole range, as house rule §6 requires |
+| M4 | I: one complete record, only after the last step | det = −1/16 |
+| M5 | M-C: block records with R1 + R2 exact | det = −1/16 |
+| M6 | P: G diagonal in the ± basis at every time, only one G–B step, input correlated across G \| AB (Krisnanda et al. 2017 Eq. 7; Pal et al. 2021 Sec. 2.1) | A–B goes from separable (det 0) to maximally entangled (det −1/16) |
+| M7 | M: one direct CZ(A,B), with G completely dephased throughout | det = −1/16 |
+
+M6 is the published "localisation" effect. A classical mediator moves pre-existing correlation
+into the A–B cut and creates no new entanglement (Pal et al. 2021). It is included here only as
+the control for P.
+
+**Prior art for Theorem M.** None of the following is ours.
+
+- **GGS 2022 Theorem 1 restricted to quantum theory.** Their proof inserts "a resolution of the
+  identity for G (which is possible if and only if G is classical)" in each round. In a
+  quantum G, that is M-C + I. They also assume product initial conditions (P) and Condition 2 (M).
+- **Krisnanda, Zuppardo, Paternostro & Paterek, PRL 119, 120402 (2017), arXiv:1607.01140.**
+  Their Theorem bounds entanglement gain across the cut by the discord D_{AB|C}. Their Eq. (8)
+  and the text around it state that for the uncorrelated start ρ_AB ⊗ ρ_C, a classical C gives
+  no gain in A:B.
+  Discord zero is weaker than M-C at every step, so their result is the stronger one. They also
+  note that "in general, entanglement gain in the partition A:B does not signify the
+  non-classicality of C". M6 is that remark.
+- **Pal, Batra, Krisnanda, Paterek & Mahesh, Quantum 5, 478 (2021), arXiv:1909.11030.** Gain
+  through a classical mediator is bounded by the initial mutual information I_{AB:M}(0)
+  (their Eq. 3). This is the quantitative form of why P is needed.
+- **The LOCC theorem** underneath all of these, as in Bose et al. (2017) and Lami, Pedernales &
+  Plenio (PRX 14, 021022 (2024)). With M-C + I, the circuit is local operations plus
+  communication through a classical register.
+
+Marletto & Vedral (PRD 102, 086012 (2020)) and Di Biagio et al. (arXiv:2305.05645) were read
+in full text for I67 (literature note D, §2b and §4.14). Those reads found no quantum-restricted
+statement in this form. Marletto & Vedral work in constructor theory, and Di Biagio et al. derive
+circuit locality from microcausality. Both are cited here only for definitions. This pass
+verified Krisnanda et al. and Pal et al. against their arXiv full text. It did not reach the
+GGS 2022 reference list, so whether GGS themselves cite Krisnanda et al. is unchecked.
+
+## 3. R2 versus GGS classicality (question 2)
+
+**Lemma R (PROVED, finite dimensions, quantum theory).** Take a G event {K_r}, with R1 required
+to hold for every input, including G entangled with an ancilla (A1).
+
+1. *R1 ⇒ orthogonal ranges.* Feed in a maximally entangled G–ancilla state. The branch states
+   have supports ran(K_r) ⊗ H_anc. Perfect one-to-one reading needs those supports to be
+   orthogonal, so the ranges of the K_r are mutually orthogonal.
+2. *R1 ⇒ a non-disturbing reader exists.* Let P_r project onto ran(K_r). The Lüders instrument
+   {P_r} reads r with certainty and leaves every branch state unchanged (M5b, M8). So for a
+   reader acting on G immediately after the event, R2 is automatic once R1 holds. R2 has extra
+   content only when the reader is restricted, for example to read later, after further dynamics,
+   or through an environment. This is the "which observable, and is it QND for the dynamics"
+   point in OPEN-ITEMS item 3.
+3. *R1 + R2 ⇔ block structure.* After the event, G's state is block-diagonal across the P_r.
+   G behaves as ⊕_r B(P_r H_G): a classical label with a quantum block under each value.
+4. *R1 + R2 + M-C ⇔ a commutative algebra.* With rank-one K_r the φ_r are orthonormal, so G's
+   post-event state is diagonal in {φ_r}. The state space is a simplex, and the reader {|φ_r⟩⟨φ_r|}
+   is a complete non-disturbing measurement.
+5. *A nontrivial reader cannot be non-disturbing on all of B(H_G).* If the average channel of an
+   instrument is the identity on every state, every Kraus operator is proportional to 1. The reason
+   is that the identity channel's Choi matrix has rank one (M8; unitary freedom of Kraus
+   representations, Nielsen & Chuang Thm 8.2). Then every outcome probability is
+   state-independent and the reader learns nothing. Non-disturbing measurements on restricted
+   state sets are classified by Heinosaari & Wolf, J. Math. Phys. 51, 092201 (2010). This item is
+   only the trivial edge of that.
+
+**The comparison.**
+
+| GGS notion | quantum restriction | selector counterpart | relation |
+|---|---|---|---|
+| Classical system (GGS 2022 Def. 1): simplex states, hypercube effects, tensor composition; admits non-disturbing measurements | G's states in a commutative algebra; a complete Lüders reader is non-disturbing | R1 + R2 + **M-C** on G's events | **Equivalent** at event times, by items 1, 2 and 4. GGS ask for this at each interaction round, which corresponds to **I** |
+| Fully non-classical = irreducible: no non-disturbing measurements (GGS 2023 Def. 5 and gloss) | B(H_G), a full matrix algebra | G with no nontrivial records (item 5) | Equivalent |
+| Reducible, neither of the above | block-diagonal ⊕_r B(H_r) | R1 + R2 **without** M-C | R2 sits here. **Strictly weaker** than GGS classicality, and M5 shows the gap is enough to entangle A and B |
+
+The scope difference from I67 stands. GGS work in arbitrary generalized probabilistic theories,
+and everything here is quantum theory (A2). So the selector reproduces only the quantum slice of
+GGS. That slice was already in Krisnanda et al. (2017).
+
+## 4. What this changes, and what it does not
+
+- **The I67 table row "mediation premise: Weaker" can be upgraded.** The selector can now
+  *state* the premise (M), and the comparison with GGS is now a lemma rather than an analogy.
+  The selector's records match GGS's classicality only once M-C and I are added. R2 alone sits
+  strictly between "classical" and "fully non-classical".
+- **Consequence for reading a BMV result in selector terms.** Suppose a selector-type gravity
+  gives G records that are readable and non-disturbing but coarse. Then it is *not* excluded by
+  observed entanglement, because Proposition 1 shows coarse records can still mediate
+  entanglement. Seeing entanglement under M and P rules out complete records at every round.
+  That is GGS's conclusion in quantum dress, and it is not new.
+- **Not touched.**
+  - The continuum limit. Simultaneous A–G and B–G couplings have no circuit form until they are
+    Trotterized. Whether I survives that limit is the framework's standing largest gap, now with
+    a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
+    field. Nothing here does.
+  - Where Trillo–Navascués's Diósi–Penrose entanglement sits relative to M. It could be a
+    G-mediated step whose records are complete but which violates I, or it could be a direct A–B
+    step: the "modulation" of Marletto, Oppenheim, Vedral & Wilson (arXiv:2511.07348). The repo
+    audit located it in the feedback Hamiltonian. Placing that Hamiltonian in this circuit
+    language is the next concrete step, and it was **not done** here.
+
+## 5. Evidence
+
+`mediator_axioms_exact.py`: 10 checks, sympy, exact rational or symbolic. Separability is
+certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
+030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
+Every claimed zero (M2, M3 at p = ½, M5b, M8) comes with a nonzero control from the same code
+path (M1, M3 on [0, ½), M4, M5c, M6, M7, and the coherence control in M8). Per the §6 rule,
+the zeros are the trustworthy direction, and none of the nonzero results is a "kill" that
+relies on simplifier output: each is a rational number or a factored polynomial. The first run
+of M3 failed to simplify because `conjugate(sqrt(1-p))` was left symbolic. It was fixed by giving
+the Kraus weights positive symbols. The failure was in the simplifier, not the physics, which is
+the direction §6 warns about.
