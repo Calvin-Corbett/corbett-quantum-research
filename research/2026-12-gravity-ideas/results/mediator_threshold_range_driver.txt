@@ -1,0 +1,9 @@
+stage 1: det PT > 0 on (0,1] x [9/10,1]: 6973 boxes, K=80, 251.1s
+closed forms 264.1s
+  stage 2: 10 pieces, last [0.95625,0.96250], 668s
+stage 2: [1,20] x [9/10,1]: 16 gamma pieces, 78467 t-steps, 891.7s
+stage 3: t >= 20 for gamma in [9/10,1], 897.1s
+CERTIFIED: separable for all t > 0 and all gamma in [9/10, 1]
+control [0.379, 0.38] (contains gamma_c): STAGE 2 FAILED at gamma=0.379, t=1.13478 -> fails as required
+control KMAX=45: STAGE 1 FAILED near t=0.9999999403953552 gamma=0.9999999880790711 -> fails as required
+mediator_threshold_range: ALL PASS

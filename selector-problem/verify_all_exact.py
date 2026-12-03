@@ -69,6 +69,11 @@ EXACT = [
      "Monitoring threshold upper side (mediator-axioms.md 4c)",
      "PROVED (computer-assisted)",
      "qutrit model separable for ALL t at gamma=1; control gamma=3/10 fails near t~0.753"),
+    ("mediator_threshold_range.py",
+     "Monitoring threshold, whole gamma-range (mediator-axioms.md 4c)",
+     "PROVED (computer-assisted)",
+     "separable for ALL t and ALL gamma in [9/10,1] (recorded runs: [0.381,0.4], [2/5,1]); "
+     "controls: range containing gamma_c fails, series truncated at K=45 fails"),
 ]
 
 STILL_FLOAT = [
