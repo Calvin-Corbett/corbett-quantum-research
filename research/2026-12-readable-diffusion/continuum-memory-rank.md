@@ -959,3 +959,33 @@ The Gaussian prefactor is nowhere zero. A tomographically complete family of fin
 The same detector prevents a fixed finite-dimensional replacement even when no probe is ever switched on. For one reported coordinate, take the adjacent cut tests $X=Y_s$ and $Z=Y_{s+\ell}-Y_s$, with zero initial detector value. These are jointly Gaussian and have covariance $\kappa^2\ell s^2/2>0$ for $s,\ell>0$. This follows by integrating $\mathbb E[U_uU_v]=\min(u,v)$ across $u\in[0,s]$ and $v\in[s,s+\ell]$; the separate report Brownian increments contribute no cross term. After normalizing to unit variance their correlation is nonzero. The bounded Fourier Vandermonde test of Section 24 now applies across the temporal cut rather than across sites. The target has matrices of every finite rank, while any model with a $D$-dimensional total persistent memory and no external prefix feedback has cut rank at most $D^2$ by Section 1. Thus no such finite memory can reproduce the exact public law.
 
 This distinguishes three statements about the detector: its position has only two real coordinates, its posterior operator measure matters to continuation, and its exact waveform can require unbounded Hilbert-space dimension for any memory simulation. The cut argument does not rule out finite lists of real statistical parameters for restricted Gaussian filters, and the identifiability argument does not by itself prove that the full family of reachable posterior measures needs infinitely many such parameters.
+
+## 57. Reachable detector posteriors have unbounded continuous parameter dimension
+
+The finite lists of real parameters that suffice for uninterrupted Gaussian monitoring do not give one fixed-size continuous statistic for all intervention schedules. The following family uses just one active qubit and a deterministic sequence of local reset times. On each of $n$ intervals, replace the qubit by the maximally mixed state in the probe eigenbasis, monitor $Z$ with the fixed local meter, and discard the qubit at the end of the interval. Leave the detector variable $U$ running through every reset. A final reset gives the same quantum marginal on all branches. The reset preparation can be represented by independent hidden signs $\epsilon_j\in\{\pm1\}$, each selecting a fixed probe eigenvalue on interval $j$; none of the signs is added to the public report.
+
+Fix the final time $t$ and let $\Delta U_j$ denote the increments of the active detector coordinate. Under the centered joint reference for the detector and public path, conditioning on the public report makes $(U_t,\Delta U_1,\ldots,\Delta U_n)$ jointly Gaussian with a deterministic conditional covariance. A hidden sign word weights this law by
+$$
+\exp\!\left(g\sum_j\epsilon_j\Delta U_j-\frac{g^2t}{2}\right).
+$$
+Write $m(Y)=\mathbb E[U_t\mid Y]$, $\mu_j(Y)=\mathbb E[\Delta U_j\mid Y]$, and $v_j=\operatorname{Cov}(U_t,\Delta U_j\mid Y)$ for the active coordinate. The scalar posterior of $U_t$ is a mixture of Gaussians of the same variance, with component centers $m(Y)+g\sum_j\epsilon_j v_j$. Its normalized weights satisfy
+$$
+w_\epsilon(Y)\ \propto\
+\exp\!\left(g\epsilon^\top\mu(Y)+\tfrac12g^2\epsilon^\top V_\Delta\epsilon\right),
+$$
+where $V_\Delta$ is the deterministic conditional covariance of the increment vector.
+
+The cut times can be chosen so that all sign sums in the centers are distinct. In one covariance eigenchannel of Section 52 the residual covariance function is
+$$
+\operatorname{Cov}(U_t,U_s\mid Y_{[0,t]})
+=\lambda k_t(s)/\kappa
+=\frac{\sqrt\lambda}{\kappa}\,
+\frac{\sinh(\kappa s/\sqrt\lambda)}{\cosh(\kappa t/\sqrt\lambda)}.
+$$
+The first equality follows from the linear projection equation for $U_t$. For the active physical coordinate, the covariance is a positive weighted sum of these increasing functions over the eigenchannels of $C_*$. It is therefore strictly increasing in $s$. Choose the partition so its covariance increments $v_j$ are proportional to $2^{j-1}$. This gives distinct sign sums by uniqueness of binary expansion of a fixed finite string.
+
+The reference vector $\mu(Y)$ is nondegenerate Gaussian. Indeed it is obtained by taking successive differences of the smoothed endpoint estimates. A linear relation among the kernels of the latter would have zero derivative jumps at every internal cut. By Section 54 each internal cut has a nonzero jump only in its own kernel, so all internal coefficients must vanish, after which the smooth terminal kernel also has zero coefficient. The same argument in any noise eigenchannel having nonzero projection onto the active coordinate suffices. Thus $\mu$ has full support in $\mathbb R^n$.
+
+The scalar posterior determines $\mu$. To see this, its Fourier transform, divided by the common Gaussian factor, determines the finite atomic measure of the component centers and their weights. The distinct deterministic offsets fix the assignment of centers to sign words by their order, since every center has the same additive shift $m(Y)$. Then ratios of weights between sign words differing only at coordinate $j$ recover $\mu_j$, after subtracting the known quadratic covariance term. By Section 56, this scalar posterior can itself be distinguished using future probe-off records. Thus even with the same final quantum marginal, the public histories have an $n$-parameter family of operatively distinct continuations.
+
+This rules out a uniform bound on the number of coordinates of a **continuous exact statistic of the public history** for this class of policies. The estimates above are continuous linear functionals of the continuous path via integration by parts on their piecewise smooth kernels. Their linear map onto $\mathbb R^n$ has a continuous linear right inverse, by choosing finitely many paths whose images form a basis. Restrict a proposed continuous statistic to this family of paths, on which different estimate vectors give distinct posteriors by the explicit likelihood formula. An exact statistic must then be a continuous injection from $\mathbb R^n$ into its coordinate space, which is impossible below dimension $n$ by invariance of domain. This statement uses the continuous versions of the likelihood and statistic, required to represent their continuation laws throughout the path support. It does not rule out discontinuous encodings, approximate filters, or lower-dimensional filters for restricted control classes.
