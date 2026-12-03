@@ -152,3 +152,28 @@ Invariance under each single copy in the unmodified experiment need not survive 
 A sufficient finite-grid premise is stability of the record law under inserting a copy at each cut **in the presence of copies already inserted at earlier cuts**. If the TV change at the $j$th insertion is at most $\eta_j$, telescoping bounds the distance between the original and fully copied records by $\sum_j\eta_j$. For rank-one pointers the fully copied experiment has a classical trajectory representation on that grid. Given the preceding pointer value, the instrument for the next interval assigns probabilities to its emitted record and next pointer value by applying the interval instrument to the corresponding rank-one state and taking the diagonal in the next pointer basis. These probabilities sum to one. This construction counts all persistent memory, as in Section 1, and allows fixed or externally supplied controls through the interval instruments.
 
 For a continuum limit, consider nested dyadic reporting grids on $[0,T]$. A per-insertion bound $\eta_j\le K h^{1+\alpha}$ on a mesh of spacing $h$, with $\alpha>0$ and $K$ uniform over cuts and grids, gives total TV error at most $KT h^\alpha$. Hence the fully copied grid simulations converge on every fixed coarser reporting grid to the original law. If each fully copied simulation additionally defines a law on the same continuous path space, and the TV estimate holds on the full path, the estimate gives convergence there in TV as well. Grid marginal convergence alone yields neither that stronger TV statement nor a single grid-independent classical trajectory model. A continuum representation through the pointer still requires compatible intermediate dynamics or a separate extension argument. The qubit example shows why stability measured one copy at a time against only the untouched experiment cannot supply this premise.
+
+## 13. A compatible continuous-time pointer instrument
+
+A finite pointer can have nontrivial continuous-time dynamics and still satisfy the repeated-copy premise. Let $S_t$ be a finite-state continuous-time Markov chain with a fixed rate matrix $Q$ and maximal exit rate $\Lambda<\infty$. With a Brownian motion independent of the chain, emit
+$$
+Y_t=\int_0^t b(S_u)\,du+W_t,\qquad |b(i)|\le B .
+$$
+For an interval of length $t$, define $K_t(i,j;A)$ as the probability, starting from $S_0=i$, of $S_t=j$ and of the emitted increment path belonging to $A\subset C_0([0,t])$. The following maps on the pointer Hilbert space form a path instrument:
+$$
+\mathcal I_t(A)(\rho)=
+\sum_{i,j}K_t(i,j;A)\,|j\rangle\langle i|\rho|i\rangle\langle j|.
+$$
+The positive coefficients give a Kraus representation for each event. Countable additivity follows from the path measures, and summing over final states and all paths gives trace preservation. To concatenate paths, leave the first segment unchanged and add its endpoint to the second increment segment. The chain's Markov property and independent future Brownian increments give, for consecutive cylinder events $A,B$,
+$$
+K_{s+t}(i,k; A\star B)
+=\sum_j K_s(i,j;A)K_t(j,k;B).
+$$
+Here $A\star B$ is the event that the first segment is in $A$ and the rebased second segment is in $B$. Thus the corresponding instruments compose, with the same law for every time subdivision. Inserting or discarding a copy of the pointer at any cut leaves this law invariant. For the zero-length interval the identity on the diagonal pointer algebra gives the unit. This is an exact continuum realization for a particular finite-memory class.
+
+One can also construct a grid simulator using the exact sampled transition matrices $e^{hQ}$ and a drift held constant at the most recently sampled state. Couple it to the continuous model using the same $S$. Conditional on $S$, the two waveform laws have deterministic piecewise constant drifts. On the common refinement of the chain jump times and the grid, the normalized increments have independent unit Gaussian noises, and the conditional bridges agree. The TV between the waveform laws conditioned on $S$ is therefore at most half the $L^2$ distance between the two drift functions, using the equal-covariance Gaussian TV bound. If the maximal grid spacing is $h$, the two drift functions can differ only on grid cells containing a jump. With $N_T$ jumps by time $T$, the total length of these cells is at most $hN_T$. Therefore the unconditional waveform TV is at most
+$$
+B\sqrt{h}\,\mathbb E\sqrt{N_T}
+\le B\sqrt{h\Lambda T}.
+$$
+The same bound holds if the observed outputs include the pointer values on the grid, since those values coincide in the coupling. This verifies full-path approximation by one underlying compatible model. A fixed continuous static drift as in Section 2 falls outside this finite-state class, and the rank obstruction continues to apply there.
