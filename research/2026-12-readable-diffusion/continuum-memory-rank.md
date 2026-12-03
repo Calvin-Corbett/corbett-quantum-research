@@ -804,3 +804,25 @@ $$
 Minimizing over the common calibration $v$ gives $2/\sqrt{1-c^2}-2$. This is attained by the two independent squeezed pairs with $A=B=I$ and $c=\tanh(2s)$, whose total mean excitation is $4\sinh^2s$. Hence the four-mode resource cost is sharp in this architecture, regardless of Gaussianity of the proposed competing state. For the specific informative instrument of Section 47, the extra dephasing exponent also diverges as $r\uparrow1/\sqrt2$ for any fixed positive duration and distinct probe sectors: $C$ remains nonsingular, but the factor $r^2/(1-2r^2)$ diverges. The reduced record law stays well defined while those conditional coherences are lost in that limit.
 
 This calculation does not give an energy lower bound for arbitrary quantum entanglement and arbitrary measurements, or preclude the classical white-noise realization at the endpoint. It isolates why the exact boundary cannot be reached by scaling up the same commuting quadrature-table meter at finite energy.
+
+## 50. The limiting informative instrument at the covariance boundary
+
+Fix the setting pair and probe sector projections of Section 47, and take $r\uparrow r_*:=1/\sqrt2$. Write $C_r$ for the retained covariance and $C_*$ for its nonsingular limit. Compare the instruments in whitened record coordinates $W=C_r^{-1/2}Y$, which have a common standard Brownian reference. The likelihood of sector $x$ over duration $t$ is then that of a constant drift $C_r^{-1/2}x$. The extra hidden-channel factor on an off-diagonal block is
+$$
+\exp\!\left[-\frac{t}{8}\frac{r^2}{1-2r^2}
+(x-x')^\top C_r^{-1}(x-x')\right].
+$$
+For each fixed $t>0$, the factor tends to zero for distinct joint probe eigenvalues. The diagonal likelihoods converge in $L^1$ of the reference because finite-time Gaussian drift laws are continuous in their drifts in TV, with the same independent bridge. The off-diagonal square-root likelihood product has $L^1$ norm at most one by Cauchy–Schwarz. There are finitely many probe sectors, so these bounds prove convergence in record-and-memory trace-norm variation, uniformly over normalized inputs with a reference, after the stated whitening. In the untransformed path coordinates the covariation changes with $r$, so full waveform TV does not converge there.
+
+In physical coordinates at the boundary, the limiting positive-duration instrument can be implemented with a different local resource. Make local projective measurements of the two probes at the start, keep their eigenvalues to drive local drifts, and add the setting-independent shared classical streams of the README at the boundary covariance. Discard the projective labels from the reported waveform. This gives the boundary record-and-memory law
+$$
+\mathcal I_{*,t}(A)(\eta)
+=\sum_x \Pr_{C_*}\{W+(\cdot)x\in A\}\,P_x\eta P_x,
+$$
+where the noise in the probability has covariance rate $C_*$. Thus the positive-duration limit is an effectively instantaneous local dephasing followed by a noisy drift record. The sector label can be exposed by a separate local copy of the projective record. The finite waveform alone cannot identify that label exactly: each pair of finite drift likelihoods is strictly positive with respect to the same nonsingular reference law. If those labels are the theory's selections, an R1 claim must include access to that separate record.
+
+The limiting family has a boundary layer at the initial time. Let $t_r\to0$ and $\Delta_r=1-2r^2$. Rescale the whitened time interval to length one, dividing the whitened path by $\sqrt{t_r}$. The drift then vanishes, so its record likelihood tends to one. If $t_r/\Delta_r\to\alpha\in[0,\infty)$, the memory map nevertheless multiplies the $x,x'$ block by
+$$
+\exp\!\left[-\frac{\alpha}{16}(x-x')^\top C_*^{-1}(x-x')\right].
+$$
+If $t_r/\Delta_r\to\infty$, distinct-sector blocks vanish instead. These limits follow directly from the same finite-block estimates. In particular, the limiting positive-duration family is discontinuous at zero as a memory instrument when distinct sectors are present. A time-regular continuum theory at the boundary must count the instantaneous projective operation explicitly or supply a different boundary construction.
