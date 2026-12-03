@@ -167,4 +167,60 @@ At a fixed resource $(3/4,1/4)$, the space of marked separable instruments on th
 
 A sequence of exact implementations with pure resource entropies tending to $h_2(1/4)$ would have Schmidt weights tending to $(3/4,1/4,0,\ldots)$ by the entropy argument for fixed rounds above. In the local Schmidt bases, replacing each resource by the embedded rank-two endpoint would alter the resulting marked code instrument by a trace distance tending to zero, uniformly on reference-extended inputs. Absorb each local embedding into its instrument, so the replacement protocols are separable operations on fixed input dimensions. They would converge on the code to the exact reader at the endpoint, which is impossible.
 
-There is therefore a $\delta>0$ such that a pure resource for any exact balanced reader by LOCC has entropy at least $h_2(1/4)+\delta$, irrespective of the round count. The argument establishes existence of the gap. The numerical size of the gap and the optimal exact LOCC cost below or at one ebit remain to be determined.
+There is therefore a $\delta>0$ such that a pure resource for any exact balanced reader by LOCC has entropy at least $h_2(1/4)+\delta$, irrespective of the round count. The argument establishes existence of the gap. The following certificate gives an explicit lower bound on the gap. The exact LOCC optimum remains open.
+
+## A certified numerical lower bound
+
+At the balanced cut the exact cost for any finite-dimensional pure resource exceeds $h_2(1/4)+0.00133$ ebits, or approximately $0.812608$ ebits. A rank-two pure resource must have a smaller squared Schmidt coefficient of at least $0.2601661409$, giving a cost of approximately $0.826997$ ebits or higher. Both bounds hold for separable instruments and hence for any number of LOCC rounds. The one-ebit upper bound remains available.
+
+### Bounding a two-input test at the relaxed endpoint
+
+Fix the test resource $\eta_*=(\sqrt3\,|00\rangle+|11\rangle)/2$. For either codeword $v$ or $u$ with equal prior probabilities, score a success when vacuum receives mark zero or when the occupied input receives mark one and its bath passes projection onto $u$. The projection is a test of the output, which can be evaluated globally. Let $S$ be the average pass probability. The [integer certificate](selector-balanced-dps-certificate.json) and [exact verifier](verify-balanced-selector-dps.py) prove
+$$
+S\le \frac{499932009}{500000000}=0.999864018.
+$$
+
+Here is the optimization and the certificate convention. With $w_0=v\otimes\eta_*$, $w_1=u\otimes\eta_*$ and $z=w_1\otimes u$, write $J$ for the one-mark Choi matrix and $E=\operatorname{tr}_{\rm out}J$. Then
+$$
+2S-1=\operatorname{tr}(CJ),\qquad
+C=|z\rangle\langle z|-|w_0\rangle\langle w_0|\otimes I_{\rm out}.
+$$
+The two caps $E\preceq I$ and $E^\Gamma\preceq I$ follow from complete positivity and PPT of the other marked branch. A separable $J$ admits a positive extension $W$ on one copy of Alice's Choi system and two copies of Bob's, with $J=\operatorname{tr}_{B_2}W$. It can be chosen with support in Bob's symmetric subspace and with positive partial transposes on Alice and on Bob's first copy. For each rank-one product term in a separable decomposition, attach a second copy of its Bob vector. The sum gives all of these properties. This is a separability relaxation of the type introduced by [Doherty, Parrilo and Spedalieri](https://arxiv.org/abs/quant-ph/0308032).
+
+Each lab's Choi coordinate contains three bits in the order bath input, resource input, bath output. The test is invariant under common phase rotations of the bath input occupations, opposite phase rotations of the resource input occupations, and common phase rotations of the bath output occupations. Twirling the extension with the same local phase on both copies of Bob gives blocks indexed by the resulting three charges. Single-site partial transpose reverses the charge signs for that site. Complex conjugation and averaging allow a real symmetric solution. These symmetries reduce the positivity checks without changing the bound.
+
+The verifier uses the unnormalized symmetric basis on Bob's two copies. Write $W=L X L^\mathsf{T}$ with $X$ a direct sum of positive blocks in that basis. Its embedding $L$ has $L^\mathsf{T}L\succeq I$, since the symmetric vectors are either a single computational basis vector or a sum of two distinct ones. Then $\operatorname{tr}X\le\operatorname{tr}W=\operatorname{tr}J\le16$.
+
+Let $\mathcal L_i(X)$ be each block of the two required extension partial transposes or the two capped input effects. For each block the certificate stores a positive dual multiplier $D_i$ by its upper triangle, scaled by $10^9$. Write $\widetilde C$ for the lift of $C$ to the block coordinates of $X$. The residual
+$$
+R=\widetilde C+\sum_{\rm PT}\mathcal L_i^\ast(D_i)
+             -\sum_{\rm cap}\mathcal L_i^\ast(D_i)
+$$
+obeys $R\preceq\gamma I$, with verified $\gamma=3/8000000$. The cap multipliers have total trace $B=249930509/250000000$. Positivity of the multipliers gives $\operatorname{tr}(CJ)\le B+\operatorname{tr}(RX)\le B+16\gamma$, which gives the displayed score. The verifier checks the dual matrices and the shifted residual by fraction-free elimination, enclosing $\sqrt3$ in a rational interval. The proof uses the resulting integer certificate and requires no floating-point solver.
+
+### Converting the score to resource bounds
+
+Suppose an exact reader uses a pure resource with Schmidt probabilities $(\lambda,\lambda_2,\ldots)$ in decreasing order. Embed the test resource in the first two local Schmidt vectors and run the same instrument. Each of the two success effects has eigenvalue one on its corresponding exact input, so in the replacement experiment each success probability is at least the squared resource overlap
+$$
+F^2=\big(\sqrt{(3/4)\lambda}+\sqrt{(1/4)\lambda_2}\big)^2.
+$$
+The effective operation for the replacement is still separable. The integer certificate implies $1-F^2\ge\epsilon$ with $\epsilon=0.000135982$.
+
+If the resource has rank two, put $\lambda=\cos^2\theta$, $\lambda_2=\sin^2\theta$. The PPT lower bound gives $\theta\ge\pi/6$. The overlap constraint implies
+$$
+\lambda_2\ \ge\ \sin^2\big(\pi/6+\arcsin\sqrt\epsilon\big)
+=\frac14\big(\sqrt{1-\epsilon}+\sqrt{3\epsilon}\big)^2 .
+$$
+
+For arbitrary finite rank, let $r=1-\lambda-\lambda_2$ and suppose the entropy exceeds $h_2(1/4)$ by at most $\delta=0.00133$. The PPT bound and the entropy of the first-versus-rest decomposition imply $0.7<\lambda\le0.75$ and $\Delta=0.75-\lambda\le\delta$. In fact entropy is at least one bit if $\lambda\le1/2$, and binary entropy has slope of magnitude greater than one on $[0.7,0.75]$. The conditional spectrum on the tail has largest probability $\lambda_2/(1-\lambda)$. Its entropy gives $r\le\delta\ln2<\delta$, using $-\ln(1-x)\ge x$. Grouping the tail into its largest coefficient and the rest also gives
+$$
+\delta\ge r\log_2\frac{1-\lambda}{r}\ge r\log_2\frac{1}{4r}.
+$$
+For $r>0$, using $r<\delta$ first gives $r\le\delta/7$ and then $r\le\delta/10$. The bound also holds at $r=0$. As $\lambda_2\ge0.24$ and $|\lambda_2-0.25|=|\Delta-r|\le\delta$, the squared difference of the Schmidt amplitude vectors bounds the fidelity loss,
+$$
+1-F^2\le
+ (\sqrt\lambda-\sqrt{3/4})^2+(\sqrt{\lambda_2}-1/2)^2+r
+\le \left(\frac5{14}+\frac{25}{24}\right)\delta^2+\frac{\delta}{10}
+<\epsilon.
+$$
+This contradicts the score certificate. The argument supplies a uniform entropy margin for the exact balanced-cut reader together with a separate lower bound for the rank-two resources used in the explicit constructions.
