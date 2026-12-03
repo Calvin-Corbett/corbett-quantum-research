@@ -70,6 +70,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The selector readability test at a cut](selector-readability-at-a-cut.md) gives an operational condition for the original label and a sharp information–disturbance bound in a smooth two-qubit echo. A commuting example reads the same memory register that continues to couple to the system.
 
+[A continuum dilation from delayed selector records](delayed-selector-dilation.md) builds one Hilbert-space model from positive, compatible marked data with causal birth times. It allows unbounded memory and makes each original label readable from its birth in the equivalent model.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
