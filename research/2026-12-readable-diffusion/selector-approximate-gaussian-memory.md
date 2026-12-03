@@ -64,6 +64,6 @@ The whitened marginals are exact independent unit Gaussian vectors. The entropy 
 $$
 \min(S_A,S_B)\ge \frac n2\log\frac{\sqrt n}{\varepsilon}-O(n).
 $$
-The order in (2) is thus sharp for Gaussian pair laws, even if the approximating detector has correlated or nonstationary windows. For unrestricted approximating records at fixed accuracy as $n$ grows, the gap between (1) and (2) remains open.
+The order in (2) is thus sharp for Gaussian pair laws, even if the approximating detector has correlated or nonstationary windows. At fixed accuracy the [classical register analysis](selector-classical-register-gaussian-boundary.md) proves the sharp leading alphabet size for arbitrary classical local reports. It also gives a stronger lower bound if one quantum site's measurements are jointly measurable. The gap for unrestricted quantum records remains open.
 
 Standalone calculations checked the chi-square envelope at 700 tail probabilities and dimensions. Gaussian likelihood calculations for $n$ between one and 4,096 confirmed that the squeezed construction stays within the pairwise error budget. The entropy bounds use the analytic comparison above.
