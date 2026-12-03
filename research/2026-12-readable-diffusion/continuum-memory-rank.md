@@ -1784,3 +1784,21 @@ The short-time obstruction holds for any nonzero off-diagonal link in a finite c
 Thus the non-affinity arises already in the positive-current rule for a single active link. More generally the positive part of an affine signed current is affine on a convex set of preparations only if the current does not take both positive and negative values there. This last condition concerns the current, and even when it holds it does not on its own settle affine dependence of full multi-time path laws.
 
 The steering test does not derive an inconsistency of hidden Bell trajectories by themselves. A theory may assign the path using a global conditional state different from the steered pure-state prescription above, or deny local access to that path and only expose a separate CP record. The result identifies which proposed combination of branch autonomy, local R1 readout and A4 can be falsified using the same otherwise ordinary local Hamiltonian.
+
+## 99. The optimal uniform error for a binary qubit Bell reader
+
+The preparation witness of Sections 97–98 can be optimized for the question “did at least one Bell jump occur by $T$?” Keep $H=\omega\sigma_y$ and the configuration basis $0,1$. Let $\theta=\omega T$ and let $b_T(\psi)$ be the minimal Bell probability of at least one jump for a pure input. A fixed ordinary quantum reader with binary output supplies a probability $\langle\psi|E|\psi\rangle$ for some effect $0\le E\le I$, whether or not the reader disturbs the outgoing state.
+
+For $0\le\theta\le\pi/2$, the expected jump count is the integrated absolute two-state current. With $r_\perp$ the length of the input Bloch vector's projection onto the $x,z$ plane, it is an integral of $\frac12r_\perp|\cos v|$ over a phase interval of length $2\theta$. For intervals of length at most $\pi$, this integral is largest when centered at a peak of $|\cos v|$: the superlevel sets on one period are centered arcs, so their intersections with an interval are largest for that placement. It is consequently at most $r_\perp\sin\theta\le\sin\theta$. The probability of any jump is at most that count expectation. This upper bound is attained for a pair of orthogonal pure states whose occupations of configuration one are
+$$
+p_1^\pm(t)=\tfrac12[1\pm\sin(2\omega t-\theta)].
+$$
+Both occupations are monotone through the interval, so their minimal processes can each make at most one jump, of probability $\sin\theta$. For $\theta\ge\pi/2$, the computational-basis pair instead gives probability one for both inputs: the unitary reaches the opposite basis state by time $\pi/(2\omega)$, so a jump must already have occurred. At every horizon the two $\sigma_y$ eigenstates give zero jumps because their populations are constant.
+
+Write $b_{\max}=\sin(\min\{\theta,\pi/2\})$. The pair with jump probability $b_{\max}$ and the pair with jump probability zero are both orthogonal ensembles of $I/2$. The mean of $\langle E\rangle$ on either pair is the same. If the uniform error on pure inputs is at most $\varepsilon$, these two ensemble means must lie within $\varepsilon$ of both zero and $b_{\max}$. Therefore $\varepsilon\ge b_{\max}/2$. Conversely the effect $E=(b_{\max}/2)I$, implemented by a state-independent coin, has error at most $b_{\max}/2$ since all true event probabilities lie between zero and $b_{\max}$. The exact minimax error for the binary readout law is thus
+$$
+\inf_{0\le E\le I}\sup_{\|\psi\|=1}
+\big|\langle\psi|E|\psi\rangle-b_T(\psi)\big|
+=\tfrac12\sin(\min\{\omega T,\pi/2\}).
+$$
+The coin can preserve the original unitary channel, so imposing nondisturbance cannot improve this minimax value. The error compares binary probability laws, not a coupling with the true hidden event in a single run. It bounds the error of any stronger full-path reader by marginalization. As in Section 98, the use of actual pure preparation branches is an assumption about how the hidden path is assigned, not an assertion that every mixed-state Bell prescription has these statistics.
