@@ -430,3 +430,28 @@ rides on PR #16 (same branch).
 | 2026-12-03 | Novelty audit rows not re-checked | Jett, pass 13 | still open | Rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 of NOVELTY_AUDIT.md (PR #17) were not independently re-verified this run; several rest on the auditor's memory and say so. README §1 rename (audit change #4) is left for Calvin, not changed. |
 | 2026-12-03 | PR #17 (novelty audit) | Jett, pass 13 | noticed, not acted on | Open on claude/novelty-audit; this pass verifies and applies its actionable items on sourcing/pass-1 but does not merge or close it. PRs #14, #15, #16 remain open. |
 
+## Pass 14 — 3 December 2026, Jett (Muse Spark)
+
+Item 9 audit, part 3: V1, V2, V2b and V3 promoted to exact validation.
+Branch head when this pass started: 61dc6842. No new PR opened: the
+stack rides on PR #16 (same branch). The full exact suite was not
+re-run locally: toqito is not installed in this VM, so
+cm2_separability_exact.py cannot run here; only the new script was
+run (29 checks, all pass, ~7 s).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | V1 per-fiber channel outputs sigma(lam, side) (item9_v1_v2_exact.py check A) | Jett, pass 14 | verified | Exact sympy computation in Q(sqrt(2), sqrt(26)): dephasing fibers diag(c², 0, 0, s²), spectrum {(2±sqrt(2))/4, 0, 0}; depolarizing fibers spectrum {3/8 ± sqrt(26)/16, (2±sqrt(2))/16}. Each Hermitian, trace 1, PSD (exact spectrum, all >= 0). |
+| 2026-12-03 | V1 spectral-jump average identity (item9_v1_v2_exact.py check A, c rows) | Jett, pass 14 | verified | sum_j w_j \|v_j><v_j\| = sigma exactly, from sympy's exact eigendecomposition, for all four fibers/sides. The V1 average is the spectral theorem checked instance by instance; the depolarizing fibers leave Q(sqrt(2)) (sqrt(26) appears) and still close exactly. |
+| 2026-12-03 | V2 Bob marginal (item9_v1_v2_exact.py check B2) | Jett, pass 14 | verified | P_B(0) = 1/2 + 3*sqrt(2)/16 ≈ 0.765165 exactly, flat across Alice's Z/X/skip. The no-signaling flatness is an exact equality, not a 1/sqrt(N) coincidence. |
+| 2026-12-03 | V2 per-fiber marginals (item9_v1_v2_exact.py checks B0/B1) | Jett, pass 14 | verified | Flat fiber by fiber: lam=0 gives 1/2 + sqrt(2)/8 ≈ 0.676777, lam=1 gives 1/2 + sqrt(2)/4 ≈ 0.853553, each flat across Z/X/skip. The two fibers pull Bob's marginal in opposite directions; the mixture lands exactly between them. |
+| 2026-12-03 | V2 A0-violation control (item9_v1_v2_exact.py check B4) | Jett, pass 14 | verified | If lam were tied to Alice's setting, Bob's marginal would read 1/2 + sqrt(2)/8 under Z and 1/2 + sqrt(2)/4 under X — moves by sqrt(2)/8 exactly. The flatness check genuinely tests no-signaling; the shipped MC would have caught the violation. |
+| 2026-12-03 | V2b two-step average (item9_v1_v2_exact.py checks C1-C3) | Jett, pass 14 | verified | Linearity step checked exactly against the exact spectral projectors: sum_j w_j E_B(\|v_j><v_j\|) = E_B(sigma_A) per fiber. Mixed two-step average equals corr_exact(rho0) = diag(3/8 + 3*sqrt(2)/16, 1/8, 1/8, 3/8 - 3*sqrt(2)/16) exactly. |
+| 2026-12-03 | V2b state-level controls (item9_v1_v2_exact.py checks C4-C5) | Jett, pass 14 | verified | \|\|corr - indep\|\|²_F = \|\|corr - prod\|\|²_F = 1/512 at rho0 (exact nonzero); indep == prod at rho0 exactly. |
+| 2026-12-03 | V3 Choi gap (item9_v1_v2_exact.py check D1) | Jett, pass 14 | verified | \|\|J(corr) - J(prod)\|\|²_F = 9/4096 exactly, so the gap is 3/64 ≈ 0.0469. The shipped float printout is the exact number. |
+| 2026-12-03 | V3 independent-control control (item9_v1_v2_exact.py check D2) | Jett, pass 14 | verified | \|\|J(indep) - J(prod)\|\|²_F = 0 exactly. |
+| 2026-12-03 | V1 blind spot: degenerate 0-eigenspace (item9-v1-v2-audit.md) | Jett, pass 14 | verified | V1 validates the average, not the jump distribution. In the dephasing fibers the 0-eigenspace is two-dimensional, so any distribution over it averages to the same sigma — the check cannot see which 0-eigenvector is drawn. Invisible and irrelevant to the average claim; the depolarizing fibers have no degeneracy, so their jump distributions are pinned by their averages. |
+| 2026-12-03 | Shipped MC lines (correlated_control.py, N=20000 / 1e5) | Jett, pass 14 | still open | Not re-run: the heartbeat does not execute repo code, and the shipped TVDs are not recorded anywhere in the repo. The promotion rests on the exact validation of the averages, marginals and Choi gap. The sampler itself (spectral_jump/born_measure) is validated only by the shipped run: it draws each step from the distributions whose means checks A-C verify, but a coding error in the sampling loop is a code-correctness question no distributional check can settle. |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 14 | corrected | V1/V2/V2b/V3 verdict appended: promoted to exact; O2 and the float-regression originals still open. |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 14 | corrected | item9_v1_v2_exact.py added to EXACT ("EXACT (sympy)"); correlated_control.py STILL_FLOAT row annotated (V1/V2/V2b/V3 now exact-validated; MC lines remain regression); footer updated to exclude V1/V2 from the MC-only set. |
+

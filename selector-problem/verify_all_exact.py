@@ -69,12 +69,18 @@ EXACT = [
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
      "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
+    ("item9_v1_v2_exact.py",
+     "Item 9: V1/V2/V2b/V3 exact validation",
+     "EXACT (sympy)",
+     "per-fiber jump averages == channels (spectral identity, exact); "
+     "Bob marginal 1/2+3sqrt2/16 flat across Z/X/skip; two-step average "
+     "== mixture channel; Choi gap 3/64 exactly, control 0"),
 ]
 
 STILL_FLOAT = [
     ("pr_event_witness.py", "PR-event witness (V1 MC, V3 CHSH MC)"),
     ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo; enumerator now exact-validated by item9_m2_exact.py)"),
-    ("correlated_control.py", "A6 correlated control (V1, V2, V2b MC)"),
+    ("correlated_control.py", "A6 correlated control (V1/V2/V2b/V3 now exact-validated by item9_v1_v2_exact.py; MC lines remain regression)"),
     ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("objectivity_tier.py", "OB-1 / OBJ (O2 samples 20000 isometries)"),
@@ -115,11 +121,12 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (V1, V2, O2) are validations of an")
+    print("Monte Carlo checks (O2) are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
-    print("correctly recorded as regression evidence. C4, E4, M2 and M1")
-    print("have been promoted: the enumerators they validated are now")
-    print("validated exactly (item9_c4_e4_exact.py, item9_m2_exact.py);")
+    print("correctly recorded as regression evidence. C4, E4, M2, M1, V1,")
+    print("V2, V2b and V3 have been promoted: the enumerators and averages")
+    print("they validated are now validated exactly (item9_c4_e4_exact.py,")
+    print("item9_m2_exact.py, item9_v1_v2_exact.py);")
     print("their MC lines remain regression evidence.")
     return 0 if allok else 1
 

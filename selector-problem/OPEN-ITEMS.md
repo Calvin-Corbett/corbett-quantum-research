@@ -458,10 +458,36 @@ is uniform for every Z-diagonal C state; only a coherence error in C
 (|+⟩⟨+|) fires (1/2). M2 cannot see C's conditional Z-populations at
 any parameter point. M2 and M1 are promoted; the Monte Carlo line in
 the original script stays as float regression evidence, but is no
-longer what the enumerator stands on. Still open: V1/V2
-(`correlated_control.py`, MC vs exact), O2 (`objectivity_tier.py`,
-20000 sampled isometries), and the remaining float-regression
-originals.
+longer what the enumerator stands on.
+
+*Reality-check pass, 3 December 2026 — V1, V2, V2b and V3 promoted to exact,
+the general audit's fourth and fifth entries closed; full analysis in
+[item9-v1-v2-audit.md](item9-v1-v2-audit.md), checks in
+[item9_v1_v2_exact.py](item9_v1_v2_exact.py):* the four per-fiber
+channel outputs are computed exactly — dephasing fibers diag(c², 0, 0, s²)
+with spectrum {(2±√2)/4, 0, 0}, depolarizing fibers with spectrum
+{3/8 ± √26/16, (2±√2)/16} — and the spectral-jump average identity
+Σ_j w_j |v_j⟩⟨v_j| = σ is verified exactly for all four, so the V1
+average is the spectral theorem checked instance by instance. Bob's
+Z-marginal is 1/2 + 3√2/16 exactly, flat across Alice's Z/X/skip —
+and flat fiber by fiber (λ=0: 1/2 + √2/8; λ=1: 1/2 + √2/4). The
+two-step jump average equals the exact mixture channel
+diag(3/8 + 3√2/16, 1/8, 1/8, 3/8 − 3√2/16), with the linearity step
+itself checked exactly against the spectral projectors. The Choi gap
+is ||J(corr) − J(prod)||²_F = 9/4096 exactly (gap 3/64); the
+independent-control control is 0 exactly. Sabotage controls: the
+wrong-channel swap fires (||Δ||²_F = 5/32), the A0 violation fires
+(Bob's marginal would move by √2/8), the joint average differs from
+the indep/prod maps by 1/512 at ρ₀ — and the blind spot exhibited,
+not hypothesized: V1 validates the average, not the jump distribution,
+so in the dephasing fibers' two-dimensional 0-eigenspace the check
+cannot see which 0-eigenvector is drawn (irrelevant to the average
+claim; the depolarizing fibers have no degeneracy, so their jump
+distributions are pinned by their averages). V1, V2, V2b and V3 are
+promoted; the Monte Carlo lines in the original script stay as float
+regression evidence, but are no longer what the enumerator stands on.
+Still open: O2 (`objectivity_tier.py`, 20000 sampled isometries),
+and the remaining float-regression originals.
 
 ---
 
