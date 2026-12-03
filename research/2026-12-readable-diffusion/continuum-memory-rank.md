@@ -2951,4 +2951,54 @@ when $ab\ne0$. A fixed normal shared auxiliary factor replaces $K$ by $K\otimes 
 
 For a fixed auxiliary resource, the tuple of three effects $(A_1,B_0,B_1)$ ranges over a weak-operator compact set on separable Hilbert spaces. Expectations of its product effects in fixed vectors are continuous there: approximate each vector by finite sums of product vectors and use the uniform operator-norm bound for the remainder. The maximum acceptance on $e_w$ among effects rejecting $\Omega,e_\perp$ is therefore attained. The obstruction above makes this maximum $\kappa_{\rm bit}(w)<1$. Compactness also shows that the maximum under $\langle\Omega,E\Omega\rangle+\langle e_\perp,E e_\perp\rangle\le\varepsilon$ tends to this value as $\varepsilon\downarrow0$.
 
-At critical loss, the rate reduction of Section 120 gives mean vacuum probability $O(h)$ for an order-$h$ label. A limiting one-photon block $\kappa ww^*$ also gives vanishing mean acceptance of $e_\perp$. For effects depending on the public waveform, the probability under the reference of violating the preceding $\varepsilon$ condition therefore goes to zero for each fixed $\varepsilon>0$. Applying the compact bound to the remaining waveforms and then letting $\varepsilon$ decrease gives $\kappa\le\kappa_{\rm bit}(w)<1$. Independent shared classical randomization obeys the same estimate after conditioning on its value. The positive-rate one-bit construction of Section 122 is thus consistent with a strict rate penalty for every mixed real direction in this model. The bound does not address increasing auxiliary entanglement with the mesh or more than two Alice messages.
+At critical loss, the rate reduction of Section 120 gives mean vacuum probability $O(h)$ for an order-$h$ label. A limiting one-photon block $\kappa ww^*$ also gives vanishing mean acceptance of $e_\perp$. For effects depending on the public waveform, the probability under the reference of violating the preceding $\varepsilon$ condition therefore goes to zero for each fixed $\varepsilon>0$. Applying the compact bound to the remaining waveforms and then letting $\varepsilon$ decrease gives $\kappa\le\kappa_{\rm bit}(w)<1$. Independent shared classical randomization obeys the same estimate after conditioning on its value. The positive-rate one-bit construction of Section 122 is thus consistent with a strict rate penalty for every mixed real direction in this model. The bound does not address increasing auxiliary entanglement with the mesh or more than two Alice messages. Section 124 treats the coordinate directions and gives a three-message construction for them.
+
+## 124. Three messages suffice at full rate for either coordinate direction
+
+Keep the fixed-state resource model of Section 123, with the public compensation available to both receivers. The strict one-bit penalty extends to the two coordinate directions and to complex directions. For either coordinate direction, three possible Alice messages are sufficient to realize the full rank-one mark matrix, including an arbitrary finite vacuum coefficient. These statements concern the scale of the first-order instrument, not which loss rates make its labels correct.
+
+### A two-message obstruction on the coordinate axes
+
+The perfect-separation requirement of Section 123 would give an orthogonal pair $Q_0,Q_1$ on the conjugate Alice space with both diagonal blocks zero for the two operators
+$$
+V=T^*L_w,\qquad F=L_\perp^*L_w .
+$$
+The first uses rejection of the squeezed vacuum and the second uses rejection of the orthogonal tangent direction. Therefore the self-adjoint unitary $J=Q_0-Q_1$ would satisfy $JVJ=-V$ and $JFJ=-F$. It follows that
+$$
+\operatorname{tr}(F^*V^2)=0
+$$
+by conjugating the product by $J$.
+
+For $w=e_A$, use $L_w=U_A$ and $L_\perp=U_B$ from Section 123. The operator $V=T^*U_A$ lowers the number by one with weight $(1-q)^{3/2}\sqrt n\,\lambda^{2n-2}$ for $n\ge1$. The operator $F=U_B^*U_A$ lowers by two with weight $(1-q)^2\sqrt{n(n-1)}\,\lambda^{2n-3}$. Thus $F^*V^2$ is diagonal and
+$$
+\operatorname{tr}(F^*V^2)=
+(1-q)^5\sum_{n\ge2}n(n-1)\lambda^{6n-9}
+=\frac{2(1-q)^5\lambda^3}{(1-\lambda^6)^3}\ne0.
+$$
+For $w=e_B$ the analogous operators raise number by one and two. In that case the diagonal terms are $(1-q)^5(n+1)(n+2)\lambda^{6n+5}$, giving $2(1-q)^5\lambda^5/(1-\lambda^6)^3\ne0$. A fixed normal shared auxiliary factor replaces each of $V,F$ by its tensor product with the auxiliary reduced density on the conjugate Alice space. This multiplies the trace by the strictly positive trace of the cube of that density. Thus fixed auxiliary entanglement leaves the obstruction.
+
+For a complex direction, opposite local phase rotations preserve $\Omega$ and give opposite phases on $e_A,e_B$, since their local number differences are $+1$ and $-1$. These rotations and a common vector phase turn the direction into a real one, with the orthogonal direction transformed along with it. The mixed real directions are covered by Section 123 and the two remaining axes by the trace calculation above. The compactness and averaging argument of Section 123 then gives a strict gap from full strength for all one-photon directions with only two Alice messages and fixed normal resources. The use of exact conditional-state orthogonality is in the one-way discrimination setting. [Nathanson](https://arxiv.org/abs/1310.4220).
+
+### A full-strength measurement with three messages
+
+Let the desired physical tangent be $e=e_A$ or $e_B$, and put $\Delta=-1$ or $+1$, respectively, for the corresponding difference of Bob's number from Alice's. In the notation of Section 122,
+$$
+\Omega=\sum_{n\ge0} c_n|n,n\rangle,\qquad
+e=\sum_{n:\,n+\Delta\ge0} d_n|n,n+\Delta\rangle ,
+$$
+where $d_n=a_n$ for $e_A$ and $d_n=b_n$ for $e_B$. The other tangent is supported at the opposite number difference.
+
+Alice measures her number modulo three and communicates its residue $m\in\{0,1,2\}$. Bob can identify the desired tangent by testing his number residue $m+\Delta$. The vacuum and the orthogonal tangent have residues $m$ and $m-\Delta$, both different from it. This gives unit acceptance on the desired tangent and zero acceptance on the two other vectors.
+
+To realize a general rank-one matrix with coordinates $\zeta=(z_0,e)$ in the vacuum and one-photon rate space, tilt the accepting projection on Bob's side. For a received residue $m$ define the orthonormal vectors
+$$
+g_{n,h}=
+\frac{|n+\Delta\rangle+\sqrt h\, z_0(d_n/c_n)|n\rangle}
+{\sqrt{1+h|z_0d_n/c_n|^2}},
+\qquad n\equiv m\pmod 3,\quad n+\Delta\ge0 .
+$$
+The number pairs are disjoint within each residue. Bob uses projection onto the closed span of these vectors. At $h=0$ this is the residue test with any unpaired vector omitted. The orthogonal tangent remains rejected, since its residue differs from both residues used in each two-level vector.
+
+For the acceptance map, identify each retained $g_{n,h}$ with $|n+\Delta\rangle$. Applied to the desired tangent it converges in norm to the identity on that vector. Applied to $\Omega$, its output divided by $\sqrt h$ converges to $\overline{z_0}\,e$. In fact the $n$th coefficient in the rescaled vacuum output is $\overline{z_0}d_n/\sqrt{1+h|z_0d_n/c_n|^2}$. The bound by $|z_0d_n|$ gives convergence by summability even though $d_n/c_n$ grows with number. Thus the rescaled compression of the label effect on the vacuum and one-photon space converges to $\zeta\zeta^*$. It has the unit one-photon block of the optimal joint scale and the required vacuum and cross entries.
+
+The compensated critical-loss expansion of Section 120 now gives the same complete first-order mark map as the full-strength joint receiver for this direction, including the optical-loss term. The construction uses three classical outcomes from Alice, her local number residue measurement and Bob's conditional local projection. Forgetting the added outcomes preserves the original public instrument. Together with the obstruction, three is the minimum number of messages for either coordinate direction with fixed normal resources. The construction specifies full strength for one label effect. Simultaneous full-strength effects for different directions would also have to obey the joint POVM constraint.
