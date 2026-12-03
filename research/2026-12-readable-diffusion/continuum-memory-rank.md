@@ -110,4 +110,27 @@ $$
 $$
 For $L\ge c_1T$, choose $r=\lfloor c_2L/\log(e+L/T)\rfloor$ with a sufficiently small universal $c_2>0$. The exponent in magnitude is strictly less than $L$, so a classical model must have at least $r$ states. The large-$m$ branch of Theorem 3 cited in Section 7 gives the matching upper bound. Indeed, with $M^2=\pi^2 T$, taking $m=\lceil K L/\log(e+L/T)\rceil$ with sufficiently large fixed $K$ gives both $m\ge\kappa M^2$ and $m\log(m/M^2)\ge2L$. For the latter, writing $x=L/T$ shows that $\log[(K/\pi^2)x/\log(e+x)]$ is asymptotic to $\log(e+x)$ as $x\to\infty$, and increasing $K$ gives a uniform positive lower ratio for $x\ge c_1$. Hence in this range the minimum classical state count is $\Theta(L/\log(e+L/T))$.
 
-For quantum memory the same rank tests bound $D^2$, and the duration lower bound in Section 6 still applies independently. These joint estimates leave open the optimal quantum dimension and the classical crossover below $C_1\log(e+T)$ when $L$ also diverges.
+For quantum memory the same rank tests bound $D^2$, and the duration lower bound in Section 6 still applies independently. Section 10 removes the logarithmic threshold in the classical lower bound.
+
+## 10. Closing the classical crossover
+
+A single test can collect the missing dimensions together. For an $r$-frequency cut matrix $C$ from the target, let $\widetilde C$ be the matrix from a candidate law of cut rank at most $q<r$. Let $P$ be the orthogonal projection onto the right kernel of $\widetilde C$. Write $v(x)=(e^{i\omega_j x})_{j=0}^{r-1}$. Since each integrand in the cut matrix is $v(x)v(y)^*$ and $\|v(x)\|_2=\sqrt r$, the scalar test $v(y)^*Pv(x)$ has absolute value at most $r$. Therefore a waveform error at most $\varepsilon$ gives
+$$
+(r-q)\lambda_{\min}(C)\le
+\operatorname{tr}(PC)
+=\operatorname{tr}[P(C-\widetilde C)]
+\le 2r\varepsilon.
+$$
+Here positivity of $C$ holds for the drift model and $\widetilde C P=0$. The test acts on the observed pair in the final statistical comparison. It supplies no feedback across the cut.
+
+Use integer frequencies as in Section 2. For $r=\lfloor\sqrt{\ell L/2}\rfloor$ and $q\le r/2$, the bound implies $\varepsilon\ge e^{-L/2}/4$. This contradicts $\varepsilon=e^{-L}$ whenever $L>2\log4$. For sufficiently large $T$, we therefore obtain $m=\Omega(\sqrt{TL})$ for a classical register and $D=\Omega((TL)^{1/4})$ for total quantum memory, uniformly for $L\ge\log 32$. In the intermediate regime the classical lower bound matches Section 7 without the logarithmic threshold used in Section 9.
+
+Combining the two regimes gives the minimum classical state count for sufficiently large $T$ and all $0<\varepsilon\le1/32$, with constants uniform in $T$ and $\varepsilon$:
+$$
+m_{\min}(T,\varepsilon)=
+\begin{cases}
+\Theta(\sqrt{TL}),& \log 32\le L\le c_1T,\\
+\Theta(L/\log(e+L/T)),& L\ge c_1T.
+\end{cases}
+$$
+For any fixed tolerance above $1/32$ and below one, Section 6 gives $\Theta_\varepsilon(\sqrt T)$. A joint asymptotic where the allowed error tends to one is outside these statements. The sharper test still reads quantum memory through its operator-space dimension, so the quantum dimension gap remains.
