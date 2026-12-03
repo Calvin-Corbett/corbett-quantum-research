@@ -78,6 +78,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Real and record-triggered interventions from dense grids](selector-stopping-time-grids.md) extends compatible marked grid data to real times and bounds the joint record-and-system error of rounding a finite adaptive strategy. A Brownian model reaches the square-root timing exponent.
 
+[Accumulating weak selector interventions](selector-accumulating-interventions.md) gives convergence and a restart through the accumulation cut when the coherent and fresh-outcome deviations are summable in the stated norms. The commuting rotation example identifies the sharp trace-distance failure when the random or coherent contributions diverge.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
