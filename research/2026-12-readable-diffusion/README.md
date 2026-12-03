@@ -134,6 +134,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Optimizing the neutral sweep](selector-neutral-sweep-optimization.md) gives the sharp peak-versus-deadline law, with a forward speed schedule and exact ray calibration for one or more occupied bands.
 
+[Error below the neutral deadline](selector-neutral-deadline-error.md) gives the leading quadratic label risk and linear full error, including optimal velocity profiles and prior-dependent constants.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
