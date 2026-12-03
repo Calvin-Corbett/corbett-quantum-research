@@ -2244,3 +2244,65 @@ Within the face of a conclusive label, Bob's effect gives $\langle\psi_{x'}(h),E
 On a uniform mesh under the centered public reference, the $g_0(z_j)$ of the windows are independent with the same mean $\bar g$. The partial sums $h\sum_{j\le t/h}(g_0(z_j)-\bar g)$ converge uniformly on a bounded time interval to zero in $L^2$ by the maximal inequality for martingale sums, since their final variance is $O(h)$. The window coefficient remainders have total absolute bound $O(\sqrt h)$. Taking products for no declaration and summing over the first declaration window now gives the fixed-probe continuum jump instrument with rate $\alpha$ and mark maps $\rho\mapsto\alpha P_{A,d}\rho P_{A,d}$ per unit time. In the sums, continuous functions of the announcement time converge by the uniform convergence of the cumulative Riemann sums. For each block the public likelihood factor on the full horizon is integrable and the normalized coefficient products are bounded. This gives joint convergence with the public path as well. In each prepared sector the limiting first accepted mark has an exponential time of rate $\alpha$ and the correct Alice value.
 
 This construction uses two hidden temporal modes per site in each reporting window and one classical bit at the cut. The fixed setting pair is known in advance. At a positive communication delay the physical announcement at Bob includes that delay. The result removes access to the other site's public waveform for this fixed-setting readout while retaining the original system–field coupling.
+
+## 110. One receiver for all four settings without exchanging setting labels
+
+Keep the single four-channel squeezed resource of Section 47. Each site knows its own setting and has access to its own public path. Alice and Bob share a receiver design, with no setting announcement. Four subintervals per reporting window and one Alice-to-Bob flag suffice for a positive rate of exact declarations of Alice's binary probe label for **each of the four actual setting pairs**. The flag states whether her projections succeeded. It may be statistically informative about her setting.
+
+### The four conditional geometries
+
+Use settings $a,b\in\{0,1\}$. At each site choose its hidden direction by rotating the corresponding public unit vector by $+\pi/2$. Put $\delta=\angle B_b-\angle A_a$ and
+$$
+\rho=\sqrt2r\cos\delta,\qquad \sigma=\sqrt2r\sin\delta.
+$$
+Then $\rho,\sigma\in\{r,-r\}$, and $\sigma/\rho=(-1)^{a+b}$. In the order Alice and Bob for both pairs of channels, the public covariance is $C=I+\rho J$, the hidden covariance before conditioning is also $C$, and the hidden-to-public covariance is
+$$
+H=\sigma\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+$$
+Here the orientation of Bob's hidden mode differs by a sign from the example in Section 69 for the first setting pair. Consequently the conditional hidden covariance is $S=C-HC^{-1}H^\top=s_0 C$ with $s_0=(1-2r^2)/(1-r^2)$.
+
+For a subinterval of length $s$ rescale the endpoints and the hidden modes as in Section 109. Write $e=z-\sqrt s\,x$. The hidden means conditioned on the public endpoints are
+$$
+m_A=\frac{\sigma(e_B-\rho e_A)}{1-r^2},\qquad
+m_B=-\frac{\sigma(e_A-\rho e_B)}{1-r^2}.
+$$
+Alice projects onto a real Gaussian wavefunction of variance $\omega>0$ and center
+$$
+c(z_A)=\frac{\sigma}{\rho}\frac{1-r^2\eta}{\eta(1-r^2)}z_A,\qquad
+\eta=\frac{s_0}{s_0+\omega}.
+$$
+For the correct pair of signs, the conditional mean $m_B+\rho\eta(c-m_A)$ on Bob's side has no contribution from $z_A$. Completing the square as in Section 109 gives its variance $v=s_0(1-r^2\eta)$ and its mean
+$$
+\frac{\sigma\rho(1-\eta)}{1-r^2}z_B
++\sqrt s\left[\frac{\sigma(1-r^2\eta)}{1-r^2}x_A
+             -\frac{\sigma\rho(1-\eta)}{1-r^2}x_B\right].
+$$
+
+### The flag and decoder
+
+Divide a length-$h$ window into four equal subintervals, two assigned to each guessed Bob setting $k\in\{0,1\}$. Use two distinct positive projection widths in each assigned pair. Throughout the window the real settings $a,b$ are held fixed. In the pair assigned to $k$, Alice uses her actual $a$ and the guessed $k$ in the center formula. She sends one flag for success of all four projections. Bob retains the two modes assigned to his actual $b$. Conditional on the full public record and both sector values, the Gaussian modes in the four subintervals factor. Therefore on the success flag the two kept Bob modes are exactly the product states given by the two displayed mean formulas for $(a,b)$. The other tests contribute only positive scalar amplitudes on the kept modes. This conditional calculation does not supply Bob with Alice's public observations.
+
+Given his two kept endpoint values $z_B$, Bob can compute these normalized pure states for both possible Alice settings, both labels at Alice, and both values of his probe. For each Alice setting he uses the known binary probe spectrum and interprets label $0$ or $1$ in that spectrum. For a proposed label $d$ let $Q_{1-d}$ project onto the span of all four candidate states with the opposite label, over Alice's two settings and Bob's two probe values. Bob's two effects are $(I-Q_{1-d})/2$. Accept the result only on the success flag. Each accepted label is error-free for every public waveform in every actual setting pair. The decoder uses his own setting and own endpoints together with the flag.
+
+### Why the rate remains positive with the extra wrong alternatives
+
+Fix Bob's setting and his two kept endpoint values. At $h=0$ the two possible Alice settings give Gaussian bases $\psi_0,\psi_1$ of the same shape. Their centers are opposite vectors because $\sigma\rho=r^2(-1)^{a+b}$. They are distinct except when both kept endpoint values vanish, a public null event. In the expansion about each $\psi_a$, let $W_{A,a}$ and $W_{B,a}$ denote the order-$\sqrt h$ derivatives with respect to the two probe values. For each $a$ these derivatives are independent and orthogonal to $\psi_a$. Indeed the two mean response rows have different ratios since the widths are distinct, and the displacement derivatives of the two modes are independent.
+
+For either opposite label, in each Alice-setting pair retain one candidate and replace the other with its divided difference in the Bob value. At $h=0$ the resulting four-vector frame spans
+$$
+\mathcal V=\operatorname{span}\{\psi_0,W_{B,0},\psi_1,W_{B,1}\}.
+$$
+The frame is independent and neither $W_{A,a}$ belongs to $\mathcal V$. To verify this, the vectors at either center are polynomials of degree at most one times the corresponding Gaussian. The quotient of the Gaussians at the distinct centers is a nonconstant exponential of a linear form. An affine polynomial times that exponential can equal an affine polynomial everywhere only if both vanish, by restricting to lines in the exponential direction. Thus the two spaces of such vectors at the two centers have zero intersection. Within each center the two probe derivatives are independent.
+
+Subtract from the true-label vector the wrong-label vector for the same Alice setting and the same Bob value. The surviving projected norm gives a conditional declaration probability, given Alice's flag and the public waveform, with leading coefficient
+$$
+\beta_{ab}(z_B)=\tfrac12(\Delta x_{A,a})^2
+            \|(I-P_{\mathcal V})W_{A,a}\|^2>0
+$$
+for almost every $z_B$. The coefficient is the same for both prepared Alice labels and both Bob probe values at fixed settings. The subtraction also bounds the probability by $O(h)$ uniformly in $z_B$, even near coincident centers: the difference compares translations of the same Gaussian with a displacement difference of order $\sqrt h$, independent of its center.
+
+Write $g_{ab}(z)>0$ for the limiting probability of Alice's flag at centered normalized public endpoints $z$ with zero probe displacement. It is the product of four positive Gaussian overlaps. Rescaling to the centered Gaussian public reference and using the uniform probability bound gives the common rate $\alpha_{ab}=\mathbb E[\beta_{ab}(z_B)g_{ab}(z)]>0$ in each pair. This rate applies to the original detector and uses no setting-dependent preparation at the source.
+
+The public path instrument is unchanged after discarding the hidden outcomes, since the measurements act on the outgoing unreported field. On each accepted face the normalized hidden coefficient matrix divided by $h$ tends pointwise almost surely to the common coefficient $\beta_{ab}(z_B)g_{ab}(z)$. The matching-wrong-vector bound and Cauchy–Schwarz give a uniform bound on all entries after division by $h$. Thus this convergence also holds in $L^1$ under the public reference. On repeated windows with fixed settings the cumulative centered terms converge uniformly in probability to zero by the maximal inequality used in Section 109. Summing the $L^1$ remainders over the windows gives $o(1)$ on bounded horizons. Products for no declaration and Riemann sums for the first declaration window therefore give the continuum jump instrument of Section 109 at rate $\alpha_{ab}$, jointly with the public waveform.
+
+The same rules can be used after a common reporting cut at which the parties choose fresh settings locally. At each finite mesh, these choices can depend on their own earlier public records. The exact window instrument and its public marginal then compose with the existing local setting procedure. The convergence statement applies on fixed-setting intervals and to finite concatenations on a prescribed schedule with settings held fixed between its cuts. As before the remote declaration is available only after the flag can arrive.
