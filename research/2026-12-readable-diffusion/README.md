@@ -70,4 +70,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
-Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
+[Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
+
+[Exact readability and hidden marks](continuum-memory-rank.md#63-a-drift-only-diffusion-cannot-be-an-exact-finite-time-label-reader) explains why passive access to a noisy waveform does not establish R1 for a hidden label. [The hybrid continuum example](continuum-memory-rank.md#74-a-hybrid-continuum-selector-with-explicitly-readable-local-marks) combines diffusive trajectories with local jumps whose separate marks can be read exactly and passively.
+
+The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
