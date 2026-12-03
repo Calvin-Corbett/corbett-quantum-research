@@ -18,6 +18,8 @@ $$
 $$
 The common record isometries preserve this overlap at branch times. In either process the integral of the probability-weighted action is at most $A_L$, by the history-wise budget. Thus the final vector difference is at most $2\sqrt{\eta_L A_L}$. This tends to zero and bounds the probability discrepancy of every event used in the comparison. The argument requires no factor proportional to the number of classical histories.
 
+[The action-clock comparison](selector-feedback-one-pass-action.md#compare-feedback-trees-on-an-action-clock) also gives an isometry bound of order $\eta_L A_L$ by organizing the purified tree by accumulated action.
+
 Let $\alpha$ be the false-positive probability on vacuum and $\beta$ the missed-label probability on the occupied input. In the compressed process of class $i$, on the event of a zero mark and that class, the protected occupied component contributes its squared overlap times the vacuum probability of that same event. Contributions from the orthogonal bath sector are nonnegative, since apparatus readout cannot interfere the two bath sectors. Return to the original process and sum over the finitely many classes, then let $\varepsilon\downarrow0$. This gives the asymptotic inequality
 $$
 \beta\ \ge\ q_*(1-\alpha)-o(1).
