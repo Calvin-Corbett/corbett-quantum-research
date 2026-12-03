@@ -122,7 +122,7 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Extra time under a peak cap](selector-peak-sweep-time-tradeoff.md) gives matching full-readout error bounds between the fast sweep and fixed ray-hold allowance.
 
-[Early stopping under a peak cap](selector-peak-early-stopping.md) improves zero-extra-time readout via randomized stopping and proves an adaptive lower bound within a logarithmic factor.
+[Early stopping under a peak cap](selector-peak-early-stopping.md) proves the sharp $G^{-4/3}$ full readout rate at zero extra time and the matching crossover for adaptive monotone stops.
 
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
