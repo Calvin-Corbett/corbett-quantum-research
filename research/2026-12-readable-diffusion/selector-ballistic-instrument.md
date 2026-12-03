@@ -80,3 +80,5 @@ $$
 For an equal-prior label-only error of $\varepsilon$ the corresponding shortfall is asymptotic to $\pi^2\varepsilon^2/2$. The limits here take the packet age large first and then the error tolerance small. They concern the full marked operation and the label error, respectively, with the factor of one half in trace distance.
 
 Standalone numerical checks evaluated the three-dimensional SDP at ten tail weights against a direct reference trace-norm maximization, with maximum discrepancy below $2.1\times10^{-10}$. A finite-chain calculation also checked the free-propagator estimate at four guard widths.
+
+The [outgoing-mode comparison](selector-outgoing-mode-bound.md) extends this ballistic limit to arbitrarily long observation windows under subexponential total control action, and to a free particle on the spatial line.
