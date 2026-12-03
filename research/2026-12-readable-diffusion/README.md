@@ -124,6 +124,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The revisit tradeoff](selector-revisit-action-tradeoff.md) extends the action lower bound to sliding local blocks and gives the necessary and sufficient scale of revisitable excitation weight for exact readout.
 
+[Physical sweep action and accuracy](selector-physical-sweep-action-accuracy.md) proves the inverse-square lower bound for finite-radius lattice and spatial detectors whose velocity rays stay within a fixed tube of their running maximum.
+
 [Optimal speed-limited readout paths](selector-speed-limited-detector.md) gives the exact reachable velocity intervals, when a reversal helps, and the resulting time and error laws.
 
 [Adaptive paths and randomized readout](selector-adaptive-detector-readout.md) proves the optimal label error is unchanged by feedback and certifies a full-instrument improvement from path randomization.
