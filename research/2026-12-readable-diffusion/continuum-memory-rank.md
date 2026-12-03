@@ -1615,3 +1615,24 @@ The original interference between the two amplitudes is gone. Thus repeated read
 Sparse inside-cell checks have the opposite limitation. For one checked cell the coarse quantum instrument, with the extra result discarded, differs in diamond norm by $O(h)$ from the unmeasured-cell instrument. In the no-emission branch the amplitude change is of order $\sin\theta_1\sin\theta_2=O(h)$ and the extra Kraus term is also that small in amplitude. In the emission branches the CP maps themselves are of order $h$. The dark and already stable sectors are untouched. Contractive composition then bounds the total coarse instrument disturbance on $m_h$ checked cells by $O(m_hh)$. Meanwhile the probability of a nonvacuum inside-cell check is at most $\sin^2\theta_1=O(h)$ on any input state at a fresh cell, so the probability of any such positive check also vanishes if $m_hh\to0$. This bound concerns the inserted sharp checks and their observed outcomes. It does not identify their sample paths with the original unmeasured Bell paths.
 
 Thus checking every cell can reveal more transient ancilla occupation but changes the continuum experiment, while a vanishing-density set of checks is asymptotically passive and almost never sees an occupation. This is a concrete R2 obstruction for this natural read operation inside the interaction. It does not exclude a different nondemolition monitor with another coupling or a different record granularity.
+
+## 91. Weak inside-cell readers still obey an information–disturbance bound
+
+Replace the sharp flag read in Section 90 by a weaker controlled interaction with a fresh meter. In cell $j$, at a fixed relative age $0<\alpha<1$, leave the two ancilla flag values in place and correlate them with unit meter vectors $e_{0j},e_{1j}$. Denote their overlap, in the convention for the corresponding vacuum–emitted coherence, by $c_j$. The meter states and the local meter POVM may depend on the cell but are prescribed in advance. The rest of the exchange pulse is unchanged, and no feedback is applied from the extra readouts. Purifying a mixed fresh meter allows the same argument with pure vectors, even if some purifying degrees of freedom are inaccessible to the reader.
+
+Write $\theta_1=\theta(\alpha h)$ and $\theta_2=\theta(h)-\theta(\alpha h)$. On bright input, the probability of a frozen emission in cell $j$ is
+$$
+p_j=\sin^2\theta_1\cos^2\theta_2+\cos^2\theta_1\sin^2\theta_2
+ +2\operatorname{Re}c_j\,\sin\theta_1\cos\theta_1\sin\theta_2\cos\theta_2.
+$$
+With no reader it is $p_*=1-e^{-\gamma h}$. Their difference is $b_h(1-\operatorname{Re}c_j)$, with $b_h/h\to2\gamma\sqrt\alpha(1-\sqrt\alpha)>0$. Hence on an initially bright state the probability of no frozen emission through $n$ whole cells is $\prod_j(1-p_j)$, instead of $(1-p_*)^n$. At a fixed positive horizon $T=nh$, expanding the product of the ratios with nonnegative increments gives
+$$
+\Pr_{\rm read}(\text{no emission})-\Pr_{\rm original}(\text{no emission})
+\ \ge\ e^{-\gamma T}\frac{b_h}{1-p_*}
+       \sum_j(1-\operatorname{Re}c_j).
+$$
+This bright-state control shows that asymptotic preservation of the published emission law forces $\sum_j h(1-\operatorname{Re}c_j)\to0$.
+
+Let $Q_{0j},Q_{1j}$ be the outcome laws of the added meter conditioned on its two possible flags. Their TV distance $d_j$ is at most $\sqrt{1-|c_j|^2}\le\sqrt{2(1-\operatorname{Re}c_j)}$, by pure-state trace distance and contractivity under the meter measurement. Conditional on any previous added readouts, the current cell launches a fresh vacuum ancilla. Its emitted occupation at the inside-cell read is at most $\sin^2\theta_1=O(h)$, regardless of the conditioned system state. Tracing the flag gives a mixture of $Q_{0j}$ and $Q_{1j}$ with that occupation as the second weight. Thus the conditional law of the added readout differs from its vacuum baseline by at most $O(h)d_j$. By chaining these conditional comparisons, the law of the entire side transcript is within $O(\sum_j h d_j)$ of the product of vacuum baselines. Cauchy–Schwarz and the preceding bright-state test bound this by a constant times the square root of the emission-law disturbance, at fixed $T$ and $\alpha$.
+
+Accordingly, within this class of weak flag meters, weakening or varying the read strength cannot retain a detectable side transcript while removing the disturbance on the bright-state control. Background meter outcomes may still occur; the bound is on the information in their marginal transcript relative to the vacuum baseline. It is not a bound on information obtainable by later pooling with every other quantum output, and it does not rule out redesigned couplings, feedback compensation, or a different choice of what is read.
