@@ -1816,3 +1816,42 @@ For equal conditional priors the minimum inconclusive probability is $c$. For pr
 There is also a causal two-sector positive control. In Section 66 the hidden factor on the cross block is $e^{-\gamma t}$ with $\gamma=(x_0-x_1)^\top D_{\rm hid}(x_0-x_1)/8$. Replace that hidden factor by a monitored jump instrument with operators $\sqrt\gamma P_0,\sqrt\gamma P_1$ on the two-sector space. The total jump rate is $\gamma$ because the projectors sum to the identity. Before the first jump the hidden channel acts by a scalar no-click amplitude $e^{-\gamma t/2}I$; at the first jump the recorded mark gives the sector exactly and the state is projected. Discarding these marks gives the same hidden dephasing as before, since the cross block remains only on no-click branches. This composes with the unchanged public Gaussian instrument over every subdivision at fixed probes. The positive-probability no-click outcome is retained at finite times. In the equal-prior comparison using hidden information alone, the conclusive probability $1-e^{-\gamma t}$ agrees with the terminal optimum.
 
 This supplies exact, passively copyable labels **when an actual conclusive event occurs** in the new jump refinement. It does not reveal the sector on every run, does not identify the occurrence time of an event in a previously chosen hidden diffusion, and does not justify ignoring no-click branches when checking A4 or R2. A selector that counts these conclusive jumps as its selections has changed the hidden record assignment, while preserving the original public instrument.
+
+## 101. When the Gaussian meter can declare every sector at a positive rate
+
+Fix the public probe on an interval and let $P_1,\ldots,P_n$ be its orthogonal sector projectors, with $n\ge2$. Write $F_i=D_{\rm hid}^{1/2}x_i$ as in Section 67. After factoring out the known public amplitudes, the remaining map multiplies the block $P_i\rho P_j$ by
+$$
+C_{ij}(t)=e^{-tG_{ij}},\qquad G_{ij}=\tfrac18|F_i-F_j|^2.
+$$
+A conclusive declaration of $i$ must be error-free on every sector. Let $r_i\ge0$ be the first-declaration intensity at the start of a fresh interval with sector $i$ prepared. That means the probability of declaring $i$ through time $t$ is $t r_i+o(t)$. **These intensities are achievable, preserving every public CP map, exactly when**
+$$
+\sum_i r_i|v_i|^2\ \le\ \tfrac14\left|\sum_i v_i F_i\right|^2
+\qquad\text{for every }v\text{ with }\sum_i v_i=0.
+$$
+The norm is the ordinary complex Euclidean norm if the coefficients $v_i$ are complex. The construction below has constant first-declaration hazard $r_i$ in sector $i$.
+
+### Necessity from short public intervals
+
+For each public waveform, divide out its nonzero diagonal amplitudes by congruence as in Section 68. Every proposed conclusive outcome is a positive part of the resulting diagonal-Kraus Choi matrix. Its diagonal vanishes on every wrong sector, so its entire row and column there must vanish. With $s_i(t,y)$ the conclusive success probability in sector $i$ conditional on public waveform $y$, positivity of the remaining outcome requires
+$$
+C(t)-\operatorname{diag}(s_1(t,y),\ldots,s_n(t,y))\succeq0.
+$$
+The condition also suffices at a fixed horizon by taking the diagonal conclusive maps and the positive remainder as instrument outcomes. This is the Gram-matrix form of [unambiguous pure-state discrimination](https://arxiv.org/abs/quant-ph/9807022).
+
+The short-time argument allows $s_i$ to depend on the public waveform. Each two-sector principal minor bounds $s_i(t,y)\le1-e^{-2tG_{ij}}\le 2tG_{ij}$ for any $j\ne i$. In the fixed-probe model, the public laws of two prepared sectors are Brownian drifts with finite drift difference and equal covariance. Their TV distance is $O(\sqrt t)$ by the Gaussian likelihood formula in Section 67. Thus averaging the positive matrix under a single reference sector law, instead of averaging each $s_i$ under its own sector law, changes each averaged $s_i$ by at most $O(t^{3/2})$. Test the averaged matrix on a zero-sum $v$. Using $C(t)=\mathbf1\mathbf1^\top-tG+O(t^2)$ and $-v^*Gv=\tfrac14|\sum_i v_iF_i|^2$ gives the claimed inequality. In particular, collecting an earlier hidden record during the interval and using it by time $t$ is subject to the same first-order bound.
+
+### Construction with exact timestamps
+
+Define $G'_{ii}=0$ and $G'_{ij}=G_{ij}-(r_i+r_j)/2$ for $i\ne j$. On the zero-sum subspace, $-v^*G'v=-v^*Gv-\sum_i r_i|v_i|^2$. Let $Q=I-\mathbf1\mathbf1^\top/n$ be the orthogonal projection onto that subspace. The rate inequality makes $-QG'Q$ positive semidefinite, so take real vectors $B_i$ with that Gram matrix. Then $|B_i-B_j|^2=(e_i-e_j)^\top(-QG'Q)(e_i-e_j)=2G'_{ij}$. With a standard Brownian motion $W$ independent of the public noise, the sector phases $e^{i B_i^\top W_t}$ therefore supply the factor $e^{-tG'_{ij}}$ on each block after averaging over $W$.
+
+Use these phases together with monitored jump operators $\sqrt{r_i}P_i$. Before any click, their no-click amplitudes are $e^{-t r_i/2}$ in sector $i$. A click marked $i$ projects onto $P_i$. On a cross block, only the no-click history contributes and its averaged factor is $e^{-tG'_{ij}}e^{-t(r_i+r_j)/2}=e^{-tG_{ij}}$. On a diagonal block the probabilities of no click and a first click sum to one. In sector $i$ the first-click time has density $r_i e^{-r_i s}$, and its mark can be copied when emitted. The increments of the phases and the monitoring define the refinement under all subdivisions, and the diagonal public Gaussian operations compose with it. This is a joint quantum instrument for the sectors. It permits public-history interventions by composing the common marginal maps with the joint projections $P_i$ available as operations.
+
+### Consequences for a selector
+
+- A positive rate for **every** sector exists exactly when the $F_i$ are affinely independent. The largest common rate is $\tfrac14\min_{\sum_i v_i=0,\ \|v\|=1}|\sum_i v_iF_i|^2$. Two sectors recover the rate $|F_1-F_2|^2/8$ of Section 100.
+- For a single target $i$, set every other rate to zero. Minimizing the right side with $v_i=1$ gives the largest $r_i$ as $\tfrac14\operatorname{dist}(F_i,\operatorname{aff}\{F_j:j\ne i\})^2$. A sector that participates with nonzero coefficient in any affine dependence has zero first-declaration intensity even when it is the only target.
+- Four product sectors with additive hidden responses form a parallelogram $F_{ab}=F_{00}+a u+b w$ for $a,b\in\{0,1\}$. The vector $(1,-1,-1,1)$ lies in the zero-sum kernel and has a nonzero component on every sector. Hence every exact full-pair success probability is $O(t^2)$ near a fresh interval, uniformly in the public waveform. This bound follows directly by testing the finite-time positive remainder on that vector. Pairwise separation of the four signals gives no positive initial rate for a full-pair mark.
+
+Distinct $F_i$ still give a strictly positive Gram matrix $C(t)$ at each fixed $t>0$. Indeed $v^*C(t)v$ is the expectation of the squared modulus of a sum of plane waves at frequencies $F_i/2$ against a nondegenerate Gaussian. If it vanishes, the sum vanishes everywhere by continuity and full Gaussian support. Restrict to a line on which the frequencies are distinct and take the first $n$ Taylor coefficients to obtain an invertible Vandermonde system. Thus a terminal joint declaration of any sector has positive probability, for example with common success weight $\lambda_{\min}(C(t))$.
+
+The orthogonal product case $u^\top w=0$, with $u,w\ne0$, gives a causal check of the quadratic behavior. Put $g_A=|u|^2/8$ and $g_B=|w|^2/8$. The hidden Gram matrix is a tensor product of two binary matrices with coherence factors $e^{-t g_A}$ and $e^{-t g_B}$. Its smallest eigenvalue, hence its largest common terminal success weight, is $(1-e^{-t g_A})(1-e^{-t g_B})$. Run the two binary instruments of Section 100 on the respective sites with independent clocks. A partial mark is emitted at the first local click, and the two frozen marks suffice to form a complete pair when both are available for comparison. The complete-pair success probability through $t$ equals that eigenvalue, with leading term $g_Ag_B t^2$. This example preserves the public instrument and needs two local clicks to obtain one full declaration. The condition of affine independence is specific to an immediate positive rate for every full-sector mark in this finite Gaussian model.
