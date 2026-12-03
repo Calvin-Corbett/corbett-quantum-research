@@ -60,6 +60,10 @@ EXACT = [
      "Item 9: C4/E4 exact validation",
      "PROVED (symbolic) + EXACT (rational)",
      "closed form proved symbolically vs direct Kraus path; branch enumerator == closed form on exact grids incl. q=0,1; S3 blind-spot sabotage exhibited"),
+    ("item9_m2_exact.py",
+     "Item 9: M2/M1 exact validation",
+     "EXACT (Q(sqrt2))",
+     "closed form proved vs direct Kraus path on all 128 cells; enumerator == closed form; float copy agrees to 3e-17; Choi exact (diagonal, {0,1/8}); S3 blind spot exhibited"),
     ("mediator_axioms_exact.py",
      "Mediator G with selection events (mediator-axioms.md)",
      "PROVED (symbolic) + WITNESS (controls fire)",
@@ -69,7 +73,7 @@ EXACT = [
 
 STILL_FLOAT = [
     ("pr_event_witness.py", "PR-event witness (V1 MC, V3 CHSH MC)"),
-    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo)"),
+    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo; enumerator now exact-validated by item9_m2_exact.py)"),
     ("correlated_control.py", "A6 correlated control (V1, V2, V2b MC)"),
     ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
@@ -111,11 +115,12 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (M2, V1, V2, O2) are validations of an")
+    print("Monte Carlo checks (V1, V2, O2) are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
-    print("correctly recorded as regression evidence. C4 and E4 have been")
-    print("promoted: the enumerator they validated is now validated exactly")
-    print("(item9_c4_e4_exact.py); their MC lines remain regression evidence.")
+    print("correctly recorded as regression evidence. C4, E4, M2 and M1")
+    print("have been promoted: the enumerators they validated are now")
+    print("validated exactly (item9_c4_e4_exact.py, item9_m2_exact.py);")
+    print("their MC lines remain regression evidence.")
     return 0 if allok else 1
 
 

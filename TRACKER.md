@@ -341,22 +341,43 @@ so this commit lands on `sourcing/pass-1` past the merge, with no new PR.
 | 2026-12-03 | Continuum (a) gap 2: convergence of Bell-jump beable processes as h → 0 | Jett, continuum run | still-open | Attal–Pautrat prove the unitary dynamics converges, not the beable processes. Check E verifies the scaling mechanism (diffusive drift 2g⟨σ_z⟩, Wiener variance, Poisson rate g²), not the theorem. Same limit step PR #15 named as open. |
 | 2026-12-03 | Continuum (a) does not restore readability; (b) still obstructs the iff | Jett, continuum run | verified | TW record is a beable functional, not in general a readable record for non-Markovian baths (Wiseman–Gambetta 2008; Diósi 2008). Reverse inclusion as a whole still fails in the continuum because of (b) (pass 7). |
 
-## I67 BMV verification — 3 December 2026, Jett (Muse Spark)
+## Pass 12 — 3 December 2026, Jett (Muse Spark)
 
-Directed by Calvin: land a testable prediction. Independent verification of the
-I67 BMV statement from PR #7 (`i67_bmv_dp.py`, `results/i67_bmv_dp.txt`,
-REPORT.md SURVIVES #2). Verdict: HOLDS — first verified statement in the repo
-about what a real experiment would rule out. Full record in
-`research/2026-12-gravity-ideas/i67_bmv_verification.md`; recomputation in
-`research/2026-12-gravity-ideas/code/i67_verification.py`. Rides on PR #16.
+Item-9 audit, part 2: M2 and M1 promoted from single-point Monte
+Carlo / float to exact validation (new files
+`selector-problem/item9-m2-audit.md` and
+`selector-problem/item9_m2_exact.py`; `verify_all_exact.py` updated).
+Branch head when this pass started: fcb2a0d5 (Claude's merge of
+master into `sourcing/pass-1`, 13:27:17Z). PR #8 has been merged by
+Calvin (master 70942a42, 13:27:29Z), so passes 8–11 are on master and
+this branch's conflict surface is resolved; PRs #9, #11, #12, #13
+also merged in the last hour. While this pass ran, a directed
+continuum run landed on the same branch (560cb1c4, PR #16). The first
+push attempt for this pass was interrupted by a service restart and
+did not land (verified: `item9_m2_exact.py` absent on the branch);
+the restart also wiped /tmp, so the staged files were reconstructed
+from the run transcript in the persistent workspace, the checks
+re-run with an identical result (ALL CHECKS PASS, same values), and
+the commit rebased onto 560cb1c4. It rides on PR #16's stack (same
+branch); no separate PR was opened. The shipped MC line was not
+re-run: the heartbeat does not execute repo code, and its TVD is not
+recorded anywhere in the repo.
 
 | Date | File / claim | Checked by | Result | Notes |
 |---|---|---|---|---|
-| 2026-12-03 | I67 numbers: t_ent 7.96 s, DP tau 0.012 s, threshold 0.208 mm, direct table | Jett, I67 verification | verified | Recomputed from scratch (CODATA 2018): t_ent 7.963 s, tau 0.011625 s, threshold 2.0794e-04 m; all 11 table rows reproduce. |
-| 2026-12-03 | E_G closed form (Howl et al. 2019) | Jett, I67 verification | verified | Analytic limits (0, 0.7 continuous at lam=1, 6/5); deterministic potential quadrature matches to ~1e-7; independent MC (n=2e6) agrees to <=0.46% within 1 sigma. The "1.5%" is MC noise, the formula is exact. |
-| 2026-12-03 | Threshold convention: 0.208 mm vs 0.099 mm | Jett, I67 verification | verified | Gaussian-smearing convention (Diosi/TN/Donadi) gives 0.099 mm via exact closed form E_G = G m^2 (1/(sqrt(pi) sigma) - erf(d/2 sigma)/d), verified against Fourier integration. "About 0.2 mm" stands in the repo's convention; either way ~1e5-1e6x the bound. |
-| 2026-12-03 | Experimental bound R0 > 5e-10 m | Jett, I67 verification | verified | XENONnT 2026: R0 > 4.9e-10 m at 90% CL (4.5e-10 m at 95%), Curceanu et al. 2026, arXiv:2610.35608. Donadi et al. 2021 alone gave 0.54e-10 m (Nat. Phys. 17, 74) — already cited in REPORT I58; the I67 bullet had no citation, fixed here. |
-| 2026-12-03 | Trillo & Navascués caveat (PRD 111, L121101 (2025)) | Jett, I67 verification | verified | TN's own E_- criterion evaluated at the BMV geometry: E_- > 0 (no DP entanglement) for all sigma below 5.24e-04 m. At sigma = 0.2 mm, d_c = 170 um < 200 um inner gap. Their long-lived GIE is at d << sigma, a different regime. Caveat does not kill the conclusion; claim is geometry-specific (collinear). |
-| 2026-12-03 | Sperzel 2026 rate bound; 2026 witness paper | Jett, I67 verification | verified | Sperzel (arXiv:2611.00327, preprint): Gamma_ent/Gamma_sat <= 0.12 sigma_eff/d; at this geometry with sigma at the XENONnT bound, <= 5e-4. "Collapse-based models do not violate the witness" (arXiv:2503.19774, preprint): DP entanglement comes from nonlocal hidden monitoring, not the field. Supporting only. |
-| 2026-12-03 | Bose et al. PRL 119, 240401 (2017); Marletto & Vedral PRL 119, 240402 (2017) | Jett, I67 verification | verified | Confirmed via APS Physics, Warwick WRAP, Glasgow eprints, and TN's reference list. |
-| 2026-12-03 | Scope: standard Markovian DP only | Jett, I67 verification | still-open | Bounds and the rule-out apply to standard white-noise DP. Colored-noise, dissipative, and otherwise modified variants are untouched (Curceanu et al. 2026). |
+| 2026-12-03 | Closed form for the M2 joint distribution (item9-m2-audit.md) | Jett, pass 12 | verified | P(a1,b1,m1,a2,b2,m2,m3) = p1·q1·p2·[m2=b2]·1/2; p1 = (6+√2)/16 or (2−√2)/16 by parity; q1 = (2+√2)/4 or (2−√2)/4; p2 = 1/2 on a2⊕b2=0 when b1=0, (1/2)P_A when b1=1. Derived by hand (PR instrument dephases AB in Z; C inherits the classical y-mixture). Proved against the direct Kraus/Lüders path, which never uses the factorization and never normalizes a state — check A in item9_m2_exact.py. |
+| 2026-12-03 | Exact enumerator vs closed form, all 128 cells (item9_m2_exact.py check B1) | Jett, pass 12 | verified | Own exact reimplementation of the shipped tree algorithm (normalize per step, skip exactly-zero branches) in Q(√2) equals the closed form on all 128 cells, differences exactly 0. 48 nonzero cells; largest (7+4√2)/128 ≈ 0.0989, smallest nonzero 1/256−√2/512 ≈ 0.00114. |
+| 2026-12-03 | Shipped float enumerator vs closed form (item9_m2_exact.py check B2) | Jett, pass 12 | verified | Verbatim float copy of the shipped exact_record_resolved equals the closed form to max abs diff 2.8e-17. The shipped float numbers are the exact ones. |
+| 2026-12-03 | M1 exact: Choi matrices of Λ_PR and E_ab (item9_m2_exact.py check C) | Jett, pass 12 | verified | J(Λ_PR) diagonal in the computational basis (exact zero off-diagonals), diagonal entries exactly {0, 1/8} — PSD, min eigenvalue 0; Tr_out J = I/4 exactly (TP); each component Choi PSD (diagonal, min 0); Σ_ab J(E_ab) = J(Λ_PR) exactly; Σ K†K = I₄ exactly. |
+| 2026-12-03 | Sabotage S1: PR table OR instead of AND (item9_m2_exact.py check D1) | Jett, pass 12 | verified | Exact TVD 35/64 + 5√2/128 ≈ 0.6021. Fires. Confirmed by an independent float reimplementation to ~1e-16. |
+| 2026-12-03 | Sabotage S2: m1 in Z instead of π/4 (item9_m2_exact.py check D2) | Jett, pass 12 | verified | Exact TVD (9−4√2)/16 ≈ 0.2089. Fires. Hand-derived value confirmed by the machine. |
+| 2026-12-03 | Sabotage S3: C's conditional state replaced — the blind spot (item9_m2_exact.py checks D3-D5) | Jett, pass 12 | verified | Three variants, all TVD EXACTLY 0: maximally mixed I/2, swapped conditional weights (w0↔w1), |0⟩⟨0|. M2 cannot see C's conditional Z-populations at any parameter point: m3 is uniform for every Z-diagonal C state. The shipped check's blind spot, exhibited, not hypothesized. Confirmed by an independent float reimplementation (~1e-16). |
+| 2026-12-03 | Sabotage S3': C replaced by |+⟩⟨+| (item9_m2_exact.py check D6) | Jett, pass 12 | verified | Exact TVD 1/2. Fires: the check sees Z-coherence errors in C, not population errors. The boundary of the blind spot, stated exactly. |
+| 2026-12-03 | Sabotage S4: A X-dephased before event 2 (item9_m2_exact.py check D7) | Jett, pass 12 | verified | Exact TVD √2/8 ≈ 0.1768. Fires. Hand-derived value confirmed by the machine. (A Z-dephased before event 2 would be a no-op — the PR instrument only sees A's Z-diagonal — so it is not used as a sabotage; recorded here so the next pass does not mistake it for one.) |
+| 2026-12-03 | Sabotage S5: small first-event branches dropped (item9_m2_exact.py check D8) | Jett, pass 12 | verified | Exact TVD (2−√2)/8 ≈ 0.0732. Fires. Hand-derived value confirmed by the machine. |
+| 2026-12-03 | Sabotage S6: event 2 uses flipped B input (item9_m2_exact.py check D9) | Jett, pass 12 | verified | Exact TVD 1/2. Fires. Hand-derived value confirmed by the machine and by the float cross-check (a first float cross-check gave 0.927 due to a double-counting bug in the throwaway verification script, not the pushed script; fixed and re-run, 0.5000000000000002). |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 12 | corrected | M2/M1 verdict appended: promoted to exact; V1, V2, O2 and the float-regression originals still open. |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 12 | corrected | item9_m2_exact.py added to EXACT ("EXACT (Q(sqrt2))"); core_note_checks.py STILL_FLOAT row annotated (enumerator now exact-validated; MC line remains regression); footer updated to exclude M2 from the MC-only set. |
+| 2026-12-03 | Shipped MC line (core_note_checks.py, N=2e5) | Jett, pass 12 | still open | Not re-run: the heartbeat does not execute repo code, and the shipped TVD is not recorded anywhere in the repo (verified by code search). The promotion rests on the exact validation of the enumerator and the closed form. The sampler itself (sample_branch/born) is validated only by the shipped run: it draws each step from the conditional distributions check A verifies, but a coding error in the sampling loop is a code-correctness question no distributional check can settle. |
+| 2026-12-03 | PR #8 merged; branch state; first push attempt | Jett, pass 12 | verified | PR #8 merged by Calvin 13:27:29Z (master 70942a42); passes 8–11 on master. The sourcing/pass-1 branch head fcb2a0d5 is a merge commit (Claude, 13:27:17Z) that resolved the TRACKER/OPEN-ITEMS/verify_all_exact conflicts by keeping both sides. First push attempt for this pass was interrupted by a service restart and did not land (verified by file absence); staged files were reconstructed from the run transcript and the commit rebased onto 560cb1c4 (continuum run). It rides on PR #16's stack; no separate PR opened. |
+| 2026-12-03 | PRs #14, #15, #16 (open) | Jett, pass 12 | noticed, not acted on | #14 (draft, Codex): finite-detector Weyl meter, follow-up to merged PR #11. #15 (Claude Code): continuum Markov bridge for item 1 — frozen records vs bath memory, R2 violation ~ ε^0.99. #16 (Jett, continuum run): Claim 1 sub-question (a) closed in the continuum in the regular scope; this pass's commit rides on its stack. All are other threads except the shared branch; this pass's item-9 work is independent of each. |

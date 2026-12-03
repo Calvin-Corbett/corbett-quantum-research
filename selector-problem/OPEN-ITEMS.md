@@ -430,6 +430,35 @@ are no longer what the enumerator stands on. Still open: M2
 originals. Naming note: item 9's "V2" is `correlated_control.py`'s V2;
 `pr_event_witness.py`'s V2 is already exact per STATUS_DELTA.md.
 
+*Reality-check pass, 3 December 2026 — M2 and M1 promoted to exact,
+the general audit's third entry closed; full analysis in
+[item9-m2-audit.md](item9-m2-audit.md), checks in
+[item9_m2_exact.py](item9_m2_exact.py):* the two-PR-event comb now
+has a closed form — P(a1,b1,m1,a2,b2,m2,m3) =
+p1(a1,b1)·q1(m1|a1)·p2(a2,b2|b1,m1)·[m2=b2]·(1/2), with
+p1 = (6+√2)/16 or (2−√2)/16 by parity, q1 = (2+√2)/4 or (2−√2)/4,
+and p2 = 1/2 on a2⊕b2 = 0 when b1 = 0 — proved against the direct
+Kraus/Lüders computation (no factorization, no normalization) on all
+128 cells, and an exact reimplementation of the tree enumerator
+equals it on all 128 cells (48 nonzero); the shipped float
+enumerator agrees to 2.8·10⁻¹⁷. M1 is exact too: the Choi matrices
+are diagonal with entries {0, 1/8}, Tr_out J = I/4, components PSD,
+Kraus completeness exact. Sabotage controls: the OR-table swap fires
+(TVD 35/64 + 5√2/128 ≈ 0.602), the Z-basis m1 fires ((9−4√2)/16 ≈
+0.209), A X-dephased before event 2 fires (√2/8 ≈ 0.177), dropped
+small branches fire ((2−√2)/8 ≈ 0.073), the flipped B input fires
+(1/2) — and the blind spot exhibited, not hypothesized: replacing C's
+post-event-1 conditional state by the maximally mixed state, by the
+swapped weights, or by |0⟩⟨0| all have TVD *exactly zero*, because m3
+is uniform for every Z-diagonal C state; only a coherence error in C
+(|+⟩⟨+|) fires (1/2). M2 cannot see C's conditional Z-populations at
+any parameter point. M2 and M1 are promoted; the Monte Carlo line in
+the original script stays as float regression evidence, but is no
+longer what the enumerator stands on. Still open: V1/V2
+(`correlated_control.py`, MC vs exact), O2 (`objectivity_tier.py`,
+20000 sampled isometries), and the remaining float-regression
+originals.
+
 ---
 
 **Nothing above is a plan.** Work stopped here by decision, not because
