@@ -299,7 +299,7 @@ Full table in [NOVELTY_AUDIT.md](NOVELTY_AUDIT.md). Search-level only.
 | Date | File / claim | Checked by | Result | Notes |
 |---|---|---|---|---|
 | 2026-12-03 | I67 DP vs BMV "rule out" conclusion | Claude, audit | corrected | KNOWN: Aspelmeyer, C. R. Physique 27, 1–6 (2026), DOI 10.5802/crphys.270. Read as fetched summary. REPORT.md "SURVIVES #2" moved to KNOWN. |
-| 2026-12-03 | Claim 1 vs Ozawa 1984 | Claude, audit | still-open | Ozawa's instrument-dilation theorem is not cited in selector-problem/. High prior-art risk. Citation from memory; verify. |
+| 2026-12-03 | Claim 1 vs Ozawa 1984 | Claude, audit | verified | Ozawa, J. Math. Phys. 25, 79 (1984) (title/venue verified by search) is the single-time case and is not cited; add it. The statement already credits Stinespring and combs and says the assembly is the only contribution, so this is a missing citation, not a hidden overclaim. |
 | 2026-12-03 | continuum-markov-bridge R2(T) reading | Claude, audit | corrected | Krönke & Strunz, arXiv:1109.1338, already give an instrument-based criterion and the Markov-limit conclusion. Abstract verified. |
 | 2026-12-03 | Graded recovery (Lin / Voiculescu / Bott) | Claude, audit | verified (as known) | Lin applies almost-commuting results to measurement himself: arXiv:2401.04018 (abstract verified). Hastings arXiv:0808.2474; Hastings–Loring arXiv:0910.5490. |
 | 2026-12-03 | Unraveling Wasserstein metric | Claude, audit | could-not-source | Neighbors found, unread: arXiv:2312.03452, 2402.05352, 1703.10773. |
