@@ -77,6 +77,6 @@ $$
 T_*(g)=\int_0^{\sup I}
  \max\left\{\frac1{b-v},\frac{\pi}{2g}\mathbf1_I(v)\right\}\,dv .
 $$
-The monotone calibrated potential supplies the other direction with strict time slack. Thus radii growing faster than $L^{1/2}$ suffice to transfer the threshold for prescribed paths and for the stated feedback families. Arbitrary steering with neither contact-tail nor trajectory-cover control at these smaller radii remains open.
+The monotone calibrated potential supplies the other direction with strict time slack. Thus radii growing faster than $L^{1/2}$ suffice to transfer the threshold for prescribed paths and for the stated feedback families. At these smaller radii, unrestricted steering admits a [failure of uniform channel comparison](selector-adaptive-hold-phase.md). The [returned-wavepacket test](selector-returned-packet-deadline.md) still transfers the threshold for vanishing full readout error.
 
 Standalone checks verified the contact mask on 36 families of five moving paths. They checked the retained contact bound and conservation of removed width under smoothing. Finite differences on 320 complex record trees also satisfied both derivative bounds in the contact-clock argument. The convergence rates and threshold follow from the analytic estimates.
