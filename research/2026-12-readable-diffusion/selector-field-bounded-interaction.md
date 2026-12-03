@@ -6,7 +6,7 @@ This addresses the interacting case of [PR #11](https://github.com/Calvin-Corbet
 
 ## 1. Adding the interaction to a normal instrument
 
-Use the notation $W(z)=e^{-i\Phi(z)}$ for system Weyl displacement over the complex one-particle space. Work in the interaction picture of any fixed, unitarily implemented quadratic dynamics. The deterministic linear probe coefficients are $f_j(t)$. Put
+Use the notation $W(z)=e^{-i\Phi(z)}$ for system Weyl displacement over the complex one-particle space. Work in the interaction picture of any fixed, unitarily implemented quadratic dynamics. The deterministic linear probe coefficients are $f_j(t)$. Each $f_j$ is square-integrable on $[0,T]$, so every finite probe cutoff is defined on the entire horizon. Put
 $$
 A_{s,t}=\int_s^t\sum_j\|f_j(u)\|^2\,du.
 $$
