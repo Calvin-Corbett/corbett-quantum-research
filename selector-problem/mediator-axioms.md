@@ -80,6 +80,15 @@ of Di Biagio et al. (arXiv:2305.05645) and the "subsystem locality" in their p. 
 > theorem "does not require that A and B are space-like separated". Spacelike separation is how
 > an experiment would *enforce* M, not part of M.
 
+**M alone constrains nothing.** M allows any number of rounds. With a quantum G, *any* A–B
+interaction can be built inside M: "first exchanging A and M, applying the interaction on BM and
+finally swapping A and M back" (Ganardi et al., arXiv:2303.12428, §"Inaccessible mediator").
+So all the content of the theorems below sits in the classicality premises (M-C and I) and the
+product start (P), not in M. This is why Proposition 1 is refuted so cheaply (M1). Ganardi et
+al.'s own notion, *decomposability* λ = λ_BM ∘ λ_AM, is a **single** round with a quantum
+mediator. It has content without any classicality premise, and it is a different, stronger
+constraint on the circuit than M.
+
 **Product start (P).** The input is ρ_AB ⊗ γ_G with ρ_AB separable.
 
 **Complete records (M-C).** The average channel of every selection event of G is
@@ -449,14 +458,22 @@ by the records acts on every mass. Section 4a's placement refines accordingly. T
 ingredient is a correlated record **and** its feedback to both sides. Neither alone is enough
 (N3: correlated records without feedback; W7: correlated records each fed back to one side).
 
-**Related, read at abstract level only.** Ganardi, Panwar, Pandit, Wołoncewicz & Paterek,
-PRX Quantum 5, 010318 (2024), derive inequalities whose violation certifies *non-decomposability*
-of interactions through a mediator, which they describe as an "open system generalisation of
-non-commuting unitaries". They also give a lower bound on its degree, including from A–B
-correlations alone. That is the quantitative form of the property TN describe as dynamics that
-"might not factor into a sequence of pair-wise interactions", and of what M here asks for as a
-circuit. The full text was blocked (APS 403) and no arXiv version was found, so whether their
-measure separates the joint and cross-talk models above is **not checked**.
+**Related: Ganardi, Panwar, Pandit, Wołoncewicz & Paterek, PRX Quantum 5, 010318 (2024),
+arXiv:2303.12428** (LaTeX source read). They certify *non-decomposability*, meaning that no
+single-round circuit λ_BM ∘ λ_AM exists. For a map seen on A and B only, they bound correlations
+by Q_A:B(ρ_t) ≤ sup Q_X:M + I_A:B(ρ₀), where the supremum runs over A–M or B–M states with
+mediator dimension d_M ≤ m. That is roughly log m for entanglement.
+
+- **It does not separate the two-qubit models here.** With a product start and any m ≥ 2, the
+  bound is at least one ebit, the most two qubits can hold. So the joint model (entangling) and
+  the cross-talk model (W7/W8, separable) both satisfy it. Their witness bites only when A and B
+  are larger than the mediator, or for maps like SWAP, which they show has no decomposable
+  dilation for any m.
+- **Their notion is the closest published counterpart of TN's "not pair-wise".** It is a
+  single-round condition. The present note's M is multi-round and needs M-C + I to say anything
+  (§1).
+- Related earlier work: Krisnanda, Ganardi, Lee, Kim & Paterek, arXiv:1804.09925, "Detecting
+  non-decomposability of time evolution via extreme gain of correlations" (record level).
 
 **Limits.** This is a two-qubit model with commuting diagonal operators and ideal detection
 efficiency. TN's continuum kernel and Gaussian wave packets are not modelled. The g² = k point is
