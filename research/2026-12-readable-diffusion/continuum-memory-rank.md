@@ -740,3 +740,27 @@ $$
 The first factor tends to zero because the coefficient errors are bounded and converge in $L^2$. The same holds for the drift coefficient $D$. The stochastic maximal estimate and Gronwall therefore give $\mathbb E\sup_{t\le T}\|M_t^{(n)}-M_t\|_{\mathrm{HS}}^2\to0$. The reference-path variation bound of Section 45 gives convergence of the full record-and-memory instruments, uniformly on reference-extended normalized inputs. Normalization holds by passage from the elementary approximations. Thus the feedback prescription defines one physical record law and conditional state through the CP path measure rather than presupposing a solution under the physical law.
 
 There is also an immediate stopping version in this class. For a bounded canonical record stopping time $\tau$, evaluate the Kraus process at $\tau$ and retain the time and stopped record by pushforward. Normalization follows from optional sampling of $M_t^*M_t$, which is a true martingale on the bounded horizon by the fourth-moment estimate. The same uniform process bound proves convergence in record-and-memory variation for the elementary probe approximations when the same stopping functional is evaluated on the full record in each model. This does not assert variation convergence when the stop itself is rounded to a reporting grid or computed from fewer samples. The assumption of fixed detector covariance remains essential to using one common reference measure.
+
+## 47. Informative readout at all four settings from one field state
+
+Fix a Brownian correlation magnitude $0<r<1/\sqrt2$ and put $c=\sqrt2r$. Use the same two squeezed pairs per temporal mode as in Section 42. In the order Alice's two positions followed by Bob's two positions, the normalized four-channel covariance is
+$$
+\Gamma=\begin{pmatrix}I_2&cI_2\\cI_2&I_2\end{pmatrix}.
+$$
+For one setting pair let $R$ be the $2\times4$ matrix of selected unit directions: Alice chooses her coordinate $1$ or $2$, and Bob chooses the normalized sum or difference of his coordinates. The rows are orthonormal and confined to their respective sites. Couple the two system probes locally by displacing the four-channel position vector in direction $R^\top x$ in joint spectral sector $x$. Report the selected two channels and discard the orthogonal local channels. The retained covariance is $C=R\Gamma R^\top$, with unit variances and cross entry $\rho\in\{r,-r\}$. The retained increment in sector $x$ has mean $hx$ on a time interval of length $h$. Thus setting choices change both local probe readout and the cross covariance while using one setting-independent shared field state.
+
+The four-channel instrument is the Gaussian square-root likelihood instrument of Section 44 with covariance $\Gamma$ and mean shift $hR^\top x$. In the reduced two-channel record, the conditional hidden Gaussian covariance is the same in every sector, but the conditional hidden means can depend on $x$. Integrating the product of the two hidden square-root likelihoods for a block $P_x\eta P_{x'}$ gives the hidden Gaussian affinity. The retained record density for this block, relative to the centered two-channel Brownian law with covariance $C$, is consequently
+$$
+\sqrt{\ell_x(y)\ell_{x'}(y)}\,
+\exp\!\left[-\frac h8(x-x')^\top
+   \bigl(R\Gamma^{-1}R^\top-C^{-1}\bigr)(x-x')\right],
+\qquad
+\ell_x(y)=\exp\!\left(x^\top C^{-1}y-\frac h2 x^\top C^{-1}x\right).
+$$
+For example, the matrix in the extra exponent is obtained by subtracting the retained contribution to the full Gaussian shift norm from the full contribution. This follows directly by completing the square in the hidden conditional Gaussian density, or from the block inverse formula for its covariance. In this construction,
+$$
+R\Gamma^{-1}R^\top-C^{-1}=\frac{r^2}{1-2r^2}\,C^{-1}.
+$$
+Thus the unreported field quadratures cause an explicit extra dephasing, even for fixed settings, compared with the dedicated pure two-channel meter of Section 44. Omitting that factor would match sector probabilities and give incorrect quantum coherences. At $r=0$ the factor is one and the model reduces to two independent local meters.
+
+With probes and settings fixed between cuts, the likelihood and hidden-affinity factors both multiply under subdivision. Equivalently the full path instrument comes from local Weyl translations on successive temporal subspaces, followed by discarding the unreported channels. Finite scheduled interventions and setting choices based on earlier local records compose using the same unused future field. With both probes set to zero the model recovers the four Brownian path laws of PR #11. This construction does not assert uniform full-waveform variation when the reported covariance schedule itself is approximated; Section 28 shows why this can fail. The squeezed resource used here is also restricted to the open local range.
