@@ -168,6 +168,8 @@ functional, with delay and retrodiction, generically mixed-state) — so (a)'s
 closure does not restore readability, and (b) still obstructs the iff in the
 continuum. Item 2's continuum remainder is now (b) alone, plus (a)'s two gaps.
 
+*3 December 2026 (Jett, pass 13):* Ozawa 1984 (*J. Math. Phys.* 25, 79–87, DOI 10.1063/1.526000) is now cited in the statement as the single-time ancestor of Claim 1's dilation step (title, venue and abstract verified by search; paper not read).
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
@@ -340,6 +342,8 @@ mediator and continuous records — not the mediator-stays-quantum idea in
 general.
 
 *Definitions pass, 2 December 2026 (I67):* the selector's versions of a classical go-between (C′ classical control, CM-1, CM-2, R1/R2, A6-L) are compared line by line with Bose et al., Marletto–Vedral, Galley–Giacomini–Selby, Kent–Pitalúa-García, Trillo–Navascués and the 2025 replies in [research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results). Summary: same on the LOCC core; weaker on mediation (the framework has no mediator-as-system); sharper only in separating shared noise, records and feedback. Name clash recorded: the framework's "event locality" (A6-L) is Martín-Martínez–Perche's *system* locality.
+
+*3 December 2026 (Jett, pass 13):* the BMV/DP rate-comparison calculation inside I67 is KNOWN — Aspelmeyer, *C. R. Physique* 27, 1–6 (2026), DOI 10.5802/crphys.270 (verified by reading the paper in full). REPORT.md moved it out of SURVIVES. This does not close item 7: the remaining piece is still a collapse model with a quantum mediator and continuous records.
 
 *Mediator pass, 3 December 2026:* the mediation premise is now stated inside the framework in [mediator-axioms.md](mediator-axioms.md). G is a third system with its own selection events. Mediation (M) is a circuit of AG and BG steps, which is GGS Condition 2 and circuit locality. Results:
 - **REFUTED:** R1 + R2 on G's events plus M do *not* keep a product input separable. Records that are readable and non-disturbing but coarse leave a quantum block that still mediates entanglement (witness M5, det −1/16).

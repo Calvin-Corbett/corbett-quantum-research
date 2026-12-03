@@ -22,6 +22,8 @@ Quantum theory predicts outcome probabilities but contains no mechanism selectin
 
 Status: PROVED as stated, modulo the named gaps (§4). The witness constructions are Diósi's, redeployed (§3).
 
+The single-time ancestor of the reconstruction is Ozawa's measuring-process dilation: every completely positive instrument is realized by a measuring process on an ancilla (M. Ozawa, "Quantum measuring processes of continuous observables", *J. Math. Phys.* 25, 79–87 (1984), DOI 10.1063/1.526000). What Claim 1 adds is the multi-time assembly — R2 makes record-resolved statistics ordinary comb data, and the comb realization theorem then gives the dilation. The assembly is the contribution; the dilation step itself is known. (Title, venue and abstract verified by search, 3 December 2026; the paper itself was not read.)
+
 ### Claim 2 — the locality switch
 
 **Result.** Event locality is not derivable from the stated operational axioms, even with readability. Witness: a selection event on a spatially extended pair whose average is the Popescu–Rohrlich box channel. It is no-signaling in every arrangement, its multi-time statistics are an ordinary quantum comb, its records are the output bits so it is readable and dilational — and it is not implementable by any local mechanism even with shared entanglement, since its CHSH value is 4 against the quantum ceiling of 2√2.
@@ -71,7 +73,7 @@ Ten items. Several were killed within a day of being proposed; four were killed 
 
 Nearly all machinery. Listing it explicitly because the assembly is the only contribution.
 
-**Standard tools, none ours:** Kraus operators, Choi matrices, Stinespring dilation, CPTP maps, quantum combs (Chiribella, D'Ariano & Perinotti, *Phys. Rev. A* 80, 022339 (2009), arXiv:0904.4483), quantum trajectories and unravelings, no-signaling, CHSH, the Tsirelson bound.
+**Standard tools, none ours:** Kraus operators, Choi matrices, Stinespring dilation, CPTP maps, quantum combs (Chiribella, D'Ariano & Perinotti, *Phys. Rev. A* 80, 022339 (2009), arXiv:0904.4483), quantum trajectories and unravelings, no-signaling, CHSH, the Tsirelson bound. Instruments as measuring processes on an ancilla: Ozawa, *J. Math. Phys.* 25, 79–87 (1984), DOI 10.1063/1.526000 — the single-time case of the dilation Claim 1 assembles in multi-time form.
 
 **The Claim 2 witness — theirs, not ours.** The channel is **E_wedge** of Beckman, Gottesman, Nielsen and Preskill, **section VI.B of quant-ph/0102043** (PRA 64, 052309, 2001). Theirs: the channel, the proof that it is causal but not localizable via the Tsirelson bound, and a one-way classical-communication implementation closely resembling our CM-1 construction. Ours: only its deployment as an axiom-independence witness in a trajectory-theory setting.
 

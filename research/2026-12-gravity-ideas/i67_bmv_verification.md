@@ -6,17 +6,7 @@ prediction that actually lands. This file checks the I67 claim from PR #7
 
 ## Verdict: the numbers HOLD; the conclusion is KNOWN (prior art found)
 
-**Prior art, added 3 December 2026 (Claude, novelty audit, at Calvin's request).** The conclusion
-is already published: M. Aspelmeyer, "Quantum entanglement by gravity as tests of gravitational
-collapse models à la Diósi and Penrose", *Comptes Rendus. Physique* 27, 1–6 (online 13 January
-2026), DOI 10.5802/crphys.270. It compares the entangling rate Γe = (G/ħ)m²Δx²/d³ with the
-Diósi–Penrose rate, shows collapse wins under real table-top constraints (no overlap, d > 2R;
-shielding, Δx ≪ d/2), and states "Any observation of entanglement will therefore exclude a
-decoherence model." It treats the Trillo–Navascués regime as not realizable. It also notes that
-short-range gravity tests (Lee et al.) already bound a free smoothing length to about 50 µm; if so,
-the R₀ range this file says entanglement would exclude (below ~0.1–0.2 mm) is mostly excluded
-already. The paper was read as a fetched summary, not line by line; **check that bound against the
-paper before quoting it.**
+**Prior art, added 3 December 2026 (Claude, novelty audit, at Calvin's request); verified against the full paper text 3 December 2026 (Jett, pass 13).** The conclusion is already published: M. Aspelmeyer, "Quantum entanglement by gravity as tests of gravitational collapse models à la Diósi and Penrose", *Comptes Rendus. Physique* 27, 1–6 (online 13 January 2026), DOI 10.5802/crphys.270. It compares the entangling rate Γe = (G/ħ)m²Δx²/d³ with the Diósi–Penrose rate, shows collapse wins under real table-top constraints (no overlap, d > 2R; shielding, Δx ≪ d/2), and states "Any observation of entanglement will therefore exclude a decoherence model." It treats the Trillo–Navascués regime as not realizable. The Lee et al. bound is confirmed against the paper itself: Lee et al., "New test of the gravitational 1/r² law at separations down to 52 µm", *Phys. Rev. Lett.* 124, 101101 (2020), performed percent-level measurements of Newton's constant down to 50 µm, placing σ ≲ 50 µm — which Aspelmeyer notes is "already sufficiently strict to prevent entanglement from being generated in the case study of [Trillo–Navascués]". So of the R₀ range this file says entanglement would exclude (below ~0.1–0.2 mm), the part above 50 µm is already excluded by short-range gravity tests, and only σ below ~50 µm is left for a BMV result to exclude. Aspelmeyer leaves the free-σ version as an open challenge for theory and experiment.
 
 What is left as this repo's: a worked numerical example at one specific parameter set, which the
 paper does not give. That is a confirmation of a published argument. **Do not present it as a
@@ -154,6 +144,8 @@ corrections are the convention note and the bound citation above.
 - Donadi et al., Nat. Phys. 17, 74 (2021), DOI 10.1038/s41567-020-1008-4 (R₀ > 0.54×10⁻¹⁰ m).
 - Curceanu et al. 2026, arXiv:2610.35608, Quantum Reports (XENONnT: R₀ > 4.9×10⁻¹⁰ m at 90% CL; Majorana Demonstrator 2022 in between).
 - Trillo & Navascués, Phys. Rev. D 111, L121101 (2025), DOI 10.1103/PhysRevD.111.L121101, arXiv:2411.02287v2.
+- Aspelmeyer, *C. R. Physique* 27, 1–6 (2026), DOI 10.5802/crphys.270 — the published version of the rate comparison (prior art; see verdict above). Full text read 3 December 2026 (pass 13).
+- Lee et al., *Phys. Rev. Lett.* 124, 101101 (2020), DOI 10.1103/PhysRevLett.124.101101 — percent-level tests of Newton's law down to 52 µm; σ ≲ 50 µm.
 - Sperzel 2026, arXiv:2611.00327 (preprint; supporting only).
 - "Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality", arXiv:2503.19774 (2026 preprint; supporting only).
 - Repo: `research/2026-12-gravity-ideas/code/i67_bmv_dp.py`, `code/i58_penrose.py`, `results/i67_bmv_dp.txt`, REPORT.md §§ SURVIVES #2, I67, I58; `research/2026-09-catalog/artifacts/literature-audit/selector_literature_audit.md` §3.

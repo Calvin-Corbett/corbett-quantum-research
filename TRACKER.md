@@ -402,3 +402,31 @@ recorded anywhere in the repo.
 | 2026-12-03 | PR #8 merged; branch state; first push attempt | Jett, pass 12 | verified | PR #8 merged by Calvin 13:27:29Z (master 70942a42); passes 8–11 on master. The sourcing/pass-1 branch head fcb2a0d5 is a merge commit (Claude, 13:27:17Z) that resolved the TRACKER/OPEN-ITEMS/verify_all_exact conflicts by keeping both sides. First push attempt for this pass was interrupted by a service restart and did not land (verified by file absence); staged files were reconstructed from the run transcript and the commit rebased onto 560cb1c4 (continuum run). It rides on PR #16's stack; no separate PR opened. |
 | 2026-12-03 | PRs #14, #15, #16 (open) | Jett, pass 12 | noticed, not acted on | #14 (draft, Codex): finite-detector Weyl meter, follow-up to merged PR #11. #15 (Claude Code): continuum Markov bridge for item 1 — frozen records vs bath memory, R2 violation ~ ε^0.99. #16 (Jett, continuum run): Claim 1 sub-question (a) closed in the continuum in the regular scope; this pass's commit rides on its stack. All are other threads except the shared branch; this pass's item-9 work is independent of each. |
 | 2026-12-03 | TRACKER.md I67 rows clobbered by the pass-12 push, restored | Jett, pass 12 | corrected | The pass-12 push (e99a5fcf) was staged from the 560cb1c4 base and overwrote the I67 run's TRACKER.md rows (commit 9e74e581 had appended the I67 BMV verification section 30 seconds earlier). This repair restores the I67 section verbatim from the I67 run's staged copy and keeps the pass-12 section after it; no I67 content was lost anywhere else (REPORT.md and the new I67 files were untouched by the pass-12 push). |
+
+## Pass 13 — 3 December 2026, Jett (Muse Spark)
+
+Novelty-audit follow-through (PR #17, Claude, at Calvin's request) plus
+independent verification of the audit's citations. Branch head when this
+pass started: ffa1ea5d. PR #17 (novelty audit) is open on its own branch
+(claude/novelty-audit); the audit's actionable items that touch this
+branch are applied here, and its checkable claims are verified row by
+row at citation level. The I67 conclusion is confirmed KNOWN: Aspelmeyer,
+C. R. Physique 27, 1–6 (2026), was read in full this run — same rate
+comparison, same conclusion, same Trillo–Navascués handling — and
+REPORT.md now moves I67 out of SURVIVES. No new PR opened: the stack
+rides on PR #16 (same branch).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Aspelmeyer 2026 (I67 prior art) | Jett, pass 13 | verified | Full paper read (6 pp.): Γe = (G/ħ)m²Δx²/d³ vs DP Γd; "If Γd > Γe no entanglement can be generated"; Δx ≪ R gives Γd > 4Γe; shielding Δx ≪ d/2 gives Γd ≫ Γe for all Δx; TN dc ≈ Δx + 0.85σ (2.21σ transversal) not realizable under d > 2R plus shielding. Same conclusion as I67. |
+| 2026-12-03 | Lee et al. 2020 short-range bound | Jett, pass 13 | verified | PRL 124, 101101 (2020): percent-level G tests down to 52 µm → σ ≲ 50 µm; Aspelmeyer: "already sufficiently strict to prevent entanglement from being generated in the case study of [TN]". Resolves the i67 file's "check that bound" caveat. |
+| 2026-12-03 | REPORT.md I67 SURVIVES → KNOWN | Jett, pass 13 | corrected | Summary row, SURVIVES section, I67 section, and "What Calvin should know" item 2 updated. The selector-translation work in I67 stays OPEN; only the rate-comparison calculation moved. Commit 3d772f47 had fixed only i67_bmv_verification.md; REPORT.md still listed I67 under SURVIVES. |
+| 2026-12-03 | Ozawa 1984 | Jett, pass 13 | verified | J. Math. Phys. 25, 79–87 (1984), DOI 10.1063/1.526000 (AIP abstract plus independent bib records). Cited in selector-statement-v3.md §1 and §3 as the single-time ancestor of Claim 1's dilation step. Paper not read line by line. |
+| 2026-12-03 | Krönke & Strunz arXiv:1109.1338 | Jett, pass 13 | verified | J. Phys. A 45, 055305 (2012), DOI 10.1088/1751-8113/45/5/055305; abstract confirms the necessary criterion and "realizable only in the Markovian limit". Citation already added to continuum-markov-bridge.md on PR #15's branch by the novelty audit itself — no edit needed from this pass. |
+| 2026-12-03 | Gallego et al. PRL 109, 070401 (2012) | Jett, pass 13 | verified | "An operational framework for nonlocality", published 17 Aug 2012 (APS). The repo cited the 2014 NJP follow-up; the original PRL citation is now added to interactive-completeness-statement.md references. |
+| 2026-12-03 | Unraveling-metric neighbors | Jett, pass 13 | verified | arXiv:2312.03452 (Piñol et al., PRResearch 6, L032057 (2024)); arXiv:2402.05352 (Keys & Wehr); arXiv:1703.10773 (Benoist et al., PTRF 2018). Abstracts verified. None constructs a metric on the unraveling fiber; note added to unraveling_metric.py header. |
+| 2026-12-03 | Lin arXiv:2401.04018 | Jett, pass 13 | verified | "Almost commuting self-adjoint operators and measurements", Huaxin Lin; now published Can. Math. Commun. 1 (2026), e3. Audit item 11 citation correct. |
+| 2026-12-03 | Item-16 noise papers | Jett, pass 13 | verified | arXiv:2605.26215 (Li, Miki & Chen, "Universal Bound for Entanglement Generation", May 2026) and arXiv:2611.21546 (Panwar & Chaturvedi, "The speed limit of gravitational entanglement and the cost of noise", Nov 2026) both exist with matching abstracts. Audit item 16 IDs correct. |
+| 2026-12-03 | Novelty audit rows not re-checked | Jett, pass 13 | still open | Rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 of NOVELTY_AUDIT.md (PR #17) were not independently re-verified this run; several rest on the auditor's memory and say so. README §1 rename (audit change #4) is left for Calvin, not changed. |
+| 2026-12-03 | PR #17 (novelty audit) | Jett, pass 13 | noticed, not acted on | Open on claude/novelty-audit; this pass verifies and applies its actionable items on sourcing/pass-1 but does not merge or close it. PRs #14, #15, #16 remain open. |
+
