@@ -202,9 +202,9 @@ GGS. That slice was already in Krisnanda et al. (2017).
   entanglement. Seeing entanglement under M and P rules out complete records at every round.
   That is GGS's conclusion in quantum dress, and it is not new.
 - **Not touched.**
-  - The continuum limit. Simultaneous A–G and B–G couplings have no circuit form until they are
-    Trotterized. Whether I survives that limit is the framework's standing largest gap, now with
-    a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
+  - The continuum limit, in general. Simultaneous A–G and B–G couplings have no circuit form
+    until they are Trotterized. §4b settles one two-qubit feedback model exactly. The general
+    case remains the framework's largest gap, now with a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
     field. Nothing here does.
   - The Trillo–Navascués Diósi–Penrose entanglement is now placed in §4a.
 
@@ -274,9 +274,66 @@ feedback, I67) is therefore refined:
 - No novelty is claimed. TN identify the correlated instruments themselves. This section only
   writes their diagnosis in the M / P / M-C / I vocabulary.
 
+## 4b. The same split in continuous time (pass of 3 December 2026, second follow-up)
+
+§4a used a discrete model. This section asks whether the placement survives continuous-time
+measurement plus feedback, the form the DP model actually has. That is a small instance of the
+framework's largest named gap, the continuum limit.
+
+**Model.** Two qubits with "mass" operators Z_A, Z_B. Feedback follows Wiseman & Milburn
+(PRL 70, 548 (1993)): a measured operator c, a feedback Hamiltonian I(t)F, and the unconditional
+master equation ρ' = D[c]ρ − i[F, cρ + ρc†] + D[F]ρ.
+
+- **Joint record.** One record of the summed "mass", c = √k (Z_A + Z_B), fed back as
+  F = g (Z_A + Z_B). This is the DP/Tilloy–Diósi structure, where the monitored density at a
+  point carries both masses.
+- **Local records.** Each mass is monitored on its own and its record steers the other mass:
+  c_A = √k Z_A → F_A = g Z_B, and c_B = √k Z_B → F_B = g Z_A. This is the structure of
+  Kafri, Taylor & Milburn (NJP 16, 065020 (2014)).
+
+**Results (exact, `mediator_axioms_exact.py` W1–W5).**
+
+| check | statement | status |
+|---|---|---|
+| W1 | joint: det ρ_AB^{T_B} = −8g²k(g⁴ + 4g²k + k²) t⁴ + O(t⁵), negative for every k, g > 0. Control g = 0 gives 0 | PROVED (symbolic in k, g) |
+| W3 | joint at g² = k, all t: det = −e^{−8t} sin²(4t) [1 + e^{−16t} − 2e^{−8t} cos²(4t)]/32. The bracket equals (1 − e^{−8t})² + 2e^{−8t} sin²(4t) > 0, so A and B are entangled at every t > 0 except t = nπ/4 | PROVED (closed form) |
+| W2 | local: det = (g² − k)²(g⁴ + 6g²k + k²) t⁴ + O(t⁵) ≥ 0 | PROVED (leading order) |
+| W4 | local at g² = k, the only point W2 leaves open, all t: det = (cosh 8t − cos 8t)(cosh 8t + cos 8t − 2) e^{−16t}/64 ≥ 0, since cosh τ + cos τ = 2 Σ τ^{4n}/(4n)! | PROVED (closed form) |
+| W5 | control: each closed form fails against the other model's determinant | control fires |
+
+For local records at general k and g, at all times, the argument is a citation rather than a
+computation. Each Trotter step is a weak local measurement whose record is complete at once
+(I holds), followed by classically controlled local feedback. Each step therefore preserves
+separability by Theorem M, and the set of separable states is closed. This is KTM's result that
+such a channel "cannot create entanglement".
+
+**Reading.** The discrete §4a placement survives the continuum limit in this model. What decides
+the outcome is joint versus local records, not discrete versus continuous time:
+
+- with a joint record plus feedback, A and B entangle immediately for any nonzero feedback;
+- with local records plus the same kind of feedback, they never do;
+- the joint record alone, with g = 0, is the monitoring-only case, separable on average, as the
+  catalog audit §3.1 proves.
+
+None of this physics is new.
+- Feedback from a collective (summed) QND measurement producing deterministic entanglement is
+  feedback spin squeezing: Thomsen, Mancini & Wiseman, PRA 65, 061801 (2002). There, continuous
+  atom-number measurement fed back yields reproducible squeezing.
+- The local-record case is KTM 2014.
+- The DP instance is TN 2025.
+
+A one-search check (OpenAlex, 2024–) did not turn up a paper that connects DP gravitationally
+induced entanglement to feedback spin squeezing explicitly. That connection is noted here, not
+claimed, and a fuller search has not been done.
+
+**Limits.** This is a two-qubit model with commuting diagonal operators and ideal detection
+efficiency. TN's continuum kernel and Gaussian wave packets are not modelled. The g² = k point is
+where the joint model's ZZ rate 2g√k equals its decoherence rate k + g² (AM–GM). That is the
+analogue of the minimal-decoherence condition, which is why both closed forms were taken there.
+
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 15 checks (M1–M8, N1–N5), sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 20 checks (M1–M8, N1–N5, W1–W5), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
 Every claimed zero (M2, M3 at p = ½, M5b, M8) comes with a nonzero control from the same code

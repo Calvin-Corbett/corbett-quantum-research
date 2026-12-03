@@ -58,6 +58,11 @@ the AB marginal is still 2x2, so the same certificate applies.
       entanglement is the resource]
   N5  entangled probes but complete G record after the A step -> separable
       [restoring I kills it: Theorem M]
+  W1-W5 continuous time, Wiseman-Milburn feedback, two qubits: a joint
+      record of Z_A+Z_B plus feedback entangles (leading t^4 coefficient
+      symbolic in k, g; closed form at g^2=k); local records plus cross
+      feedback (Kafri-Taylor-Milburn structure) never do (leading order
+      symbolic; closed form at g^2=k). W5: the closed-form tests can fail.
 """
 import sys
 import sympy as sp
@@ -314,6 +319,94 @@ check("N4", dN4 >= 0, "classically correlated probes + feedback: det = %s "
 dN5 = detAB(run([CN_A, REC, CN_B, REC, FB], rhoN(G_ent)))
 check("N5", dN5 >= 0, "entangled probes, complete G record after the A step "
       "(I restored) + feedback: det = %s (separable, Theorem M)" % dN5)
+
+# ---- W: the same split in continuous time (Wiseman-Milburn feedback) ----
+# Two qubits, S = Z_A + Z_B. Wiseman & Milburn (PRL 70, 548 (1993)) feedback
+# master equation for measured c and feedback Hamiltonian I(t) F:
+#   rho' = D[c] rho - i[F, c rho + rho c^dag] + D[F] rho .
+# JOINT: c = sqrt(k) S, F = g S  (one record of the summed "mass").
+# LOCAL: c_A = sqrt(k) Z_A -> F_A = g Z_B ; c_B = sqrt(k) Z_B -> F_B = g Z_A
+#        (each mass's own record steers the other: the Kafri-Taylor-Milburn
+#        structure). All operators are diagonal, so every term multiplies
+#        rho_xy by a number and the solution is rho_xy(0) exp(t lam_xy).
+t_, k_, g_ = sp.symbols("t k g", positive=True)
+bas = [(0, 0), (0, 1), (1, 0), (1, 1)]
+zz = lambda bit: 1 - 2 * bit
+
+
+def lam_joint(x, y, k, g):
+    sx, sy = zz(x[0]) + zz(x[1]), zz(y[0]) + zz(y[1])
+    return -(k + g ** 2) * (sx - sy) ** 2 / 2 \
+        - sp.I * g * sp.sqrt(k) * (sx * (sx + sy) - (sx + sy) * sy)
+
+
+def lam_local(x, y, k, g):
+    a, b, a2, b2 = zz(x[0]), zz(x[1]), zz(y[0]), zz(y[1])
+    return -(k + g ** 2) * ((a - a2) ** 2 + (b - b2) ** 2) / 2 \
+        - sp.I * g * sp.sqrt(k) * (b * (a + a2) - (a + a2) * b2
+                                   + a * (b + b2) - (b + b2) * a2)
+
+
+def rho_series(lam, k, g, N=5):
+    M = sp.zeros(4, 4)
+    for i, x in enumerate(bas):
+        for j, y in enumerate(bas):
+            L = sp.expand(lam(x, y, k, g))
+            M[i, j] = sp.Rational(1, 4) * sum((t_ * L) ** n / sp.factorial(n) for n in range(N))
+    return M
+
+
+def lead(lam):
+    d = sp.expand(ptranspose_B(rho_series(lam, k_, g_), 2, 2).det())
+    return [sp.factor(d.coeff(t_, n)) for n in range(5)]
+
+
+cj, cl = lead(lam_joint), lead(lam_local)
+check("W1", cj[:4] == [0, 0, 0, 0]
+      and sp.simplify(cj[4] + 8 * g_ ** 2 * k_ * (g_ ** 4 + 4 * g_ ** 2 * k_ + k_ ** 2)) == 0
+      and cj[4].subs(g_, 0) == 0,
+      "joint record + feedback: det = %s t^4 + O(t^5) (< 0 for every g, k > 0; "
+      "control g = 0 -> 0)" % cj[4])
+check("W2", cl[:4] == [0, 0, 0, 0]
+      and sp.simplify(cl[4] - (g_ ** 2 - k_) ** 2 * (g_ ** 4 + 6 * g_ ** 2 * k_ + k_ ** 2)) == 0,
+      "local records + cross feedback: det = %s t^4 + O(t^5) (>= 0; zero only at "
+      "g^2 = k, settled in W4)" % cl[4])
+
+# Closed forms at k = g = 1, exactly: write X = e^t, Y = e^{i t} as
+# independent symbols so each identity is a rational-function identity.
+Xs, Ys = sp.symbols("X Y", positive=True)
+
+
+def rho_XY(lam):
+    M = sp.zeros(4, 4)
+    for i, x in enumerate(bas):
+        for j, y in enumerate(bas):
+            L = sp.expand(lam(x, y, 1, 1))
+            M[i, j] = sp.Rational(1, 4) * Xs ** sp.re(L) * Ys ** sp.im(L)
+    return M
+
+
+cosh8 = (Xs ** 8 + Xs ** -8) / 2
+cos8 = (Ys ** 8 + Ys ** -8) / 2
+dL = ptranspose_B(rho_XY(lam_local), 2, 2).det()
+formL = (cosh8 - cos8) * (cosh8 + cos8 - 2) * Xs ** -16 / 64
+check("W4", sp.simplify(sp.together(dL - formL)) == 0,
+      "local, g^2 = k: det = (cosh 8t - cos 8t)(cosh 8t + cos 8t - 2) e^{-16t}/64 "
+      ">= 0 for all t (cosh+cos = 2 sum tau^{4n}/(4n)!): never entangles")
+dJ = ptranspose_B(rho_XY(lam_joint), 2, 2).det()
+r2 = Xs ** -8                                   # r^2 = e^{-8t}
+sin2 = -(Ys ** 4 - Ys ** -4) ** 2 / 4           # sin^2(4t)
+cos2 = (Ys ** 4 + Ys ** -4) ** 2 / 4            # cos^2(4t)
+formJ = -r2 * sin2 * (1 + r2 ** 2 - 2 * r2 * cos2) / 32
+bracket_gap = sp.simplify((1 + r2 ** 2 - 2 * r2 * cos2) - (1 - r2) ** 2 - 2 * r2 * sin2)
+check("W3", sp.simplify(sp.together(dJ - formJ)) == 0 and bracket_gap == 0,
+      "joint, g^2 = k: det = -e^{-8t} sin^2(4t) [1 + e^{-16t} - 2 e^{-8t} cos^2(4t)]/32, "
+      "bracket = (1-e^{-8t})^2 + 2 e^{-8t} sin^2(4t) > 0: entangled for all t > 0 "
+      "except t = n pi/4")
+check("W5", sp.simplify(sp.together(dJ - formL)) != 0
+      and sp.simplify(sp.together(dL - formJ)) != 0,
+      "control: each closed form fails against the other model's det "
+      "(the identity tests in W3/W4 can fail)")
 
 print()
 allok = all(ok for _, ok in results)
