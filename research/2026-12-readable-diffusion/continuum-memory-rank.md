@@ -1580,3 +1580,22 @@ $$
 Each return completes an excursion into and out of the emitted configuration within one cell, of duration at most $h$. The ancilla at the end of that cell is vacuum on this history, so no emitted flag is left for a passive reader. By contrast the cell-end emission probability through time $T$ is $b_0^2(1-e^{-\gamma T})$ when $T$ is a readout boundary, exactly the probability of a bright-state decay in the usual marked amplitude-damping instrument.
 
 Thus the frozen cell record gives the expected readable emission law while a positive probability of additional microscopic jumps survives every refinement. If the comparison path law records emitted-mode entrances and returns, its TV distance from a law with only accepted decays and no returns is bounded below by the displayed probability. The difference arises from opposite signs of the contributions of the two source amplitudes to one destination; taking the positive part before summing keeps a return flux that is absent from the net bright-state current. Coarse emission convergence and even exact cell-end quantum channels therefore do not establish R1 for those finer Bell events. This example leaves open what extra accessible record or altered configuration basis would be justified in a particular physical selector.
+
+## 89. A well-defined cell-boundary process despite non-tight Bell paths
+
+The interfering-source example of Section 88 has two different path limits depending on the observable and the timing convention. Sample the system configuration at cell boundaries, using the same basis $0,1,d$. Once a sample is in $1$ or in the stable sink $d$, it remains there. On a boundary $t$, the probability of being still in configuration zero is exactly
+$$
+p_0(t)=\frac{(3+e^{-\gamma t/2})^2}{20}.
+$$
+The flux of completed returns into one is $a_{\rm return}(t)$ from Section 88, and its integrated value over a cell is the probability of a cell-boundary transition $0\to1$ in that cell, without conditioning on staying at zero. The net committed emission probability over a cell is the integral of $a_{\rm emit}(t)=\gamma e^{-\gamma t}/10$. These are the only two departures from zero at the boundary, and $-p'_0=a_{\rm return}+a_{\rm emit}$.
+
+Consequently the sampled system configurations agree exactly with the corresponding samples of a time-inhomogeneous three-state chain, initialized with probabilities $(4/5,1/5,0)$ and rates
+$$
+q_{01}(t)=a_{\rm return}(t)/p_0(t),\qquad
+q_{0d}(t)=a_{\rm emit}(t)/p_0(t),
+$$
+with one and $d$ absorbing. The chain's integrated cause-specific probabilities agree cell by cell, since each path has at most one departure from zero in the sampled experiment. Holding the sampled values constant between cells gives weak convergence to that chain in the usual Skorokhod $J_1$ topology: couple the samples using the chain itself, so any genuine single jump is only delayed to the next cell endpoint. The coarse $0\to1$ transition represents a failed emission in the hidden path. It is not part of the frozen ancilla emission record.
+
+The unsampled Bell path of the system configuration is not even tight in that topology as the mesh shrinks. On a return it makes successive transitions $0\to d\to1$ within one cell. Each visit to $d$ lasts positive time almost surely, and that duration is at most $h$. The return probability over any fixed interior time interval is the positive integral of $a_{\rm return}$ over that interval, independent of mesh. On that event there are three distinct consecutive values in a time window tending to zero. For a finite state space with the discrete metric, the $J_1$ tightness oscillation criterion fails: a partition with minimum spacing larger than this window cannot isolate both jumps, so one partition interval still contains a full state change. The lower bound on the probability of such a window stays positive as the mesh tends to zero. Even ignoring the exact timestamps and asking only for weak $J_1$ path convergence therefore gives a different answer for full Bell trajectories than for the cell-boundary observations.
+
+If the only reported mark is the frozen emitted ancilla, the returns are not observed and the reported emission law still converges as in Section 88. The three statements concern the unconditional Bell paths, the hidden system configuration sampled at boundaries, and the actual ancillary emission record. Observing the system's basis by inserting quantum measurements at each cut would be a different intervention and is not used in this comparison.
