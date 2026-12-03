@@ -116,6 +116,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Coherent readout with a moving detector](selector-moving-detector-readout.md) determines which velocity weights a prescribed moving region can read and gives an explicit shared-meter pulse construction.
 
+[The moving detector action threshold](selector-moving-action-threshold.md) shows that $\sqrt{L/R_L}$ total coupling action is necessary for a fixed improvement and sufficient to approach the swept-mode readout to fixed tolerance.
+
 [Optimal speed-limited readout paths](selector-speed-limited-detector.md) gives the exact reachable velocity intervals, when a reversal helps, and the resulting time and error laws.
 
 [Adaptive paths and randomized readout](selector-adaptive-detector-readout.md) proves the optimal label error is unchanged by feedback and certifies a full-instrument improvement from path randomization.
