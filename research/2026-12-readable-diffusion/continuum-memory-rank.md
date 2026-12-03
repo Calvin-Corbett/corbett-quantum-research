@@ -2090,3 +2090,56 @@ The same argument allows independent shared randomness. Now $\mathbb E_{\nu_z}a=
 As a consequence, consider the fresh-window architecture of Section 104 on $n=T/h$ windows through a fixed horizon $T$. Run each window's protocol on its own field modes and public record, with no earlier hidden data used in later windows. Set $\epsilon_j$ to its nondefault-message probability under the designated wrong sector. If $\sum_j\epsilon_j$ is bounded uniformly in $h$, then the shifted-law transfer terms have bounded sum as well, by $\sum_j\sqrt{h\epsilon_j}\le\sqrt{T\sum_j\epsilon_j}$. Jensen's inequality and the union bound give $O(h\log(1/h))$ probability of any exact declaration through $T$. More generally if the expected number of nondefault windows is $o(n)$ under the wrong sector, the probability of any exact declaration still tends to zero. A positive limiting probability in this architecture needs a nonvanishing density of windows with hidden communication.
 
 This identifies a communication resource in the continuum readout from the original field. The positive-rate receivers of Sections 103–105 use an exchange or a hidden message on a nonvanishing fraction of the fine windows. The bound concerns readout from those fresh outgoing windows, including arbitrary local processing within each one. A receiver that retains quantum field data across windows belongs to a different protocol class.
+
+## 107. The sparse-message bound is sharp, and storing the field changes the deadline result
+
+Use the fixed-setting detector and full public side information of Sections 103–106. A rare photon-count message attains the small-window order in Section 106. Storing one temporal mode at each site permits a bounded-message declaration at a fixed later deadline. The bound on the initial rate still applies to a receiver with memory when the field is fresh at time zero.
+
+### A rare photon-count message attains the window bound
+
+In a window of length $h$, Alice sends a nondefault bit only when her compensated hidden mode has photon number
+$$
+n=n(h)=\left\lceil\frac{\log(1/h)}{\log(1/q)}\right\rceil,\qquad q=\lambda^2 .
+$$
+Time is in the fixed units of the detector. Bob uses the opposite-label null-space effects of Section 104 for this value of $n$. He accepts a label only on the nondefault bit. The effects annihilate both wrong-Alice vectors exactly for every $h$, including both Bob values.
+
+To estimate success uniformly as $n$ grows, divide the unnormalized conditional vector $D(b)T_\lambda D(-a)|n\rangle$ by $\sqrt{1-q}\lambda^n$, with $a=\sqrt h\,\ell_A(x)$ and $b=\sqrt h\,\ell_B(x)$. Normal ordering gives the divided vector as
+$$
+v_{x,n}(h)
+= e^{-(a^2+b^2)/2+ab\lambda}\,
+  e^{(b-\lambda a)c^\dagger}e^{(a/\lambda-b)c}|n\rangle ,
+$$
+where $c$ is the lowering operator on Bob's oscillator. For example, moving the number weight through a creation operator contributes $\lambda$, and moving it through a lowering operator contributes $\lambda^{-1}$. The scalar $ab\lambda$ comes from commuting the two middle displacement factors. [Cahill and Glauber on normal ordering](https://doi.org/10.1103/PhysRev.177.1857).
+
+For a linear combination $M=u c^\dagger+v c$ with $|u|+|v|=O(\sqrt h)$, successive applications on $|n\rangle$ give
+$$
+\|M^j|n\rangle\|\le (|u|+|v|)^j\sqrt{(n+j)!/n!}.
+$$
+Since $(n+j)!/n!\le(n+1)^j j!$, the series terms of order two and higher are $O(h(n+1))$ in norm whenever $h(n+1)$ is sufficiently small. Combining the two exponentials above introduces just a scalar of the form $1+O(h)$. Consequently
+$$
+v_{x,n}(h)=|n\rangle+\sqrt h\,\big(x_A A_n+x_B B_n\big)+O(h(n+1)),
+$$
+with uniform constants over the four sectors. Here $A_n,B_n$ are the divided-vector derivatives. The derivative coordinates in the two directions $|n-1\rangle,|n+1\rangle$ are obtained by the invertible map
+$$
+(\ell_A,\ell_B)\longmapsto(\ell_A/\lambda-\ell_B,\ \ell_B-\lambda\ell_A),
+$$
+then multiplying the coordinates by $\sqrt n$ and $\sqrt{n+1}$. Invertibility uses $0<|\lambda|<1$. For $n\ge1$, both $\|B_n\|/\sqrt{n+1}$ and $\operatorname{dist}(A_n,\operatorname{span}\{B_n\})/\sqrt{n+1}$ have positive lower bounds independent of $n$. They also have finite uniform upper bounds.
+
+For each opposite-label span, use one divided vector and the difference of the two divided vectors divided by $\sqrt{h(n+1)}$ as its two basis vectors. The resulting projection differs from the projection onto $\operatorname{span}\{|n\rangle,B_n\}$ by $O(\sqrt{h(n+1)})$ in norm. Indeed the two leading basis vectors are orthogonal with lengths bounded away from zero, while the uniform errors after the division are $O(\sqrt{h(n+1)})$. Subtract the wrong-Alice vector with the matching Bob value before projecting a correct-Alice vector off the opposite-label span. The surviving squared norm is $\Theta(h(n+1))$, uniformly over the four sectors as $h(n+1)\to0$. Restoring the probability factor $(1-q)q^n$ now gives
+$$
+p_{\rm send}(h)=\Theta(q^n),\qquad
+p_{\rm declare}(h)=\Theta\big(h(n+1)q^n\big).
+$$
+Our choice of $n$ gives $qh\le q^n\le h$. Thus $p_{\rm send}(h)=\Theta(h)$ and $p_{\rm declare}(h)=\Theta(h^2\log(1/h))$. This attains the order of the bound of Section 106 at a per-window communication probability of order $h$. Repeating independently in fresh windows with either sector prepared gives a bounded expected number of nondefault messages on a fixed horizon and total declaration probability $\Theta(h\log(1/h))$. The full public CP instrument is preserved by summing the hidden readout outcomes.
+
+### One stored mode per site changes the fixed-deadline result
+
+On a constant-probe interval ending at a prescribed time $T$, the sector dependence of the compensated hidden field lies in the normalized constant temporal mode at each site, as in Section 69. It is possible to retain this mode over many reporting windows with one oscillator of local quantum storage per site. For example, after elapsed time $s$, combine the current register with the normalized constant mode of the next interval of length $h$ by a local two-mode rotation. Retain the output annihilator
+$$
+\frac{\sqrt{s}\,b_{\rm stored}+\sqrt h\,b_{\rm new}}{\sqrt{s+h}} .
+$$
+It is exactly the normalized constant mode of the enlarged interval. The complementary mode is orthogonal. Induction shows that for any subdivision the final retained mode is the same normalized mode of $[0,T]$. Given the public waveform, orthogonal modes factor from this one and are sector independent. Their removal leaves the conditional signal state intact. This uses the temporal-mode description of quantum input and output fields. [Kiilerich and Mølmer](https://arxiv.org/abs/2003.04573).
+
+At $T$ the receivers can compensate the stored modes using the public endpoints and run Section 104 with its fixed photon number one test. For any sufficiently small fixed $T>0$ this gives a strictly positive probability of an error-free mark with at most one additional transmitted bit. This probability depends on the fixed accumulation time and survives arbitrary refinement of the earlier reporting. One could instead use a sector-independent random deadline with support in such a range. A mark is available only upon readout of the accumulated modes after the necessary classical data are received.
+
+The short-time bound of Section 106 nevertheless applies to the entire prefix $[0,t]$ for a receiver starting with sector-independent memory and acting only on the outgoing field. Any causal protocol through $t$ gives a local receiver on the field emitted by $t$, including its private stored modes. The whole prefix again has only one sector-dependent temporal mode per site. The effect of the fixed silent transcript still factors into local effects, since there are no incoming hidden messages along it. Thus the same estimate bounds the probability of a declaration by $t$ in terms of the probability of any nondefault transmission by $t$ in a wrong sector. This applies to finite-round prefix receivers and to causal receivers specified by local instruments with that silent-transcript factorization. If the first transmission is strictly after time zero almost surely, this communication probability tends to zero, and the initial declaration rate is zero even with quantum storage. If the probability of transmission by $t$ is $O(t)$, the prefix declaration probability is $O(t^2\log(1/t))$. The rare-count construction attains this order for a family of fixed deadlines tending to zero. It leaves open whether a single running receiver can attain the order at all short times.
