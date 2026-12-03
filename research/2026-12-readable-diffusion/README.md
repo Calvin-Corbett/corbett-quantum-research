@@ -39,6 +39,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 This is the local realizability range with an abstract shared classical resource. The [Gaussian covariance boundary and its shared-state cost](selector-gaussian-covariance-boundary.md) proves that a fixed normal tensor-product preparation cannot attain the Gaussian endpoint even for one window, bounds the entropy needed below it, and gives a one-squeezed-pair realization of each window below the boundary.
 
+[Approximate Gaussian records](selector-approximate-gaussian-memory.md) gives a shared-memory bound when all four transcript laws are only close in total variation. For Gaussian detector laws the necessary entropy at the boundary matches a squeezed-pair construction to a bounded cost per window.
+
 **Scope of the adaptive extension.** For settings chosen at deterministic grid times as functions of each site's own past transcript, hold the settings fixed until the next grid time and use the fresh increments of the four shared streams on that interval. Conditional on the full past of the source streams and controls, the next increments have the specified joint Gaussian law for the current settings. Concatenation therefore realizes the piecewise-controlled process locally throughout this range. This is an explicit adaptive construction in the classical model. The general quantum selector would need compatible local record instruments across refinements and a controlled continuum limit. A single positive second-moment matrix for bare records does not supply that structure or prove it follows from A0–A5 and readability.
 
 ### References for the moment test
