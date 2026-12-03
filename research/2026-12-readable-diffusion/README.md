@@ -43,6 +43,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The classical register size at fixed accuracy](selector-classical-register-gaussian-boundary.md) gives the sharp leading alphabet cost for arbitrary classical local report laws at the Gaussian boundary. It also gives a dimension bound when one quantum site has a joint measurement for both settings.
 
+[The shared Shannon entropy at fixed error](selector-classical-entropy-at-fixed-error.md) gives the sharp coefficient $(1-4\varepsilon)_+/2$ of $n\log n$ for a discrete classical shared resource. Four cheaper components each use the tolerance of just one setting pair.
+
 **Scope of the adaptive extension.** For settings chosen at deterministic grid times as functions of each site's own past transcript, hold the settings fixed until the next grid time and use the fresh increments of the four shared streams on that interval. Conditional on the full past of the source streams and controls, the next increments have the specified joint Gaussian law for the current settings. Concatenation therefore realizes the piecewise-controlled process locally throughout this range. This is an explicit adaptive construction in the classical model. The general quantum selector would need compatible local record instruments across refinements and a controlled continuum limit. A single positive second-moment matrix for bare records does not supply that structure or prove it follows from A0–A5 and readability.
 
 ### References for the moment test
