@@ -1728,3 +1728,31 @@ uniformly over entry distributions, histories and blocks. Multiplying by the bou
 Each visited block contributes at most $\varepsilon/\kappa$ to the time integral of the decaying entry term. The expected number of block changes is bounded by a constant times $T$ independently of $\varepsilon$, because only the slow generator makes them. Thus the expected integrated discrepancy is $O(\varepsilon)$ at fixed $T$, even with arbitrary initial distribution inside the starting block. The common candidate coupling of Section 94 compares the projected history and the averaged chain up to their first disagreement and proves the claimed TV bound. The two laws use the same initial block distribution. This estimate works on exact continuous times, rather than just on a sampling grid.
 
 For a Bell example, the fast irreducible motion can be a directed cycle within each block, with the slow cross-block edges also chosen so that no fine edge has opposing directions. Starting from full-support probabilities, the time-dependent Hamiltonian construction of Section 93 realizes these finite generators by minimal Bell currents for each fixed $\varepsilon$. If each pair of blocks has at most one slow direction, the averaged coarse chain has no opposing coarse flux and agrees with the minimal process for its resulting block current. If both slow directions persist, averaging removes the history dependence but not the distinction between total crossing traffic and its signed net current. The finite coarse limit also leaves open what a physical reader measures: the fine paths can contain increasing amounts of internal motion even while the projected jump record converges.
+
+## 96. Exact-time Bell convergence for an unbounded oscillator cutoff
+
+A concrete Hamiltonian criterion for the current limit is available for the number basis of one oscillator. Take
+$$
+H(t)=\omega(t)N+f(t)a^\dagger+\overline{f(t)}a
+$$
+with bounded deterministic coefficients and real $\omega$. Let the cutoff model replace the ladder coupling by its compression to levels at most $L$, with the normalized projected initial state. The diagonal term can be removed by its time-dependent phase without changing occupations; the remaining coefficients are still bounded multiples of the two one-level shifts. The following estimates apply in that interaction picture, and the currents are invariant under that diagonal basis phase applied to state and Hamiltonian together.
+
+For inputs with bounded second number moment, the estimate in Section 79 specialized to unitary dynamics gives a common second-moment bound for all cutoffs. Compare cutoff $L$ to a larger one using the unitary variation-of-constants identity and the common support embedding. The squared norm of the difference Hamiltonian applied to the larger solution is bounded by $C\langle (N+1)\mathbf1_{\{N\ge L-1\}}\rangle=O(L^{-1})$. The initial projection error tends to zero at least as fast under the same moment bound. Therefore the wavefunctions are Cauchy in uniform Hilbert norm with rate $O(L^{-1/2})$. The argument uses the cutoff-edge bound on the state, rather than operator-norm convergence of the Hamiltonians.
+
+There is a corresponding direct estimate on the signed currents
+$$
+J_{ji}=2\operatorname{Im}\big(\overline{\psi_j}H_{ji}\psi_i\big).
+$$
+They vanish off the neighboring edges in the number basis. On edges common to two cutoffs, expand the product difference into a wavefunction difference at one endpoint times the other amplitude. The adjacency coefficients are bounded by $C\sqrt{i+1}$ up to the one-level shift. Cauchy–Schwarz over the neighboring indices bounds the sum of those edge errors by
+$$
+C\big(\|(N+1)^{1/2}\psi\|+\|(N+1)^{1/2}\psi'\|\big)\|\psi-\psi'\|.
+$$
+The omitted edges satisfy the same estimate with an endpoint amplitude restricted to levels at least $L-1$ and contribute $O(L^{-1/2})$ under a first-moment bound. Thus the summed time-integrated current error is $O(L^{-1/2})$. The limiting occupations satisfy the balance equation by taking limits in its integrated finite-cutoff form. The finite integrated flux then gives a nonexplosive equivariant limit process by Section 84.
+
+The occupation term of the coupling in Section 83 also has a quantitative estimate at nodes. If $x=|\psi_i|$, $y=|\psi_i'|$, the elementary bound
+$$
+x\,\min\{1,|y^2-x^2|/x^2\}\le3|x-y|
+$$
+holds with zero left side at $x=0$, by splitting into $y\le2x$ and $y>2x$. Since the outgoing flux is bounded by $2|H_{ji}||\psi_i||\psi_j|$, the coupled occupation term is bounded after summing neighboring edges by the same weighted Cauchy–Schwarz estimate above. The initial configuration mismatch is also controlled by the wavefunction norm. Consequently, for a bounded second moment the **exact-timestamp Bell path TV error** is $O(L^{-1/2})$, even though there is no uniform occupation floor on the infinite ladder.
+
+One can relax the input bound to a fixed mean number $E$. For that estimate compare an input to its projection onto an intermediate range $M$ using the same current and occupation inequalities at a fixed Hamiltonian cutoff: the path error is $O_E(M^{-1/2})$ by unitary preservation of the wavefunction distance and the uniform first-moment drive bound. The projected input has second moment $O_E(M+1)$; in the unitary cutoff estimate its Hamiltonian tail gives an error $O_E(\sqrt{(M+1)/L})$. Choosing $M$ of order $\sqrt L$ gives $O_E(L^{-1/4})$ on the mean-energy ball. These rates concern the Bell configuration path of the oscillator Hamiltonian, not a claim that its number jumps have an R1 reader in the underlying quantum experiment. They supply a controlled instance of the current convergence required by PR #16 without deriving it for general field interactions.
