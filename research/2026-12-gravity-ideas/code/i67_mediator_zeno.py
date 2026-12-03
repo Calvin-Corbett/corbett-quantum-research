@@ -208,5 +208,46 @@ print("C7  disjoint transitions, ||[H_AG,H_BG]|| = %.2f: max neg gamma=0 %.4f, 6
       % (noncomm, m3[0.0], m3[64.0], m3[256.0]))
 ok &= noncomm > 1 and m3[0.0] > 0.05 and m3[64.0] < 1e-9 and m3[256.0] < 1e-9
 
+# C8/C9  Finite monitoring rates are model-dependent (Proposition Z is a limit statement).
+def minpt3(rho):
+    r = rho.reshape(2, 3, 2, 2, 3, 2)
+    rab = np.einsum("agbcgd->abcd", r).reshape(4, 4)
+    pt = rab.reshape(2, 2, 2, 2).transpose(0, 3, 2, 1).reshape(4, 4)
+    return np.linalg.eigvalsh((pt + pt.conj().T) / 2)[0]
+
+
+def minpt2(r8):
+    r = r8.reshape(2, 2, 2, 2, 2, 2)
+    rab = np.einsum("agbcgd->abcd", r).reshape(4, 4)
+    pt = rab.reshape(2, 2, 2, 2).transpose(0, 3, 2, 1).reshape(4, 4)
+    return np.linalg.eigvalsh((pt + pt.conj().T) / 2)[0]
+
+
+def worst(Lsup, v0, fn, dim, grids):
+    v, w = v0.copy(), 1.0
+    for T, n in grids:
+        Pm = expm(Lsup * T / n)
+        for _ in range(n):
+            v = Pm @ v
+            w = min(w, fn(v.reshape(dim, dim)))
+    return w
+
+
+# C8 qutrit disjoint transitions: entangled at gamma = 0.30, never (incl. early times) at 0.40
+grids3 = [(0.5, 5000), (2.0, 4000), (120.0, 12000)]
+w30 = worst(liou(H3, [np.sqrt(0.30) * k3(I, np.diag(v).astype(complex), I)
+                      for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])]), rho3.reshape(-1), minpt3, 12, grids3)
+w40 = worst(liou(H3, [np.sqrt(0.40) * k3(I, np.diag(v).astype(complex), I)
+                      for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])]), rho3.reshape(-1), minpt3, 12, grids3)
+print("C8  qutrit disjoint: min PT eigenvalue gamma=0.30: %.2e ; gamma=0.40: %.2e  (threshold ~0.380)"
+      % (w30, w40))
+ok &= w30 < -1e-3 and w40 > -1e-12
+# C9 qubit, Z records (no shared transition; A's coupling diagonal): early-time transient
+#    entanglement persists at gamma = 64, although the Zeno limit is separable (Prop. Z)
+w64 = worst(liou(H, [np.sqrt(64.0 / 2) * k(I, Z, I)]), rho0.reshape(-1), minpt2, 8,
+            [(2.0, 4000), (512.0, 20000)])
+print("C9  qubit Z records gamma=64: min PT eigenvalue %.2e (< 0: transient entanglement)" % w64)
+ok &= w64 < -1e-12
+
 print("i67_mediator_zeno:", "ALL PASS" if ok else "FAILURES")
 sys.exit(0 if ok else 1)

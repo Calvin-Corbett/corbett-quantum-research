@@ -62,6 +62,8 @@ which named this as the single best next step. Checks:
      projection.
    - Proposition Z gives a sufficient condition in the strong-monitoring limit: no G-transition
      driven by both A and B. It is proved modulo the cited Zeno-limit theorem.
+   - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
+     the other entangles transiently at every rate tested (WITNESS).
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -571,6 +573,22 @@ dimensions), together with closedness of that set, carries this over to the sum.
 
 This is the continuum counterpart of "complete records after every step". In the
 strong-monitoring limit, a G jump may be caused by A or by B, but never by both together.
+
+**Finite monitoring rates are model-dependent** (WITNESS, float; C8, C9). Proposition Z is a
+statement about the limit γ → ∞ only.
+
+- *Qutrit, disjoint transitions:* a finite threshold, γ_c ≈ 0.380 g (by bisection). Below it,
+  A and B entangle (minimum partial-transpose eigenvalue −1.4 × 10⁻² at γ = 0.30). Above it they
+  never do, including at early times: the minimum stays above −2 × 10⁻¹⁶, numerical zero, at
+  γ = 0.38, 0.4, 1, 4, 16 and 64.
+- *Qubit, Z records* (also no shared transition; A's coupling is diagonal in the record basis):
+  no threshold up to γ = 64. A transient entanglement appears at early times, t ≲ 1/γ, before the
+  monitoring takes hold; the minimum eigenvalue at γ = 64 is −1.65 × 10⁻⁷. It vanishes only in
+  the limit.
+
+An early run of the threshold search skipped the first ten time steps and wrongly reported a
+threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit
+threshold survived the same re-check.
 
 **What this says about the continuum limit of M.** For simultaneous couplings, "G is monitored
 completely and arbitrarily fast" does **not** imply separability. A continuum version of Theorem

@@ -12,4 +12,6 @@ C6  X records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.9e-
 C6  Y records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.4e-16
 C6  Z records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 2.0e-16
 C7  disjoint transitions, ||[H_AG,H_BG]|| = 2.83: max neg gamma=0 0.0953, 64 0.0e+00, 256 0.0e+00
+C8  qutrit disjoint: min PT eigenvalue gamma=0.30: -1.45e-02 ; gamma=0.40: -1.27e-16  (threshold ~0.380)
+C9  qubit Z records gamma=64: min PT eigenvalue -1.65e-07 (< 0: transient entanglement)
 i67_mediator_zeno: ALL PASS
