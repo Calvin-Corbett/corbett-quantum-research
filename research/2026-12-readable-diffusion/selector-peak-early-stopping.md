@@ -1,6 +1,6 @@
 # Early stopping under a peak coupling limit
 
-A detector can use the time saved by ending a sweep early to prepare a better quantum readout. With the deadline of the fastest full sweep and peak $G/\sqrt{LR_L}$, a randomized stopping construction improves the full error from order $G^{-1}$ to at most order $G^{-4/3}(\log G)^{2/3}$. A lower bound of order $G^{-4/3}$ holds for monotone stopping policies with classical trajectory feedback. The logarithmic gap remains open.
+A detector can use the time saved by ending a sweep early to prepare a better quantum readout. At the fastest full-sweep deadline and peak $G/\sqrt{LR_L}$, the optimal full error has order $G^{-4/3}$. A randomized stopping schedule attains it, and the lower bound allows classical trajectory feedback. With extra normalized time $\sigma$ the optimal order is $G^{-2}/\sqrt{\sigma+G^{-4/3}}$ for bounded small $\sigma$.
 
 Use the [peak-limited physical sweep model](selector-peak-sweep-time-tradeoff.md) on a positive regular ray band $[x,y]\subset(0,1)$, in units of the detector speed cap. The occupied packet is wholly in the band, with comparable regular bin weights and velocity density bounded above and below. The target is the full marked readout of the vacuum and occupied codewords. Use a monotone ray, with observation ending by $T_{\rm f}+\sigma$ in normalized age $T$, where $T_{\rm f}=1/(1-y)$ and $0\le\sigma\le\sigma_0$ is extra time in packet ages for a fixed sufficiently small $\sigma_0$. Different histories may stop at different rays and times. Freely propagate early outputs to the common horizon for comparison. Take the large-age limit at fixed $G,\sigma$ before comparing rates for large $G$.
 
@@ -39,26 +39,36 @@ In particular $\Delta\gtrsim G^{-2}/\sqrt{\sigma+G^{-4/3}}$. For $\sigma\gtrsim 
 
 ## A randomized early-stop construction
 
-Let $r=C_1G^{-2}$ be a reserve weight with the constant large enough for fast relay rotations at this peak. Choose a terminal layer of width $\delta$ near $y$ and put $d_0=\delta^2$. Sample a terminal shortfall $d_i\in[d_0,\delta]$ before readout. Use a finite dyadic grid with reach probability $t(d)=\Pr(d_i\le d)\asymp\sqrt{d/\delta}$ for $d_0\le d\le\delta$. This follows by clipping and rounding down the distribution with that cumulative probability. The path stops at $y-d_i$. Its forward travel saves order $d_i L$ of time relative to $T_{\rm f}$.
+Let $r=C_1G^{-2}$ be a reserve weight large enough for relay rotations in fast windows. Set the terminal layer width $\delta=r^{2/3}$, the smallest terminal shortfall $d_0=\delta^2$, and the probability $p_0=r/\delta=\sqrt\delta$. Choose the longest sweep with probability at least $p_0$. Distribute the remaining probability using the cumulative law $(d/\delta)^{3/4}$, clipped and rounded down to dyadic stops $d_i\in[d_0,\delta]$. Thus the reach probability in the terminal layer is
+$$
+t(d)=\Pr(d_i\le d)\asymp p_0+(d/\delta)^{3/4}.
+$$
+All stop choices are sampled before readout. The path ending at $y-d_i$ saves order $d_iL$ on the fastest full traversal.
 
-Use this saved time for the initial ramp of the [ramped reserve](selector-peak-sweep-time-tradeoff.md#hold-only-while-charging-and-discharging-the-reserve) if $d_i\ge C r$. Build weight $r$ and keep it in the slot. This distorts the early occupied output vector by at most $C r/\sqrt{d_i}$. If $d_i<C r$, use the [weak initial gather](selector-peak-limited-sweep.md#build-a-small-reserve-with-bounded-angles) in fast windows instead. It gives a reserve comparable to $r$ and early output distortion at most $C\sqrt r$. The ramp width is a sufficiently small constant times $d_i$, so its ray holds fit the saved time. The mean early vector error over both regimes is at most
+Use this saved time for the initial ramp of the [ramped reserve](selector-peak-sweep-time-tradeoff.md#hold-only-while-charging-and-discharging-the-reserve) if $d_i\ge Cr$. Build weight $r$ and keep it in the slot. This changes the early occupied output vector by at most $C r/\sqrt{d_i}$. If $d_i<Cr$, use the [weak initial gather](selector-peak-limited-sweep.md#build-a-small-reserve-with-bounded-angles) in fast windows, with comparable stored weight and early output error at most $C\sqrt r$. The ramp width is a sufficiently small constant times $d_i$, so the ray holds fit the saved time. The longest-sweep probability contributes $O(p_0\sqrt r)$ to the mean early error. The power-law part has probability $O((r/\delta)^{3/4})$ below $Cr$ and gives an integral of $r d^{-1/2} \,d[(d/\delta)^{3/4}]$ above $Cr$. Thus the mean early vector error is at most
 $$
-C\frac r{\sqrt\delta}\bigl[1+\log(\delta/r)\bigr].
+C\left(p_0\sqrt r+\frac{r}{\sqrt\delta}\right)=O(\delta).
 $$
 
-For a terminal-layer bin at deficit $d=y-v$ with $d_0\le d\le\delta$, emit relative amplitudes $-(1-t)/t$ for mark zero and $1/t$ for mark one when the chosen path visits it. A missed bin carries its original amplitude with mark zero, like vacuum. Thus the mean mark-zero amplitude cancels and the mean mark-one amplitude equals the input amplitude on this layer. For path $i$ let $B_i$ be the extra excitation weight needed for the amplified tail outputs. Then
+For a terminal-layer bin at deficit $d=y-v$ with $d_0\le d\le\delta$, emit relative amplitudes $-(1-t)/t$ for mark zero and $1/t$ for mark one on paths that reach it. A missed bin carries its original amplitude with mark zero, like vacuum. This cancels the mean mark-zero amplitude and reproduces the input mean mark-one amplitude. For path $i$ let $B_i$ be the extra excitation weight for the amplified tail outputs. Their squared amplitudes exceed the input squared amplitude by $2(1-t)/t^2$. Therefore
 $$
-B_i\lesssim \delta\log(\delta/d_i),\qquad
-\overline B=2\int_{d_0}^{\delta}(1/t-1)\,d\mu\lesssim\delta .
+B_i\lesssim \int_{d_0}^\delta \frac{dd}{[p_0+(d/\delta)^{3/4}]^2}
+ \lesssim \delta p_0^{-2/3},
+ \qquad
+ \overline B=2\int_{d_0}^\delta(1/t-1)\,d\mu\lesssim \delta .
 $$
-The second identity is the mean of the excess squared amplitudes of both marks over the original weight on visited bins. In addition give path $i$ a reserve floor $g_i=C_2r/t(d_i)^2$ through its terminal layer, interpreting the value at a grid boundary as the first reachable-cell probability. Its mean is at most $C r/\sqrt\delta$. Both $B_i$ and $g_i$ tend uniformly to zero for the choice of $\delta$ below.
+For the per-path bound, split the integral at $\delta p_0^{4/3}$. Both terms are finite and the pathwise cost tends to zero.
 
-Bank $B_i+g_i$ into the slot by slightly reducing the marker-one output amplitude on a fixed regular bulk interval before the terminal layer. The resulting mean vector change is $O(\overline B+\overline g)$. The slot is already nonempty, so these bank rotations fit the fast pulse windows. On the tail the incoming and desired outgoing amplitudes are at most a fixed multiple of $1/(\sqrt n\,t(d_i))$, and the reserved amplitude is at least $\sqrt{g_i}$. Gathering and emitting therefore uses angles at most a fixed multiple of $G/\sqrt n$ after choosing the reserve constants, as in the [finite-duration pulse construction](selector-peak-limited-sweep.md#make-the-interaction-picture-rotation-over-a-finite-window). Keep the floor in the apparatus at the end and include its charged state in mark one. Its mean loss probability is $O(r+\overline g)$. Fixed grid and pulse errors vanish in the large-age limit; regular bin weights allow the cutoff margins to shrink afterward.
-
-The mark-zero occupied weight is $O(\delta+r)$. The part of the mean mark-zero amplitude from depths below $d_0$ has norm $O(\sqrt{d_0})=O(\delta)$, and the mean on the rest of the terminal layer cancels. The mean mark-one vector differs from the desired packet by the early, donor and common-tail errors. Its output covariance and the slot loss together have trace bounded by one minus the squared norm of the mean mark-one vector. The [marked-output estimate with references](selector-sharp-band-speed-rate.md#storage-and-error-estimates) then gives full half-diamond error
+Let $t_i=\Pr(d_\ell\le d_i)$ be the cumulative weight through stop $i$ in increasing order of shortfall. Give path $i$ a reserve floor $g_i=C_2 r/t_i^2$ through its terminal layer. Its maximum is at most $C r/p_0^2$, which tends to zero. For its mean, put $t_{-1}=0$ with the deepest stop indexed by zero. The contribution at zero is $C_2r/t_0$. Each later term uses the exact probability $t_i-t_{i-1}$ and satisfies
 $$
-O\left(\delta+\frac r{\sqrt\delta}\,[1+\log(\delta/r)]\right).
+\frac{t_i-t_{i-1}}{t_i^2}\le\frac1{t_{i-1}}-\frac1{t_i}.
 $$
-Take $\delta=(r\log(1/r))^{2/3}$ for large $G$. The allowed deadline is $T_{\rm f}$ and the error is $O(G^{-4/3}(\log G)^{2/3})$. This construction uses a predetermined random stop, while the lower bound covers intermediate trajectory feedback.
+Hence $\overline g\le C r/p_0=O(\delta)$. The added probability at the deepest stop raises the reach probability of the farthest bins. It bounds the average reserve cost while contributing only $O(p_0\sqrt r)$ to the early error.
 
-Standalone checks verified the dyadic tail-amplitude cancellation, mean borrowed weight and reserve costs across peak multiples from 256 to 65,536. Separate record-conditioned tests checked the missed-tail projection inequality.
+Bank $B_i+g_i$ into the slot by slightly reducing the marker-one amplitude on a fixed regular bulk interval before the terminal layer. The change in the mean vector is $O(\overline B+\overline g)$. The slot already has weight comparable to $r$ during this bulk interval, so these rotations fit the fast pulse windows. On the tail the incoming and desired outgoing amplitudes are at most a constant times $1/(\sqrt n\,t_i)$, and the slot amplitude is at least $\sqrt{g_i}$. Gathering and emitting therefore uses angles of order at most $G/\sqrt n$, with constants chosen to fit the peak using the [finite-duration pulses](selector-peak-limited-sweep.md#make-the-interaction-picture-rotation-over-a-finite-window). Keep the floor in the apparatus at the end and include its charged state in mark one. The average loss probability is $O(r+\overline g)=O(\delta)$. Fixed grid and pulse errors vanish at large age, and regular bin weights allow the cutoff margins to shrink afterward.
+
+The mark-zero occupied weight is $O(\delta+r)$. The mean mark-zero vector has norm $O(\delta)$ from the early part and the common exterior below $d_0$, since the rest of its terminal-layer contribution cancels. The mean mark-one vector differs from the input by order at most $\delta$, counting the early, donor and common-tail errors. The mark-one covariance and the charge retained in the apparatus together have trace at most one minus the squared norm of this mean vector. The [marked-output estimate with references](selector-sharp-band-speed-rate.md#storage-and-error-estimates) gives $O(\delta)=O(G^{-4/3})$ full half-diamond error at deadline $T_{\rm f}$.
+
+Combining this schedule with the [completed-sweep upper bound at positive extra time](selector-peak-sweep-time-tradeoff.md) gives upper order $G^{-2}/\sqrt{\sigma+G^{-4/3}}$. This matches the adaptive lower bound above.
+
+Standalone checks verified the dyadic tail-amplitude cancellation, pathwise donor bound and mean reserve cost for peak multiples from 256 to 1,048,576. The coefficient of the mean reserve weight after dividing by $\delta$ stayed below two in those checks.
