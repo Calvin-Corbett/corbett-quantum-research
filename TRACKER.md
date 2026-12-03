@@ -175,3 +175,9 @@ One row per check. Date it, name the file and the claim, name the checker,
 give the result, and say what happened — including the dead ends. A
 "could-not-source" row is a result, not a failure; it is what stops the next
 pass from inventing the same citation.
+
+## 3 December 2026 — Codex continuum pass
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | [Passive records in a classical diffusion](research/2026-12-readable-diffusion/README.md) | Codex | verified | Analytic check of local Brownian path laws, passive reads, and endpoint CHSH 4 in the degenerate case. Independent noise gives CHSH 0. The Gaussian angle calculation also gives strictly positive definite cases above the quantum bound. Ketterer et al. verified against the APS abstract for Gaussian no-signalling prior art. Quantum selector extension and exact priority remain open. |
