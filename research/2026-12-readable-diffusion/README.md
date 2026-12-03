@@ -146,6 +146,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A finite-radius detector with feedback](selector-finite-radius-feedback.md) transfers this threshold to a free spatial Schrödinger bath when the radius grows faster than $L^{3/4}$ and remains sublinear in the packet age. The comparison is uniform over feedback trees and includes grazing and returning paths.
 
+[Smaller detectors and contact time](selector-contact-time-ray-comparison.md) transfer the threshold for radii above $L^{1/2}$ when unusually long contact is confined to a small velocity set. This includes prescribed paths with waits or returns and feedback policies with a controlled family of trajectories.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
