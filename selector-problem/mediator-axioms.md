@@ -606,6 +606,16 @@ det ρ_AB^{T_B} = −3.083 × 10⁻⁶. A rigorous bound on the remainder moves 
 γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The upper side (no
 entanglement at any time for γ ≳ 0.380) is still the floating-point result C8.
 
+*Attempted upper side, a dead end recorded.* Z_A and Z_B are conserved, so ρ_AB = I/4 + E, and
+‖E‖_F < 1/4 would certify separability. Each coherence is the trace of a 9 × 9 G-sector block
+whose Frobenius norm never increases (the Hamiltonian part is anti-Hermitian, the dephasing
+part ≤ 0). But the resulting bound does not fall below 1/4: it plateaus at exactly
+1/(2√3) ≈ 0.2887, at γ = 1 and γ = 4 and for t up to 200, because some block components are
+conserved. The true margin is comfortable (minimum partial-transpose eigenvalue ≥ 0.16 for
+t ≥ 2 at γ = 1), so a proof would need the exact spectral decomposition of the block generators
+(conserved part plus decay rates) together with interval enclosures on the middle window. Not
+done.
+
 An early run of the threshold search skipped the first ten time steps and wrongly reported a
 threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit
 threshold survived the same re-check.
