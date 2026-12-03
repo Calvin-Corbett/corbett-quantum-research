@@ -2845,3 +2845,56 @@ $$
 which is nonzero for every positive critical optical loss in either arm. Thus the averaged optimal block cannot meet the two within-pair equalities. Attainment of the robust optimum makes the gap strict.
 
 For example, at $r=0.48$ take $\lambda=-r/(1+\sqrt{1-r^2})$, $u=(r+\lambda,-1-r\lambda)$ and $v=(-1-r\lambda,r+\lambda)$. With loss coefficients $(\gamma_A,\gamma_B)=(0.4,0)$ the averaged value is about $0.01016716$ and the robust value is $0.01019427$, attained by the measurement that cancels Bob's response. For $(0,0.6)$ the averaged value is about $0.00095861$, the robust value is $0.00097325$, and the upper bound from canceling Bob's response is $0.00101834$. The two examples differ in whether the exact worst-case receiver benefits from retaining some sensitivity to Bob's value.
+
+## 122. Local number readout attains the optimal error ratio at positive throughput
+
+Sections 120–121 find the optimal averaged and worst-case false-to-correct ratios at critical optical loss with a joint hidden-field receiver. Both optima admit a rank-one matrix in the vacuum and one-photon rate problem. For the same fixed setting pair, either ratio is attainable at a positive declaration rate by local measurements and **one additional bit** per window. This receiver uses the full public compensation of Section 104 at both sites. The absolute rates are rescaled by the probability and overlap costs of the local readout.
+
+### A local product effect realizes any rank-one rate direction
+
+Let $S$ be the two-mode squeeze with $S|0,0\rangle=|\Psi_\lambda\rangle$. Use the original undisplaced hidden-field coordinates after removing the common public offset, with the appropriate attenuation of that offset on each received arm. Put $q=\lambda^2>0$ and abbreviate
+$$
+\Omega=|\Psi_\lambda\rangle,\qquad
+e_A=S|1,0\rangle,\qquad e_B=S|0,1\rangle.
+$$
+The two physical one-photon tangent vectors may be written $e_A=\sqrt{1-q}\,a^\dagger\Omega$ and $e_B=\sqrt{1-q}\,b^\dagger\Omega$. This follows from the two-mode squeezing identities or directly from the geometric Schmidt coefficients. Projecting Alice's mode onto number $n$ gives the following three Bob vectors:
+$$
+\begin{aligned}
+\langle n|\Omega\rangle&=c_n|n\rangle,\qquad c_n=\sqrt{1-q}\,\lambda^n,\\
+\langle n|e_A\rangle&=a_n|n-1\rangle,\qquad a_n=(1-q)\sqrt n\,\lambda^{n-1},\\
+\langle n|e_B\rangle&=b_n|n+1\rangle,\qquad b_n=(1-q)\sqrt{n+1}\,\lambda^n .
+\end{aligned}
+$$
+The absent term in the second line at $n=0$ is zero. Conditioning one mode of a two-mode Gaussian pair by photon number is a standard quantum measurement operation. [Korolev et al.](https://arxiv.org/abs/2312.14643).
+
+Take a rank-one direction $\zeta=(z_0,w_A,w_B)$ for the rate matrix of Section 120 and normalize $\|w\|=1$, where $w=(w_A,w_B)$. A common positive scaling of the rate matrix leaves its error ratio unchanged. Use $n=1$ for Alice's success bit. For a particular $n\ge1$, define
+$$
+\kappa_n(w)=\left(\frac{|w_A|^2}{|a_n|^2}+\frac{|w_B|^2}{|b_n|^2}\right)^{-1}.
+$$
+Bob's tentative event is projection onto the normalized version of
+$$
+g_{n,h}=\sqrt{\kappa_n}\left(
+      \frac{w_A}{a_n}|n-1\rangle
+      +\sqrt h\,\frac{z_0}{c_n}|n\rangle
+      +\frac{w_B}{b_n}|n+1\rangle\right).
+$$
+The leading vector has unit norm. For the joint product vector $|n\rangle_A\otimes g_{n,h}$, its three coordinates along $\Omega,e_A,e_B$, with the first divided by $\sqrt h$, tend to $\sqrt{\kappa_n}\,(z_0,w_A,w_B)$. Hence the rescaled compression of the product effect to the rate space tends to $\kappa_n\zeta\zeta^*$. Bob accepts only when Alice's flag reports her number-$1$ outcome. His measurement choice is fixed before her bit arrives.
+
+At critical loss, the displacement term and the one-photon background of Section 120 therefore appear with exactly the same scale $\kappa_1$ on **every** sector. The same holds for the off-diagonal coefficients of each marked CP map, using the normalized cross-block formula there. Thus when $\zeta$ is chosen as a rank-one optimum from Section 120 or 121, the local receiver attains that optimal ratio with finite positive correct rates. The joint POVM bound already applies to this local receiver, which proves equality of the attainable ratio for this objective. Bob can offer two tentative labels by using two such positive effects with weights summing to at most one, accepting either only with the same Alice flag. Both label-specific ratios then remain unchanged. This construction leaves the public instrument fixed when the additional outcomes are discarded.
+
+### Throughput along the same rank-one direction with full photon number
+
+Allow Alice to transmit the full count $n$, and use the corresponding Bob projection above. If $w_A=0$, the $n=0$ branch is also available with $\kappa_0=|b_0|^2$. If $w_A\ne0$, omit it. Any finite set of these branches gives the limiting rate matrix
+$$
+\left(\sum_{n\ {\rm used}}\kappa_n(w)\right)\zeta\zeta^* .
+$$
+Unbounded-count messaging is unnecessary for approaching the sum: use a finite set of counts with all other outcomes reported inconclusive. Each count gives positive throughput for $n\ge1$ and neither changes the optimal ratio nor requires a collective measurement.
+
+The sum over all counts is the maximal scale of this particular rank-one matrix within the architecture that measures Alice's photon number and lets Bob choose an effect for each count. To see the branch bound, compress Bob's effect at a fixed $n$ along $|n-1\rangle,|n+1\rangle$. Its contribution to the one-photon block is at most $\operatorname{diag}(|a_n|^2,|b_n|^2)$ since an effect is bounded by identity. If the total limiting rate matrix is rank one in direction $\zeta$, positivity makes each branch's limiting matrix proportional to $\zeta\zeta^*$. Its scalar is then bounded by $\kappa_n(w)$ by the one-photon block inequality. For the omitted $n=0$ branch that inequality forces the scalar to vanish when $w_A\ne0$. To justify summing the upper bounds, the tail one-photon blocks are dominated by the two geometrically decaying sequences $|a_n|^2,|b_n|^2$, independent of the effects. The mean vacuum entry is bounded by the finite-rate hypothesis of Section 120. Cauchy–Schwarz forces any residual tail matrix with vanishing one-photon block to be supported on the vacuum entry alone. Such a residual cannot contribute to a nonzero rank-one direction with $w\ne0$.
+
+For $\|w\|=1$ the sum of the scales is at most one, because
+$$
+\kappa_n(w)\le |w_A|^2|a_n|^2+|w_B|^2|b_n|^2,\qquad
+\sum_n|a_n|^2=\sum_n|b_n|^2=1 .
+$$
+It equals one for either coordinate direction and is strictly smaller for directions with both components nonzero. For a mixed direction, already the omitted $n=0$ term has positive weight in the upper bound. Thus photon counting can realize the optimal ratio while leaving a quantitative penalty in the rate scale. This scale result concerns photon-number conditioning and the specified rank-one direction. Optimization over other local measurements remains separate.
