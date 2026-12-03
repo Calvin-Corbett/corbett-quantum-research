@@ -8,3 +8,9 @@ eps (memory) | R2 violation | Bell mismatch, no copy | Bell mismatch, copy-and-f
 small-eps scaling of R2 violation: ~ eps^0.99
 small-eps scaling of Bell mismatch: ~ eps^0.98
 dt check at eps=0 (must shrink with dt): dt=1e-03: 2.2e-04, dt=5e-04: 1.1e-04
+
+Delayed reading: R1 read after the memory window (no copy step)
+eps (memory) | R2 violation | Bell mismatch, no copy
+  0.00       | 9.3e-15      | 1.1e-04
+  0.20       | 8.6e-15      | 1.0e-04
+  0.80       | 2.6e-15      | 1.2e-04

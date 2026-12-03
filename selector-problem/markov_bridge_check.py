@@ -33,3 +33,19 @@ for name, col in (("R2 violation", 1), ("Bell mismatch", 2)):
     y = np.array([r[col] for r in rows[1:4]]); s = np.polyfit(np.log(e[:3]), np.log(y), 1)[0]
     print(f"small-eps scaling of {name}: ~ eps^{s:.2f}")
 print("dt check at eps=0 (must shrink with dt):", ", ".join(f"dt={d:.0e}: {trial(0.0, d)[1]:.1e}" for d in (1e-3, 5e-4)))
+
+# ---------- Part 2: delayed reading (after Diosi's erratum, arXiv:0710.5489) ----------
+# Same model, but R1's record is taken AFTER the memory window ends instead of at write time.
+# Prediction: once nothing touches R1 any more, reading it is non-disturbing and the uncopied Bell
+# representation works, at every eps. Control: the write-time rows above, which fail for eps > 0.
+def trial_delayed(eps, dt):
+    W = [(free(n) + write(0, 1, n), 1.0, None), (free(n) + eps * two(X, 0, X, 1, n), 0.7, 1),
+         (free(n) + write(0, 2, n), 1.0, 2), (free(n), 0.7, None), (free(n) + write(0, 3, n), 1.0, 3)]
+    r = run(n, regs, W, psi0, dt=dt)
+    rho = sum(r['branches'].values()); bitsall = np.array(list(product([0, 1], repeat=n))); fin = np.zeros(8)
+    for st in range(2 ** n): fin[int("".join(map(str, bitsall[st][regs])), 2)] += rho[st, st].real
+    return np.abs(fin - r['unread']).max(), np.abs(r['bell'] - r['read']).max()
+print("\nDelayed reading: R1 read after the memory window (no copy step)")
+print("eps (memory) | R2 violation | Bell mismatch, no copy")
+for eps in [0.0, 0.2, 0.8]:
+    a, b = trial_delayed(eps, 5e-4); print(f"  {eps:4.2f}       | {a:.1e}      | {b:.1e}")
