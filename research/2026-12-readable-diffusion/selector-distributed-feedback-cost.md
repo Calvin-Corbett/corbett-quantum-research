@@ -1,6 +1,6 @@
 # One-way and two-way feedback for an exact distributed reader
 
-The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. With messages in both directions, an exact reader can use less than one ebit when the excitation has unequal weights. If the first receiver can already read the mark before replying, the exact cost is the entanglement of the excitation itself. The distinction holds for the full marked instrument, including its action on states entangled with an external reference. With arbitrary early interaction, the read-and-restore cost is still optimal to leading order for a vanishing excitation tail.
+The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. An [explicit interactive reader](selector-interactive-reader.md) uses a pair with Schmidt weights $(2/3,1/3)$ at any cut, including a balanced split. If the first receiver can already read the mark before replying, the exact cost is the entanglement of the excitation itself. The distinction holds for the full marked instrument, including its action on states entangled with an external reference. With arbitrary early interaction, the read-and-restore cost is still optimal to leading order for a vanishing excitation tail.
 
 Fix a cut of the two-region [continuously transported mode](selector-transported-label-locality.md). Use logical bath states
 $$
@@ -74,7 +74,7 @@ $
 \epsilon_{\rm pre}\ \ge\
 \frac{1-\sqrt{1-(\lambda-p)_+^2/\beta}}2 .
 $
-The same bound applies if Bob performed local operations during the phase, by data processing. Thus any exact protocol with $\lambda>p$ must allow a reverse message while the mark is still unresolved at the receiver. Whether such interaction actually improves the cost remains open.
+The same bound applies if Bob performed local operations during the phase, by data processing. Thus any exact protocol with $\lambda>p$ must allow a reverse message while the mark is still unresolved at the receiver. The [explicit early-reply protocol](selector-interactive-reader.md) improves the cost when $q>1/3$.
 
 Standalone numerical checks covered 600 positive matrix pairs for the block norm inequality and 264 random receiver prefixes satisfying the deterministic-conversion bound, including 198 with $\lambda>p$. The fidelity compression identity agreed to within $1.2\times10^{-15}$. In the threshold construction the two receiver states had zero fidelity for all five split probabilities checked.
 
@@ -91,7 +91,7 @@ $$
 The derivative condition for minimizing $(1-zq)/x(z)$ in the interior is $x(z)(2x(z)-1)=2pz(1-zq)$. Using $x(z)(1-x(z))=pqz^2$ reduces it to $x(z)=2pz$. This gives the unique interior minimum $z_*=2/(1+3p)$ and hence
 $$
 1-\lambda\ \ge\ \frac{q}{4p},\qquad
-h_2\!\left(\frac{q}{4p}\right)\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(q).
+h_2\!\left(\frac{q}{4p}\right)\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(\min\{q,1/3\}).
 $$
 For the entropy lower bound, every allowed Schmidt spectrum is majorized by $(1-q/(4p),q/(4p),0,\dots)$. These bounds give the order $q\log_2(1/q)$ for small positive $q$. The next result determines the leading coefficient. The one-way threshold remains one ebit for every positive $q$. At $q=0$ the logical mark is a local occupation and requires no shared entanglement.
 
@@ -136,10 +136,10 @@ $
 For the asymptotic result, the explicit bound is enough. The Schmidt spectrum is majorized by $(1-\underline s(q),\underline s(q),0,\ldots)$, while read-and-restore uses $(p,q)$. As $q\downarrow0$,
 $
 \frac{\underline s(q)}q=1-2\sqrt q+O(q),\qquad
-h_2(\underline s(q))\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(q),\qquad
+h_2(\underline s(q))\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(\min\{q,1/3\}),\qquad
 \frac{E_{\min}^{\rm two\text{-}way}}{h_2(q)}\longrightarrow 1.
 $
-Early two-way communication could still improve the cost at fixed weights. The difference from the read-and-restore upper bound is at most of order $q^{3/2}\log(1/q)$ as the tail vanishes. The same entropy lower bound applies to entanglement of formation for a mixed resource by the pure-decomposition argument above.
+The early-reply construction improves the upper bound for $q>1/3$. The difference from the read-and-restore upper bound is at most of order $q^{3/2}\log(1/q)$ as the tail vanishes. The same entropy lower bound applies to entanglement of formation for a mixed resource by the pure-decomposition argument above.
 
 In the [continuous-time spin-chain example](selector-transported-label-locality.md), the tail outside a radius-$R$ block obeys $q_R(t)\sim 2(|g|t)^{2(R+1)}/((R+1)!)^2$. Thus as $|g|t\downarrow0$ the optimal pure-resource entanglement across that cut is asymptotic to
 $
