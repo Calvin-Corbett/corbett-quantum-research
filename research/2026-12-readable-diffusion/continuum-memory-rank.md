@@ -1469,3 +1469,30 @@ $$
 with the last term zero when $p=0$. For positive occupations this follows by multiplying the rate difference by the smaller occupation, then adding and subtracting $a$ times the same occupation ratio. When either occupation vanishes the coupled-left term is zero. The integral of the second term tends to zero: on $\{p>0\}$ its ratio tends to zero in measure and is bounded by one, and the target flux is integrable. In the countable case summability of the target flux permits truncating the pair sum before taking the limit. Hence the probability that the paths ever differ tends to zero, which proves exact-timestamp path TV convergence. This argument only uses well-defined nonexplosive processes; it does not prove their existence at nodes.
 
 There is a converse when the total jump counts are uniformly integrable. The finite measure of expected marked jump counts on time and directed-pair space has density $a_n$ with respect to time times counting measure. Test such a measure by any bounded measurable function of a jump time and directed pair and sum the test over a sample path. Truncating the sum to paths with at most $K$ jumps gives a bounded path functional, so its expectation difference goes to zero uniformly over tests of absolute value at most one if the path laws converge in TV. The omitted tails vanish uniformly as $K\to\infty$ by uniform integrability of counts, including the target. Therefore the flux measures converge in total variation, which is exactly the summed $L^1$ condition on their densities. Occupations converge as well by taking path marginals. Thus under the stated existence and count conditions, directed flux convergence is both a sufficient and a necessary operational criterion for exact-timestamp path convergence. It avoids division by small Born weights in the convergence estimate, while still requiring control of the fluxes themselves.
+
+## 84. Constructing the countable Bell process through occupation zeros
+
+The existence premise in Section 83 can itself be checked from an integrable flux on a countable configuration space. The argument below is a flux-level formulation of the minimal-process comparison and node-avoidance mechanism in [Georgii and Tumulka's global existence proof](https://arxiv.org/abs/math/0312294). Suppose the probabilities $p_i(t)$ are absolutely continuous, sum to one at every time, and satisfy the balance equation
+$$
+\dot p_i(t)=\sum_j a_{ji}(t)-\sum_j a_{ij}(t),
+$$
+where $a_{ij}\ge0$ is the directed flux from $i$ to $j$. Assume zero outgoing flux on $\{p_i=0\}$ and $\sum_{i,j}\int_0^T a_{ij}(t)\,dt<\infty$. Incoming flux into a node is also zero almost everywhere there, since $\dot p_i=0$ almost everywhere on the zero set of a nonnegative absolutely continuous function and the balance equation holds there. The intended rates are $q_{ij}=a_{ij}/p_i$ when $p_i>0$, and zero otherwise.
+
+Write $q_i=\sum_j q_{ij}$ for the total exit rate. Within a component of $\{p_i>0\}$ the rate is locally integrable. If that component ends at a node at time $b$, then for $u<v<b$ in the component the inequality $\dot p_i\ge-q_i p_i$ gives
+$$
+\int_u^v q_i(t)\,dt\ge\log\frac{p_i(u)}{p_i(v)}.
+$$
+As $v\uparrow b$, the right side diverges. Thus survival in that state until its next node has probability zero. The same balance equation, integrated with the survival factor $D_i(u,t)=\exp(-\int_u^t q_i)$, gives
+$$
+p_i(t)=p_i(0)D_i(0,t)+\int_0^t D_i(u,t)\sum_j a_{ji}(u)\,du.
+$$
+To see this across zeros, integrate first within the positive component containing $t$ and then let the left endpoint approach its beginning. If the component starts at a node, its boundary term vanishes because the occupation tends to zero. Earlier incoming terms have zero survival across an intervening node. If $p_i(t)=0$, all nonzero contributions likewise have zero survival. Integrating from time zero handles the component that contains a positive initial occupation.
+
+Construct the minimal jump process by successive waiting times with these hazards, allowing provisionally for killing at a node or explosion. Its mass with no jumps is the first term on the right. Its occupation after at most $k$ jumps is obtained by iterating the incoming survival term with the lower-order occupation times $q_{ji}$ in place of $a_{ji}$. Positivity and the displayed equation bound each of these partial occupations by $p_i(t)$. Taking their increasing limit gives the occupation of the provisional process, still bounded by $p_i(t)$. Its expected number of jumps before any killing or explosion is bounded by
+$$
+\int_0^T\sum_i p_i(t)q_i(t)\,dt
+=\sum_{i,j}\int_0^T a_{ij}(t)\,dt.
+$$
+Thus there is no explosion with positive probability. A transition into a node has probability zero because its incoming flux is zero there almost everywhere, and waiting into a node has already been excluded by the diverging hazard. The process consequently has mass one, and the comparison with the normalized $p_i$ forces equality of its marginal occupations. The successive holding-time construction fixes its law for the given rates and initial distribution.
+
+This gives an explicit existence check to pair with Section 83 on a common countable configuration space. In the Bell application the balance equation and fluxes must still come from the Hamiltonian and configuration projections. The argument does not derive integrability of those fluxes in a field limit or turn unitarily convergent repeated-interaction models into flux-convergent ones.
