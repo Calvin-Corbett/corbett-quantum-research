@@ -1937,3 +1937,47 @@ Allow the sender to encode $a$ in any countable set of messages, possibly using 
 Even if Alice's exact $a$ is revealed for the final classical decision after Bob has measured, it cannot recover a conclusive event. For each public waveform and each message, Bob uses a POVM independent of $a$ within the message. Apply the analytic outcome-density argument of Section 71 to each of the two sector families of translated Gaussians. Both have positive Bob outcome densities almost everywhere in the same dominating measure for almost every $a$. The slope is $-r\ne0$ and each family's translates span the signal space. The countable union of the exceptional sets over messages is still null. Thus the pooled distributions of $a$, the message and the receiver's outcome have the same null events in both sectors. This is an exactness obstruction for the stated position-first architecture, beyond the minimum-error precision bound of Section 73. It leaves other forms of distributed quantum measurements open.
 
 Together these results identify an access assumption for this realization of the continuum selector. The public instrument admits a local click implementation as in Section 102. Reading a conclusive label from the original unused channels requires additional physical access. In the receiver above, an exact analog value available before the measurement suffices and every countable encoding gives zero probability of an error-free declaration.
+
+## 104. A one-bit conclusive receiver for the original squeezed field
+
+The countable-message obstruction in Section 103 applies to homodyne followed by classical encoding. Keep the same fixed-setting detector and four joint sectors, with two distinct probe values at each site. As in the receiver comparison there, make the full public record available to both receivers. A two-outcome quantum measurement on Alice's hidden mode, followed by **one additional hidden bit per reporting interval**, gives an error-free declaration of Alice's probe at Bob with a positive first-order success rate. Bob may measure before receiving the bit once the public record is available.
+
+### Conditional states and the declaration effects
+
+Use one interval of length $h$, keeping the fixed probe values throughout. Subtract the common public-dependent displacement in each hidden mode, divide the increment position by $\sqrt h$, and apply fixed local squeezes to put the centered Gaussian in the two-mode squeezed form
+$$
+|\Psi_\lambda\rangle=\sqrt{1-\lambda^2}\sum_{n\ge0}\lambda^n |n,n\rangle,
+\qquad 0<|\lambda|<1.
+$$
+For example, its position correlation is $2\lambda/(1+\lambda^2)=-r$ with the signs of Section 69. The position covariance of the two-mode squeezed vacuum is brought to the conditional covariance by a common position rescaling, so the expansion also follows directly from Mehler's formula. In sector $x=(x_A,x_B)$ the state is displaced by real oscillator displacements $d_i=\sqrt h\,\ell_i(x)$, where the real linear map $x\mapsto(\ell_A(x),\ell_B(x))$ is invertible. Indeed the sector-dependent physical displacement is $-hHC^{-1}x$, and $H=rJ$ is invertible. The remaining rescalings are local and nonsingular. Projecting one mode onto a photon number in this type of pure Gaussian pair is a standard way to condition the other mode. [Korolev et al.](https://arxiv.org/abs/2312.14643).
+
+Alice reports whether her number projection is $|1\rangle\langle1|$. Write $D(d)=\exp[d(a^\dagger-a)]$ and $T_\lambda=\sqrt{1-\lambda^2}\sum_n\lambda^n|n\rangle\langle n|$ in the real oscillator basis. On Alice's yes outcome the unnormalized Bob state is
+$$
+\chi_x(h)=D(d_B)T_\lambda D(-d_A)|1\rangle.
+$$
+Let $Q_b(h)$ project onto the span of the two $\chi_x(h)$ with Alice's probe label $b\in\{0,1\}$, allowing both Bob values. Bob's effects for labels $0,1$ are $E_0=(I-Q_1)/2$ and $E_1=(I-Q_0)/2$. They sum to at most $I$. A Bob label is accepted only on Alice's yes bit and otherwise the result is inconclusive. Each accepted label is exactly error-free for either Bob value because its effect annihilates the full opposite-label span. The effects depend on the known probe values and $h$. The common public displacements have already been removed locally, so Bob does not need Alice's bit to choose his POVM.
+
+### Strictly positive rate and the continuum limit
+
+In Hilbert norm the small-$h$ expansion is
+$$
+\chi_x(h)=\sqrt{1-\lambda^2}
+\left[\lambda |1\rangle+\sqrt h\left(
+\ell_A(x)(|0\rangle-\sqrt2\lambda^2|2\rangle)
++\ell_B(x)\lambda(-|0\rangle+\sqrt2|2\rangle)
+\right)\right]+O(h).
+$$
+It follows by differentiating the oscillator displacements on $|1\rangle$. The two vectors multiplying the displacements are independent: their determinant in the $|0\rangle,|2\rangle$ plane is $\sqrt2\lambda(1-\lambda^2)$. Invertibility of $x\mapsto(\ell_A,\ell_B)$ makes the coefficient of $\sqrt h$ an expression $x_A V_A+x_B V_B$, with independent $V_A,V_B$ in that plane. The factor $\sqrt{1-\lambda^2}$ is included in these vectors.
+
+For either value of Alice's probe, the corresponding span projection converges in norm to $Q_*$, the projection onto $\operatorname{span}\{|1\rangle,V_B\}$, with error $O(\sqrt h)$. To see this, use one conditional vector and the difference of the two vectors divided by $\sqrt h$ as a basis. Their limits are a nonzero multiple of $|1\rangle$ and the nonzero Bob probe gap times $V_B$. Subtract the opposite-Alice vector with the same Bob value before applying $I-Q_{\rm wrong}(h)$. It follows, uniformly over the four prepared sectors, that the probability of a correct declaration in the interval is
+$$
+\alpha h+O(h^{3/2}),\qquad
+\alpha=\tfrac12(\Delta x_A)^2\|(I-Q_*)V_A\|^2>0.
+$$
+The unnormalized vector formula includes the probability of Alice's yes bit. The two labels have the same leading rate, independent of the Bob value.
+
+This also controls the quantum maps. The normalized hidden coefficient matrix of conclusive label $b$ is $\langle\chi_y(h),E_b\chi_x(h)\rangle$ on the $x,y$ block. It vanishes off the corresponding face and is $\alpha h+O(h^{3/2})$ on every entry within that face, by the same projected-vector estimate. Subtract these two matrices from the original Gaussian matrix $C(h)$ to get the no-declaration coefficient matrix. The public Gaussian amplitudes are exactly the same in every window after summing the extra outcomes because only unreported modes have been measured.
+
+Repeat the protocol on disjoint field windows with mesh tending to zero, tracking the first accepted label. The finite-sector coefficient matrices multiply entrywise across windows. The product error from the $O(h^{3/2})$ remainders is $O(T\sqrt h)$ for a uniform mesh on $[0,T]$. For each block the sums over possible first-declaration windows are Riemann sums against the limiting time densities. This yields the limiting jump maps $\rho\mapsto\alpha P_{A,b}\rho P_{A,b}$ per unit time, with the remaining no-click generator obtained by subtraction from the hidden Gaussian generator. The public likelihood amplitudes multiply exactly and do not change this convergence. Thus the marked instruments converge when tested against continuous functions of the declared time, including jointly with the public waveform. In each prepared sector the first declaration has an exponential limiting time of rate $\alpha$ and the correct label. Each finite-window disclosure occurs only after the relevant public compensation and the hidden bit are available. This is a continuum limit of reporting instruments, with one bit per window and classical access to the public offsets. A fixed positive communication delay would have to be included explicitly in the physical announcement time.
+
+This receiver keeps the original Gaussian system–field coupling. Its photon-number yes branch conditions Bob on a pure state, whereas a countable encoding made after homodyne gives the faithful mixtures of Section 103. The access issue therefore depends on the permitted hidden-field operation as well as on the available message size.
