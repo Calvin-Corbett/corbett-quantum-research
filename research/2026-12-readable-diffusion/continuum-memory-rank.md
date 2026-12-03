@@ -94,3 +94,20 @@ $$
 D=\Omega_\ell\!\left(\sqrt{L/\log L}\right).
 $$
 For a purely classical register the cut rank is bounded by its number of states, so this same test requires $\Omega_\ell(L/\log L)$ states. This matches the classical construction in Section 4 in order at fixed duration. For quantum memory there is a square-root gap in dimension between the lower bound and the available classical construction.
+
+## 9. Joint classical scaling in two accuracy regimes
+
+Let $m$ count classical states across the cut, $T=2\ell$, and $L=\log(1/\varepsilon)$. For sufficiently large $T$, the diagonal Fourier test of Section 3 with $r=\lfloor\sqrt{\ell L/2}\rfloor$ rules out $m<r$ whenever $\log(2r)<L/2$. In particular this holds for $C_1\log(e+T)\le L\le c_1 T$, with a sufficiently large $C_1$ and sufficiently small $c_1>0$. The intermediate-regime construction of Section 7 gives the matching upper bound, so the minimum classical state count is $\Theta(\sqrt{TL})$ throughout this range.
+
+To handle tighter tolerances, use the interpolation argument of Section 8 at grid frequency spacing $h=\tfrac12\min(1,\sqrt{\ell/r})$. Select the same nodes $z_s$ from the middle halves of the equally spaced intervals. Since $|z_s-z_t|\ge\pi|s-t|/r$ and $h|z_s-z_t|\le\pi$, the chord distance between $e^{ihz_s}$ and $e^{ihz_t}$ is at least $2h|s-t|/r$. Number the nodes from $0$ to $r-1$. The coefficient absolute sum of each interpolation polynomial is then bounded by
+$$
+\frac{(r/h)^{r-1}}{s!(r-1-s)!}
+\le (4e/h)^{r-1}.
+$$
+The inequality uses $\binom{r-1}{s}\le 2^{r-1}$ and $(r-1)!\ge((r-1)/e)^{r-1}$. Thus the undamped Gram minimum eigenvalue is at least $[2r^3(4e/h)^{2(r-1)}]^{-1}$. Gaussian damping reduces this by at most the factor $e^{-(r-1)^2 h^2/\ell}$, whose exponent in magnitude is at most $r/4$. Including the $2r$ comparison factor from Section 3, there is a universal constant $C_2>0$ such that a model of cut rank less than $r$ has TV error at least
+$$
+\exp[-C_2 r\log(e+r/\ell)].
+$$
+For $L\ge c_1T$, choose $r=\lfloor c_2L/\log(e+L/T)\rfloor$ with a sufficiently small universal $c_2>0$. The exponent in magnitude is strictly less than $L$, so a classical model must have at least $r$ states. The large-$m$ branch of Theorem 3 cited in Section 7 gives the matching upper bound. Indeed, with $M^2=\pi^2 T$, taking $m=\lceil K L/\log(e+L/T)\rceil$ with sufficiently large fixed $K$ gives both $m\ge\kappa M^2$ and $m\log(m/M^2)\ge2L$. For the latter, writing $x=L/T$ shows that $\log[(K/\pi^2)x/\log(e+x)]$ is asymptotic to $\log(e+x)$ as $x\to\infty$, and increasing $K$ gives a uniform positive lower ratio for $x\ge c_1$. Hence in this range the minimum classical state count is $\Theta(L/\log(e+L/T))$.
+
+For quantum memory the same rank tests bound $D^2$, and the duration lower bound in Section 6 still applies independently. These joint estimates leave open the optimal quantum dimension and the classical crossover below $C_1\log(e+T)$ when $L$ also diverges.
