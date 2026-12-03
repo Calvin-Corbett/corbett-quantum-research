@@ -1981,3 +1981,63 @@ This also controls the quantum maps. The normalized hidden coefficient matrix of
 Repeat the protocol on disjoint field windows with mesh tending to zero, tracking the first accepted label. The finite-sector coefficient matrices multiply entrywise across windows. The product error from the $O(h^{3/2})$ remainders is $O(T\sqrt h)$ for a uniform mesh on $[0,T]$. For each block the sums over possible first-declaration windows are Riemann sums against the limiting time densities. This yields the limiting jump maps $\rho\mapsto\alpha P_{A,b}\rho P_{A,b}$ per unit time, with the remaining no-click generator obtained by subtraction from the hidden Gaussian generator. The public likelihood amplitudes multiply exactly and do not change this convergence. Thus the marked instruments converge when tested against continuous functions of the declared time, including jointly with the public waveform. In each prepared sector the first declaration has an exponential limiting time of rate $\alpha$ and the correct label. Each finite-window disclosure occurs only after the relevant public compensation and the hidden bit are available. This is a continuum limit of reporting instruments, with one bit per window and classical access to the public offsets. A fixed positive communication delay would have to be included explicitly in the physical announcement time.
 
 This receiver keeps the original Gaussian system–field coupling. Its photon-number yes branch conditions Bob on a pure state, whereas a countable encoding made after homodyne gives the faithful mixtures of Section 103. The access issue therefore depends on the permitted hidden-field operation as well as on the available message size.
+
+## 105. The sharp declaration rate is accessible with countable hidden messages
+
+In the fixed-setting experiment of Sections 103–104, keep the original squeezed field, both binary probes and the full public record as receiver side information. Target Alice's label, with either Bob sector allowed, and require the same initial success rate on both Alice values. The sharp rate $\gamma_A$ of Section 103 is attained by a countable-outcome local projective measurement and one message naming its outcome. Finite outcome messages can approach $\gamma_A$ arbitrarily closely. Ordinary photon counting gives a strictly smaller sharp rate.
+
+### The conditional derivatives control the rate
+
+Use the real oscillator basis of Section 104. Write $q=\lambda^2$, $T=T_\lambda$, $G=a^\dagger-a$ and $r=-2\lambda/(1+q)$. The same position rescaling on the two sites gives
+$$
+\ell_A(x)=k(r x_A-x_B),\qquad \ell_B(x)=k(-x_A+r x_B)
+$$
+for some $k>0$, from the two rows of $-HC^{-1}$. Let Alice project onto a real orthonormal basis $\{\phi_j\}$. For outcome $j$, the unnormalized Bob state is $D(d_B)TD(-d_A)\phi_j$. Its expansion at $h=0$ has constant term $\chi=T\phi_j$ and coefficient $x_A A_j+x_B B_j$ at order $\sqrt h$, where
+$$
+A_j=-k(rTG+GT)\phi_j,\qquad
+B_j=k(TG+rGT)\phi_j .
+$$
+The displacement derivative can be taken in the joint two-mode state before projecting Alice's mode. In particular $TG$ and $GT$ extend to Hilbert–Schmidt operators by the geometric number weights of $T$.
+
+For each announced outcome, use the effects of Section 104, each one half the projection off the two opposite-label vectors. When $\chi$ and $B_j$ are independent, the joint probability of this Alice outcome and a conclusive label in a prepared sector is
+$$
+h\,\tfrac12(\Delta x_A)^2
+  \big\|(I-P_{\operatorname{span}\{\chi,B_j\}})A_j\big\|^2+o(h).
+$$
+The limiting span is obtained by replacing one of the opposite-label vectors by their divided difference. The projected residual tends to the same vector up to sign for both Alice labels and both Bob values. For any other error-free Bob POVM in the same branch, the sum of the two label success slopes is bounded by twice the displayed slope. Both effects annihilate their opposite-label spans, their sum is bounded by $I$, and the two limiting projected residuals agree up to sign. This bound also applies to effects that vary with $h$ or with the public record since they are uniformly bounded. Averaging the two success probabilities under a common public reference sector changes them by $o(h)$, by the uniform $O(h)$ per-sector probability bound and the $O(\sqrt h)$ TV comparison in Section 101.
+
+The formula can be summed over a countable basis. On any set of Alice outcomes, the success probability is bounded by the sum of squared differences from the opposite Alice value with the same Bob value. This follows because the conclusive effect annihilates the opposite vector. The vector of all conditional-state differences divided by $\sqrt h$ converges in the direct-sum Hilbert norm to the corresponding joint-state derivative. Thus the contribution to the slope from outside an increasing finite set tends to zero. The same estimate controls the off-diagonal map coefficients by Cauchy–Schwarz. The window instruments therefore have the jump limit of Section 104 with the sum of the branch rates.
+
+### A basis that attains the instrument's rate bound
+
+The residual after removing the globally optimal Bob response is
+$$
+R_j=A_j+rB_j=-k(1-r^2)GT\phi_j .
+$$
+Its summed squared norm gives the Schur-complement rate $\tfrac12(\Delta x_A)^2\sum_j\|R_j\|^2=\gamma_A$. Indeed the Gram matrix of the two derivatives on the joint pure state is $D_{\rm hid}/4$ by expanding its Gaussian overlaps to first order in $h$. The projection coefficient for subtracting the Bob derivative from the Alice derivative is $(D_{\rm hid})_{AB}/(D_{\rm hid})_{BB}=-r$. Since $\chi$ and $R_j$ are real and $G$ is skew adjoint, $\langle\chi,R_j\rangle=0$. It remains to arrange $\langle B_j,R_j\rangle=0$ in each measurement branch.
+
+Let $K$ be the self-adjoint part of $(TG+rGT)^*GT$ on the real oscillator space. It is trace class as a product of Hilbert–Schmidt operators. The Hilbert–Schmidt inner product of $TG$ and $GT$ is $2\lambda/(1-q)$, while the squared Hilbert–Schmidt norm of $GT$ is $(1+q)/(1-q)$. Hence
+$$
+\operatorname{tr}K=\frac{2\lambda+r(1+q)}{1-q}=0.
+$$
+A real trace-class self-adjoint operator of trace zero has an orthonormal basis with zero diagonal. Take a maximal orthonormal family of zero-expectation vectors. Its orthogonal complement has a trace-zero compression. If the complement is nonzero and the compression is zero there, any unit vector there extends the family. Otherwise the compression has a positive and a negative expectation, whose normalized interpolation gives a zero-expectation vector and extends the family. Thus the family is complete. In this basis $\langle\phi_j,K\phi_j\rangle=0$ is precisely $\langle B_j,R_j\rangle=0$. [Fan and Fong on zero-diagonal operators](https://doi.org/10.2307/2160279).
+
+The limiting span is well defined for every outcome in this basis. Indeed $T$ is injective, and on $\chi=T\phi_j$ the vector $B_j$ is a nonzero constant times $(a+q a^\dagger)\chi$. If $B_j$ were proportional to $\chi$, the Bargmann representative of $\chi$ would be proportional to $\exp(cz-q z^2/2)$ for some $c$, by solving the first-order differential equation. Undoing $T$ would require the representative of $\phi_j$ to be proportional to $\exp(cz/\lambda-z^2/2)$. The squared Bargmann norm of this function diverges: its Gaussian-weighted squared modulus has no quadratic decay along the imaginary coordinate. Thus $\chi$ and $B_j$ are independent.
+
+Each branch now has $(I-P_{\operatorname{span}\{\chi,B_j\}})A_j=R_j$. Sending the countable basis outcome and using the indicated Bob effects attains $\gamma_A$ exactly as an initial rate. Section 102 bounds every common single-site rate by this value. To use a fixed finite alphabet per window, retain finitely many basis outcomes and group the rest into one inconclusive message. The retained rates are nonnegative partial sums tending to $\gamma_A$. Each protocol preserves the public CP instrument upon discarding the extra readout. These rates use the availability of the public compensation and the indicated measurement outcome at each reporting cut.
+
+### The fraction attainable by photon counting
+
+For comparison, take $\phi_n=|n\rangle$. The branch $n=0$ gives zero initial rate because $A_0$ and $B_0$ are collinear and $B_0\ne0$. For $n\ge1$, the derivatives lie in the $|n-1\rangle,|n+1\rangle$ plane, orthogonal to $\chi$. The squared projected length of $A_n$ off $B_n$ is their squared determinant divided by $\|B_n\|^2$. The two oscillator terms are
+$$
+(TG)|n\rangle=\sqrt{1-q}\big(\sqrt{n+1}\lambda^{n+1}|n+1\rangle-\sqrt n\,\lambda^{n-1}|n-1\rangle\big),
+\quad
+(GT)|n\rangle=\sqrt{1-q}\lambda^n\big(\sqrt{n+1}|n+1\rangle-\sqrt n\,|n-1\rangle\big),
+$$
+with absent terms omitted at $n=0$. Substituting gives the best common initial declaration rate with the full photon number as the message,
+$$
+\alpha_{\rm number}
+=\gamma_A (1-q)^2(1+q)\sum_{n=1}^{\infty}
+\frac{n(n+1)q^n}{n+(n+1)q^2}.
+$$
+The sum-of-label-effects bound proves optimality and the branchwise half projections attain it. Photon counting loses at least the entire $n=0$ contribution to the globally optimal squared residual, since the branchwise projections can only decrease that residual. This contribution is a fraction $(1-q)^2/(1+q)$ of the global squared norm. The fraction in the displayed formula is strictly below one and equals $2q+O(q^2)=r^2/2+O(r^4)$ at weak correlation. Changing the local measurement basis removes the rate loss.
