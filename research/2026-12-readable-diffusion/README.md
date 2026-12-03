@@ -98,7 +98,7 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Communication and the cost of exact readout](selector-distributed-feedback-cost.md) gives the exact one-way threshold and the leading entanglement cost across a cut with arbitrary two-way feedback.
 
-[The PPT relaxation at a balanced cut](selector-ppt-relaxation.md) gives the exact relaxed cost of $h_2(1/4)$ ebits and proves that no exact local protocol attains that endpoint.
+[The PPT relaxation at a balanced cut](selector-ppt-relaxation.md) gives the exact relaxed cost of $h_2(1/4)$ ebits and proves a positive gap for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
