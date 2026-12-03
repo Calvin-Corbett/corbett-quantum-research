@@ -582,3 +582,29 @@ With the test now depending only on the core record, composition gives the large
 Intersect two nearby intervals to use the same core. When they are disjoint or the core reduces to a point and the endpoint pairs approach one another, the two intervals themselves are short. Their padded records converge to zero in probability by the same uniform modulus, and their unconditional output tends to the original input. This proves continuity up to the zero-length identity instrument. Uniform tightness and finite-rank tails now give, as in Section 36, existence of subsequential instrument limits at every real endpoint pair. The continuity estimates determine a unique limit independent of dyadic approximants. Composition passes by trace-norm convergence on product tests and tightness on pairs of paths. The padded sum map used for concatenation is continuous and needs no moving-coordinate convention.
 
 This gives a common normal instrument for finite control words at arbitrary prescribed real times. For example, on an oscillator one can use a strongly continuous unitary group commuting with a faithful thermal state and emit an independent Brownian record. The outputs on the thermal input are then constant, the padded Brownian laws are uniformly tight by the Brownian path modulus, and strong unitary continuity gives the channel condition on trace-class inputs by finite-rank approximation. This checks the criterion for an unbounded generator without requiring uniform diamond-norm continuity. The result does not yet extend the record-dependent stopping theorem to unbounded memory: the latter needs a summable control of short-channel errors on the states reached along stopped histories.
+
+## 38. Record-dependent stopping with unbounded memory
+
+Take the infinite-dimensional path instrument of Section 37 for a fixed deterministic control schedule. Let $H\ge0$ have finite-rank spectral cutoffs, and choose an eigenbasis for the increasing union of these subspaces. Suppose the unconditional short-interval channels $\Phi_{s,t}$ satisfy both of the following:
+
+1. For every positive finite-energy trace-class input $X$, the output energy obeys
+$$
+\operatorname{tr}[H\Phi_{s,t}(X)]\le
+\operatorname{tr}(HX)+C(t-s)\operatorname{tr}X.
+$$
+2. For every matrix unit $O$ of this eigenbasis, there is a finite $K_O$, independent of the interval, such that
+$$
+\|\Phi_{s,t}^*(O)-O\|\le K_O(t-s).
+$$
+
+The first condition ensures tightness at a random cut; the second controls finite-energy tests without a uniform diamond bound on the channel. Both conditions can be assumed just on the dyadic intervals used below.
+
+As in Section 18, round a canonical record stopping time $\tau$ up to $\tau_n$ on nested dyadic grids. For an initial finite-energy positive input, branch states at the cuts are positive subnormalized operators. Integrate their energies over the continuing branches. The rule decides whether to continue at the current cut, so summing the first inequality over those branches telescopes the expectation of the energy of the running-or-stopped state. The total energy of the stopped instrument is at most the initial energy plus $CT$ times the input trace, uniformly in $n$. The same argument applies with a finite reference using $H\otimes I$. Finite-rank compression of memory therefore leaves uniformly small trace tails. The stopped path and time marginals are also tight, since they are obtained by rounding on the same full-record law.
+
+To compare two rounded stops, freeze a bounded continuous weight of the stopped record at the earlier stop. For the later stop, telescope its expectation paired with any fixed $O$ through the intervening fine cells, as in Section 18. The absolute difference is at most
+$$
+\|f\|_\infty K_O\,\operatorname{tr}(X)\,\mathbb E_X|\tau_n-\tau_m|.
+$$
+Here $\mathbb E_X$ is under the normalized record law of a nonzero positive input $X$. The same estimate holds for $O$ tensored with any reference matrix unit of norm one. Replacing the test weight by its value at the later stop adds a term tending to zero by path continuity and bounded convergence. Thus every finite memory matrix coefficient has a unique weak limit at the stop. The uniform energy tail promotes this convergence to trace-norm convergence of the integrated outputs against each fixed bounded continuous test, by finite-rank compression. Polarization and density extend the stopped measures from inputs with finite energy support to all trace-class inputs, and the finite-reference tests preserve complete positivity. Trace preservation follows on the dense positive inputs from the same tail bound, and then on all inputs by continuity. This constructs one normal stopped instrument for an arbitrary bounded record stopping time with access to the full prefix.
+
+For the unbounded oscillator evolution with generator $H$ and an independent Brownian record, the first estimate holds with $C=0$. For $O=|j\rangle\langle k|$, the adjoint unitary evolution multiplies it by a phase with frequency $E_j-E_k$, so one may take $K_O=|E_j-E_k|$ in units with $\hbar=1$. The constants need not be uniform over $j,k$. The same example shows why strong channel continuity can coexist with failure of unrestricted diamond-norm smallness. Repeated interventions in unbounded memory would also require energy control across the restart maps and the resulting conditional histories.
