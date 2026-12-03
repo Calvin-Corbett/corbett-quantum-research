@@ -60,7 +60,7 @@ Take
 $$
  x=1-\frac{2}{1+\Gamma^{1/3}},\qquad y=1-\Gamma^{-2/3}.
 $$
-These endpoints satisfy the reachable-frontier equation. The arcsine law gives $q_0\sim (2\sqrt2/\pi)\Gamma^{-1/3}$ and $w\sim(2/\pi)\Gamma^{-1/6}$. Thus the mixture achieves an $O(\Gamma^{-1/6})$ error, improving on the best prescribed-path order $\Gamma^{-1/8}$. The common-tail lower bound is $\Omega(\Gamma^{-1/4})$ at $b=V$, since $q_{\rm union}\sim(2\sqrt2/\pi)\Gamma^{-1/2}$. The optimal exponent between these bounds remains open. These statements take the packet age large at each deadline ratio before sending the ratio to infinity.
+These endpoints satisfy the reachable-frontier equation. The arcsine law gives $q_0\sim (2\sqrt2/\pi)\Gamma^{-1/3}$ and $w\sim(2/\pi)\Gamma^{-1/6}$. Thus the mixture achieves an $O(\Gamma^{-1/6})$ error, improving on the best prescribed-path order $\Gamma^{-1/8}$. The common-tail lower bound is $\Omega(\Gamma^{-1/4})$ at $b=V$, since $q_{\rm union}\sim(2\sqrt2/\pi)\Gamma^{-1/2}$. The [sharp band-speed rate](selector-sharp-band-speed-rate.md) is $\Gamma^{-1/4}\log\Gamma$, obtained by combining multiple sweep lengths and using pairs of opposite bands for the lower bound. These statements take the packet age large at each deadline ratio before sending the ratio to infinity.
 
 ## A lower bound when operations leave the occupied velocity unchanged
 
