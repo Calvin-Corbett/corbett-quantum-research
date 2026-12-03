@@ -513,3 +513,25 @@ $$
 For a uniform grid of width $h$ this is $4r^2/h$ times the expected total disagreement time of the two settings.
 
 If Bob's record is also reduced to endpoint samples, marginalization gives the same expression only as an upper bound. The conditional Gaussian means must then be mixed over Bob's unreported paths, and the two mixtures may agree more closely. This is why a covariance average is not an adequate general replacement for the retained feedback record. The statement does not cover feedback depending on both records, or distinguish one-sided policies for which both reduced records happen to have the same law.
+
+## 34. Exact endpoint laws with the midpoint hidden
+
+For the two midpoint policies of Section 32, set $X=A_h/\sqrt h$, $Y=B_h/\sqrt h$, and $U=B_{h/2}/\sqrt{h/2}$. Let $\varphi_c(x,y)$ be the density of a unit-marginal normal pair with correlation $c$, and let $\Phi$ be the standard normal distribution function. The two reduced endpoint densities are
+$$
+\begin{aligned}
+p_+(x,y)&=\varphi_r(x,y)\Phi(y)
+ +\varphi_0(x,y)\Phi\!\left(-\frac{rx+y}{\sqrt{1-r^2}}\right),\\
+p_-(x,y)&=\varphi_r(x,y)\Phi(-y)
+ +\varphi_0(x,y)\Phi\!\left(\frac{rx+y}{\sqrt{1-r^2}}\right).
+\end{aligned}
+$$
+
+To derive them, first fix the second-half cross-covariance sign without imposing the branch test on $U$. Then $(X,Y,U)$ is jointly Gaussian, with $\operatorname{cov}(X,U)=r/\sqrt2$ and $\operatorname{cov}(Y,U)=1/\sqrt2$ regardless of the sign. If the second-half sign is positive, the endpoint correlation is $r$ and the conditional law of $U$ given $(X,Y)$ has mean $Y/\sqrt2$ and variance $1/2$. If the sign is negative, the endpoint correlation is zero and the conditional mean and variance are $(rX+Y)/\sqrt2$ and $(1-r^2)/2$. Keep only the branch with the sign of $U$ specified by the policy. Multiplying each endpoint density by the corresponding conditional branch probability, then summing the two branches, gives the formulas. They give an exact two-dimensional integral for the reduced TV, independent of $h$, with no conditional simulation of the unreported midpoint.
+
+There is a strict information loss relative to keeping Bob's midpoint. The full-Bob-path TV from Section 33 is already attained by recording only $(X,Y,U)$, because the conditional densities of $X$ depend on Bob's path just through these two Bob values. In the two policies the difference of conditional means is $2r\,\operatorname{sign}(U)(Y-U/\sqrt2)$, and their midpoint is $rU/\sqrt2$. Their common variance is $1-r^2$. Thus for any fixed finite $x,y$ the sign of the difference of conditional densities $p_+(x\mid y,u)-p_-(x\mid y,u)$ is the sign of
+$$
+\operatorname{sign}(u)\,(y-u/\sqrt2)\,(x-ru/\sqrt2),
+$$
+away from its zeros. For $r>0$ the signs are opposite in the positive and negative tails of $u$. Since the common conditional law of $U$ given $Y=y$ has a positive Gaussian density, integrating out $U$ gives strict cancellation. The endpoint TV is therefore strictly smaller than the midpoint-retaining TV. It remains positive by the mixed moment in Section 32.
+
+For comparison, the midpoint-retaining TV itself is explicit. With $G\sim N(0,1)$, the conditional Gaussian comparison averages $2\Phi(k|G|)-1$, where $k=r/\sqrt{2(1-r^2)}$, since $Y-U/\sqrt2$ is a variance-$1/2$ Gaussian. The expectation is $(2/\pi)\arctan k$: it is the probability that an independent standard normal has absolute value at most $k|G|$, given by the angular fraction of a planar isotropic Gaussian. This supplies both an integral for the endpoints-only distance and a strictly larger closed-form comparison at the resolution used for feedback.
