@@ -61,6 +61,10 @@ EXACT = [
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
      "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
+    ("mediator_threshold_cert.py",
+     "Monitoring threshold lower bound (mediator-axioms.md 4c)",
+     "PROVED (exact rational + rigorous tail)",
+     "qutrit model entangled at gamma=0.379 => gamma_c > 0.379; control at 0.4 not certified"),
 ]
 
 STILL_FLOAT = [

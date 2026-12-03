@@ -597,7 +597,14 @@ Expanding ρ(t) = Σ tⁿ Lⁿρ₀/n! exactly through t¹⁰ with γ symbolic g
   later times. Control: at γ = 0 the t¹⁰ coefficient is −120/9720 < 0, entangling.
 
 Which comes first, the entangling order or the monitoring order, decides exactly whether there
-are early transients. The threshold value γ_c ≈ 0.380 itself remains a numerical result.
+are early transients.
+
+**Threshold, lower side rigorous** ([`mediator_threshold_cert.py`](mediator_threshold_cert.py)).
+At γ = 379/1000 and t = 117/100, the exact rational series for ρ(t), summed to order 45, gives
+det ρ_AB^{T_B} = −3.083 × 10⁻⁶. A rigorous bound on the remainder moves it by at most
+9.9 × 10⁻¹². So A and B are provably entangled at γ = 0.379, and **γ_c > 0.379**. Control: at
+γ = 0.4 the same certifier gives det = +9.4 × 10⁻⁵ and does not certify. The upper side (no
+entanglement at any time for γ ≳ 0.380) is still the floating-point result C8.
 
 An early run of the threshold search skipped the first ten time steps and wrongly reported a
 threshold for the qubit model. Re-running with a fine early-time grid removed it. The qutrit
