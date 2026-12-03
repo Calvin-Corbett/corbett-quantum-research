@@ -1,0 +1,18 @@
+A  Bell pointer process per window vs Born law (dt=0.05, 20 trajectories x 40 windows)
+   counting (Z)  : max |Bell - Born| = 4.8e-14    CONTROL rates halved: 0.024 (must be > 0)
+   diffusive (X) : max |Bell - Born| = 2.4e-14    CONTROL rates halved: 0.052 (must be > 0)
+
+B  Click-number law at step dt vs continuum counting statistics (total variation distance)
+   continuum: P(N=0..4) = [4.1754e-01 3.8919e-01 1.8420e-01 8.9500e-03 1.2000e-04], sum = 1.000000
+   dt=0.2    : TV to continuum = 0.00998   CONTROL TV to gamma*1.1 continuum = 0.02532
+   dt=0.1    : TV to continuum = 0.00532  (ratio to previous 1.88)   CONTROL TV to gamma*1.1 continuum = 0.02701
+   dt=0.05   : TV to continuum = 0.00274  (ratio to previous 1.94)   CONTROL TV to gamma*1.1 continuum = 0.02814
+   dt=0.025  : TV to continuum = 0.00139  (ratio to previous 1.97)   CONTROL TV to gamma*1.1 continuum = 0.02878
+   dt=0.0125 : TV to continuum = 0.00070  (ratio to previous 1.99)   CONTROL TV to gamma*1.1 continuum = 0.02911
+
+C  Integrated diffusive signal I over [0,T]; continuum mean sqrt(gamma)*int<Q>dt = -0.06539
+   dt=0.2    : mean = -0.08266 (|diff| 0.01727)   variance = 2.76203
+   dt=0.1    : mean = -0.07810 (|diff| 0.01270)   variance = 2.94846   change from previous dt = 0.18642
+   dt=0.05   : mean = -0.07272 (|diff| 0.00733)   variance = 3.03466   change from previous dt = 0.08621
+   dt=0.025  : mean = -0.06930 (|diff| 0.00390)   variance = 3.07591   change from previous dt = 0.04125
+   dt=0.0125 : mean = -0.06740 (|diff| 0.00201)   variance = 3.09607   change from previous dt = 0.02015

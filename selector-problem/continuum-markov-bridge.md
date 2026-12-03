@@ -6,7 +6,7 @@
 
 ## What this is, stated first
 
-This does **not** close the continuum limit. It is one small step: it says where the discrete
+This does **not** close the continuum limit. It is two small steps: it says where the discrete
 Claim 1 result should and should not carry over, and checks the dividing line numerically.
 
 **Proposed reading (a conjecture with one supporting check, not a theorem):**
@@ -16,8 +16,7 @@ Claim 1 result should and should not carry over, and checks the dividing line nu
    bath meets the system once and never again. So each record register is frozen at birth, and the
    copy step is unnecessary. The discrete theorem (Bell jump rates on the pointer registers) applies
    at every step size. Tilloy & Wiseman §6.3 say their construction "still works in the Markovian
-   limit". What is not done here is the limit itself: showing the discrete jump processes converge
-   as the step goes to zero.
+   limit". Step 2 below checks the step -> 0 limit numerically in one model.
 2. **Baths with memory: R2 fails, and so does the uncopied Bell representation, at the same
    order.** A bath with memory is a record that the system touches again. The check below shows both
    the R2 violation and the Bell mismatch grow linearly in the memory strength.
@@ -49,12 +48,37 @@ and without the reader; corrected after Codex review on PR #15). Exact forward-e
 - Copy-and-freeze removes the mismatch at every ε. It does so by adding a fresh register, i.e. by
   making the record sector memoryless again.
 
+## Step 2: the step -> 0 limit for a memoryless bath (`markov_limit_check.py`)
+
+Added 3 December 2026, same pass. Output in `results/markov_limit_check.txt`.
+
+Model: a driven, decaying qubit (Ω = 1.5, γ = 1, T = 2, start excited). Each step dt a **fresh**
+ancilla couples with strength √(γ/dt) and is then measured: Z basis (click / no click) or X basis
+(±1, a diffusive homodyne-like signal). A fresh ancilla is a record frozen at birth.
+
+| Check | Result |
+|---|---|
+| A. Bell pointer process, window by window, vs the Born law (dt = 0.05, 20 trajectories × 40 windows, both bases) | Agree to 5e-14. This is an identity (equivariance), so it tests the code, not nature. **Control:** with the rates halved it fails by 0.024 (Z) and 0.052 (X) |
+| B. Law of the click count N in [0, T] at step dt vs the continuum counting statistics (exact, tilted Lindblad generator) | Total-variation distance 0.0100, 0.0053, 0.0027, 0.0014, 0.0007 at dt = 0.2 … 0.0125. It halves each time dt halves (ratios 1.88 → 1.99): first-order convergence. **Control:** distance to a continuum with γ 10% off stays near 0.029 |
+| C. Integrated diffusive signal, mean and variance | Mean error vs continuum √γ∫⟨Q⟩dt: 0.0173 → 0.0020, halving with dt. Variance changes between successive dt halve too (0.186, 0.086, 0.041, 0.020), heading to about 3.12 |
+
+So in this model the picture holds at every step size and the records converge to the continuum
+ones at first order: **the discrete Claim 1 representation carries over to a memoryless bath here.**
+
+What this does not show:
+- It is one qubit model, not a theorem. The general statement is the known collision-model limit
+  (Attal & Pautrat 2006; Brun, Am. J. Phys. 70, 719 (2002)) combined with the discrete result.
+- Convergence is shown for the *record law*. The Bell pointer process itself has no nice limit:
+  the number of pointer registers grows without bound, which is what Tilloy & Wiseman §6.3 mean by
+  "a continuously infinite number of erratically-moving particles".
+- A first version of check C compared against the wrong quadrature (σ_x). The ancilla reads
+  Q = −iσ₋ + iσ₊. Fixed before commit; noted here for the record.
+
 ## Limits
 
 - One model, one qubit, one memory coupling, finite dimension. "Memory" here is a single re-touch,
   not a bath spectral density.
-- The Markovian carry-over (point 1) is argued, not proved or simulated. Convergence of the Bell
-  jump processes as the step goes to zero is the actual open step.
+- The Markovian carry-over (point 1) is simulated in one model (step 2), not proved.
 - Point 3 is an interpretation. "R2 fails for every non-Markovian model" is not shown; Diósi's
   reply to Wiseman–Gambetta (retarded observables, arXiv:0710.5489) argues some non-Markovian
   trajectories do have a measurement reading.
@@ -68,8 +92,7 @@ Gambetta, PRL 101, 140401 (2008), arXiv:0806.3101. Diósi, arXiv:0710.5489. Till
 §6.3. Searched: 2 queries; no paper stating the R2 ⇔ memoryless reading in these terms was found,
 and the ingredients are all standard.
 
-## Next step that would make it real
+## Next step
 
-Simulate the repeated-interaction model at shrinking step sizes with the Bell process on the
-pointer registers, and show its record law converges to the diffusive (homodyne) or jump stochastic
-Schrödinger equation's. Then try to state point 1 as a limit theorem.
+State point 1 as a limit theorem (general system, general Lindblad operators), or find where it
+fails. Separately, test point 3 against Diósi's retarded-observable counterexample.

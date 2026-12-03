@@ -24,8 +24,10 @@ closure. Proposed reading: the discrete Claim 1 result should carry over for
 memoryless (Markovian) baths, where each record is frozen at birth, and should
 fail together with R2 for baths with memory. One check: R2 violation and
 Bell mismatch both grow linearly in a memory coupling (ε^0.99, ε^0.98), vanish
-at ε = 0, and copy-and-freeze removes the mismatch. The limit itself
-(convergence as the step goes to zero) is still open.
+at ε = 0, and copy-and-freeze removes the mismatch. Step 2: in a collision
+model with a fresh ancilla per step, the record law converges to the continuum
+counting and diffusive statistics at first order in the step. One model, not a
+theorem; the general limit statement is still open.
 
 ## 2. Claim 1 is weaker than it sounds — the gap is named but not closed
 
