@@ -22,6 +22,22 @@ By the spectral theorem, $\int K_x^\dagger K_x\,dx=I$ in the weak operator sense
 
 Replace the Gaussian operators by a nontrivial pair of orthogonal projections $P,I-P$ in the same algebra. Immediately after the jump, the two conditional states have disjoint support on this readout. Repeating the sharp read returns the original label with certainty and leaves the already selected state unchanged. This tests the dense-range assumption. Likewise, including a separate classical register with disjoint pointer sectors allows perfect discrimination of the joint states even when their field restrictions remain faithful, as in the [switched-meter example](weyl-record-instrument.md).
 
-## 3. Consequence for the continuum selector
+## 3. A quantitative limit for two nearby labels
+
+For the bounded-observable Gaussian family of section 2, one can bound the error without assuming faithfulness or restricting the reader to a local algebra. Let $\Delta_Q=\sup\operatorname{spec}Q-\inf\operatorname{spec}Q$. Compare the conditional states from two labels $x,y$ for the same pre-selection state. Normalize a purification after the $x$ update and call it $\psi_x$. The $y$ purification is proportional to $A\psi_x$ for $A=(K_yK_x^{-1})\otimes I$. The ratio $A$ is positive. Its spectral endpoint ratio is $\kappa=\exp(|x-y|\Delta_Q/(2s^2))$.
+
+For a positive operator with $mI\le A\le MI$, write $u=\langle A\rangle_{\psi_x}$ and $v=\langle A^2\rangle_{\psi_x}$. The spectral inequality $(A-mI)(MI-A)\ge0$ gives $v\le(m+M)u-mM$. Since $(m+M)u-mM\le (m+M)^2 u^2/(4mM)$, the overlap of the two purifications is at least $2\sqrt{mM}/(m+M)$. This is the standard operator-angle estimate for positive operators, applied here to the ratio of Gaussian filters. [Gustafson, The geometrical meaning of the Kantorovich–Wielandt inequalities](https://doi.org/10.1016/S0024-3795(99)00106-8).
+
+The pure-state trace-distance formula and partial-trace contractivity give the following upper bound on trace distance between the normalized conditional outputs $\rho_x,\rho_y$. It also applies if the reader keeps the original system's reference and only the auxiliary purifying system is traced out:
+
+$
+D(\rho_x,\rho_y)\le \tanh\!\left(\frac{|x-y|\Delta_Q}{4s^2}\right).
+$
+
+With equal priors in a binary comparison, the minimum possible probability of error is therefore at least $\frac12[1-\tanh(|x-y|\Delta_Q/(4s^2))]$, by the Helstrom formula. The equal priors are part of this comparison. They are not an assumption about the actual frequencies of two bins under the continuous label law. A common downstream channel, including any label-independent measurement protocol, can only reduce distinguishability. [Barnett and Croke, On the conditions for discrimination between quantum states with minimum error](https://arxiv.org/abs/0810.1919).
+
+The bound is sharp. Take a two-level $Q$ with eigenvalues $\pm\Delta_Q/2$, an equal superposition of its eigenvectors, and labels $x=-a$ and $y=a$. The two normalized conditional vectors have their positive amplitudes exchanged. Their trace distance equals $\tanh(a\Delta_Q/(2s^2))$, and the label densities at the two symmetric comparison points are equal. In the $\Delta_Q=0$ or $x=y$ control the output state carries no distinction. This result concerns a single realization of one Gaussian update. Repeated preparation and readout on independently generated trials is a different inference problem.
+
+## 4. Consequence for the continuum selector
 
 Faithfulness and dense-range updates give a field-only obstruction to exact readability of an endogenous label. A proposal can avoid it by supplying an accessible record algebra with exclusive support sectors, demonstrating a nonfaithful local preparation or an update that creates distinct support sectors, or specifying access beyond the bounded field region and independently prepared auxiliaries. Which option holds is a premise about the physical reader. The proof neither requires nor supplies an emitted record, and does not prohibit approximate recovery from many observations. Whether realistic spontaneous-collapse models admit such support-changing or independent recording mechanisms remains open.
