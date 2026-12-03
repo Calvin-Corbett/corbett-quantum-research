@@ -64,4 +64,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A continuous record with quantum memory](continuum-record-with-memory.md) gives a shared CP path law, a finite-grid convergence check and a causal-break control.
 
+[A first-passage record](first-passage-record.md) constructs a readable stopping event and separates finite-grid convergence from convergence of exact timestamp laws.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
