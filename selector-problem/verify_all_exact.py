@@ -60,7 +60,7 @@ EXACT = [
      "Mediator G with selection events (mediator-axioms.md)",
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
-     "correlated input, direct A-B each entangle"),
+     "correlated input, direct A-B each entangle; TN step placed (N1-N5)"),
 ]
 
 STILL_FLOAT = [

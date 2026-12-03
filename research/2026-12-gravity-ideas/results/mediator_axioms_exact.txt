@@ -8,5 +8,10 @@ M5c  PASS  R1+R2 block records interleaved: det = -1/16  (< 0, ENTANGLED)
 M6   PASS  G classical throughout; AB det 0 -> -1/16  (separable -> entangled)
 M7   PASS  direct CZ(A,B), G classical: det = -1/16  (< 0, entangled)
 M8   PASS  rank-1 reader non-disturbing on post-event states; disturbs coherence (control fires); Choi(id) rank = 1
+N1   PASS  det f(a,b) / (f01 f10) = -1 + exp(-c/2) : entangling Kraus iff cross-kernel c != 0 (control c=0 gives product)
+N2   PASS  entangled probes + feedback: det = -1/16 (entangled; M and P hold, I fails: G carries probe entanglement between the A and B steps)
+N3   PASS  same records, no feedback: det = 0 (separable on average, as the catalog audit 3.1 proves for monitoring-only DP)
+N4   PASS  classically correlated probes + feedback: det = 0 (separable: the quantum probe correlation is the resource)
+N5   PASS  entangled probes, complete G record after the A step (I restored) + feedback: det = 0 (separable, Theorem M)
 
-mediator_axioms_exact: ALL PASS (10 checks)
+mediator_axioms_exact: ALL PASS (15 checks)

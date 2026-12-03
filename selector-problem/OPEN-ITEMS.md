@@ -207,7 +207,9 @@ general.
 - **PROVED, prior art:** with complete (rank-one) records after every interaction step and a product start, A and B stay separable, record-conditioned states included. This is the quantum case of GGS 2022 Thm 1. Krisnanda et al., PRL 119, 120402 (2017), proved it in a stronger discord form.
 - **R2 vs GGS:** R1 + R2 ⇔ a block-diagonal (reducible) G. Adding complete records gives a commutative, simplex G, which is GGS Def. 1 restricted to quantum theory. R2 alone is strictly weaker.
 
-Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact checks, in `verify_all_exact.py`. Still open: the continuum (simultaneous coupling) form of mediation, and placing the Trillo–Navascués feedback Hamiltonian in this circuit language.
+Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact checks, in `verify_all_exact.py`. Still open: the continuum (simultaneous coupling) form of mediation.
+
+*Follow-up, same day:* the Trillo–Navascués (Diósi–Penrose) step is placed in the circuit language in [mediator-axioms.md §4a](mediator-axioms.md#4a-where-the-trillonavascués-step-sits-in-the-circuit-pass-of-3-december-2026-follow-up). The feedback (classical Φ, local back-reaction) is a legitimate M-C step. The correlated-kernel monitoring is not: its record-resolved Kraus is entangling iff the A–B cross-kernel is nonzero (N1, symbolic). Any circuit must therefore break I and M-C, with Tilloy–Diósi's entangled detectors as part of G, or break M, with the monitoring as one joint A–B instrument. A discrete model (N2–N5) reproduces the audit's pattern: entangled with feedback, separable without it, separable with classical probes, separable once I is restored. This is TN's own diagnosis ("instruments ... assumed correlated") in this vocabulary. No novelty.
 
 ## 8. Scope limits on what was verified this revision
 

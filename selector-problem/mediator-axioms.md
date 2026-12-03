@@ -206,15 +206,77 @@ GGS. That slice was already in Krisnanda et al. (2017).
     Trotterized. Whether I survives that limit is the framework's standing largest gap, now with
     a mediator in it. Di Biagio et al. derive circuit locality from microcausality for a scalar
     field. Nothing here does.
-  - Where Trillo–Navascués's Diósi–Penrose entanglement sits relative to M. It could be a
-    G-mediated step whose records are complete but which violates I, or it could be a direct A–B
-    step: the "modulation" of Marletto, Oppenheim, Vedral & Wilson (arXiv:2511.07348). The repo
-    audit located it in the feedback Hamiltonian. Placing that Hamiltonian in this circuit
-    language is the next concrete step, and it was **not done** here.
+  - The Trillo–Navascués Diósi–Penrose entanglement is now placed in §4a.
+
+## 4a. Where the Trillo–Navascués step sits in the circuit (pass of 3 December 2026, follow-up)
+
+**Result: SKETCH, with exact witnesses.** The full Diósi–Penrose model (Trillo & Navascués, PRD 111,
+L121101 (2025), arXiv:2411.02287, Eqs. 10–11, with the Tilloy–Diósi measurement-plus-feedback
+reading behind it) has two steps:
+
+1. **The feedback step is a legitimate classical-mediator step.** The classical field Φ is
+   sourced by the records and acts on each mass through a local, classically controlled
+   unitary. TN state that the back-reaction operator Ŵ_G "is local" and "cannot generate
+   entanglement by itself". In circuit terms this is a type-(a) or type-(b) step controlled by
+   a G whose state is diagonal. It satisfies M-C.
+2. **The monitoring step is not.** The records come from a weak measurement of the smeared mass
+   density whose noise is correlated across space. TN call it "the instruments carrying the
+   prior weak measurement ... were assumed correlated". Check N1 shows, symbolically in the record
+   values and kernel entries, that the record-resolved Kraus operator is entangling across A | B
+   **exactly when the A–B cross-kernel is nonzero**. So every record-conditioned A–B state is
+   entangled. Theorem M's conditional clause says no circuit obeying M + P + M-C + I can do that.
+   This holds whether or not there is feedback.
+
+**So any circuit for the DP model must break one premise, and there are two ways to read it.**
+
+- **Keep M and P, break I and M-C.** This is Tilloy and Diósi's own representation: the
+  non-diagonal kernel "encodes the entanglement of the fictitious detectors", which are
+  "initially entangled probes" (Tilloy & Diósi 2016 App. A.3 and 2017; translated in OPEN-ITEMS
+  item 7, pass 4). Counting the detectors as part of G, G carries quantum correlation between its
+  A-side and B-side couplings, and its complete record is taken only after both. The field Φ is
+  classical, but G as a whole is not classical in the theorems' sense.
+- **Treat the detectors as fictitious, as TD say.** Then the monitoring is one joint instrument on
+  A and B. That is a step of neither type (a) nor type (b), so it breaks M. This is TN's
+  reading: the dynamics does "not necessarily decompose into sequences of pair-wise
+  interactions".
+
+Neither reading contradicts the GGS, Marletto–Vedral or LOCC theorems. Both reproduce what
+Marletto, Oppenheim, Vedral & Wilson (arXiv:2511.07348, p. 4) set aside as entanglement
+"via correlated environmental noise", citing TN.
+
+**Discrete model (N2–N5).** G is two probe qubits (the detectors). The steps are A→probe_A,
+B→probe_B, a complete record of both probes, and feedback X_B controlled by the record parity.
+The records reveal only a ⊕ b, which is the parity instrument of the catalog audit §4.
+
+| check | change | det ρ_AB^{T_B} |
+|---|---|---|
+| N2 | entangled probes + feedback (M and P hold; I fails) | −1/16, entangled |
+| N3 | same records, no feedback | 0, separable on average, the discrete counterpart of the audit's §3.1 proof for monitoring-only DP |
+| N4 | classically correlated probes + feedback | 0, separable: the probes' entanglement is the resource |
+| N5 | entangled probes, complete G record after the A step (I restored) + feedback | 0, separable (Theorem M) |
+
+This reproduces the pattern the catalog audit found numerically in TN's own model: negativity
+9.6 × 10⁻⁵ with the feedback-induced Hamiltonian and none with it removed. N3 and N2 are the
+discrete versions of those two cases. The selector bookkeeping (shared noise / records /
+feedback, I67) is therefore refined:
+
+- the feedback is necessary but legitimate on its own;
+- the quantum resource is the correlation of the monitoring instruments;
+- in circuit language that correlation is a violation of I and M-C, or of M, depending on
+  whether the detectors are counted as part of G.
+
+**Limits.**
+- The model is discrete: two-level masses and parity records rather than TN's Gaussian records
+  and 1/|x−y| kernel. N1 is the exact bridge, and it holds for Gaussian Kraus operators with any
+  2 × 2 kernel. It is not a derivation of TN's master equation from a circuit.
+- TN's Eqs. 10–11 were read verbatim. Their appendices were not, so whether they derive the
+  Hamiltonian term as Wiseman–Milburn-type feedback is unverified here.
+- No novelty is claimed. TN identify the correlated instruments themselves. This section only
+  writes their diagnosis in the M / P / M-C / I vocabulary.
 
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 10 checks, sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 15 checks (M1–M8, N1–N5), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
 Every claimed zero (M2, M3 at p = ½, M5b, M8) comes with a nonzero control from the same code

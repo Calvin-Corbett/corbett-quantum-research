@@ -49,6 +49,15 @@ the AB marginal is still 2x2, so the same certificate applies.
       matrix has rank 1, so a reader non-disturbing on ALL states of a full
       matrix algebra has Kraus operators proportional to I (no information).
       Control: the same reader disturbs a state with off-block coherence.
+  N1  Trillo-Navascues / Tilloy-Diosi monitoring with a correlated kernel:
+      the record-resolved Kraus is entangling iff the A-B cross-kernel c != 0
+      (symbolic in records and kernel). Control c = 0 -> product.
+  N2  entangled probes (TD's detectors) + parity records + feedback -> entangled
+  N3  same without feedback -> separable          [feedback is needed]
+  N4  classically correlated probes + feedback -> separable  [probe
+      entanglement is the resource]
+  N5  entangled probes but complete G record after the A step -> separable
+      [restoring I kills it: Theorem M]
 """
 import sys
 import sympy as sp
@@ -236,6 +245,75 @@ choi_id_rank = (omega * omega.T).rank()
 check("M8", nd and disturbs and choi_id_rank == 1,
       "rank-1 reader non-disturbing on post-event states; disturbs coherence "
       "(control fires); Choi(id) rank = %d" % choi_id_rank)
+
+# ---- N: placing the Trillo-Navascues / Tilloy-Diosi step in the circuit ----
+# N1  Monitoring Kraus with a correlated (non-diagonal) kernel, two-level
+#     masses a, b in {0,1}, records rA, rB, kernel gamma = [[g1, c], [c, g2]]:
+#       K_r = diag_{ab} exp(-1/4 q^T gamma q),  q = (rA - a, rB - b).
+#     K_r is a product operator iff the 2x2 coefficient matrix f(a,b) has
+#     rank 1. Claim: det = f01 f10 (exp(-c/2) - 1), zero iff c = 0, for
+#     every record value and every diagonal kernel entry (symbolic).
+rA, rB, g1, g2, c = sp.symbols("rA rB g1 g2 c", real=True)
+
+
+def f_ab(a, b):
+    q = sp.Matrix([rA - a, rB - b])
+    gam = sp.Matrix([[g1, c], [c, g2]])
+    return sp.exp(-(q.T * gam * q)[0] / 4)
+
+
+Fm = sp.Matrix([[f_ab(0, 0), f_ab(0, 1)], [f_ab(1, 0), f_ab(1, 1)]])
+ratio = sp.simplify(sp.powsimp(Fm.det() / (f_ab(0, 1) * f_ab(1, 0)), force=True))
+check("N1", sp.simplify(ratio - (sp.exp(-c / 2) - 1)) == 0
+      and sp.simplify(ratio.subs(c, 0)) == 0,
+      "det f(a,b) / (f01 f10) = %s : entangling Kraus iff cross-kernel c != 0 "
+      "(control c=0 gives product)" % ratio)
+# The record-conditioned state K_r|++> has coefficient matrix f(a,b)/2, so it
+# is entangled for every record value exactly when c != 0. Theorem M's
+# conditional clause forbids that, so no circuit obeying M + P + M-C + I
+# reproduces this monitoring step, with or without feedback.
+
+# N2-N5  Discrete model of "correlated instruments + outcome-dependent
+#     back-reaction" (Trillo-Navascues wording). G = two probe qubits gA, gB
+#     (Tilloy-Diosi's detectors). Steps: CNOT A->gA (A-G), CNOT B->gB (G-B),
+#     complete Z record of both probes (G only), feedback X on B controlled
+#     by the record parity gA xor gB (G-B, classically controlled).
+#     The records reveal only a xor b: the parity instrument of the
+#     catalog audit section 4.
+order = 2 * 4 * 2                        # A (x) gA gB (x) B
+
+
+def op(A_=None, gA=None, gB=None, B_=None):
+    return kron(A_ or I2, gA or I2, gB or I2, B_ or I2)
+
+
+CN_A = op(A_=P0) + op(A_=P1, gA=X)
+CN_B = op(B_=P0) + op(gB=X, B_=P1)
+REC = [op(gA=Pa, gB=Pb) for Pa in (P0, P1) for Pb in (P0, P1)]   # rank-1 on G
+par_odd = op(gA=P0, gB=P1) + op(gA=P1, gB=P0)
+FB = (sp.eye(order) - par_odd) + par_odd * op(B_=X)               # G-controlled X_B
+bell_G = (kron(ket(2, 0), ket(2, 0)) + kron(ket(2, 1), ket(2, 1))) / sp.sqrt(2)
+G_ent = dm(bell_G)
+G_cl = half * (dm(kron(ket(2, 0), ket(2, 0))) + dm(kron(ket(2, 1), ket(2, 1))))
+rhoN = lambda G: kron(dm(plus), G, dm(plus))
+
+
+def detAB(rho):
+    return det_pt(ptrace_G(rho, 2, 4, 2))
+
+
+dN2 = detAB(run([CN_A, CN_B, REC, FB], rhoN(G_ent)))
+check("N2", dN2 < 0, "entangled probes + feedback: det = %s (entangled; M and P hold, "
+      "I fails: G carries probe entanglement between the A and B steps)" % dN2)
+dN3 = detAB(run([CN_A, CN_B, REC], rhoN(G_ent)))
+check("N3", dN3 >= 0, "same records, no feedback: det = %s (separable on average, "
+      "as the catalog audit 3.1 proves for monitoring-only DP)" % dN3)
+dN4 = detAB(run([CN_A, CN_B, REC, FB], rhoN(G_cl)))
+check("N4", dN4 >= 0, "classically correlated probes + feedback: det = %s "
+      "(separable: the quantum probe correlation is the resource)" % dN4)
+dN5 = detAB(run([CN_A, REC, CN_B, REC, FB], rhoN(G_ent)))
+check("N5", dN5 >= 0, "entangled probes, complete G record after the A step "
+      "(I restored) + feedback: det = %s (separable, Theorem M)" % dN5)
 
 print()
 allok = all(ok for _, ok in results)
