@@ -39,6 +39,35 @@ which named this as the single best next step. Checks:
    stated at the level of statistics, which is weaker still, so "strictly weaker than GGS"
    holds for it too.
 
+**Follow-ups, same day (§4a–4c).** Each is stamped in its own section.
+4. **Where Diósi–Penrose / Trillo–Navascués entanglement sits** (§4a; SKETCH with exact
+   witnesses). The feedback through the classical field is legitimate. The non-classical
+   ingredient is the *correlated* monitoring: its record operators entangle exactly when the
+   A–B cross-kernel is nonzero (N1). So any circuit for the model breaks either interleaving
+   (Tilloy–Diósi's entangled detectors) or mediation (a joint instrument). The closest prior art
+   is Miki et al., arXiv:2611.17642 (2026): local sensing is LOCC, and cross-object ancilla
+   correlations entangle.
+5. **Continuous-time feedback** (§4b; exact on two-qubit models).
+   - A joint record fed back to *both* masses entangles.
+   - Local records never entangle (proved modulo the cited Wiseman–Milburn limit; Kafri, Taylor
+     & Milburn 2014).
+   - Records that each read both masses but steer only one side did not entangle anywhere they
+     were tested: proved at two parameter points, one by a computer-assisted proof (W8), and a
+     witness elsewhere.
+   - So correlated records are necessary but not sufficient.
+6. **Simultaneous couplings** (§4c).
+   - Monitoring G completely and arbitrarily fast does **not** stop non-commuting couplings from
+     entangling A and B. This is a witness: negativity stays at 0.1036 as γ → ∞, while G's
+     coherence falls as 1/γ. The mechanism is the commutator term surviving the Zeno
+     projection.
+   - Proposition Z gives a sufficient condition in the strong-monitoring limit: no G-transition
+     driven by both A and B. It is proved modulo the cited Zeno-limit theorem.
+   - A necessary-and-sufficient condition is open.
+
+Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
+mediated steps (Ganardi et al.). All the content is in complete records, interleaving and the
+product start. And R1/R2 are not needed by Theorem M (M9).
+
 No novelty is claimed anywhere in this note. The contribution is a translation into the
 selector framework, and it turns the I67 definitions table into statements that can be checked.
 
