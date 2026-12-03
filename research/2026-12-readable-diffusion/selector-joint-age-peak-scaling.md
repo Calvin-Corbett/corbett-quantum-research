@@ -1,6 +1,6 @@
 # Joint packet-age and peak scaling for moving readout
 
-The sharp early-stopping error law holds when packet age and the peak multiple grow together. One sufficient window with radius $R_L=L^{2/3}$ and zero extra time is $G_L\asymp L^\beta$ for $0<\beta<1/8$. In this window the optimal full readout error is of order $L^{-4\beta/3}$ at large finite age. This window is sufficient for the localization proof below. The optimal endpoint of this window remains open.
+The sharp early-stopping error law holds when packet age and the peak multiple grow together. One sufficient window with radius $R_L=L^{2/3}$ and zero extra time is $G_L\asymp L^\beta$ for $0<\beta<1/8$. In this window the optimal full readout error is of order $L^{-4\beta/3}$ at large finite age. This window is sufficient for the localization proof below. [Shifted velocity bins](selector-shifted-bins-joint-scaling.md) widen this sufficient window to $\beta<1/6$ at $\alpha=2/3$ and give a direct-tagging regime at stronger peaks.
 
 Use the [regular band and peak-limited early-stopping model](selector-peak-early-stopping.md), with $R_L=L^\alpha$ for $1/2<\alpha<1$. The fixed occupied packet has smooth momentum amplitude on a regular velocity band up to its support endpoints, with density bounded above and below there. The ray is monotone. The lower bound permits classical trajectory feedback, including history-dependent stops. The peak is $G_L/\sqrt{LR_L}$ and the deadline has extra normalized time $\sigma_L$ beyond the fastest outward sweep.
 
