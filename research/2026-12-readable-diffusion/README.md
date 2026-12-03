@@ -72,6 +72,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A continuum dilation from delayed selector records](delayed-selector-dilation.md) builds one Hilbert-space model from positive, compatible marked data with causal birth times. It allows unbounded memory and makes each original label readable from its birth in the equivalent model.
 
+[A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
