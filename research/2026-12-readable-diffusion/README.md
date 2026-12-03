@@ -222,4 +222,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Position and momentum on a switched homodyne field](selector-switched-canonical-homodyne.md) proves convergence of the full oscillator instrument uniformly over input states and cycle-boundary feedback. Perfect unsigned modes give vacuum reports. At nonzero leakage, a finite energy bound restores uniform readout accuracy.
 
+[Spatial summability for a field reader](selector-field-mode-summability.md) gives a normal Fock-space instrument for square-summable linear probe strengths and a vacuum obstruction when that sum diverges. The independently controlled timing error can vanish even in the obstructed case.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
