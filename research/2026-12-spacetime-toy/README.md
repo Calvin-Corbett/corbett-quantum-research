@@ -14,9 +14,11 @@ The question tested numerically: **can entanglement, fed back into the forces th
 
 **Answer: only a one-dimensional space, only if one is there to begin with, and only when a speed limit is built in.** Nothing here builds 2D or 3D space or predicts anything new.
 
+**2 December 2026, scaled up (e23, e24): the answer holds, and the thread is closed.** Rerun at 16, 20 and 24 particles on a GPU, the 2D grid still never survives (0/12 settings at each size), so it did not die at 12 only because the system was tiny. Random starts still never build one connected space. The earlier sign that the 1D ring gets *more fragile* with size was an artifact of how the kick was built. The quantum-link "attraction" between two particles was an artifact too: it disappears when the two may not sit on the same point. The one surviving quantum-link effect (links thicken around matter) is already in Hamma, Markopoulou et al. (2009). What is still open is listed in [LITERATURE_OPEN.md](LITERATURE_OPEN.md).
+
 ## What was run
 
-All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual information I(i:j) = S_i + S_j − S_ij as the "closeness" between particles. The loop is: couplings J → quantum state → entanglement I → new couplings J → repeat until nothing changes.
+Runs up to e22 use 8–12 spin-½ particles; e23 goes to 24 (matrix-free, GPU) and e24 to 7 points (22 qubits). All use exact state vectors and pairwise mutual information I(i:j) = S_i + S_j − S_ij as the "closeness" between particles. The loop is: couplings J → quantum state → entanglement I → new couplings J → repeat until nothing changes.
 
 | Step | Rule tried | Outcome | Script / result |
 |---|---|---|---|
@@ -45,6 +47,14 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 | B2 | Speed limit **plus** a per-particle connection budget (J = k·I / √(S_i S_j)), aimed at the dilution | Worse: the grid and even the 1D ring break; random starts give blob or fragments. Judging links against each particle's own total puts its links back in competition | `e21.py` |
 | Q1 | **Quantum links** (Hamma–Markopoulou style): every possible link is a qubit, one matter particle hops only along "on" links; 4 points, 10 qubits | Links touching the particle are on about **2× as often** as other links (41% vs 22% at link cost 0.5); matter and links become entangled. Controls (particle free to roam; no hopping) give uniform links. Shows the mechanism only; likely known in that literature, not checked | `e22.py` |
 | N2 | Calvin's I10 as **patterned noise** (smooth in space, slow in time) | Looked promising in one run (clean loops from random starts) but over 8 seeds it equals no noise: 2/8 stable clean loops either way, and never one connected piece | `e16.py`, `e17.py` |
+| gate | New matrix-free GPU engine (4th-order Trotter, no Hamiltonian matrix) against the old exact code | ✅ Reproduces e10 (6/6), e12 (0/36; 31/36 identical, the other 5 were unsettled in the old run too), e15 (0.220 / 0.055) and e22 (0.414 / 0.215) exactly. Halving the time step changes MI by < 0.1% in every run | `e23.py gate`, `e24.py gate` |
+| S1 | **Spacetime loop at 16, 20, 24 particles**: 2D torus (4×4, 4×5, 4×6), k ∈ {2,4,8}, h ∈ {0.5,1}, 2 seeds | ❌ **0/12 at every size.** The grid peels into 4–15 pieces, as at 12. Size was not the problem | `e23.py size N` |
+| S2 | Same, 1D ring, 10% and 30% kicks, 3 seeds | 10%: 3/3 at every size. 30%: 2/3, 2/3, **0/3** at 16/20/24, but see S3 | `e23.py size N` |
+| S3 | Ring fragility, 10 seeds, with the **fraction of ring links** kept, and a **size-fair kick** | The 30% deaths each lose one link, and the old kick adds stray coupling to all ~n²/2 pairs, so bigger rings got hit harder. With stray coupling per particle held fixed: 30% kick 10/10, 10/10, 10/10, 9/10, 3/3 at 10/12/16/20/24, ≥ 99.5% of links kept. 50% kick: fraction kept flat (0.78–0.91), no size trend. **"More fragile with size" was an artifact** | `e23.py fragility` |
+| S4 | Dilution at equal coupling (J=1.16), ring vs grid | Ring link MI 0.220 at every size; grid link MI 0.055 → 0.040 → 0.038 → 0.038 (12/16/20/24). Ratio grows 4× → 5.8×, then levels off. Expected quench physics, not a finding | `e23.py size N` |
+| S5 | Random starts, 3 seeds per size | ❌ Never one connected space: 4–10 separate loops or fragments at 16/20/24 | `e23.py size N`, `e23.py random 24` |
+| Q2 | **Quantum links at 6 and 7 points** (15 / 21 link qubits), matrix-free Lanczos | Links at the particle on ≈ 1.8× as often as others (U=0.5 and 1), same as 4 points. Second-shell links next to an on link: 0.238 vs 0.196 (control: equal). Controls (no hold, no hopping) give uniform links. **Known: Hamma, Markopoulou et al. 2009** | `e24.py 6`, `e24.py 7` |
+| Q3 | **Two particles** on quantum links (6 points) | ❌ **The "attraction" is an artifact.** It came from both particles sitting on one point. Forbid that and the interaction energy flips sign (−0.46 → +0.25). A free particle drifts just as much toward links merely *pinned* to the held particle's occupancy, with no second particle present | `e24.py 6`, `e24.py controls` |
 
 ## What it shows
 
@@ -56,11 +66,15 @@ All runs use 8–12 spin-½ particles, exact state vectors, and pairwise mutual 
 
 - **The 2D rescue was not entanglement's doing.** Loop and valence rules keep a grid alive, but they do so with the entanglement term set to zero. That hard-codes the geometry instead of growing it. This closes the "entanglement feedback builds space" line for this toy.
 
-- **Matter thickens space around itself (quantum links, 4 points).** When links are quantum and cost energy, they turn on where matter can use them. This is the only gravity-like behavior seen in any run, at the smallest possible size. Testing dimension this way needs ~21+ qubits for 6 points, past exact simulation here.
+- **Matter thickens space around itself (quantum links, 4–7 points).** When links are quantum and cost energy, they turn on where matter can use them: about 1.8× more often next to the particle, at 4, 6 and 7 points alike. The effect falls off within one step: links one step away are only slightly thicker when the link joining them to the particle is on. This is the setting of Hamma, Markopoulou et al. (arXiv:0911.5075), which already reports matter–geometry entanglement, so it is a reproduction, not a finding.
+
+- **No attraction between two particles.** Two particles on quantum links looked as if they pulled together, but the effect came from letting both sit on the same point. With that forbidden, the interaction reverses sign. A free particle also drifts toward thick links with no second particle present. "Matter goes where space is thick" survives only as a one-particle effect in a fixed background.
+
+- **Size did not rescue 2D (16–24 particles).** The grid fails at every size tried, and the per-link entanglement gap between ring and grid widens from 12 to 16 particles, then levels off. The 1D ring settles to exactly the same couplings (J = 1.157) at every size: the rule acts locally, so a ring's stability does not depend on its length. Checked at the level of single links, and with a kick that is fair across sizes, it is no more fragile at 24 particles than at 10.
 
 ## Where the thread ends
 
-The next fix is to measure entanglement between *regions* (blocks of particles), not single pairs. That is how Cao–Carroll–Michalakis set it up, so it would not be new, and testing it needs roughly 20+ particles: past exact simulation here, so tensor-network methods would be needed. The toy predicts no number that standard physics does not. The only experiment it touches is the gravity-entanglement test, where most quantum-gravity proposals predict the same "yes".
+**Closed (2 December 2026).** Scaling to 24 particles confirmed every negative result and removed the one sign of a size trend. The obvious next step would be entanglement between *blocks* of particles (as Cao–Carroll–Michalakis set it up), but at 24 qubits that leaves only 6–12 blocks, too few for a convincing dimension. A literature search ([LITERATURE_OPEN.md](LITERATURE_OPEN.md), abstracts only) found no published version of this feedback loop. It lists open questions; the cheapest directly gravity-like one is whether a "matter" defect bends the geometry the loop settles into (Q5 there). Per the repo's [working rules](../../CLAUDE.md), check the literature again before starting it. The toy predicts no number that standard physics does not.
 
 ## Reproducing
 
@@ -69,10 +83,11 @@ pip install numpy scipy
 cd code && ./run_all.sh        # writes every printout to ../results/
 ```
 
-Runs take a few minutes on 2 cores. Outputs in `results/` are from the 1 December 2026 run.
+Runs up to e22 take a few minutes on 2 cores; outputs are from the 1 December 2026 run. e23 needs an NVIDIA GPU and cupy (`pip install "cupy-cuda12x[ctk]"`); the 24-particle set takes about 4 hours on an RTX 3080. e24 runs on the CPU (7 points: about 20 minutes, 4 GB RAM). e23/e24 outputs are from 2 December 2026. The first 24-particle run died silently during random start 2 of 3 (no traceback; likely a GPU memory clash with other programs), so seeds 1 and 2 were rerun: `results/e23_n24_random_rerun.txt`.
 
 ## Other files
 
+- [LITERATURE_OPEN.md](LITERATURE_OPEN.md) — what the literature leaves open, and what overlaps this folder (December 2026 search)
 - [CALVIN_IDEAS.md](CALVIN_IDEAS.md) — Calvin's questions and ideas from this session, continuing the I01–I28 numbering
 - [THEORY_SKETCH.md](THEORY_SKETCH.md) — the equations discussed (pilot-wave, entanglement distance, network jumps, Bell/CHSH), with attribution
 - [TRACE_VIDEO_NOTES.md](TRACE_VIDEO_NOTES.md) — assessment of the Trace Institute interview that started the session

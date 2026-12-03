@@ -1,0 +1,7 @@
+
+(d) RANDOM START (J uniform 0..1 on all pairs), h=0.5 tau=1.0 k=4, seeds [1, 2], 300 iterations
+  seed=1: links=24 pieces=5 deg=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] maxJ=2.99 -> not space-like  iters=300 settled=False dt-chk=7.2e-04 (463s)
+  seed=2: links=24 pieces=6 deg=[2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 3, 2, 2, 2, 2, 1, 2, 2, 3, 2, 2, 2] maxJ=2.36 -> not space-like  iters=300 settled=False dt-chk=6.7e-04 (466s)
+
+[total 929s]
+exit 0
