@@ -2718,3 +2718,58 @@ Integrating the generator and using trace-norm contractivity gives the linear-in
 In each subinterval of the local receiver the conditional signal vectors are fixed-covariance squeezed Gaussians displaced by an affine function of the normalized public endpoints and the bounded $\sqrt h$ sector shifts. The number-operator bound is therefore $C(1+|z_{\rm pub}|^2)$ on any cross-sector rank-one operator, where $z_{\rm pub}$ denotes the finitely many normalized public endpoints used by the receiver. The readout uses only those finitely many temporal modes. Telescoping the attenuators on them, the trace change on each hidden cross block is at most $C(\epsilon_A+\epsilon_B)(1+|z_{\rm pub}|^2)$ for sufficiently small losses. Measuring the modes contracts this error in the joint marked output norm. The public likelihood factors on a block are geometric means of two Gaussian drift densities. Their integrals against this polynomial bound are uniformly finite. Summing over the finite system blocks thus bounds the one-window public-and-mark instrument error, with arbitrary input references, by $C(\epsilon_A+\epsilon_B)$.
 
 For a bounded horizon, telescope these one-window instrument comparisons through the same controlled receiver on the same classical histories. Later setting decisions, storage and delayed delivery are physical conditional operations and contract the accumulated error. The bound is $C\lceil T/h\rceil(\epsilon_A+\epsilon_B)$, uniformly over the fixed finite setting menu. It tends to zero under the stated small-loss condition. In particular the local all-setting readout and its feedback limits of Sections 111–115 are recovered, with the same positive limiting rates and exact labels. The estimate allows actual loss, and possible false labels, at each finite mesh.
+
+## 120. The declaration rate region at critical optical loss
+
+Use the fixed-setting, finite-window detector of Section 119 with $\epsilon_A(h)/h\to\gamma_A$ and $\epsilon_B(h)/h\to\gamma_B$, both finite and nonnegative. A joint receiver may use the full public waveform and the surviving hidden fields. The noise environments are unavailable. We consider a finite set of reported labels $j$, each with probability of order at most $h$ in every prepared sector. In this regime the entire rate region is determined by a three-dimensional positive matrix for each label.
+
+### The vacuum and one-photon rate matrices
+
+Remove the common public displacement and undo the original two-mode squeeze on the received modes. At zero loss the corresponding normalized hidden vector for sector $x$ has the expansion $|\Omega\rangle+\sqrt h\,v_x+O(h)$ in Hilbert norm. Here $\Omega$ is the vacuum and $v_x$ lies in the one-photon space $W=\operatorname{span}\{|1,0\rangle,|0,1\rangle\}$. The dependence of $v_x$ on the two probe values is linear, up to any common recentering of those values. Put $q=\lambda^2$ and
+$$
+B=\frac{q}{1-q}\big(
+  \gamma_B|1,0\rangle\langle1,0|+\gamma_A|0,1\rangle\langle0,1|
+\big).
+$$
+Then the attainable finite initial declaration rates are precisely
+$$
+r_{j,x}=(1,v_x)^*K_j(1,v_x)+\operatorname{tr}(C_j B),
+\qquad
+K_j=\begin{pmatrix}a_j&b_j^*\\ b_j&C_j\end{pmatrix}\succeq0,
+\qquad
+\sum_j C_j\preceq I_W .
+$$
+Here $(1,v_x)$ is a vector in $\mathbb C\oplus W$. Rates can depend on all sectors, including sectors for which a reported label is wrong.
+
+To see the loss term, expand the attenuators to first order in $h$ on the conditional cross-sector operators. Section 119 gives the trace-class generator $\mathcal D_a$. Since the input displaced squeezed vectors converge to $|\Psi_\lambda\rangle$ in the number-operator graph norm, the loss generator in this expansion may be evaluated on $|\Psi_\lambda\rangle\langle\Psi_\lambda|$. Its jump terms become $B$ after undoing the squeeze: $a_A|\Psi_\lambda\rangle$ and $a_B|\Psi_\lambda\rangle$ become $\lambda/\sqrt{1-q}$ times the opposite-arm one-photon vectors. The anticommutator terms have the vacuum on at least one side. [De Palma, Trevisan and Giovannetti on the attenuator semigroup](https://arxiv.org/abs/1610.09967).
+
+For necessity, let $E_{j,h}(y)$ be a label effect at public waveform $y$, in the compensated and unsqueezed coordinates. Sector-independent auxiliary modes can be averaged into the effect. With respect to the centered public reference, $\mathbb E\langle\Omega,E_{j,h}\Omega\rangle=O(h)$. In fact each sector's probability is $O(h)$ under its physical public law, and it remains $O(h)$ under the common reference by the Gaussian likelihood-ratio estimate of Section 119. The trace-norm loss error in compensated coordinates is $O(h)$, so the same is true for the tested pure sector vector. Comparing that vector to $\Omega$ changes its tested norm by at most $O(\sqrt h)$. This proves the stated vacuum bound after squaring and integrating.
+
+Compress $E_{j,h}(y)$ to $\mathbb C\Omega\oplus W$. Divide its vacuum diagonal by $h$ and its vacuum to one-photon entries by $\sqrt h$, leaving the one-photon block unchanged. Call the resulting positive matrix $K_{j,h}(y)$. Its mean is bounded by the vacuum bound, the bounds on the one-photon effects, and positivity. The mean one-photon blocks sum to at most $I_W$. Along a subsequence of mesh sizes the mean matrices converge to matrices $K_j$ with the displayed constraints.
+
+The real pure vectors can be replaced by $\Omega+\sqrt h\,v_x$ in the probability to order $o(h)$ after integration. The remainder in the vector is $O(h)$ and the tested vectors have squared norm of order $h$. Likewise the anticommutator's expectation is $o(h)$ after multiplying by $h$, because a factor of $E_{j,h}^{1/2}\Omega$ has mean squared norm $O(h)$. The jump background contributes exactly the term with the one-photon block $C_j$ at first order. Finally, exchanging the centered public law for a sector law changes an order-$h$ test probability by $o(h)$. For a fixed $p>2$ the difference of the likelihood ratio from one is $O(\sqrt h)$ in $L^p$, while the probability is in $[0,1]$ with integral $O(h)$. Hölder gives an error $O(h^{3/2-1/p})$. Thus the physical initial rates are given by the mean matrices above. This argument applies to all limits of the finite rate vectors.
+
+For sufficiency, set $D_h=\operatorname{diag}(\sqrt h,I_W)$ and use the finite-rank effects $D_h K_j D_h$ on the vacuum and one-photon subspace. Their sum is bounded by $(1+O(\sqrt h))I$. Scaling all effects by the same factor $1+O(\sqrt h)$ in the denominator makes a valid POVM with a residual inconclusive effect and leaves the initial rates unchanged. These effects are fixed after public compensation, so the normalized cross-block coefficient of a mark, divided by $h$, also converges at every waveform to
+$$
+(1,v_{x'})^*K_j(1,v_x)+\operatorname{tr}(C_jB).
+$$
+The constant background therefore contributes a state-preserving jump map, whereas the first term can change coherences. Summing label and inconclusive outcomes preserves the original public CP map. This construction gives a joint receiver for the stated region.
+
+### The sharp averaged false-to-correct ratio
+
+Relabel the two values at each site as $a,b\in\{-1,+1\}$ and remove the common mean displacement, so $v_{ab}=a u+b v$. The independent vectors $u,v\in W$ include the two probe half-gaps. For one declaration of Alice's plus label, average the rates equally over Bob's two values for each Alice value. Set
+$$
+R=uu^*+vv^*+B,\qquad \chi=u^*R^{-1}u .
+$$
+The matrix $R$ is positive definite. Write $K=\begin{pmatrix}a_0&d^*\\ d&C\end{pmatrix}$. The averaged rates are $M_\pm=a_0+\operatorname{tr}(CR)\pm2\operatorname{Re}(d^*u)$. Positivity of $K$ gives $|d^*u|\le\sqrt{a_0\,u^*Cu}$. Consequently
+$$
+\frac{M_+-M_-}{M_++M_-}
+\ \le\ \sqrt{\frac{u^*Cu}{\operatorname{tr}(CR)}}\ \le\ \sqrt\chi .
+$$
+The first bound optimizes over $a_0$ for fixed $C$, with equality at $a_0=\operatorname{tr}(CR)$. The second is the Rayleigh quotient for the rank-one numerator $uu^*$ and is attained by choosing $C$ as the unit projection in direction $R^{-1}u$. For that $C$ choose $d=\sqrt{a_0/(u^*Cu)}\,Cu$. This saturates positivity and the two inequalities. Thus the minimum ratio of the averaged false rate to averaged correct rate, over declaration effects with positive correct rate, is
+$$
+\frac{1-\sqrt\chi}{1+\sqrt\chi}.
+$$
+This is a detection versus false-alarm calculation on the limiting measurement space. [Quantum operating characteristics](https://arxiv.org/abs/2012.08081).
+
+When $B=0$, the two response vectors are independent and $\chi=1$, giving an exact declaration. For the detector of Section 69 the Bob response $v$ has nonzero components along both one-photon axes. In the coordinates of Section 105 its components are proportional, up to common oscillator scaling, to $-(1+r\lambda)$ and $r+\lambda$. Therefore $vv^*+B$ is positive definite when either $\gamma_A$ or $\gamma_B$ is positive, and then $\chi<1$. This gives a sharp positive averaged false-to-correct ratio at critical loss, supplementing the qualitative obstruction of Section 119. The formula concerns an equal average over the two Bob values, while the preceding positive-matrix region also specifies the four separate sector rates.
