@@ -442,3 +442,25 @@ To obtain the estimates, rotate each Gaussian pair to its sum and difference coo
 Thus along a sequence of refined grids, TV goes to zero exactly when $S$ goes to zero, and TV goes to one exactly when $S$ diverges. Signed differences can cancel *within* one cell before the square is taken. For instance, fix Bob's setting at one and, in each cell, let Alice use zero for the first half and one for the second. Compare the reversed half-cell order. Both give every cell average zero, so the sampled law agrees exactly for any grid width. The full waveform laws instead have opposite deterministic covariations at the midpoint of the first cell, which separates them by TV one. This follows by the same quadratic-covariation test as Section 28, applied only up to that midpoint.
 
 This gives an operational reporting condition for deterministic covariance-changing controls. Agreement of all currently sampled records means agreement of these cell averages. Exact identification of within-cell control order still requires finer observations, a restriction on schedules, or an observable beyond the reporting grid. Adaptive policies generally do not give a product Gaussian law after averaging over a cell, so the criterion is not asserted for that case.
+
+## 31. An adaptive reporting criterion
+
+Consider policies that commit the controls for an entire reporting cell using only information available at its start. The committed schedule may still vary within that cell in a prescribed way. Compare two such policies for the Brownian model. Given a common history $H_{j-1}$ of the sampled records, the next normalized pair under the respective policies has a centered unit-variance Gaussian density $p_j(\cdot\mid H_{j-1})$ or $q_j(\cdot\mid H_{j-1})$, with correlations $a_j(H_{j-1})$ and $b_j(H_{j-1})$ in $[-r,r]$. Here each local policy uses only its own part of the history, and the paired density is calculated with both. A common external random seed may be conditioned on, or included as an observed coordinate in the comparison. The following criterion is for policies with these conditional Gaussian kernels.
+
+For each history, define the one-cell affinity $F_j(H)=\int\sqrt{p_j(z\mid H)q_j(z\mid H)}\,dz$ and the reference transition density
+$$
+m_j(z\mid H)=\frac{\sqrt{p_j(z\mid H)q_j(z\mid H)}}{F_j(H)} .
+$$
+It is well defined because $r<1$ makes both covariance matrices nonsingular. Let $M$ be the sequential law obtained from these reference transitions, and put $S=\sum_j(a_j(H_{j-1})-b_j(H_{j-1}))^2$ on its histories. If $P,Q$ are the two sampled transcript laws, their affinity satisfies the exact identity
+$$
+F(P,Q)=\mathbb E_M\prod_j F_j(H_{j-1}).
+$$
+Indeed, write the two transcript densities as products of their conditional densities, take the square root of their product, and factor out the normalization at each stage. By the one-cell calculation of Section 30, this yields
+$$
+\mathbb E_M e^{-C_r S}\le F(P,Q)\le \mathbb E_M e^{-c_r S}.
+$$
+Consequently for a sequence of grids or policies, sampled TV tends to zero exactly when $S$ tends to zero in probability under the corresponding reference laws $M$. Likewise TV tends to one exactly when $S$ diverges in probability under those laws. These equivalences follow from the affinity bounds for TV and the bounded positive functions $e^{-cS}$; for example, convergence of their expectations to one forces the probability of any fixed positive mismatch to vanish.
+
+A divergence of the maximum mismatch over possible histories is insufficient. For example, keep both policies identical in the first cell and let both follow one common schedule thereafter on histories where Alice's first increment is negative. On histories where it is positive, let the two policies choose opposite fixed correlation signs in every later cell, with Bob's setting held fixed at one. As the number of later cells diverges, the sign test of Section 29 separates the latter branch with probability tending to one. The initial sign is part of the observed record and has probability one-half under both policies. The full sampled TV therefore tends to one-half, although the squared mismatch grows linearly on the positive branch. This example uses only a local decision by Alice.
+
+The result extends the reporting criterion to cellwise feedback and gives a precise probability law under which accumulated covariance disagreement must be assessed. It does not cover feedback reacting to fresh observations *within* a reporting cell, where the conditional kernel may cease to be Gaussian.
