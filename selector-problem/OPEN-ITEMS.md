@@ -205,7 +205,7 @@ general.
 *Mediator pass, 3 December 2026:* the mediation premise is now stated inside the framework in [mediator-axioms.md](mediator-axioms.md). G is a third system with its own selection events. Mediation (M) is a circuit of AG and BG steps, which is GGS Condition 2 and circuit locality. Results:
 - **REFUTED:** R1 + R2 on G's events plus M do *not* keep a product input separable. Records that are readable and non-disturbing but coarse leave a quantum block that still mediates entanglement (witness M5, det −1/16).
 - **PROVED, prior art:** with complete (rank-one) records after every interaction step and a product start, A and B stay separable, record-conditioned states included. This is the quantum case of GGS 2022 Thm 1. Krisnanda et al., PRL 119, 120402 (2017), proved it in a stronger discord form.
-- **R2 vs GGS:** R1 + R2 ⇔ a block-diagonal (reducible) G. Adding complete records gives a commutative, simplex G, which is GGS Def. 1 restricted to quantum theory. R2 alone is strictly weaker.
+- **R2 vs GGS:** with a reader acting on G alone, R1 ⇒ orthogonal ranges ⇒ a block-diagonal (reducible) G. Adding rank-one updates gives a commutative, simplex G, which matches GGS Def. 1 restricted to quantum theory. R2 alone is strictly weaker. *(Corrected after an independent review: the earlier wording said "⇔", and the converse is false.)*
 
 Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact checks, in `verify_all_exact.py`. Still open: the continuum (simultaneous coupling) form of mediation.
 

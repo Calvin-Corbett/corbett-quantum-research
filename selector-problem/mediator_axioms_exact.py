@@ -34,7 +34,8 @@ the AB marginal is still 2x2, so the same certificate applies.
       control across the whole parameter range, house rule §6]
   M4  E = full dephasing ONLY after S3          -> entangled  [interleaving
       premise is load-bearing]
-  M5  G a qutrit, records = Lueders {P_01, P_2}: R1 and R2 hold exactly
+  M5  G a qutrit starting in (|0>+|2>)/sqrt2 so both record values occur
+      with probability 1/2; records = Lueders {P_01, P_2}: R1 and R2 hold exactly
       (M5a/M5b), yet A,B end entangled (M5c) [R1+R2 without rank-1
       granularity does NOT give separability: the naive statement (1) is
       refuted]
@@ -44,7 +45,10 @@ the AB marginal is still 2x2, so the same certificate applies.
       product-initial premise is load-bearing]
   M7  G fully dephased throughout, plus one DIRECT CZ(A,B)  -> entangled
       [the mediation premise is load-bearing]
-  M8  R2 vs GGS: a Lueders reader is non-disturbing on every post-event
+  M9  measure-and-reset K0=|0><0|, K1=|0><1|: M-C holds, R1 fails (branches
+      identical from the maximally mixed input -- this check can fire), and
+      A,B stay separable: Theorem M rests on M-C, not on R1/R2.
+  M8  R2 vs GGS (sanity only -- the Choi-rank and idempotence parts cannot fail): a Lueders reader is non-disturbing on every post-event
       state of G (x) ancilla, symbolically; and the identity channel's Choi
       matrix has rank 1, so a reader non-disturbing on ALL states of a full
       matrix algebra has Kraus operators proportional to I (no information).
@@ -200,7 +204,7 @@ X01 = ket(3, 0) * ket(3, 1).T + ket(3, 1) * ket(3, 0).T + Q[2]   # X on {0,1}, i
 CNOT3 = kron(P0, I3, I2) + kron(P1, X01, I2)
 CZ3 = kron(I2, Q[0] + Q[2], I2) + kron(I2, Q[1], Z)
 BLOCK = G_event([P01, P2])
-rho0_3 = dm(kron(plus, ket(3, 0), plus))
+rho0_3 = dm(kron(plus, (ket(3, 0) + ket(3, 2)) / sp.sqrt(2), plus))
 # M5a: R1 -- after the event the record r is perfectly readable: the
 # post-event branches have orthogonal support (P_s K_r = delta_rs K_r).
 r1_ok = all(sp.simplify(Ps * Kr - (Ps if s == r else sp.zeros(3, 3)) * Kr) == sp.zeros(3, 3)
@@ -216,7 +220,18 @@ check("M5b", sp.simplify(apply_kraus(after, ev) - after) == sp.zeros(6, 6),
       "reader is non-disturbing on every post-event state (symbolic, with ancilla)")
 r5 = ptrace_G(run([CNOT3, BLOCK, CZ3, BLOCK, CNOT3, BLOCK], rho0_3), 2, 3, 2)
 d5 = det_pt(r5)
-check("M5c", d5 < 0, "R1+R2 block records interleaved: det = %s  (< 0, ENTANGLED)" % d5)
+# Both record values must actually occur (review finding: with G = |0> the
+# P_2 outcome has probability 0 and M5 would collapse to M1). Branch r = 01
+# and branch r = 2 are run separately, unnormalized.
+br01 = run([CNOT3, G_event([P01], 2, 2), CZ3, G_event([P01], 2, 2), CNOT3,
+            G_event([P01], 2, 2)], rho0_3)
+br2 = run([CNOT3, G_event([P2], 2, 2), CZ3, G_event([P2], 2, 2), CNOT3,
+           G_event([P2], 2, 2)], rho0_3)
+p01, p2 = sp.simplify(br01.trace()), sp.simplify(br2.trace())
+d5_01 = det_pt(ptrace_G(br01 / p01, 2, 3, 2))
+check("M5c", d5 < 0 and p01 == half and p2 == half and d5_01 < 0,
+      "R1+R2 block records, both outcomes occur (P = %s, %s): conditional "
+      "det(r=01) = %s, average det = %s  (< 0, ENTANGLED)" % (p01, p2, d5_01, d5))
 
 # M6 product-initial premise (Krisnanda et al. Eq. 7; Pal et al. Sec. 2.1)
 phi_p = (kron(ket(2, 0), ket(2, 0)) + kron(ket(2, 1), ket(2, 1))) / sp.sqrt(2)
@@ -254,6 +269,21 @@ choi_id_rank = (omega * omega.T).rank()
 check("M8", nd and disturbs and choi_id_rank == 1,
       "rank-1 reader non-disturbing on post-event states; disturbs coherence "
       "(control fires); Choi(id) rank = %d" % choi_id_rank)
+
+# M9  R1 is not implied by M-C, and Theorem M does not need it. Measure-and-
+#     reset K0 = |0><0|, K1 = |0><1|: rank-one (M-C holds), but from the
+#     maximally mixed G input both branches are |0><0|/2, so no reader on G
+#     alone can tell r apart (R1 fails -- the check can fire). Control: the
+#     Z-dephasing event of M2 gives orthogonal branches.
+K0, K1 = ket(2, 0) * ket(2, 0).T, ket(2, 0) * ket(2, 1).T
+mix = I2 / 2
+b0, b1 = K0 * mix * K0.T, K1 * mix * K1.T
+d0, d1c = P0 * mix * P0, P1 * mix * P1
+r9 = ptrace_G(run([CNOT_AG, G_event([K0, K1]), CZ_GB, G_event([K0, K1]),
+                   CNOT_AG, G_event([K0, K1])], rho0), 2, 2, 2)
+check("M9", b0 == b1 and (d0 * d1c) == sp.zeros(2, 2) and det_pt(r9) >= 0,
+      "measure-and-reset: branches identical (R1 fails), yet det = %s (separable: "
+      "Theorem M uses M-C, not R1); control Z-records have orthogonal branches" % det_pt(r9))
 
 # ---- N: placing the Trillo-Navascues / Tilloy-Diosi step in the circuit ----
 # N1  Monitoring Kraus with a correlated (non-diagonal) kernel, two-level
@@ -320,7 +350,7 @@ check("N3", dN3 >= 0, "same records, no feedback: det = %s (separable on average
 dN4 = detAB(run([CN_A, CN_B, REC, FB], rhoN(G_cl)))
 check("N4", dN4 >= 0, "classically correlated probes + feedback: det = %s "
       "(separable: the quantum probe correlation is the resource)" % dN4)
-dN5 = detAB(run([CN_A, REC, CN_B, REC, FB], rhoN(G_ent)))
+dN5 = detAB(run([CN_A, REC, CN_B, REC, FB, REC], rhoN(G_ent)))
 check("N5", dN5 >= 0, "entangled probes, complete G record after the A step "
       "(I restored) + feedback: det = %s (separable, Theorem M)" % dN5)
 

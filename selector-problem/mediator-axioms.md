@@ -9,25 +9,35 @@ which named this as the single best next step. Checks:
 
 1. **REFUTED, the statement as posed.** "If G's selection events satisfy R1 + R2 and the A–G and
    G–B interactions are the only cross-cut dynamics, a product input stays separable" is false.
-   Witness M5: G is a qutrit whose records say only "in the {0,1} block, or in |2⟩". The records
-   are perfectly readable (R1) and reading them disturbs nothing (R2), symbolically, with an
-   ancilla. A and B still end up maximally entangled (det ρ_AB^{T_B} = −1/16). R1 + R2 leave a
-   quantum block inside each record value, and that block does the mediating.
+   The refutation is cheap. A single-outcome identity "event" satisfies R1 and R2 trivially, so
+   M1 alone already refutes the statement. Witness M5 shows the same thing with records that
+   carry information. G is a qutrit whose records say only "in the {0,1} block, or in |2⟩", and
+   both values occur with probability ½. The records are perfectly readable (R1), and reading them
+   disturbs nothing (R2), symbolically, with an ancilla. A and B still end up entangled, both
+   conditional on r = 01 (det −1/16) and on average. R1 + R2 leave a quantum block inside a
+   record value, and that block does the mediating.
 2. **PROVED, the corrected statement, and it is not new.** It needs three more premises:
    records that are *complete* (rank-one updates), a record event after *every* interaction
    step, and a product start. With these, A and B stay separable. So does every record-conditioned
-   A–B state. This is the quantum-theory version of a published result. Galley, Giacomini and Selby
+   A–B state. Once complete records are assumed, R1 and R2 play no part in the proof: M9 is a
+   complete-record event that fails R1, and the theorem still holds for it. This is the quantum-theory version of a published result. Galley, Giacomini and Selby
    (GGS 2022) prove their Theorem 1 by inserting a resolution of the identity on G in each round.
    Krisnanda et al. (2017) prove a stronger quantum statement with discord in place of complete
    records. **Cited, not claimed.** Each of the three extra premises has a control that fires
    (M3, M4, M6). So does the mediation premise itself (M7).
 3. **The comparison: R2 is weaker than GGS classicality.** In finite-dimensional quantum theory,
-   R1 + R2 on G hold exactly when G's state after each event is block-diagonal. GGS 2023 calls
-   such a system *reducible*. R1 + R2 plus complete records hold exactly when G's state after
-   each event lies in a commutative algebra. That is GGS 2022 Definition 1 restricted to quantum
-   theory: a simplex of states with a non-disturbing complete measurement. A one-line corollary:
-   for a reader acting on G right after the event, R1 already implies that a non-disturbing
-   reader exists. So R2 adds content only when the reader is restricted.
+   with the reader acting on G alone:
+   - R1 holds exactly when the update operators K_r have mutually orthogonal ranges, so G's state
+     after each event is block-diagonal. GGS 2023 calls such a system *reducible*.
+   - R1 plus complete records makes G's post-event state lie in a commutative algebra. That is
+     GGS 2022 Definition 1 restricted to quantum theory: a simplex of states with a
+     non-disturbing complete measurement.
+
+   The implications run one way (⇒). A block-diagonal state alone does not make a record
+   readable. A corollary: under R1, a non-disturbing reader exists (the Lüders projections),
+   so R2, read at the state level, adds content only when the reader is restricted. v3's R2 is
+   stated at the level of statistics, which is weaker still, so "strictly weaker than GGS"
+   holds for it too.
 
 No novelty is claimed anywhere in this note. The contribution is a translation into the
 selector framework, and it turns the I67 definitions table into statements that can be checked.
@@ -72,42 +82,53 @@ of Di Biagio et al. (arXiv:2305.05645) and the "subsystem locality" in their p. 
 
 **Product start (P).** The input is ρ_AB ⊗ γ_G with ρ_AB separable.
 
-**Complete records (M-C).** Every selection event of G has rank-one updates, K_r = |φ_r⟩⟨χ_r|.
-This is an extra axiom. Neither R1 nor R2 implies it. It is a condition on the event itself,
-not on reading it. The granularity clause in R1 ("at the granularity of the theory's own
+**Complete records (M-C).** The average channel of every selection event of G is
+entanglement-breaking. Equivalently, it has *some* rank-one Kraus representation
+K_r = |φ_r⟩⟨χ_r| (Horodecki, Shor & Ruskai 2003). The condition is stated for the channel, not
+for one particular set of Kraus operators: {I/√2, Z/√2} and {P₀, P₁} are the same channel. This
+is an extra axiom. Neither R1 nor R2 implies it, and it does not imply R1 (M9). It is a
+condition on the event itself, not on reading it. The granularity clause in R1 ("at the granularity of the theory's own
 selection structure") does not supply it either: a coarse selection structure read at its own
 granularity passes R1.
 
 **Interleaving (I).** A G event of type (d) occurs after every type-(a) or type-(b) step, before
-G takes part in its next interaction.
+G takes part in its next interaction. A final event after the last step is not needed for
+ρ_AB, because tracing out G after an (a) or (b) step leaves ρ_AB separable anyway.
 
 ## 2. The refutation and the theorem
 
 **Proposition 1 (REFUTED as posed; WITNESS).** M + P + R1 + R2 on G, with G events after every
 step, do not imply that ρ_AB stays separable.
 
-*Witness (M5).* G = ℂ³. The record events are the Lüders instrument {P₀₁, P₂}. The coupling is a
-CNOT from A into the {0,1} block, then a CZ from that block onto B, then the CNOT again, with a
-record event after each step. The checks show:
+*Witness (M5).* G = ℂ³, starting in (|0⟩ + |2⟩)/√2, so both record values occur, each with
+probability ½. The record events are the Lüders instrument {P₀₁, P₂}. The coupling is a CNOT
+from A into the {0,1} block, then a CZ from that block onto B, then the CNOT again, with a record
+event after each step. When r = 2 nothing couples, and the branch stays product. The checks
+show:
 
 - M5a: the branches have orthogonal supports, so R1 holds;
 - M5b: inserting the reader leaves every post-event state of G ⊗ ancilla unchanged
   (symbolic, 36 free entries), so R2 holds;
-- M5c: det ρ_AB^{T_B} = −1/16, so A and B are maximally entangled.
+- M5c: conditional on r = 01, det ρ_AB^{T_B} = −1/16, so A and B are maximally entangled. The
+  average over both outcomes is also entangled (the det value is in the results file).
 
-**Theorem M (PROVED; prior art, cited below).** M + P + M-C + I imply three things. The state of
-A, G and B stays fully separable (A | G | B) after every step. Hence ρ_AB is separable. So is
-every A–B state conditioned on any history of G's records.
+**Theorem M (PROVED; prior art, cited below).** M + P + M-C + I imply three things:
+- the state of A, G and B is fully separable (A | G | B) after every G event;
+- ρ_AB is separable at all times, including directly after an (a) or (b) step, when A and G (or
+  B and G) can be entangled;
+- every A–B state conditioned on a history of G's records is separable.
+
+R1 and R2 are not used anywhere in the proof.
 
 *Proof.* The set of fully separable states is preserved by type-(c) steps and type-(d) steps.
 Take a fully separable state Σ_k α_k ⊗ γ_k ⊗ β_k and apply a type-(a) step. It becomes
 Σ_k X_k ⊗ β_k, where each X_k is an arbitrary A–G state. By I, a complete-record event follows.
-Under M-C its average channel is E(Y) = Σ_r ⟨χ_r|Y|χ_r⟩ |φ_r⟩⟨φ_r|, which is a measure-and-prepare,
+Under M-C its average channel has a rank-one Kraus form, E(Y) = Σ_r ⟨χ_r|Y|χ_r⟩ |φ_r⟩⟨φ_r|, which is a measure-and-prepare,
 entanglement-breaking channel (Horodecki, Shor & Ruskai, Rev. Math. Phys. 15, 629 (2003)).
 Then (id_A ⊗ E)(X_k) = Σ_r Tr_G[(1 ⊗ |χ_r⟩⟨χ_r|) X_k] ⊗ |φ_r⟩⟨φ_r| is A | G separable, so the
 whole state is fully separable again. Each record-conditioned branch is one term of the sum and is
 separable too. Type-(b) steps work the same way with A and B swapped. P supplies a fully
-separable start. ∎
+separable start. Directly after an (a) step, ρ_AB = Σ_k Tr_G X_k ⊗ β_k is separable. ∎
 
 **Controls, one per premise.** Each one breaks exactly one premise of Theorem M, and each one fires.
 
@@ -115,9 +136,10 @@ separable start. ∎
 |---|---|---|
 | M1 | no records on G at all | det = −1/16, entangled |
 | M2 | none: rank-one Z-records after every step | det = 0, separable (the theorem) |
-| M3 | M-C weakened: dephasing of strength p, so records are incomplete for p < ½ | det = −(1−2p)⁴/16. Negative on all of [0, ½), zero only at p = ½. The control has support across the whole range, as house rule §6 requires |
+| M3 | M-C (and R1) broken: a dephasing channel of strength p is not entanglement-breaking for p < ½. At p = ½ it is complete dephasing, so M-C holds there | det = −(1−2p)⁴/16. Negative on all of [0, ½), zero only at p = ½. The control has support across the whole range, as house rule §6 requires |
 | M4 | I: one complete record, only after the last step | det = −1/16 |
-| M5 | M-C: block records with R1 + R2 exact | det = −1/16 |
+| M5 | M-C: block records with R1 + R2 exact, both outcomes occurring | det(r = 01) = −1/16 |
+| M9 | none of the premises: M-C, I, P and M all hold, but **R1 fails** (measure-and-reset K₀ = \|0⟩⟨0\|, K₁ = \|0⟩⟨1\|; the two branches are identical) | separable. The theorem does not need R1 |
 | M6 | P: G diagonal in the ± basis at every time, only one G–B step, input correlated across G \| AB (Krisnanda et al. 2017 Eq. 7; Pal et al. 2021 Sec. 2.1) | A–B goes from separable (det 0) to maximally entangled (det −1/16) |
 | M7 | M: one direct CZ(A,B), with G completely dephased throughout | det = −1/16 |
 
@@ -155,23 +177,34 @@ PRL 2017.
 
 ## 3. R2 versus GGS classicality (question 2)
 
-**Lemma R (PROVED, finite dimensions, quantum theory).** Take a G event {K_r}, with R1 required
-to hold for every input, including G entangled with an ancilla (A1).
+**Lemma R (PROVED, finite dimensions, quantum theory).** Take a G event {K_r}. R1 is read as
+follows: a reader **acting on G alone** (G is inaccessible to A and B, so nothing else could
+hold the reader) identifies r with certainty for every input state. R2 is read at the state
+level: the reader leaves every post-event state of G ⊗ ancilla unchanged. That is stronger than
+v3's statistics-level wording, and every conclusion below that R2 is *weaker* than GGS
+classicality carries over to v3's R2 a fortiori.
 
-1. *R1 ⇒ orthogonal ranges.* Feed in a maximally entangled G–ancilla state. The branch states
-   have supports ran(K_r) ⊗ H_anc. Perfect one-to-one reading needs those supports to be
-   orthogonal, so the ranges of the K_r are mutually orthogonal.
+1. *R1 ⇒ orthogonal ranges.* Feed in the maximally mixed state of G. Branch r is K_r K_r†/d,
+   whose support is exactly ran(K_r). A reader on G alone can separate these with certainty only
+   if the supports are orthogonal. (With a maximally *entangled* G–ancilla input and a reader
+   allowed onto the ancilla, the branch vectors only need Tr K_r†K_s = 0. Measure-and-reset,
+   K₀ = |0⟩⟨0| and K₁ = |0⟩⟨1|, passes that weaker test while having identical ranges; M9 is
+   the G-only failure.)
 2. *R1 ⇒ a non-disturbing reader exists.* Let P_r project onto ran(K_r). The Lüders instrument
-   {P_r} reads r with certainty and leaves every branch state unchanged (M5b, M8). So for a
+   {P_r} reads r with certainty and leaves every branch state unchanged (M5b; M8 is a sanity
+   check only, since its Choi-rank and idempotence parts cannot fail). So for a
    reader acting on G immediately after the event, R2 is automatic once R1 holds. R2 has extra
    content only when the reader is restricted, for example to read later, after further dynamics,
    or through an environment. This is the "which observable, and is it QND for the dynamics"
    point in OPEN-ITEMS item 3.
-3. *R1 + R2 ⇔ block structure.* After the event, G's state is block-diagonal across the P_r.
-   G behaves as ⊕_r B(P_r H_G): a classical label with a quantum block under each value.
-4. *R1 + R2 + M-C ⇔ a commutative algebra.* With rank-one K_r the φ_r are orthonormal, so G's
-   post-event state is diagonal in {φ_r}. The state space is a simplex, and the reader {|φ_r⟩⟨φ_r|}
-   is a complete non-disturbing measurement.
+3. *R1 ⇒ block structure.* After the event, G's state is block-diagonal across the P_r, and G
+   behaves as ⊕_r B(P_r H_G): a classical label with a quantum block under each value. The
+   converse is false: two outcomes with the same range leave every state block-diagonal but are
+   unreadable.
+4. *R1 + rank-one K_r ⇒ a commutative algebra.* The φ_r are then orthonormal, so G's post-event
+   state is diagonal in {φ_r}. The state space is a simplex, and the reader {|φ_r⟩⟨φ_r|} is a
+   complete non-disturbing measurement. Conversely, a rank-one event K_r = |φ_r⟩⟨χ_r| with
+   orthonormal φ_r satisfies R1, and R2 at the state level.
 5. *A nontrivial reader cannot be non-disturbing on all of B(H_G).* If the average channel of an
    instrument is the identity on every state, every Kraus operator is proportional to 1. The reason
    is that the identity channel's Choi matrix has rank one (M8; unitary freedom of Kraus
@@ -184,9 +217,9 @@ to hold for every input, including G entangled with an ancilla (A1).
 
 | GGS notion | quantum restriction | selector counterpart | relation |
 |---|---|---|---|
-| Classical system (GGS 2022 Def. 1): simplex states, hypercube effects, tensor composition; admits non-disturbing measurements | G's states in a commutative algebra; a complete Lüders reader is non-disturbing | R1 + R2 + **M-C** on G's events | **Equivalent** at event times, by items 1, 2 and 4. GGS ask for this at each interaction round, which corresponds to **I** |
+| Classical system (GGS 2022 Def. 1): simplex states, hypercube effects, tensor composition; admits non-disturbing measurements | G's states in a commutative algebra; a complete Lüders reader is non-disturbing | R1 + R2 + rank-one K_r on G's events | Matched at event times, by items 1, 2 and 4: each implies the other, in the forms stated there. GGS ask for this at each interaction round, which corresponds to **I** |
 | Fully non-classical = irreducible: no non-disturbing measurements (GGS 2023 Def. 5 and gloss) | B(H_G), a full matrix algebra | G with no nontrivial records (item 5) | Equivalent |
-| Reducible, neither of the above | block-diagonal ⊕_r B(H_r) | R1 + R2 **without** M-C | R2 sits here. **Strictly weaker** than GGS classicality, and M5 shows the gap is enough to entangle A and B |
+| Reducible, neither of the above | block-diagonal ⊕_r B(H_r) | R1 + R2 **without** M-C | R1 + R2 land here (item 3, one direction only). **Strictly weaker** than GGS classicality, and M5 shows the gap is enough to entangle A and B |
 
 The scope difference from I67 stands. GGS work in arbitrary generalized probabilistic theories,
 and everything here is quantum theory (A2). So the selector reproduces only the quantum slice of
@@ -225,17 +258,21 @@ reading behind it) has two steps:
    density whose noise is correlated across space. TN call it "the instruments carrying the
    prior weak measurement ... were assumed correlated". Check N1 shows, symbolically in the record
    values and kernel entries, that the record-resolved Kraus operator is entangling across A | B
-   **exactly when the A–B cross-kernel is nonzero**. So every record-conditioned A–B state is
-   entangled. Theorem M's conditional clause says no circuit obeying M + P + M-C + I can do that.
+   **exactly when the A–B cross-kernel is nonzero**. So, from the product input |++⟩, every
+   record-conditioned A–B state is entangled. Some inputs, such as |00⟩, stay product. The
+   records in N1 are continuous (Gaussian), which is outside the finite-dimensional framework.
+   The step from N1 to Theorem M therefore assumes the theorem carries over to a continuous
+   record register; that is not proved here. Theorem M's conditional clause says no circuit obeying M + P + M-C + I can do that.
    This holds whether or not there is feedback.
 
 **So any circuit for the DP model must break one premise, and there are two ways to read it.**
 
-- **Keep M and P, break I and M-C.** This is Tilloy and Diósi's own representation: the
+- **Keep M, P and M-C, break I.** This is Tilloy and Diósi's own representation: the
   non-diagonal kernel "encodes the entanglement of the fictitious detectors", which are
   "initially entangled probes" (Tilloy & Diósi 2016 App. A.3 and 2017; translated in OPEN-ITEMS
   item 7, pass 4). Counting the detectors as part of G, G carries quantum correlation between its
-  A-side and B-side couplings, and its complete record is taken only after both. The field Φ is
+  A-side and B-side couplings, and its complete record is taken only after both. The record
+  event itself is complete (N2), so only I fails. The field Φ is
   classical, but G as a whole is not classical in the theorems' sense.
 - **Treat the detectors as fictitious, as TD say.** Then the monitoring is one joint instrument on
   A and B. That is a step of neither type (a) nor type (b), so it breaks M. This is TN's
@@ -255,7 +292,7 @@ The records reveal only a ⊕ b, which is the parity instrument of the catalog a
 | N2 | entangled probes + feedback (M and P hold; I fails) | −1/16, entangled |
 | N3 | same records, no feedback | 0, separable on average, the discrete counterpart of the audit's §3.1 proof for monitoring-only DP |
 | N4 | classically correlated probes + feedback | 0, separable: the probes' entanglement is the resource |
-| N5 | entangled probes, complete G record after the A step (I restored) + feedback | 0, separable (Theorem M) |
+| N5 | entangled probes, complete G record after the A step and after the feedback (I restored) + feedback | 0, separable (Theorem M) |
 
 This reproduces the pattern the catalog audit found numerically in TN's own model: negativity
 9.6 × 10⁻⁵ with the feedback-induced Hamiltonian and none with it removed. N3 and N2 are the
@@ -264,7 +301,7 @@ feedback, I67) is therefore refined:
 
 - the feedback is necessary but legitimate on its own;
 - the quantum resource is the correlation of the monitoring instruments;
-- in circuit language that correlation is a violation of I and M-C, or of M, depending on
+- in circuit language that correlation is a violation of I, or of M, depending on
   whether the detectors are counted as part of G.
 
 **Limits.**
@@ -306,22 +343,30 @@ master equation ρ' = D[c]ρ − i[F, cρ + ρc†] + D[F]ρ.
 | check | statement | status |
 |---|---|---|
 | W1 | joint: det ρ_AB^{T_B} = −8g²k(g⁴ + 4g²k + k²) t⁴ + O(t⁵), negative for every k, g > 0. Control g = 0 gives 0 | PROVED (symbolic in k, g) |
-| W3 | joint at g² = k, all t: det = −e^{−8t} sin²(4t) [1 + e^{−16t} − 2e^{−8t} cos²(4t)]/32. The bracket equals (1 − e^{−8t})² + 2e^{−8t} sin²(4t) > 0, so A and B are entangled at every t > 0 except t = nπ/4 | PROVED (closed form) |
+| W3 | joint at k = g = 1, all t: det = −e^{−8t} sin²(4t) [1 + e^{−16t} − 2e^{−8t} cos²(4t)]/32. The bracket equals (1 − e^{−8t})² + 2e^{−8t} sin²(4t) > 0, so A and B are entangled at every t > 0 except t = nπ/4. At any g² = k all rates scale by k, so the same formula holds with t → kt, and the exceptional times are nπ/(4k) | PROVED (closed form; scaling argument for general g² = k) |
 | W2 | local: det = (g² − k)²(g⁴ + 6g²k + k²) t⁴ + O(t⁵) ≥ 0 | PROVED (leading order) |
-| W4 | local at g² = k, the only point W2 leaves open, all t: det = (cosh 8t − cos 8t)(cosh 8t + cos 8t − 2) e^{−16t}/64 ≥ 0, since cosh τ + cos τ = 2 Σ τ^{4n}/(4n)! | PROVED (closed form) |
+| W4 | local at k = g = 1 (and, scaling t → kt, at every g² = k, the only set where W2 is zero), all t: det = (cosh 8t − cos 8t)(cosh 8t + cos 8t − 2) e^{−16t}/64 ≥ 0, since cosh τ + cos τ = 2 Σ τ^{4n}/(4n)! | PROVED (closed form + scaling) |
 | W5 | control: each closed form fails against the other model's determinant | control fires |
 
-For local records at general k and g, at all times, the argument is a citation rather than a
-computation. Each Trotter step is a weak local measurement whose record is complete at once
-(I holds), followed by classically controlled local feedback. Each step therefore preserves
-separability by Theorem M, and the set of separable states is closed. This is KTM's result that
-such a channel "cannot create entanglement".
+For local records at general k and g, at all times, the argument is a citation plus a SKETCH, not
+a computation. KTM show that such a channel "cannot create entanglement". The sketch: each Trotter
+step is a weak local measurement whose record is complete at once (I holds), followed by
+classically controlled local feedback. Each step then preserves separability by Theorem M, and
+the set of separable states is closed. Its unproved premises:
+- the record is continuous, so G is not finite-dimensional as Theorem M assumes;
+- the Wiseman–Milburn equation, including its D[F] term, is the limit of discrete
+  measure-then-feedback steps;
+- the limit preserves separability.
+
+The review's float scan (g ∈ [0.05, 3], t ≤ 3) found no negative determinant. That is regression
+evidence, not proof.
 
 **Reading.** The discrete §4a placement survives the continuum limit in this model. What decides
 the outcome is joint versus local records, not discrete versus continuous time:
 
 - with a joint record plus feedback, A and B entangle immediately for any nonzero feedback;
-- with local records plus the same kind of feedback, they never do;
+- with local records plus the same kind of feedback, they do not: proved at leading order and on
+  g² = k, and sketched in general;
 - the joint record alone, with g = 0, is the monitoring-only case, separable on average, as the
   catalog audit §3.1 proves.
 
@@ -332,9 +377,9 @@ None of this physics is new.
 - The local-record case is KTM 2014.
 - The DP instance is TN 2025.
 
-A one-search check (OpenAlex, 2024–) did not turn up a paper that connects DP gravitationally
-induced entanglement to feedback spin squeezing explicitly. That connection is noted here, not
-claimed, and a fuller search has not been done.
+Whether the literature already draws the link between DP gravitationally induced entanglement
+and feedback spin squeezing was **not searched properly** (one OpenAlex query only). It is listed
+as a search to do, not as a finding.
 
 **Record correlation is necessary but not sufficient (W6–W7).** Two channels:
 c₁ = √k (Z_A + ε Z_B), fed back as F₁ = g Z_B, and c₂ = √k (Z_B + ε Z_A), fed back as
@@ -347,11 +392,15 @@ each record still steers only one side.
   [2cosh 12t + 2cosh 8t − 2cos 8t − 2]/256. The second bracket is ≥ 0 because cos ≤ 1. The
   first has all Taylor coefficients positive: the t^{2n} coefficient is 12^{2n} − 2·8^{2n} for
   odd n and 12^{2n} for even n, checked for n ≤ 6 and true in general since (3/2)² > 2. So
-  det > 0 for all t > 0, and this model **never entangles**.
+  det > 0 for all t > 0, and **at this point** the model never entangles (PROVED).
+- For the rest of the family (WITNESS only): W6 is leading order, and its coefficient vanishes on
+  the circle ε² + g² = 1, which nothing here settles. The review's float scan (ε ∈ [−2, 2],
+  g ∈ [0.05, 3], t ≤ 3) found no negative determinant.
 
-Records that are correlated with both masses are therefore *necessary*: with local records, each
-Trotter step obeys Theorem M. They are not *sufficient*. In this family, entanglement needs one
-joint record that steers **both** masses (W1/W3). That is the DP structure: the field Φ_c sourced
+Within measure-and-feedback models of this kind, records correlated with both masses are
+*necessary*, by the local-record sketch above. They are not *sufficient*: W7 proves that at one
+point. Necessity outside measure-and-feedback models is not shown. In this family, entanglement
+appeared only with one joint record that steers **both** masses (W1/W3). That is the DP structure: the field Φ_c sourced
 by the records acts on every mass. Section 4a's placement refines accordingly. The non-classical
 ingredient is a correlated record **and** its feedback to both sides. Neither alone is enough
 (N3: correlated records without feedback; W7: correlated records each fed back to one side).
@@ -372,11 +421,16 @@ analogue of the minimal-decoherence condition, which is why both closed forms we
 
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 22 checks (M1–M8, N1–N5, W1–W7), sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 23 checks (M1–M9, N1–N5, W1–W7), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
-Every claimed zero (M2, M3 at p = ½, M5b, M8) comes with a nonzero control from the same code
-path (M1, M3 on [0, ½), M4, M5c, M6, M7, and the coherence control in M8). Per the §6 rule,
+Every claimed zero (M2, M3 at p = ½, M5b, M9) comes with a nonzero control from the same code
+path (M1, M3 on [0, ½), M4, M5c, M6, M7). M8's Choi-rank and idempotence parts cannot fail and are
+sanity checks only. An independent review of this note (3 December 2026, a fresh Claude
+subagent) found 14 problems of statement: one wrong proof step (Lemma R item 1), one false
+converse (item 3), mislabelled closed forms (W3/W4), overstated stamps (W6/W7, the general local
+case), a representation-dependent M-C, a trivial M5 and a mislabelled N2. All are fixed above.
+It found no errors in the computed results. Per the §6 rule,
 the zeros are the trustworthy direction, and none of the nonzero results is a "kill" that
 relies on simplifier output: each is a rational number or a factored polynomial. The first run
 of M3 failed to simplify because `conjugate(sqrt(1-p))` was left symbolic. It was fixed by giving
