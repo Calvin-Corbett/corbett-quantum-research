@@ -700,3 +700,26 @@ $$
 for any measurable record event $A$, including after tensoring with a reference. Conditional on a spectral sector the record has drift $x$, while off-diagonal memory blocks survive with the appropriate outcome-dependent weights. Averaging this instrument multiplies a block $P_x\eta P_{x'}$ by $\exp[-t(x-x')^\top C^{-1}(x-x')/8]$. In the control $\rho=0$ both the readout and the averaged dephasing reduce to products of the corresponding local Gaussian measurements.
 
 The record includes actual information about a system observable; it is not merely a separate noise stream. Past increments are classical outcomes and can be copied without re-probing the system. If noncommuting local control instruments are inserted at finitely many prescribed times, compose the adjoining couplings with those instruments using the untouched future field factors. The formula with one constant $X_i$ applies on each interval between controls; it is not asserted for a continuously rotating noncommuting probe. This construction treats one fixed field correlation. It does not implement all four setting-dependent readout laws of PR #11 with this same pair while simultaneously using the displayed single-Kraus formula.
+
+## 45. Continuously rotating local probes
+
+Keep the fixed nonsingular covariance $C$ of Section 44. Let $X_A(t),X_B(t)$ be bounded norm-continuous deterministic self-adjoint probes on their respective finite-dimensional systems. At each time they commute with one another because of the spatial tensor factors, but a site's probe may fail to commute with its own earlier values. Write the two components as $X_j(t)$ and set
+$$
+G_i(t)=\frac12\sum_j(C^{-1})_{ij}X_j(t),
+\qquad
+D(t)=\sum_{i,k} C_{ik}G_i(t)G_k(t).
+$$
+On the common centered Brownian reference law with covariance $C$, solve the linear matrix Itô equation
+$$
+dM_t=\sum_i G_i(t)M_t\,dY_i(t)-\tfrac12D(t)M_t\,dt,\qquad M_0=I.
+$$
+For constant probes, the coefficients commute and the stochastic exponential is exactly the Kraus density of Section 44. For changing probes this equation specifies time ordering rather than commuting the probes at distinct times. Itô multiplication gives zero drift for $M_t^*M_t$, because the quadratic term is $M_t^*D(t)M_t\,dt$. Bounded coefficients yield finite second moments on a bounded horizon, and the mean of $M_t^*M_t$ is $I$ by the martingale identity, or by the step approximation below. Hence the path measure with quantum output $\int_A M_t\eta M_t^*\,d\nu_C$ is normalized and completely positive, including on reference extensions.
+
+Approximate the probes by deterministic step functions on partitions with mesh tending to zero. Each approximate equation has an exact instrument on the full continuous Brownian path: use the local field couplings of Section 44 with constant probe on each cell and concatenate. These instruments share the same reference measure, including the paths between partition points. The step solution $M^{(n)}$ is their product of chronological Kraus densities. To compare it with $M$, subtract the two linear stochastic equations. The bounded coefficients and the Itô isometry give uniform second-moment bounds; the maximal $L^2$ inequality and Gronwall's inequality then bound $\mathbb E\sup_{t\le T}\|M_t^{(n)}-M_t\|_{\mathrm{HS}}^2$ by a constant times the squared uniform coefficient error. This tends to zero by norm continuity.
+
+For a normalized input with any reference, the trace norm of the difference of the pathwise outputs is bounded by
+$$
+\|\eta\|_1\|M_t^{(n)}-M_t\|
+\bigl(\|M_t^{(n)}\|+\|M_t\|\bigr).
+$$
+Integrating and using Cauchy–Schwarz gives convergence in record-and-output trace-norm variation, uniformly over inputs and reference extensions. Thus this limit controls the full waveform instrument, not only the sampled paths. The reason the exact-path singularity from Section 28 does not apply is that every approximation has the same reference covariance $C$; the probe changes the likelihood and conditional state. For example, one site may use $X_A(t)=\cos(\omega t)Z+\sin(\omega t)X$ on a qubit while the other keeps a fixed local probe. This supplies a controlled limit of local observable couplings with noncommutation across time. It does not construct a limiting field unitary tested by arbitrary output field observables, or address changing the field covariance with the probe setting.
