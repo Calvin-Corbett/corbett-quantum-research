@@ -2194,3 +2194,53 @@ The averaged declaration-time law is absolutely continuous on $(0,u_0]$, with an
 For each sampled deadline, the receiver acts only on modes that have already left the detector. At cut times earlier than the deadline, the declaration record is empty. At and after the deadline the conditional maps are the terminal maps of Section 107 followed by the fixed public evolution on later modes. They define a causally consistent family at all horizons, and integrating over the independent schedule preserves complete positivity. Summing the declaration labels and the inconclusive outcome recovers the full public path instrument. This is an independent classical choice of when to apply a local instrument with communication. [Chitambar et al.](https://arxiv.org/abs/1210.4583).
 
 The formulas take the reporting deadline to include the availability of the public endpoint data and the hidden bit. With a fixed delivery delay the physical declaration time is shifted and there are no Bob declarations before that delay. The matching asymptotic is for the unconditional law over the shared deadline. Conditional on its sampled value there is one scheduled attempt, with no continuous attempt clock within that run.
+
+## 109. A positive-rate receiver using only local public records
+
+The receivers of Sections 103–108 use the full public waveform for compensation. In the original fixed-setting detector of Section 69, a positive rate of exact declarations is also possible with each site seeing **only its own public waveform**. The sites share their fixed receiver design. Alice sends one bit per reporting window to say whether both of her local projections succeeded. Bob declares Alice's binary probe value from that bit and his two hidden modes.
+
+### Two local projections cancel the missing public endpoint
+
+Split a reporting window of length $h$ into two equal subintervals of length $s=h/2$. For each, rescale the constant temporal modes and the public increments by $1/\sqrt s$. Write the normalized public endpoints as $z=(z_A,z_B)$. Conditional on $z$ and sector $x$, the two hidden modes are in the real pure Gaussian of Section 69 with mean $m=HC^{-1}(z-\sqrt s\,x)$ and position covariance $S=s_0(I-rJ)$, where $s_0=(1-2r^2)/(1-r^2)$. The other conditional temporal modes factor and are not measured here.
+
+In subinterval $i$ Alice tests the rank-one projection onto a real Gaussian wavefunction with position variance $\omega_i>0$ and center
+$$
+c_i(z_A)=\frac{1-r^2\eta_i}{\eta_i(1-r^2)}\,z_A,
+\qquad
+\eta_i=\frac{s_0}{s_0+\omega_i}.
+$$
+Take $\omega_1\ne\omega_2$. Integrating the product of the two real Gaussian wavefunctions gives Bob, on Alice's yes result, a pure Gaussian of position variance
+$$
+v_i=S_{BB}-\frac{S_{BA}^2}{S_{AA}+\omega_i}=s_0(1-r^2\eta_i)
+$$
+and mean $m_B-r\eta_i(c_i-m_A)$. These formulas follow by completing the square in Alice's coordinate in the wavefunction amplitude. [Giedke and Cirac on Gaussian operations](https://arxiv.org/abs/quant-ph/0204085).
+
+Define
+$$
+a_i=\frac{r(1-r^2\eta_i)}{1-r^2},\qquad b_i=\frac{r^2(1-\eta_i)}{1-r^2}.
+$$
+Expanding $m_B-r\eta_i(c_i-m_A)$ cancels its $z_A$ term exactly. The conditional mean is $-b_i z_B+\sqrt s(-a_i x_A+b_i x_B)$. Bob can therefore remove the known offset using only $z_B$. When both Alice tests succeed, his normalized two-mode wavefunction $\psi_x(h)$ after these offsets has the two position means $\sqrt s(-a_i x_A+b_i x_B)$. It is independent of both public endpoints. The Alice yes amplitudes remain in the joint outcome probability.
+
+The two response columns $(-a_1,-a_2)^\top$ and $(b_1,b_2)^\top$ are independent. In fact $b_i/a_i=r(1-\eta_i)/(1-r^2\eta_i)$ is strictly decreasing in $\eta_i$. This gives two independently varying quantum displacements on Bob's side using two projections with different widths.
+
+### Exact declarations and their initial rate
+
+Bob projects off the two possible wrong-Alice vectors exactly as in Section 104. For Alice label $d$, his effect is one half the complement of the projection onto the two $\psi_x(h)$ with Alice label $1-d$. The sum of the two effects is bounded by $I$. Accept a Bob label only when Alice's joint yes bit arrives. This is error-free for every public waveform and either Bob probe value.
+
+In Hilbert norm $\psi_x(h)=\psi_*+\sqrt h(x_A W_A+x_B W_B)+O(h)$, where $\psi_*$ is the centered product of the two real Gaussians. The vectors $W_A,W_B$ are orthogonal to $\psi_*$ and independent. They are obtained from the two response columns by the independent displacement derivatives of the two modes and the factor $1/\sqrt2$. The same divided-difference argument as in Section 104 shows that the limiting wrong-label span is $\operatorname{span}\{\psi_*,W_B\}$. Thus the conclusive probability conditional on the joint yes bit and a prepared sector is
+$$
+h\beta+O(h^{3/2}),\qquad
+\beta=\tfrac12(\Delta x_A)^2
+   \big\|(I-P_{\operatorname{span}\{\psi_*,W_B\}})W_A\big\|^2>0 .
+$$
+Let $g_0(z^{(1)},z^{(2)})$ be the probability of Alice's joint yes result with zero sector displacement in both subintervals. The Gaussian overlap is positive at every public pair, so its mean $\bar g$ under the centered Gaussian public reference is positive. In a prepared sector, normalized public endpoints converge to that same reference as $h\to0$ and the conditional joint yes probability converges to $g_0$. The functions are bounded by one. Taking expectations gives a strictly positive initial declaration rate $\alpha=\beta\bar g$, common to all four sectors.
+
+### The public instrument and the limit with repeated windows
+
+Only outgoing hidden modes are measured. Discarding the extra readout therefore leaves the public CP maps unchanged, including the off-diagonal sector blocks. To see the marked limit on those blocks, let $c_x(h,z)$ be the real positive joint yes amplitude at the two public endpoints $z$. Each factor is the square root of a constant times a Gaussian in the difference of the test center and the local mean. The square roots have bounded derivatives in those differences. In particular $c_x(h,z)=\sqrt{g_0(z)}+O(\sqrt h)$ uniformly in $z$ and the finite set of sectors.
+
+Within the face of a conclusive label, Bob's effect gives $\langle\psi_{x'}(h),E_d(h)\psi_x(h)\rangle=h\beta+O(h^{3/2})$ by the same projected-vector estimate. Outside that face it gives zero. Hence the full normalized hidden coefficient of label $d$ is $h\beta g_0(z)+O(h^{3/2})$ on its face and zero off it. Subtract the two label matrices from $C(h)$ of Section 101 to obtain the no-declaration coefficients for the window. These coefficients multiply across successive windows, along with the unchanged public amplitudes.
+
+On a uniform mesh under the centered public reference, the $g_0(z_j)$ of the windows are independent with the same mean $\bar g$. The partial sums $h\sum_{j\le t/h}(g_0(z_j)-\bar g)$ converge uniformly on a bounded time interval to zero in $L^2$ by the maximal inequality for martingale sums, since their final variance is $O(h)$. The window coefficient remainders have total absolute bound $O(\sqrt h)$. Taking products for no declaration and summing over the first declaration window now gives the fixed-probe continuum jump instrument with rate $\alpha$ and mark maps $\rho\mapsto\alpha P_{A,d}\rho P_{A,d}$ per unit time. In the sums, continuous functions of the announcement time converge by the uniform convergence of the cumulative Riemann sums. For each block the public likelihood factor on the full horizon is integrable and the normalized coefficient products are bounded. This gives joint convergence with the public path as well. In each prepared sector the limiting first accepted mark has an exponential time of rate $\alpha$ and the correct Alice value.
+
+This construction uses two hidden temporal modes per site in each reporting window and one classical bit at the cut. The fixed setting pair is known in advance. At a positive communication delay the physical announcement at Bob includes that delay. The result removes access to the other site's public waveform for this fixed-setting readout while retaining the original system–field coupling.
