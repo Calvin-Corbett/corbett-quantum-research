@@ -50,3 +50,21 @@ $$
 \le \sqrt{D/r}.
 $$
 TV is one minus overlap for these finite laws. Contraction under binning and the triangle inequality give a waveform TV lower bound of $1-\sqrt{D/r}-\delta_{r,\ell}$. For each fixed $D$, first choose $r$ arbitrarily large and then take $\ell\to\infty$. The best achievable waveform TV error tends to one, even if the realization is optimized separately at each horizon. A selector requiring uniformly accurate records over unbounded horizons therefore needs memory that can grow with the horizon or a premise excluding records with persistent continuous drift.
+
+## 6. Memory growth at a fixed error tolerance
+
+Fix $0<\varepsilon<1$ and write $T=2\ell$. In the two-window coupling, condition on the normalized increment error $n$. The drift values for which adding $n$ crosses a particular internal bin boundary form an interval of length at most $|n|$. Since $Z$ has density $1/(2\pi)$ on its support and is independent of $n$, a union bound over both windows gives
+$$
+\delta_{r,\ell}\le C\frac{r-1}{\sqrt{\ell}},
+\qquad C=\frac{\sqrt{2/\pi}}{\pi},
+$$
+using $\mathbb{E}|n|=\sqrt{2/(\pi\ell)}$ in each window. Set $a=1-\varepsilon$ and choose $r=1+\lfloor a\sqrt{\ell}/(2C)\rfloor$. If the waveform error is at most $\varepsilon$, Section 5 gives $\sqrt{D/r}\ge a/2$. In particular,
+$$
+D\ge \frac{a^2r}{4}\ge \frac{a^3}{8C}\sqrt{\ell}.
+$$
+
+For the upper bound, store the nearest midpoint $Z_m$ of $m$ equal drift intervals. The register is uniform and $\mathbb{E}|Z-Z_m|=\pi/(2m)$. The two endpoint laws use the same normal variance, so their TV is at most the expected TV between the coupled unit-variance Gaussians with means $\sqrt T Z$ and $\sqrt T Z_m$. The TV for two such Gaussians separated by $h$ is $2\Phi(|h|/2)-1\le |h|/\sqrt{2\pi}$, by integrating the standard normal density. Together with the common bridge this gives whole-path TV at most
+$$
+\frac{\pi\sqrt T}{2m\sqrt{2\pi}}.
+$$
+A classical $m$-state register can be realized as an $m$-dimensional diagonal quantum register. Thus for this record and each fixed $\varepsilon\in(0,1)$, the minimum total cut dimension grows as $\Theta_\varepsilon(\sqrt T)$. In bits or qubits of capacity, this is $\tfrac12\log_2 T+O_\varepsilon(1)$ in the time units of the model. This duration scaling holds even when the quantum realization is chosen separately for each horizon. The constants here do not establish a sharp joint dependence on duration and error.
