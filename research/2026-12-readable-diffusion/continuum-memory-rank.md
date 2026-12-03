@@ -379,3 +379,29 @@ At the endpoint $r=1/\sqrt2$, the preceding construction would require $c=1$. In
 The same Schmidt cutoff applies at the varying $c_n$. For the geometric law with parameter $\lambda_n$ from Section 26, the variance of a single self-information value is $\lambda_n(\log\lambda_n)^2/(1-\lambda_n)^2$, bounded uniformly for $0<\lambda_n<1$. Chebyshev's inequality implies retained mass tending to one for a cutoff at $2n(g(\mu_{c_n})+\gamma)$ with any fixed $\gamma>0$. Since $g(\mu_{c_n})=\tfrac12\log n+O(1)$, this gives a local dimension upper bound $\exp(n\log n+O(n))$ at the endpoint. This endpoint rate is an upper bound, and its optimal order is not determined here.
 
 These are reporting-grid simulations. Inserting private interpolation or additional output samples need not reproduce the correlated Brownian bridges in the target. The full-waveform obstruction of Section 25 still applies to every fixed finite shared dimension when $r>0$.
+
+## 28. Predictable local settings and a waveform topology distinction
+
+The local shared-noise construction below the Bell threshold has a direct continuous-time form. Let $0<r\le1/\sqrt2$ and give the sites access to the setting-independent streams used in the README. For predictable local setting processes $x_t,y_t\in\{0,1\}$, use
+$$
+\begin{aligned}
+dA_t&=\mathbf1_{\{x_t=0\}}\,dW_{1,t}+\mathbf1_{\{x_t=1\}}\,dW_{2,t},\\
+dB_t&=r\,dW_{1,t}+r(-1)^{y_t}\,dW_{2,t}
++\sqrt{1-2r^2}\left(\mathbf1_{\{y_t=0\}}\,dV_{0,t}
++\mathbf1_{\{y_t=1\}}\,dV_{1,t}\right).
+\end{aligned}
+$$
+Here predictability is relative to a filtration in which the source streams remain Brownian, and each setting can be computed with that site's available information. The construction requires no access to the remote control. The quadratic variations are $[A]_t=[B]_t=t$, and bilinearity of the stochastic-integral bracket gives
+$$
+[A,B]_t=r\int_0^t(-1)^{x_u y_u}\,du .
+$$
+The marginal martingales are standard Brownian motions in the common filtration by the Brownian martingale characterization. For joint laws under feedback, the stochastic equations define the controlled process once a predictable pair of local controls is realized. Feedback rules specified implicitly as functions of their own outputs still need a causal existence argument. A finite sequence of local threshold switches with a positive holding time is one case obtained directly by constructing the process successively between switch times.
+
+On the same source streams, compare two prescribed predictable control pairs $(x,y)$ and $(x',y')$. For Alice, the squared norm of the difference in the noise coefficient is $2$ when the settings disagree and zero otherwise. For Bob it is $(2r)^2+2(1-2r^2)=2$ on disagreement. The Itô isometry and the $L^2$ maximal inequality give
+$$
+\mathbb E\sup_{t\le T}|A_t-A'_t|^2
+\le 8\,\mathbb E\int_0^T\mathbf1_{\{x_u\ne x'_u\}}\,du
+$$
+and the analogous inequality for Bob. Consequently any approximation of the controls with a vanishing expected disagreement time gives uniform path convergence in probability under this coupling, and weak convergence of the path laws. The same result applies when approximate controls are realized by feedback and their disagreement time has been shown to vanish. Convergence of arbitrary discontinuous feedback decisions does not follow from the path estimate alone.
+
+Full waveform TV need not converge even for deterministic controls. Fix Bob's setting at $1$ and let Alice switch from $0$ to $1$ at $\theta\in(0,T)$, then compare a distinct switch time $\theta'$. The terminal quadratic covariations are the two deterministic values $r(2\theta-T)$ and $r(2\theta'-T)$. Each is measurable from the pair of waveforms using the same dyadic covariation sums. For these piecewise deterministic controls the increments on deterministic grid cells are jointly Gaussian and independent across cells. The sum of increment products has the correct expected covariation and variance $O(2^{-k})$ at dyadic level $k$. Chebyshev and summability give almost sure convergence under both laws. The disjoint covariation events therefore have probabilities one and zero, so waveform TV equals one for every distinct $\theta,\theta'$. Dyadic time rounding thus has strong path convergence under the shared coupling while its waveform laws remain mutually singular. This difference matters for the continuum selector whenever controls change diffusion covariance; the drift-only TV estimates earlier in the note do not extend to such switches.
