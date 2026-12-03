@@ -126,5 +126,87 @@ for gam in (0.0, 4.0, 64.0):
     print("C4  commuting couplings, X records, gamma=%g: max neg %.2e" % (gam, m))
     ok &= m < 1e-9
 
+# C6  Structure of the Zeno-limit generator. On G-diagonal states it equals
+#     P L1 P + (2/gamma_c) sum_{g != g'} D[K_{g'g} (x) |g'><g|],  K_{g'g} = (H in record basis)_{g'g}
+#     = A_{g'g} + B_{g'g}. Checked for X, Y, Z records (relative residual < 1e-10).
+def Dm(C):
+    d = C.shape[0]
+    Id = np.eye(d)
+    CC = C.conj().T @ C
+    return np.kron(C, C.conj()) - 0.5 * np.kron(CC, Id) - 0.5 * np.kron(Id, CC.T)
+
+
+Sbas = {"X": np.array([[1, 1], [1, -1]]) / np.sqrt(2), "Z": np.eye(2),
+        "Y": np.array([[1, 1], [1j, -1j]]) / np.sqrt(2)}
+for bname, Bop in bases.items():
+    L0b = liou(0 * H, [np.sqrt(0.5) * k(I, Bop, I)])
+    Pb = expm(L0b * 200.0)
+    Qb = np.eye(64) - Pb
+    Lb = -Pb @ L1 @ Qb @ pinv(Qb @ L0b @ Qb) @ Qb @ L1 @ Pb + Pb @ L1 @ Pb
+    V = k(I, Sbas[bname], I)
+    Hr = (V.conj().T @ H @ V).reshape(2, 2, 2, 2, 2, 2)
+    Lc = np.zeros_like(Lb)
+    for g in range(2):
+        for gp in range(2):
+            if g == gp:
+                continue
+            Kf = np.zeros((8, 8), complex)
+            for a in range(2):
+                for b in range(2):
+                    for a2 in range(2):
+                        for b2 in range(2):
+                            Kf[a * 4 + gp * 2 + b, a2 * 4 + g * 2 + b2] = Hr[a, gp, b, a2, g, b2]
+            Lc = Lc + 2.0 * Pb @ Dm(V @ Kf @ V.conj().T) @ Pb
+    Lc = Lc + Pb @ L1 @ Pb
+    res = np.linalg.norm(Lb - Lc) / np.linalg.norm(Lb)
+    print("C6  %s records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual %.1e" % (bname, res))
+    ok &= res < 1e-10
+
+# C7  Sufficient condition "no shared transitions": qutrit G, NON-commuting couplings on
+#     disjoint transitions (A drives 0<->1, B drives 1<->2), records in G's level basis.
+#     Entangling when unmonitored; no entanglement once monitored.
+I3 = np.eye(3)
+
+
+def k3(a, g, b):
+    return np.kron(np.kron(a, g), b)
+
+
+def trans(i, j, ph):
+    m = np.zeros((3, 3), complex)
+    m[i, j] = np.exp(1j * ph)
+    m[j, i] = np.exp(-1j * ph)
+    return m
+
+
+def neg3(rho):
+    r = rho.reshape(2, 3, 2, 2, 3, 2)
+    rab = np.einsum("agbcgd->abcd", r).reshape(4, 4)
+    pt = rab.reshape(2, 2, 2, 2).transpose(0, 3, 2, 1).reshape(4, 4)
+    ev = np.linalg.eigvalsh((pt + pt.conj().T) / 2)
+    return -ev[ev < 0].sum()
+
+
+H3a, H3b = k3(Z, trans(0, 1, 0), I), k3(I, trans(1, 2, np.pi / 2), Z)
+H3 = H3a + H3b
+noncomm = np.linalg.norm(H3a @ H3b - H3b @ H3a)
+psi3 = np.kron(np.kron(plus, np.ones(3) / np.sqrt(3)), plus)
+rho3 = np.outer(psi3, psi3.conj())
+m3 = {}
+for gam in (0.0, 64.0, 256.0):
+    Ls = [np.sqrt(gam) * k3(I, np.diag(v).astype(complex), I) for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])]
+    L3 = liou(H3, Ls)
+    T = max(20.0, 4.0 * gam)
+    P3 = expm(L3 * T / 3000)
+    v = rho3.reshape(-1)
+    m = 0.0
+    for _ in range(3000):
+        v = P3 @ v
+        m = max(m, neg3(v.reshape(12, 12)))
+    m3[gam] = m
+print("C7  disjoint transitions, ||[H_AG,H_BG]|| = %.2f: max neg gamma=0 %.4f, 64 %.1e, 256 %.1e"
+      % (noncomm, m3[0.0], m3[64.0], m3[256.0]))
+ok &= noncomm > 1 and m3[0.0] > 0.05 and m3[64.0] < 1e-9 and m3[256.0] < 1e-9
+
 print("i67_mediator_zeno:", "ALL PASS" if ok else "FAILURES")
 sys.exit(0 if ok else 1)

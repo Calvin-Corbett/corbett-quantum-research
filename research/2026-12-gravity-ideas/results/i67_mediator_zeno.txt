@@ -8,4 +8,8 @@ C3  Z records gamma=256: max neg 0.00e+00
 C4  commuting couplings, X records, gamma=0: max neg 2.49e-16
 C4  commuting couplings, X records, gamma=4: max neg 2.22e-16
 C4  commuting couplings, X records, gamma=64: max neg 2.78e-16
+C6  X records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.9e-16
+C6  Y records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.4e-16
+C6  Z records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 2.0e-16
+C7  disjoint transitions, ||[H_AG,H_BG]|| = 2.83: max neg gamma=0 0.0953, 64 0.0e+00, 256 0.0e+00
 i67_mediator_zeno: ALL PASS

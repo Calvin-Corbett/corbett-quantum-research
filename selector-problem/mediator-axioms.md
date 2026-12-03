@@ -509,14 +509,45 @@ not.
   Zeno dynamics and strong-damping limits, is known: Facchi & Pascazio, PRL 89, 080401 (2002);
   Burgarth, Facchi, Nakazato, Pascazio & Yuasa, Quantum 3, 152 (2019).
 
+**Proposition Z: a sufficient condition in the strong-monitoring limit.** PROVED, modulo the
+cited Zeno-limit theorem.
+
+*Setting.* G is monitored completely in a basis {|g⟩} at rate γ → ∞, with time rescaled so that
+the second-order effects stay finite. By the strong-damping limit (Burgarth et al. 2019), the
+dynamics on G-diagonal states then has the generator
+
+L_eff = P L₁ P + (2/γ_c) Σ_{g≠g′} D[K_{g′g} ⊗ |g′⟩⟨g|],  K_{g′g} = (H_AG + H_BG)_{g′g} = A_{g′g} + B_{g′g}.
+
+This form is checked numerically for X, Y and Z records (C6, relative residual about 10⁻¹⁶).
+
+*Condition: no shared transitions.* For every g ≠ g′, A_{g′g} = 0 or B_{g′g} = 0. That is, no
+transition of G is driven by both A and B.
+
+*Claim.* Under this condition, ρ_AB stays separable.
+
+*Proof.* P L₁ P is a Hamiltonian Σ_g (A_gg + B_gg) ⊗ |g⟩⟨g|: local unitaries on A and on B,
+switched by the classical label g. Under the condition, each jump term applies a local operator
+(on A or on B) and updates g. Each term's semigroup preserves the closed set of
+classical-quantum separable states Σ_g p_g ρ_A^g ⊗ ρ_B^g ⊗ |g⟩⟨g|, because it is a local
+instrument with a classical record. The Lie–Trotter product formula for Lindbladians (finite
+dimensions), together with closedness of that set, carries this over to the sum. ∎
+
+*Checks.*
+- Converse witness: the qubit X-record case has a shared transition (+ ↔ − is driven by both
+  Z_G and Y_G) and does entangle (C2).
+- Not necessary: commuting couplings also share a transition but never entangle (C4).
+- Non-trivial example (C7): a qutrit G with **non-commuting** couplings on disjoint transitions
+  (A drives 0↔1, B drives 1↔2; ‖[H_AG, H_BG]‖ = 2.83). Unmonitored it entangles (0.095). With
+  level-basis records it gives 0 at γ = 64 and 256.
+
+This is the continuum counterpart of "complete records after every step". In the
+strong-monitoring limit, a G jump may be caused by A or by B, but never by both together.
+
 **What this says about the continuum limit of M.** For simultaneous couplings, "G is monitored
 completely and arbitrarily fast" does **not** imply separability. A continuum version of Theorem
-M needs at least one more condition. In this model either of two conditions is enough:
-1. the couplings commute, [H_AG, H_BG] = 0;
-2. the records also remove the commutator term, meaning its G-part is off-diagonal in the record
-   basis.
-
-Whether one of these is also *necessary* in general is not shown. The Trotterized circuit, with
+M needs at least one more condition. Proposition Z gives a general sufficient one in the
+strong-monitoring limit: no shared transitions. Commuting couplings are a separate sufficient
+case. A necessary-and-sufficient condition is not known. The Trotterized circuit, with
 complete records between each A–G and B–G sub-step, is separable by Theorem M for every step
 size. The two limits (Trotter step → 0 versus monitoring rate → ∞) do not commute here.
 
