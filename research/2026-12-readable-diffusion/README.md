@@ -204,4 +204,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Exact readability and hidden marks](continuum-memory-rank.md#63-a-drift-only-diffusion-cannot-be-an-exact-finite-time-label-reader) explains why passive access to a noisy waveform does not establish R1 for a hidden label. [The hybrid continuum example](continuum-memory-rank.md#74-a-hybrid-continuum-selector-with-explicitly-readable-local-marks) combines diffusive trajectories with local jumps whose separate marks can be read exactly and passively.
 
+[The sharp drift budget for waveform readout](selector-sharp-diffusive-readout-budget.md) bounds the hidden-label information in a continuous detector current with shared noise. A Gaussian observation dominates all such bounded-budget adaptive measurements, with equality attained by a nondemolition qubit monitor.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
