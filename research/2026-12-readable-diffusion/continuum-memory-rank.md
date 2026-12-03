@@ -913,3 +913,30 @@ The right side has a derivative jump at $s$. The integral term has a continuous 
 For an operational example, monitor a qubit in the $Z$ basis until $s$, starting from $I/2$, and let the other probe act trivially. At $s$ apply a local Hadamard and turn off its probe coupling, while leaving the detector's Brownian state and the public report equation running. The Hadamard does not commute with the earlier probe. The final quantum state is diagonal in the rotated basis, with two weights obtained by conditioning the earlier factors $\exp(\pm gU_i(s)-g^2s/2)$ on the report through $t$. Their likelihood ratio is $\exp(2g\,m_{s|t,i})$, since the conditional variance cancels between the signs. The final conditional state is thus a nonconstant function of the earlier smoothed estimate, and cannot be computed from the endpoint statistic of Section 53 alone. Later reports can refine what is known about the earlier quantum measurement even after the coupling is off.
 
 For a fixed finite sequence of deterministic probe changes or finite-outcome quantum interventions, there is still an explicit finite sufficient collection for each reported branch. Expand the ordered product of constant-probe Gaussian Kraus operators and intervention maps along the sector labels on the left and right of the density matrix. Every scalar detector factor is an exponential of a linear functional of the detector increments between intervention times, multiplied by deterministic terms. Conditional expectation given the public report evaluates these factors by the Gaussian moment formula. Hence the smoothed means of the detector values at those endpoints, together with their deterministic conditional covariance matrix, suffice for the reduced output. Noncommuting sector projections stay in their original order; Gaussian integration acts only on scalar coefficients. This gives a growing collection of statistics as the intervention schedule grows, and the single-cut example shows why collapsing it to just the original current detector estimate can fail. It does not establish a minimal state representation for general continuous feedback.
+
+## 55. An online filter retaining the hidden detector state
+
+For the architecture of Section 51, allow bounded local probes $X_i(t,Y_i)$ predictable from their own public histories, with no commutation required between probes at different times. Retain the unreported detector variable $u\in\mathbb R^2$ by using a positive operator-valued measure $\pi_t(du)$ as the unnormalized public conditional state. This state can carry correlations between the unreported detector and the quantum memory. Its integral is the unnormalized quantum state seen by the public observer.
+
+One reference construction takes independent standard detector Brownian motion $U$ and public Brownian motion $Y$ of covariance rate $C_*$, then uses the scalar density
+$$
+L_t=\exp\!\left(\int_0^t\kappa U_s^\top C_*^{-1}dY_s
+-\frac12\int_0^t\kappa^2U_s^\top C_*^{-1}U_s\,ds\right).
+$$
+Conditional on $U$, this translates the public Brownian path by the prescribed detector integral. Use the local Kraus equation of Section 46 driven by $U$ with unit covariance and probe operators $gX_i$, chosen from the public prefix $Y_i$. Write $S_t=K_t\eta K_t^*$ for its quantum output. Weighting the independent reference by $L_t$ restores exactly the public reporting rule of Section 51. Under that reweighted classical law, $U$ and $Y-\kappa\int U\,ds$ are independent Brownian motions; the bounded adapted Kraus equation then preserves expected trace. Thus the operator-valued conditional expectation
+$$
+\pi_t(f)=\mathbb E_{\rm ref}[f(U_t)L_t S_t\mid Y_{[0,t]}]
+$$
+defines the reduced instrument for bounded tests $f$ of detector position. Its positivity, complete positivity in the input, and normalization after integration over the public report follow from this representation.
+
+For smooth compactly supported scalar tests, apply Itô's rule before conditioning. The local detector generator is $\mathcal L_t(S)=-g^2\sum_i[X_i,[X_i,S]]/8$. The $U$ noise drives both the detector position and the quantum measurement, producing a mixed derivative term. Projection onto the public filtration gives the weak equation
+$$
+\begin{aligned}
+d\pi_t(f)={}&\left[\tfrac12\pi_t(\Delta f)+\mathcal L_t(\pi_t(f))
++\tfrac g2\sum_i\{X_i,\pi_t(\partial_i f)\}\right]dt\\
+&+\kappa\sum_{i,j}(C_*^{-1})_{ij}\,\pi_t(u_i f)\,dY_{j,t}.
+\end{aligned}
+$$
+Here $\{A,B\}=AB+BA$. The detector martingale terms have zero public projection under the independent reference; the public stochastic integral projects to its conditional integrand. These projections can be obtained first for simple predictable integrands and then by localization. In particular, the density $L_t$ has a moment of order $1+\epsilon$ on every fixed bounded horizon for sufficiently small $\epsilon>0$: conditioning on $U$ reduces this to a sufficiently small exponential moment of $\int |U_s|^2ds$. The latter is bounded using a Gaussian maximal tail. The bounded Kraus coefficients have all finite moments on the independent reference. These bounds support the conditional integrals for the compactly supported tests above.
+
+At a prescribed public intervention, apply its CP map to $\pi_t(du)$ at each detector value, retaining the selected instrument branch if there is one. The later evolution still has access to the same detector variable. Simply applying the CP map to $\pi_t(1)$ and discarding the detector correlations can give the wrong continuation, as the smoother in Section 54 demonstrates. For fixed commuting probes, integrating the Gaussian model recovers the closed expressions of Sections 52–53. This construction provides a continuum continuation state for general predictable local probes in this meter, while leaving open when the operator-valued measure admits a finite-dimensional exact parametrization.
