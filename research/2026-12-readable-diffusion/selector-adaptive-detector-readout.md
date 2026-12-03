@@ -61,6 +61,6 @@ Y_1=\begin{pmatrix}0.55&-0.13\\-0.13&0.52\end{pmatrix},
 $$
 with antisymmetric entries $3/16$ and $1/16$. The displayed decimals are exact rationals. Each $Y_j\pm D_j$ is positive on the symmetric block by its leading minors, and the scalar inequalities hold. The two input diagonal sums after tracing the output are $1.10$ and $1.12$. The resulting half-diamond upper bound is therefore $0.56$.
 
-The fair mixture is thus strictly better for the full marked output than **every single prescribed trajectory** in this example. This improvement uses classical randomization before the first coupling. The label bound above also covers feedback from intermediate records. The optimum full instrument over all such feedback policies remains open.
+The fair mixture is thus strictly better for the full marked output than **every single prescribed trajectory** in this example. This improvement uses classical randomization before the first coupling. The label bound above also covers feedback from intermediate records. The [full adaptive optimum](selector-adaptive-instrument-optimum.md) is attained by a fair mirror mixture with a zero-mark phase correction.
 
-The lower witness and upper dual were checked symbolically. A numerical SDP gives about $0.597392$ for the best single prescribed path and $0.546327$ for the optimized symmetric two-path mixture, consistent with the exact separation.
+The lower witness and upper dual were checked symbolically. A numerical SDP gives about $0.597392$ for the best single prescribed path and $0.546327$ for the symmetric two-path mixture with local zero-mark coherence set to zero, consistent with the exact separation.
