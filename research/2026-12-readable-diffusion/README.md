@@ -98,6 +98,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Communication and the cost of exact readout](selector-distributed-feedback-cost.md) gives the exact one-way threshold and the leading entanglement cost across a cut with arbitrary two-way feedback.
 
+[The PPT relaxation at a balanced cut](selector-ppt-relaxation.md) gives the exact relaxed cost of $h_2(1/4)$ ebits and an explicit channel certificate.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
