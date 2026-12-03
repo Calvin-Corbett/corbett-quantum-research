@@ -142,6 +142,27 @@ proof sketch.
 | 2026-12-02 | Sharpened claim (every TONS behavior has a classical-mediation realization) | Jett, pass 8 | still-open | Proof sketch only: TONS ⇒ SNS by marginalizing Ramanathan et al. Eq. (2) (condition 1 gives independence from future y, condition 2 from future x), then round-by-round CM-1 (S1–S3 per step) in order A_1,B_1,A_2,B_2,…. Not a proof yet: zero-support forcing per round and the TONS ⇒ SNS lemma remain to be written out. Multipartite version open — Purves–Short obstruction warns against assuming the bipartite argument generalizes. |
 | 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 8 | corrected | Pass-8 verdict appended; item no longer "unstated" — now a refuted naive form, a TONS theorem sketch, and a multipartite open question. |
 
+## Pass 9 — 2 December 2026, Jett (Muse Spark)
+
+Theorem pass: the TONS realization proof written out in full (new file
+`selector-problem/tons-realization-lemma.md`); multipartite version
+proved under rectangular TONS and refuted under the direct RLW
+generalization. PR #5 is merged (2026-12-03T00:59:27Z, by
+Calvin-Corbett) — the branch `sourcing/pass-1` now carries pass 8 plus
+this pass beyond master, so a new PR is opened for the stack.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | TONS ⇒ SNS lemma (tons-realization-lemma.md §2, Lemma 1) | Jett, pass 9 | verified | M^A_t, M^0_t, M^B_t marginals; independence from future settings pinned to Ramanathan–Liu–Wu 2025, Def. 1, Eq. (2) — cond 1 first bullet (HTML v1 lines 119–121), cond 2 second bullet (lines 124–126), re-read in full text this pass. Eve's conditioning dropped (Eve-free marginal; each e-slice is itself TONS, so the construction applies slice-wise). |
+| 2026-12-02 | Zero-support forcing (tons-realization-lemma.md §3, Lemma 2) | Jett, pass 9 | verified | Σ_{a_t} M^A_t = M^0_t, Σ_{b_t} M^B_t = M^A_t by marginalization, so a zero denominator forces every continuation cell to zero; the uniform convention is never exercised. Closes statement-file §4 step (a). |
+| 2026-12-02 | TONS realization theorem (tons-realization-lemma.md §4) | Jett, pass 9 | verified | Round order A_1,B_1,…,A_n,B_n; induction on events, chain rule telescopes (M^0_{t+1} = M^B_t, M^0_1 = 1). Machine-checked exactly (Fractions, own calculation, not repo code): 2-round PR-box + deterministic round 2 — TONS conds 1–2, M^0_2/M^A_2 independence, chain rule == P on all 256 cells, zero-support forcing, rules delta-deterministic. Adaptive-settings case is a remark (same construction at realized settings), not a separate lemma. |
+| 2026-12-02 | Bourdoncle–Pironio–Acín 2018 (TONS/ABNS terminology origin) | Jett, pass 9 | verified | B. Bourdoncle, S. Pironio & A. Acín, Phys. Rev. A 98, 042130 (2018), DOI 10.1103/PhysRevA.98.042130, arXiv:1807.04674 — INSPIRE record + arXiv abstract page. Ramanathan et al.'s ref. [1]. |
+| 2026-12-02 | Multipartite rectangular TONS theorem (tons-realization-lemma.md §5.2) | Jett, pass 9 | verified | Round-robin order works for any number of parties under rectangular TONS. Machine-checked exactly (Fractions): 3-party GHZ-parity round 1 + deterministic round 2 — rectangular TONS holds, chain rule == P on all 4096 cells, round-2 rules independent of not-yet-chosen settings, zero-support forcing. |
+| 2026-12-02 | Purves–Short 2018, multipartite (D)-TONS refutation (tons-realization-lemma.md §5.3) | Jett, pass 9 | verified | Read in full text (HTML v1). Behavior Eq. (15)/Table 1 reduces to closed form a uniform, b = a⊕y⊕z, c = a⊕x⊕y — verified against Table 1 on all 64 cells. Satisfies (D) at n = 1 (NBTS Eqs. (3)–(5), marginals uniform 1/2) and violates rectangular TONS (P(a,b\|x,y,z) depends on z). No-order proof: all 6 orders blocked (2nd event's conditional flips with 3rd setting, verified exactly); mixture argument via q_0+q_1=1 (z-blind rule uniform 1/2, verified). Proved against the repo's wider realization class (first event's rule may depend on its own setting), strictly stronger than Purves–Short's own classical-polytope argument. No canonical multipartite TONS found in the literature — (R)/(D) are defined here, labeled, not attributed. |
+| 2026-12-02 | Guryanova et al. 2017 (two-party NBTS ⇒ classical) | Jett, pass 9 | verified | Y. Guryanova, R. Silva, A. J. Short, P. Skrzypczyk, N. Brunner & S. Popescu, "Exploring the limits of no backward in time signalling", arXiv:1708.00669 (2017; v6 2019) — arXiv abstract page. No journal version found; cited as arXiv only. |
+| 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 9 | corrected | Pass-9 verdict appended: bipartite case closed (theorem proved); multipartite splits — (R) proved, (D) refuted; remaining question is terminological. Statement file §4 status (sketch → proved), §5 multipartite bullet, §6 steps 1–2 updated. |
+| 2026-12-02 | Pass-8 hidden_files copies vs branch | Jett, pass 9 | corrected | hidden_files/pass8/OPEN-ITEMS.md and TRACKER.md are the pre-pass-8 bases, not the pushed versions (branch is +1648/+2801 chars: the pass-8 appendices). Pass-9 edits were based on fresh branch reads, not those copies. The pass-8 run log's "byte-identical to staged copies" claim does not hold for those two files; the branch is authoritative. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

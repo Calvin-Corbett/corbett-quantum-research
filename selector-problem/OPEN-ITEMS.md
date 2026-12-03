@@ -194,6 +194,30 @@ show three-party NBTS does not imply a classical causal ordering. Item 6
 is no longer "unstated" — it is a refuted naive form plus a theorem
 sketch plus a multipartite open question.
 
+*Reality-check pass, 2 December 2026 — the TONS form is now a theorem,
+and the multipartite version splits; full proof in
+[tons-realization-lemma.md](tons-realization-lemma.md):* Lemma 1
+(TONS ⇒ SNS, with the Ramanathan et al. Eq. (2) citations pinned to
+exact lines) and Lemma 2 (zero-support forcing: Σ M^A_t = M^0_t, so a
+zero denominator forces every continuation cell to zero) close the
+statement file's §4 open steps. The theorem: every TONS behavior admits
+a classical-mediation realization in round order A_1, B_1, A_2, B_2, …,
+by induction on the events with the chain rule telescoping to the
+target — machine-checked exactly (Fractions) on a 2-round PR-box
+example with round dependence. Multipartite: no canonical multipartite
+TONS exists in the literature (Ramanathan et al. and Bourdoncle et al.
+are bipartite), so two definitions are stated and the verdict splits.
+Under **rectangular** TONS (prefix marginals depend only on input
+prefixes) the theorem lifts to any number of parties in round-robin
+order (machine-checked on a 3-party GHZ-parity example). Under the
+**direct RLW generalization** it is **false** already at n = 1: the
+Purves–Short behavior (a uniform, b = a ⊕ y ⊕ z, c = a ⊕ x ⊕ y) is
+(D)-TONS yet admits no classical-mediation realization in any order or
+mixture of orders — the second event in every order needs the third
+party's setting. The bipartite case of item 6 is closed; the remaining
+multipartite question is terminological (which definition is "the"
+multipartite TONS), not mathematical.
+
 ## 7. Unbuilt model space — never attempted
 
 The old blanket assertion that every existing collapse model has classical

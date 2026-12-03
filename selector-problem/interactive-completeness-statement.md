@@ -151,18 +151,18 @@ interactive S1 for b_t. Then S2 is automatic (a conditional distribution
 normalizes) and S3 is the chain rule: sampling each event from its
 conditional given the realized history reproduces the behavior exactly.
 
-*Status: PROOF SKETCH, not a proof.* Two steps remain to be written out:
-(a) the zero-support forcing — histories of probability zero need the
-CM-1-style check that the corresponding target cells vanish, so the
-conditional can be fixed by convention without breaking recombination
-(CM-1's S2 does this for the one-shot case; the interactive version is
-the same argument applied per round, but it has not been written);
-(b) the TONS ⇒ SNS marginalization above, checked here by hand, should be
-written as a lemma with the Eq. (2) citations pinned to the exact lines.
-Until then the TONS version is a claim with a complete proof strategy, not
-a proved theorem. It is also, notably, no longer a conjecture in the
-interesting sense — nothing in the sketch looks like it could fail; the
-work is write-up, not discovery.
+*Status: PROVED, 2 December 2026 (heartbeat pass 9) — see
+`tons-realization-lemma.md` (§2–§4).* The two steps are now written out:
+(a) the zero-support forcing is Lemma 2 there (Σ_{a_t} M^A_t = M^0_t,
+so a zero denominator forces every continuation cell to zero, and the
+convention is never exercised); (b) the TONS ⇒ SNS marginalization is
+Lemma 1 there, with the Eq. (2) citations pinned to the exact lines
+(cond 1, Ramanathan et al. Eq. (2) first bullet; cond 2, second bullet).
+The TONS version is a theorem: every TONS behavior admits a
+classical-mediation realization in round order A_1, B_1, A_2, B_2, …,
+proved by induction on the events with the chain rule telescoping to the
+target. Machine-checked exactly (Fractions) on a 2-round PR-box example
+with round dependence (lemma file §4, checks A1–A10).
 
 ## 5. What this means for the framework
 
@@ -178,20 +178,32 @@ work is write-up, not discovery.
   the mediator's rules depend on the realized history, and adaptive
   strategies are functions of that history — the construction consumes
   exactly what A0 supplies.
-- The multipartite case is open and is not a routine generalization:
-  Purves & Short (arXiv:1809.06620, 2018) show that for three parties,
-  no-backwards-in-time-signaling does *not* imply a classical causal
-  ordering, while for two parties it does. The TONS ⇒ SNS argument in §4
-  is bipartite; whether the multipartite TONS class admits sequential
-  classical-mediation realizations is a separate question, and the
-  three-party literature says not to assume it.
+- The multipartite case splits by definition (proved/refuted in
+  `tons-realization-lemma.md` §5, pass 9). Under **rectangular** TONS
+  (every prefix marginal depends only on the corresponding input
+  prefixes) the theorem lifts to any number of parties in round-robin
+  order, machine-checked on a 3-party GHZ-parity example. Under the
+  **direct RLW generalization** (one party's full string plus the
+  others' prefixes) it is FALSE already at n = 1: the Purves–Short
+  behavior (a uniform, b = a ⊕ y ⊕ z, c = a ⊕ x ⊕ y) is (D)-TONS yet
+  admits no classical-mediation realization in any order, or as a
+  mixture of orders. The bipartite TONS ⇒ SNS argument in §4 does not
+  lift to (D) because (D) never constrains a joint in which two parties
+  are both cut at an intermediate round. Any multipartite TONS claim
+  must name which definition it means.
 
 ## 6. Open steps
 
-1. Write out the TONS ⇒ realization proof (§4) as a lemma file in the
-   CM-1 style, including the zero-support forcing per round.
-2. Multipartite: state the three-party version and check whether the
-   Purves–Short obstruction (or a TONS analogue of it) blocks it.
+1. ~~Write out the TONS ⇒ realization proof (§4) as a lemma file in the
+   CM-1 style, including the zero-support forcing per round.~~ Done in
+   pass 9: `tons-realization-lemma.md` (§2–§4) — Lemma 1 (TONS ⇒ SNS),
+   Lemma 2 (zero-support forcing), the realization theorem, machine
+   checked exactly.
+2. ~~Multipartite: state the three-party version and check whether the
+   Purves–Short obstruction (or a TONS analogue of it) blocks it.~~ Done
+   in pass 9: `tons-realization-lemma.md` §5 — it blocks the direct RLW
+   generalization (refuted at n = 1 by the Purves–Short behavior) and
+   does not block rectangular TONS (proved for any number of parties).
 3. If the original "interactive completeness" meant something else — e.g.
    completeness under interactive *proofs*, or under adaptive choice of
    the order itself — this file should be replaced, and the §3
