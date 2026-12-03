@@ -84,6 +84,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Readable records in bath configurations](selector-configuration-record.md) separates one-time equivariance from persistence of the original label. An oscillator example gives a quantitative position-history obstruction and a coupled pointer with a verified almost-sure current flow.
 
+[A guided pointer for a countable-mode bath](selector-countable-mode-pointer.md) proves exact number readout and uniform convergence of truncated configuration paths in the vacuum-plus-one-excitation sector, with potentially unbounded mode frequencies.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
