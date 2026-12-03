@@ -1,6 +1,6 @@
 # The exact positive-partial-transpose cost at a balanced cut
 
-The [distributed feedback calculation](selector-distributed-feedback-cost.md) leaves an entanglement gap at a cut where the transported excitation has equal weight in the two regions. For finite-dimensional pure resources and unrestricted local operations and classical communication (LOCC), the known interval is $h_2(1/4)$ to one ebit. Here the lower endpoint is attained exactly by the larger class of operations whose Choi matrices have positive partial transpose across the labs. This establishes the limit of that relaxation at the balanced cut. The equality conditions also show that separable operations and LOCC have a positive cost gap above that endpoint, uniformly in the number of rounds.
+The [distributed feedback calculation](selector-distributed-feedback-cost.md) leaves an entanglement gap at a cut where the transported excitation has equal weight in the two regions. For finite-dimensional pure resources and unrestricted local operations and classical communication (LOCC), the bounds here can be combined with the [interactive reader](selector-interactive-reader.md), which uses $h_2(1/3)$ ebits. Here the lower endpoint is attained exactly by the larger class of operations whose Choi matrices have positive partial transpose across the labs. This establishes the limit of that relaxation at the balanced cut. The equality conditions also show that separable operations and LOCC have a positive cost gap above that endpoint, uniformly in the number of rounds.
 
 ## The relaxed instrument
 
@@ -61,7 +61,7 @@ The input index is the integer represented by the four bits $(i_A,i_B,r_A,r_B)$ 
 
 The $S$ blocks diagonalize into the indicated two-dimensional matrices in the symmetric and antisymmetric bath basis. On $w_1$, $X$ is identity and $Y$ vanishes. Both vanish on $w_0$. The six positivity checks for $X$, $Y$, $I-X-Y$, and the three partial-transpose matrices were verified in exact arithmetic over $\mathbb Q(\sqrt3)$. For direct verification with zero-based integer indices, the input partial transpose reads the $(i,j)$ entry from $(i\mathbin{\mathrm{xor}}d,j\mathbin{\mathrm{xor}}d)$ with $d=(i\mathbin{\mathrm{xor}}j)\mathbin{\mathrm{and}}5$. After this transpose the matrices have blocks indexed by input bath difference $i_A-i_B$ and resource sum $r_A+r_B$, with block dimension at most four. In particular the $(0,12)$ blocks of the first two PPT inequalities are $\begin{pmatrix}1/4&1/2\\1/2&1\end{pmatrix}$ and $\begin{pmatrix}1/4&-1/2\\-1/2&1\end{pmatrix}$. Both have determinant zero, as required at the lower bound.
 
-Thus the relaxed minimum at the balanced cut is exactly $h_2(1/4)\simeq0.811278$ ebits. The explicit channel certificate establishes feasibility in the PPT class. A physically local selector at that cut still needs an LOCC construction or a stronger obstruction to settle the remaining gap to one ebit. This distinction applies to a fixed cut of the continuously transported mode, with the same mark and conditional bath requirements used in the split-dependent calculation.
+Thus the relaxed minimum at the balanced cut is exactly $h_2(1/4)\simeq0.811278$ ebits. The explicit channel certificate establishes feasibility in the PPT class. The explicit LOCC construction leaves a remaining gap between $h_2(1/3)$ and the lower bounds below. This distinction applies to a fixed cut of the continuously transported mode, with the same mark and conditional bath requirements used in the split-dependent calculation.
 
 ## A local protocol cannot attain the relaxed endpoint
 
@@ -106,7 +106,7 @@ Every nonzero first branch acts on the input support as a known local isometry t
 
 The entropy lower bound is attained by a pure Schmidt spectrum only at $(3/4,1/4)$. Hence every exact LOCC implementation uses strictly more than $h_2(1/4)$ ebits. For any fixed round cap, there is also a positive gap above that number. To see this, suppose exact implementations with that cap had pure resource entropies tending to the endpoint. Their largest Schmidt coefficient would tend to $3/4$. The entropy conditioned on the rest of the Schmidt spectrum would tend to zero by the binary entropy decomposition, so the next coefficient would tend to $1/4$ and the remaining mass would vanish. In local Schmidt bases, replacing those resources by the embedded $(3/4,1/4)$ pair would then give a sequence of fixed-round approximate implementations with error tending to zero by trace-distance contraction. The marked maps on the fixed bath and rank-two input resource spaces would have an exact fixed-round limit by compactness, contradicting the scalar-effect argument. See [Chitambar, Leung, Mančinska, Ozols and Winter](https://arxiv.org/abs/1210.4583) for compactness at fixed round count.
 
-A fixed-round compactness argument alone leaves open whether increasing the round count can approach the endpoint. The following separability argument rules this out. The one-ebit local construction remains an upper bound at the balanced cut.
+A fixed-round compactness argument alone leaves open whether increasing the round count can approach the endpoint. The following separability argument rules this out. The explicit two-way construction gives an upper bound of $h_2(1/3)$ at the balanced cut.
 
 ## A uniform gap for separable operations and arbitrary LOCC rounds
 
@@ -171,7 +171,7 @@ There is therefore a $\delta>0$ such that a pure resource for any exact balanced
 
 ## A certified numerical lower bound
 
-At the balanced cut the exact cost for any finite-dimensional pure resource exceeds $h_2(1/4)+0.00133$ ebits, or approximately $0.812608$ ebits. A rank-two pure resource must have a smaller squared Schmidt coefficient of at least $0.2601661409$, giving a cost of approximately $0.826997$ ebits or higher. Both bounds hold for separable instruments and hence for any number of LOCC rounds. The one-ebit upper bound remains available.
+At the balanced cut the exact cost for any finite-dimensional pure resource exceeds $h_2(1/4)+0.00133$ ebits, or approximately $0.812608$ ebits. A rank-two pure resource must have a smaller squared Schmidt coefficient of at least $0.2601661409$, giving a cost of approximately $0.826997$ ebits or higher. Both bounds hold for separable instruments and hence for any number of LOCC rounds. The exact interactive construction gives a $0.918296$-ebit upper bound.
 
 ### Bounding a two-input test at the relaxed endpoint
 
