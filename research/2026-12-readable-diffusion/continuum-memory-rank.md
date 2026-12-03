@@ -1078,3 +1078,24 @@ $$
 T+\sqrt{T\log(1/\varepsilon)}+d\sqrt{n\log(1/\varepsilon)}
 $$
 with overflow probability $O(\varepsilon)$, at fixed probe bound and parameters. Use $h$ of order $\varepsilon^2$, $n$ of order $\varepsilon^{-2}$ and $d$ of order $\varepsilon/\sqrt n$ as in Section 60. The number of two-coordinate values is then $O(\varepsilon^{-4}\log(1/\varepsilon))$, improving the moment-only estimate there. The error still controls the full public report and final quantum output, including references, for cell-start feedback. This is a memory upper bound for the approximate detector register, apart from the externally prescribed policy history and the shared noise stream.
+
+## 63. A drift-only diffusion cannot be an exact finite-time label reader
+
+The R1 clause in the [selector statement](../../selector-problem/selector-statement-v3.md) calls for a reader whose outcome identifies the selection at its stipulated granularity. Suppose two distinct selection labels produce reports with the same nonsingular fixed diffusion covariance $C$ and predictable drifts $b_0(t,Y)$ and $b_1(t,Y)$. The drifts may depend on the earlier report and the same predetermined feedback policy. Assume they are uniformly bounded after multiplication by $C^{-1/2}$. This is a conditional comparison for a specified detector model, not an assumption that every possible selector record has this form.
+
+On centered $C$-Brownian reference, put $Z_j$ equal to the exponential likelihood for drift $b_j$ and $Z_{\rm mid}$ equal to that for $(b_0+b_1)/2$. Boundedness gives normalized positive likelihoods. Directly subtracting their stochastic-exponential exponents gives
+$$
+\sqrt{Z_0Z_1}
+=Z_{\rm mid}
+ \exp\!\left[-\frac18\int_0^T
+ \|C^{-1/2}(b_0-b_1)(t,Y)\|^2\,dt\right].
+$$
+Thus if the squared drift separation above is bounded by $K^2$ pointwise, the affinity of the two entire report laws is at least $\exp[-K^2T/8]$. In particular,
+$$
+\operatorname{TV}(P_0,P_1)\le\sqrt{1-e^{-K^2T/4}}<1 .
+$$
+For equal label priors, every decision procedure using only the report has error at least $(1-\sqrt{1-e^{-K^2T/4}})/2$. The bound includes arbitrary passive copies of the report and use of prior samples in the decision, since those are postprocessings of the same path.
+
+Mutual absolute continuity also excludes an almost surely finite exact stopping reader even when there is no deterministic cap on its running time. If a decision at a stopping time $\tau$ were error-free, the event that it declares label zero by any integer time $n$ would have probability zero under label one. This event is measurable through $n$, so by finite-time equivalence it would also have probability zero under label zero. Taking the union over $n$ contradicts finite stopping and exact recovery under label zero. A longer but almost surely finite adaptive readout cannot remove the need for an independent exact mark in this detector class.
+
+The premise is about the label entering only through bounded drift in a report with shared nonsingular covariance. If the theory counts the emitted path itself as the selection record, copying that path addresses a different R1 granularity. A separately accessible projective mark can also satisfy exact label readability. Finally, PR #11 shows what changes when the covariance differs: joint paths can distinguish exact cross covariation, even while each local marginal is unchanged. That does not give either site a local reader of the joint label. Thus passive readability of the emitted current and exact readability of a hidden selection need separate premises in a continuum selector.
