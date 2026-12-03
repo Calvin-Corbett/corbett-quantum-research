@@ -56,6 +56,6 @@ In log age $u=\log T$, the ray obeys $-1-v\le dv/du\le1-v$. An upward crossing o
 $$
 \Gamma\ \ge\ \Gamma_{\rm loop}\frac{1-y}{1-y+d}.
 $$
-Equal-width local loops finishing on their final release attain the same geometric expression when their last width equals $d$. This deadline argument concerns a fixed prescribed path with finitely many turns. The return-distance lower bound above also permits history-dependent trajectories.
+Equal-width local loops finishing on their final release attain the same geometric expression when their last width equals $d$. [The prescribed deadline extension](selector-prescribed-return-deadline.md) proves a quantitative gap below the same threshold for age-dependent paths with arbitrarily many turns. The return-distance lower bound above also permits history-dependent trajectories.
 
 Standalone checks verified the contact-action count along 400 bounded-lag trajectories and verified the loop deadline for 150 partitions, with and without the final inactive traversal.
