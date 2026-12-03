@@ -1,6 +1,6 @@
 # The exact positive-partial-transpose cost at a balanced cut
 
-The [distributed feedback calculation](selector-distributed-feedback-cost.md) leaves an entanglement gap at a cut where the transported excitation has equal weight in the two regions. For finite-dimensional pure resources and unrestricted local operations and classical communication (LOCC), the known interval is $h_2(1/4)$ to one ebit. Here the lower endpoint is attained exactly by the larger class of operations whose Choi matrices have positive partial transpose across the labs. This establishes the limit of that relaxation at the balanced cut. The equality conditions also show that no exact LOCC protocol attains that endpoint.
+The [distributed feedback calculation](selector-distributed-feedback-cost.md) leaves an entanglement gap at a cut where the transported excitation has equal weight in the two regions. For finite-dimensional pure resources and unrestricted local operations and classical communication (LOCC), the known interval is $h_2(1/4)$ to one ebit. Here the lower endpoint is attained exactly by the larger class of operations whose Choi matrices have positive partial transpose across the labs. This establishes the limit of that relaxation at the balanced cut. The equality conditions also show that separable operations and LOCC have a positive cost gap above that endpoint, uniformly in the number of rounds.
 
 ## The relaxed instrument
 
@@ -106,4 +106,65 @@ Every nonzero first branch acts on the input support as a known local isometry t
 
 The entropy lower bound is attained by a pure Schmidt spectrum only at $(3/4,1/4)$. Hence every exact LOCC implementation uses strictly more than $h_2(1/4)$ ebits. For any fixed round cap, there is also a positive gap above that number. To see this, suppose exact implementations with that cap had pure resource entropies tending to the endpoint. Their largest Schmidt coefficient would tend to $3/4$. The entropy conditioned on the rest of the Schmidt spectrum would tend to zero by the binary entropy decomposition, so the next coefficient would tend to $1/4$ and the remaining mass would vanish. In local Schmidt bases, replacing those resources by the embedded $(3/4,1/4)$ pair would then give a sequence of fixed-round approximate implementations with error tending to zero by trace-distance contraction. The marked maps on the fixed bath and rank-two input resource spaces would have an exact fixed-round limit by compactness, contradicting the scalar-effect argument. See [Chitambar, Leung, Mančinska, Ozols and Winter](https://arxiv.org/abs/1210.4583) for compactness at fixed round count.
 
-This result leaves open whether the infimum over unbounded round counts can approach the relaxed endpoint. The one-ebit local construction remains an upper bound at the balanced cut.
+A fixed-round compactness argument alone leaves open whether increasing the round count can approach the endpoint. The following separability argument rules this out. The one-ebit local construction remains an upper bound at the balanced cut.
+
+## A uniform gap for separable operations and arbitrary LOCC rounds
+
+At the balanced cut, even a separable instrument cannot implement the exact reader with $(3/4,1/4)$ as the resource Schmidt spectrum. The obstruction uses trace preservation on two orthogonal inputs outside the logical code. Together with compactness, it gives a positive entanglement gap above $h_2(1/4)$ independently of the number of communication rounds and the pure resource's finite Schmidt rank.
+
+A separable instrument has a product Kraus refinement across the two labs on the bath and resource together. The output bath can be taken to have local dimension two. If needed, first compose the output with a local channel that leaves those subspaces intact and replaces leakage by local vacuum. This preserves exactness on the code and separability. We analyze a hypothetical such instrument at $\lambda=3/4$, $s=1/4$. Use $r=0,1$ as shorthand for the matched resource product states $|rr\rangle$, and write $u_r=|u,rr\rangle$, $v_r=|v,rr\rangle$ and $d_r=|11,rr\rangle$.
+
+### Consequences of equality for the product Kraus operators
+
+For each fine mark-one product operator $K$, set
+$$
+c_K=\|Kv_0\|,\qquad d_K=\|Kd_0\|,\qquad X_K=Ku_0,\quad Y_K=Ku_1.
+$$
+The product-resource comparison used above applies to separable instruments as well. If $n_K$ is the product of the two singular values of the coefficient matrix of $X_K$, then $n_K\le c_K d_K/2$, by the determinant and column norm bound. The maximally entangled target gives $|\langle u|X_K\rangle|^2\le\|X_K\|^2/2+n_K$. The overlap sum is at least $\lambda$ and the total weights satisfy $\sum c_K^2\le s$, $\sum d_K^2\le1$ and $\sum\|X_K\|^2\le1$. Equality from $3/4\le 1/2+\sqrt{s}/2=3/4$ gives
+$$
+\sum c_K^2=\tfrac14,\quad \sum d_K^2=1,\quad
+\sum\|X_K\|^2=1,\quad d_K=2c_K
+$$
+with all sums over fine mark-one operators. The final equality is branchwise by the equality condition for Cauchy–Schwarz. Both inequalities on each branch also saturate.
+
+Let $P=|u\rangle\langle u|$ on the output. Exactness on $u\eta$ implies $(I-P)Y_K=-\sqrt3(I-P)X_K$. The overlap sum on $u_0$ equals $3/4$ because the upper and lower bounds coincide. The effect for a correct one mark and a bath projection onto $u$ has eigenvalue one on $u\eta$. Since $u_0=\sqrt\lambda\,u\eta+\sqrt s\,u\eta_\perp$, where $\eta_\perp=\sqrt s\,|00\rangle-\sqrt\lambda\,|11\rangle$, equality implies that the effect kills $u\eta_\perp$. Positivity of each Kraus contribution then gives $P Y_K=P X_K/\sqrt3$. Thus
+$$
+Y_K=\left(\frac{4}{\sqrt3}P-\sqrt3 I\right)X_K .
+$$
+
+If $c_K=0$, exactness on the vacuum kills both $Kv_0$ and $Kv_1$. Because $K$ is product, on each resource label it kills at least one local vacuum vector. The two occupied outputs $X_K,Y_K$ are then each product or zero. If $X_K$ were nonzero, its overlap with $u$ would have squared magnitude $\|X_K\|^2/2$ by the branch equality with $n_K=0$. In local bases adapted to that product vector, the rule for $Y_K$ above then gives two nonzero Schmidt coefficients, proportional to $-1/\sqrt3$ and $2/\sqrt3$ in a signed Schmidt expansion. This is incompatible with a product output. Hence $X_K=0$ whenever $c_K=0$.
+
+### The required cross term violates trace preservation
+
+Consider a remaining branch with $c_K>0$, and write $K=A\otimes B$. The equality in the column norm bound makes the two columns $A|i,0\rangle$ orthogonal, and likewise $B|i,0\rangle$. All four columns are nonzero. Use their normalized vectors as local output bases $e_i,f_i$, and write
+$$
+X_K=\frac{\alpha\,|e_1f_0\rangle+\beta\,|e_0f_1\rangle}{\sqrt2},
+\qquad
+Kv_0=c_K|e_0f_0\rangle,\qquad
+Kd_0=d_K|e_1f_1\rangle .
+$$
+The coefficients $\alpha,\beta$ are positive products of column norms and satisfy $\alpha\beta=c_Kd_K=2c_K^2$. Saturation of the maximally entangled overlap inequality gives $u=(|e_1f_0\rangle+|e_0f_1\rangle)/\sqrt2$ up to a common phase. The rule for $Y_K$ then gives its corresponding amplitudes $(2\beta-\alpha)/\sqrt6$ and $(2\alpha-\beta)/\sqrt6$.
+
+Since $K(v\eta)=0$, the resource-one vacuum columns in this branch have the form $A|0,1\rangle=r e_0$ and $B|0,1\rangle=t f_0$ with $rt=-\sqrt3 c_K$. Let $x_1$ and $y_1$ be the coefficients of $e_1$ and $f_1$ in $A|1,1\rangle$ and $B|1,1\rangle$, respectively. Comparing the two amplitudes of $Y_K$ gives $t x_1=(2\beta-\alpha)/\sqrt3$ and $r y_1=(2\alpha-\beta)/\sqrt3$. Therefore
+$$
+\langle Kd_0|Kd_1\rangle
+=d_K x_1 y_1
+=-\frac{2}{3\sqrt3}\left(5\alpha\beta-2(\alpha^2+\beta^2)\right) .
+$$
+The expression allows complex local Kraus operators. In particular the phases of $r$ and $t$ enter only through their product.
+
+All zero-mark operators kill $d_0$ because the one-mark weight on that input is one. The one-mark operators with $c_K=0$ also kill $d_0$. For the other one-mark operators, $\sum\alpha\beta=2\sum c_K^2=1/2$ and $\sum(\alpha^2+\beta^2)=2\sum\|X_K\|^2=2$. Thus completeness gives two different values for the same cross term,
+$$
+0=\langle d_0|d_1\rangle
+=\sum_{\rm all\ K}\langle Kd_0|Kd_1\rangle
+=\frac{1}{\sqrt3}.
+$$
+The cross-term sum and the product-output obstruction were checked symbolically. A standalone numerical check tested the individual cross-term identity on 300 complex product operators with arbitrary local output basis phases and nonzero vacuum columns, with maximum residual below $3\times10^{-16}$.
+
+### The endpoint also fails in the limit of many rounds
+
+At a fixed resource $(3/4,1/4)$, the space of marked separable instruments on the two local four-dimensional inputs and two local qubit outputs is compact. Its marked Choi matrices belong to the closed separable cone across the labs and the trace-preservation constraint bounds their total trace. The induced code instruments form a compact image. The preceding contradiction therefore excludes convergence to the exact reader even in a sequence of approximate separable instruments. For finite-dimensional separability and its relation to LOCC, see [Paweł Horodecki](https://arxiv.org/abs/quant-ph/9703004) and [Chitambar, Leung, Mančinska, Ozols and Winter](https://arxiv.org/abs/1210.4583).
+
+A sequence of exact implementations with pure resource entropies tending to $h_2(1/4)$ would have Schmidt weights tending to $(3/4,1/4,0,\ldots)$ by the entropy argument for fixed rounds above. In the local Schmidt bases, replacing each resource by the embedded rank-two endpoint would alter the resulting marked code instrument by a trace distance tending to zero, uniformly on reference-extended inputs. Absorb each local embedding into its instrument, so the replacement protocols are separable operations on fixed input dimensions. They would converge on the code to the exact reader at the endpoint, which is impossible.
+
+There is therefore a $\delta>0$ such that a pure resource for any exact balanced reader by LOCC has entropy at least $h_2(1/4)+\delta$, irrespective of the round count. The argument establishes existence of the gap. The numerical size of the gap and the optimal exact LOCC cost below or at one ebit remain to be determined.
