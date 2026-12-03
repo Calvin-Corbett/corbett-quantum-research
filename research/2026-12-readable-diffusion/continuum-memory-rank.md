@@ -2507,3 +2507,45 @@ $$
 r\left[t-2\left((t-\delta)_+-\frac{1-e^{-\alpha(t-\delta)_+}}{\alpha}\right)\right].
 $$
 In particular the change in the public covariance and the locally usable evidence both start at delivery. Bob can keep just classical tentative outcomes while waiting for the flags in a finite-mesh implementation. Refining the mesh in this result retains the ideal per-window classical communication and storage model.
+
+## 116. Flag errors, erasures and the continuum declaration law
+
+The delayed receiver of Section 115 assumes that the logical flag is delivered correctly. A false positive on that flag can turn Bob's tentative local outcome into a wrong declaration. This section identifies the reliability needed per window, and the limiting instrument at the critical false-positive scale.
+
+### A fixed fully supported noisy code gives no exact terminal label
+
+Consider a fixed-probe terminal readout on the original field, with local access to the outgoing modes and one-way classical communication. Give Bob even the full public waveform as side information. At a fixed waveform, Alice's encoding into a finite input transcript $m$ has effects $A_m$ summing to $I$. Let the noisy channel deliver $z$ with probabilities $Q(z\mid m)>0$ for every input transcript. This assumes the transcript includes every available signaling variable, including a timed or silent slot if there is one.
+
+For a delivered transcript $z$, a Bob decision effect $E_z$ is evaluated against the joint effect $\sum_m Q(z\mid m) A_m\otimes E_z$. This is bounded below by $\min_m Q(z\mid m)\,I\otimes E_z$. Bob's reduced hidden state is faithful on the signal mode conditional on the public waveform in each sector, by Section 103. Auxiliary modes carry the same state across sectors. Thus if the decision has zero probability in one sector, $E_z$ has zero probability on the shared support for every sector. This holds for every delivered transcript, and the public waveform laws have the same null sets in every sector. Hence the decision has zero probability in all sectors. This includes the finite terminal measurement of any finitely many uses of a binary symmetric channel with crossover probability in $(0,1/2)$. The obstruction is the full support of the received transcript combined with the local quantum state's support. [Shannon on zero-error communication](https://doi.org/10.1109/TIT.1956.1056798).
+
+A flag channel with a genuine erasure and zero false-positive probability instead preserves exact declarations on every received success. A reduced number of successes is then the price of the erasure.
+
+### Critical error scale for the reporting receiver
+
+In one window of length $h$, let $\mathcal M^+_{h,d}$ be the good map for Alice's physical success flag and Bob's tentative label $d$. Let $\mathcal B_{h,d}$ be the map for the same tentative Bob label with Alice's outcome discarded. They are calculated on the same selected public path. Assume the decoded flag has success probability $q_h$ when the physical flag is $1$ and false-positive probability $\epsilon_h$ when it is $0$, with independent channel noise conditional on the flag. Its accepted map is exactly
+$$
+\mathcal M^{\rm dec}_{h,d}
+=q_h\mathcal M^+_{h,d}+\epsilon_h(\mathcal B_{h,d}-\mathcal M^+_{h,d}).
+$$
+The second term is positive and gives the false acceptance. Summing all recorded and unrecorded outcomes still gives the total public update for that window.
+
+For the all-setting receiver of Section 110, the two Bob effects at almost every fixed normalized public endpoint vector $z$ tend to the same half projection $(I-P_{\mathcal V})/2$, with $\mathcal V$ as in that section. With Alice's flag discarded, the normalized hidden states in every system sector tend to the same zero-displacement Gaussian state at those public endpoints. Consequently $\mathcal B_{h,d}$ tends to $b_{ab}(z)$ times the identity superoperator, for each tentative label. The scalar is the zero-displacement probability of that limiting half projection under Bob's local reduced state. It is strictly positive almost surely: the complement of the finite-dimensional space $\mathcal V$ is nonzero, and the local reduced state on the kept pair of modes is faithful. It is bounded by one. This limit also holds in every finite moment under the centered public reference after including the public likelihood multiplier, by its uniform Gaussian moment bounds. Set $\bar b_{ab}=\mathbb E[b_{ab}(z)]>0$ under the centered reference for the setting pair.
+
+If $q_h\to q$ and $\epsilon_h/h\to\kappa<\infty$, the limiting mean jump map for decoded label $d$ is therefore
+$$
+\mathcal J^{\rm dec}_{d,t}(S)
+=q\,\alpha_{a_t b_t}P_{A,d}(t)S P_{A,d}(t)+\kappa\,\bar b_{a_t b_t}\,S .
+$$
+The first term is the exact label with a possibly thinned rate. The second is a state-independent false count for each label, with identity quantum update in that branch. The unannounced type of count gives their sum as the actual mark map. The centered normalized one-window coefficients have the same bounded conditional-moment and convergence properties as in Section 114. With the new jump maps, the proportional-to-$h$ trace bound, chronological composition and averaging in Sections 114–115 give the corresponding limit, including choices made after a decoded label and any fixed delivery delay of that label. In this case actually used false counts can influence later settings through the same feedback rule.
+
+### Necessity for this receiver, and coding the flag
+
+For necessity of the scale, fix a setting pair and a prepared binary probe sector throughout independent fresh windows. For a wrong tentative label $d$, the clean accepted map has zero probability. The wrong decoded declaration thus has probability $\epsilon_h b_h$ in the window, with $b_h\to\bar b_{ab}>0$ by the preceding limit. For a fixed horizon $T$ with delivery delay $\delta$, the probability of any wrong delivered declaration is
+$$
+1-(1-\epsilon_h b_h)^{\lfloor(T-\delta)_+/h\rfloor}.
+$$
+On a horizon with $T>\delta$ this tends to zero exactly when $\epsilon_h=o(h)$. At $\epsilon_h/h\to\kappa>0$ the limit is $1-e^{-\kappa\bar b_{ab}(T-\delta)}$, and for a diverging ratio it tends to one.
+
+For sufficiency under feedback, compare with the finite-mesh receiver which thins true flags by the same $q_h$ and has zero false-positive probability. Until the first false flag the two procedures can use identical local operations and noise. More formally the two instruments have the same CP contribution from the event in which a shared independent false-positive coin never fires. The remaining trace mass is bounded by the number of windows times $\epsilon_h$. Thus their difference in integrated trace norm, also with a reference on the input, is at most $2\lceil T/h\rceil\epsilon_h$. This comparison is valid even when a single false flag would change all subsequent settings. When $\epsilon_h=o(h)$ the noisy and correctly thinned procedures have the same continuum limit. Perfectly flagged erasures with $q>0$ preserve a positive exact rate.
+
+As one coding mechanism, repeat the flag over $m$ independent uses of a binary symmetric channel with crossover $p<1/2$ and take majority. Both errors are at most $\exp[-2m(1/2-p)^2]$, so a sufficiently large multiple of $\log(1/h)$ makes them $o(h)$. [Hoeffding's inequality](https://doi.org/10.1080/01621459.1963.10500830). Conversely for any $m$-use classical binary code on that channel, the probability of any received word under flag $0$ is at least $(p/(1-p))^m$ times its probability under flag $1$. This holds for random encodings as well, by comparing any two codewords before averaging. The decoded success test inherits that inequality. If $q_h$ stays bounded away from zero, $\epsilon_h=o(h)$ therefore requires $m$ at least of logarithmic order. This coding result assumes the additional channel uses fit within the modeled delivery latency. Every finite noisy code still has full support. Exactness here is a property of the limit as the per-window error vanishes.
