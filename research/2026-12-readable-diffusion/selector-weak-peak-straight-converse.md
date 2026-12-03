@@ -85,4 +85,4 @@ On the balanced input superposition of vacuum and occupation, the unmarked outpu
 
 The free resolvent estimate was checked with closed-form diagonal kernels at 210 complex energies and direct quadrature comparisons at 90 of them. A separate probability check on 180 finite trees with asynchronous switches verified the entrance-count and live-time identities. The lower bound itself is analytic.
 
-For unrestricted trajectories with too many changes of speed to use (4), the [general feedback bound](selector-driven-shrinking-peak.md#a-necessary-scale-for-any-feedback-tree) still excludes peaks $o(L^{-1/2})$. Whether sufficiently frequent steering improves on the cube-root peak scale remains open.
+For unrestricted trajectories with too many changes of speed to use (4), the [general feedback bound](selector-driven-shrinking-peak.md#a-necessary-scale-for-any-feedback-tree) still excludes peaks $o(L^{-1/2})$. The [causal moving-window comparison](selector-weak-peak-unrestricted-converse.md) closes the exponent gap for unrestricted classical steering as well.
