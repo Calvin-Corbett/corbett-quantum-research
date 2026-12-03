@@ -79,6 +79,28 @@ weakening the axioms (A5 → Kent's light-cone restriction, A0 → endogenous
 choices, R → retrospective readability) — a framework-scope decision,
 recorded as open, not pursued here.
 
+*Reality-check pass, 2 December 2026 — sub-question (b) settled in the
+repo's scope, a genuine obstruction in the continuum; full analysis in
+[claim1-tw-linearity.md](claim1-tw-linearity.md):* in the
+finite-dimensional discrete-event scope — the repo's proved scope — (b) is
+closed by a one-hot lemma: every function g on a finite outcome set
+{1, …, d} is the linear functional ⟨g, e_k⟩ of the one-hot hidden
+variable, and the hidden variables jump with rates from quantum transition
+probabilities (Bell, CERN TH.4035/84 (1984); Gambetta–Askerud–Wiseman,
+PRA 69, 052104 (2004)). Linearity never blocks the reverse inclusion
+there. In the continuous case (b) is a genuine obstruction: for the record
+r = x² on one bath oscillator, ṙ = 2x·v(x, t) takes different values at the
+two preimages — verified symbolically for ψ(x, t) = e^{−x²/2}(1 + x e^{−it}):
+at t = π/4, r = 1, ṙ = −0.4142 at x = +1 vs +2.4142 at x = −1 — so no
+closed velocity guidance law for r exists; and a non-invertible record
+gives mixed conditional states, while TW's invertible linear record
+(Fourier-type transform, TW §2) gives pure ones. The coordinate-enlargement
+reply (adjoin g(x) as a coordinate) fails in the continuous case: it
+produces no physical configuration space with a current-derived velocity
+field. So (b) lives in item 1's territory, and the discrete question is now
+(a) alone — whether every ancilla measurement admits jump rates of the
+Bell/Gambetta form. Item 2 stays open, now one sub-question narrower.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.

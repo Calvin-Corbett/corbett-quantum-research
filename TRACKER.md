@@ -114,6 +114,19 @@ Reality-check pass: Kent 2017 examined as a selector under A0–A5+R
 | 2026-12-02 | claim1-tw-comparison.md Kent bullet | Jett, pass 6 | corrected | "Unexamined" status replaced with the pass-6 verdict and a pointer to kent-2017-selector-status.md; DOI normalized to canonical case (10.1103/PhysRevA.96.062121). |
 | 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 6 | corrected | Pass-6 Kent verdict appended; item still open, now with no remaining named candidate separator. |
 
+## Pass 7 — 2 December 2026, Jett (Muse Spark)
+
+Reality-check pass: OPEN-ITEMS item 2 sub-question (b) — linearity of the
+record in the hidden variables — settled in the repo's discrete scope,
+shown to be a genuine obstruction in the continuum.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 2 sub-question (b) — linearity, discrete case (new file claim1-tw-linearity.md) | Jett, pass 7 | verified | One-hot lemma proved in-file: every record g on a finite outcome set {1,…,d} is the linear functional ⟨g, e_k⟩ of the one-hot hidden variable; jump dynamics with rates from quantum transition probabilities is the Bell [53] / Gambetta–Askerud–Wiseman [55] form TW §6.5 itself invokes. (b) drops out of the repo's proved finite-dimensional discrete-event scope. Citations verified against TW 2021's published bibliography (v3): Bell CERN TH.4035/84 (1984), reprinted in Bell/Gottfried/Veltman eds., World Scientific 2001; Sudbery, J. Phys. A 20, 1743 (1987), DOI 10.1088/0305-4470/20/7/020; Gambetta–Askerud–Wiseman, PRA 69, 052104 (2004), DOI 10.1103/PhysRevA.69.052104. TW DOI verified: 10.22331/q-2021-11-29-594 (arXiv related-DOI + HAL). |
+| 2026-12-02 | OPEN-ITEMS item 2 sub-question (b) — linearity, continuous case (claim1-tw-linearity.md §2) | Jett, pass 7 | verified | Explicit obstruction: record r = x² on one bath oscillator; ṙ = 2x·v(x,t) differs at the two preimages. Verified symbolically (sympy): ψ(x,t) = e^{−x²/2}(1 + x e^{−it}), v(x,t) = −sin t/(x² + 2x cos t + 1); at t = π/4, r = 1: ṙ = −0.4142 at x = +1 vs +2.4142 at x = −1. No closed velocity guidance law for r. Second obstruction: non-invertible records give mixed conditional states; TW's record is an invertible linear functional (Fourier-type transform, TW §2), giving pure conditional states. Coordinate-enlargement reply examined and rejected for the continuous case (no physical configuration space with a current-derived velocity field); formalization gap flagged, not hidden. (b) lives in item 1's territory. |
+| 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 7 | corrected | Pass-7 (b) verdict appended; item still open, now one sub-question narrower — (a) alone in the discrete scope, (b) in the continuum. |
+| 2026-12-02 | claim1-tw-comparison.md (b) bullet + verdict | Jett, pass 7 | corrected | (b) bullet replaced with the pass-7 split and a pointer to claim1-tw-linearity.md; verdict paragraph updated (Kent settled pass 6, (b) split pass 7). |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

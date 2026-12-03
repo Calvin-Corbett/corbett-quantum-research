@@ -70,8 +70,25 @@ make the record a linear functional of the hidden variables?
 - **(b) linearity.** In TW's construction the noise is a linear
   functional of the hidden variables (§5.5). A generic conditioned
   dilation's record is an arbitrary function of the hidden outcome.
-  Whether linearity can always be arranged (by choice of bath and
-  coordinates) is part of the open step.
+  *Reality-check pass, 2 December 2026 — settled in the repo's scope, open
+  in the continuum; full analysis in
+  [claim1-tw-linearity.md](claim1-tw-linearity.md).* In the
+  finite-dimensional discrete-event scope — the repo's proved scope — (b)
+  is closed by a one-hot lemma: every function g on a finite outcome set
+  {1, …, d} is the linear functional ⟨g, e_k⟩ of the one-hot hidden
+  variable, and the hidden variables jump with rates from quantum
+  transition probabilities (Bell [53]; Gambetta–Askerud–Wiseman [55]).
+  Linearity never blocks the reverse inclusion there. In the continuous
+  case (b) is a genuine obstruction: for the record r = x² on one bath
+  oscillator, ṙ = 2x·v(x, t) takes different values at the two preimages
+  (verified: at t = π/4, r = 1, ṙ = −0.4142 at x = +1 vs +2.4142 at
+  x = −1), so no closed velocity guidance law for r exists; and a
+  non-invertible record gives mixed conditional states, while TW's
+  invertible linear record gives pure ones. The coordinate-enlargement
+  reply (adjoin g(x) as a coordinate) fails in the continuous case because
+  it produces no physical configuration space with a current-derived
+  velocity field. So (b) lives in item 1's territory — the continuum
+  limit — and the discrete question is now (a) alone.
 - **Candidate separator: Kent's final-boundary-condition theory.** TW
   §6.5 names one serious attempt at a non-guiding-law theory: Kent fixes
   the beables all at once, taking the wavefunction for all time up to the
@@ -110,9 +127,12 @@ make the record a linear functional of the hidden variables?
 
 ## Verdict
 
-Item 2 stays open, but is now precisely stated. The inclusion TW ⊆
-conditioned dilation holds in the broad sense (modulo item 1's continuum
-scope); the reverse inclusion is TW §6.5's open question restated in this
-repo's terms, with Kent (2017) as the candidate separator and the
-linearity condition as a sub-question. Claim 1 remains weaker than the
+Item 2 stays open, but is now precisely stated — and narrower than it was.
+The inclusion TW ⊆ conditioned dilation holds in the broad sense (modulo
+item 1's continuum scope); the reverse inclusion is TW §6.5's open question
+restated in this repo's terms, with Kent (2017) settled as not a selector
+(pass 6) and the linearity sub-question (b) settled in the repo's discrete
+scope and a genuine obstruction only in the continuum (pass 7,
+claim1-tw-linearity.md). What remains is sub-question (a) alone in the
+discrete scope, plus (b) in the continuum. Claim 1 remains weaker than the
 iff v2 asserted. Do not tighten the v3 wording.
