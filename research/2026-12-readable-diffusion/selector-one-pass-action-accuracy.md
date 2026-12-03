@@ -60,7 +60,7 @@ $$
 K\sqrt n\ \ge\ \mathbb E_i\sum_j\theta_{ij}
 \ \ge\ \frac{\sqrt n}{16\sqrt{1/n+8\Delta}}.
 $$
-In particular $\Delta\ge 1/(2048 K^2)-1/(8n)$ in the small-error case. The complementary error case gives an order $K^{-2}$ lower bound directly for $K\ge1$. This lower bound permits arbitrary charged apparatus dimension and randomness chosen before the sweep. A pathwise budget with controls selected from intermediate measurement records is outside this finite-multiple lower bound.
+In particular $\Delta\ge 1/(2048 K^2)-1/(8n)$ in the small-error case. The complementary error case gives an order $K^{-2}$ lower bound directly for $K\ge1$. This lower bound permits arbitrary charged apparatus dimension and randomness chosen before the sweep. The [feedback extension](selector-feedback-one-pass-action.md) proves the same order for controls selected from intermediate measurement records under only a total pathwise budget.
 
 ## Regular velocity windows and prescribed sweep mixtures
 
