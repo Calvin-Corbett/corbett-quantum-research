@@ -1705,3 +1705,26 @@ To prove it, start both paths in the same initial block and use shared Poisson m
 For equality of the two path laws, cancellation must vanish almost everywhere because the expected directed jump-count measures then agree. In addition $\lambda_{BC}=\bar r_{BC}$ must hold on occupied blocks almost everywhere in the projected path law, by uniqueness of the predictable jump compensator of the common law. These conditions are sufficient by the bound. This is a weaker requirement than equality of all the microscopic outgoing rates: only the average given each actually observed history has to be the same as the current-block average.
 
 There is a quantitative converse for the canceled-flux term when crossing counts have bounded second moments. For one ordered pair let $F=\int_0^T\min(A_{BC},A_{CB})\,dt$ and suppose the expected square of the number of $B\to C$ crossings is at most $K$ under each law. In a maximal path coupling these counts agree whenever the paths agree. Cauchy–Schwarz therefore gives $F\le2\sqrt{K\operatorname{TV}(P,Q)}$. Thus a positive canceled flux bounded away from zero prevents coarse path convergence when those count moments stay bounded, even if the occupation laws match exactly. These comparisons concern pure projection of an existing configuration process without additional quantum probes of the fine state.
+
+## 95. Fast internal mixing gives a Markov limit for exact coarse times
+
+A concrete limit removes the history term of Section 94 without requiring exact equality of microscopic outgoing rates. On a finite fine state space use generators $Q^\varepsilon=\varepsilon^{-1}A+B$, with $A$ block diagonal and each within-block generator $A_B$ irreducible. Here the matrix $B$ is a bounded slow generator. Let $\pi_B$ be the invariant row distribution of $A_B$. The familiar averaged coarse generator has off-diagonal entry
+$$
+\bar q_{BC}=\sum_{i\in B}\pi_B(i)\sum_{j\in C}B_{ij}
+$$
+for distinct blocks. This is the setting of [singularly perturbed Markov aggregation](https://www.sciencedirect.com/science/article/pii/S0047259X99918559). In this finite irreducible-block case the following conditional estimate gives $O(\varepsilon)$ total variation convergence of the entire coarse path on a fixed horizon, including exact coarse jump times.
+
+At entry into block $B$, start from whatever fine distribution $\alpha_0$ is implied by the earlier coarse history. At elapsed time $u$ before the next exit, the conditional fine distribution is the normalized surviving row vector $\alpha_u\propto\alpha_0 e^{u(A_B/\varepsilon+B_{BB})}$. Its derivative is
+$$
+\dot\alpha_u=\varepsilon^{-1}\alpha_u A_B+
+\alpha_u B_{BB}-(\alpha_u B_{BB}\mathbf1)\alpha_u .
+$$
+The second and third terms together have zero mass and uniformly bounded $\ell^1$ norm, since $B$ is fixed. The finite irreducible semigroup contracts zero-mass rows exponentially, with a constant prefactor. Variation of constants then gives
+$$
+\|\alpha_u-\pi_B\|_1\le C e^{-\kappa u/\varepsilon}+C'\varepsilon
+$$
+uniformly over entry distributions, histories and blocks. Multiplying by the bounded slow exit rates gives the same bound, up to a constant, for the conditional rate discrepancy from $\bar q_{BC}$.
+
+Each visited block contributes at most $\varepsilon/\kappa$ to the time integral of the decaying entry term. The expected number of block changes is bounded by a constant times $T$ independently of $\varepsilon$, because only the slow generator makes them. Thus the expected integrated discrepancy is $O(\varepsilon)$ at fixed $T$, even with arbitrary initial distribution inside the starting block. The common candidate coupling of Section 94 compares the projected history and the averaged chain up to their first disagreement and proves the claimed TV bound. The two laws use the same initial block distribution. This estimate works on exact continuous times, rather than just on a sampling grid.
+
+For a Bell example, the fast irreducible motion can be a directed cycle within each block, with the slow cross-block edges also chosen so that no fine edge has opposing directions. Starting from full-support probabilities, the time-dependent Hamiltonian construction of Section 93 realizes these finite generators by minimal Bell currents for each fixed $\varepsilon$. If each pair of blocks has at most one slow direction, the averaged coarse chain has no opposing coarse flux and agrees with the minimal process for its resulting block current. If both slow directions persist, averaging removes the history dependence but not the distinction between total crossing traffic and its signed net current. The finite coarse limit also leaves open what a physical reader measures: the fine paths can contain increasing amounts of internal motion even while the projected jump record converges.
