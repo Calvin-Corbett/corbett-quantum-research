@@ -159,7 +159,7 @@ say(f"  (c) CONTROL: two 'local' events that both touch qubit B: path spread = {
 # ================= Part 3: the Claim 2 witness =================
 say("")
 say("PART 3  Claim 2 witness: BGNP E_wedge = PR-box channel. Qubits: x(A), a(A), y(B), b(B).")
-say("        Built with shared randomness (a,b start in (|00>+|11>)/sqrt2) and one Toffoli(x,y -> b).")
+say("        Correlation table built with an entangled Phi+ on (a,b) and one Toffoli(x,y -> b); the channel itself is checked in (d).")
 def opschmidt_rank(U, dA, dB):
     # U on A(x)B, A = first factor. reshape to (A_out A_in) x (B_out B_in)
     R = U.reshape(dA, dB, dA, dB).transpose(0, 2, 1, 3).reshape(dA * dA, dB * dB)
@@ -193,11 +193,73 @@ Q = sig_dist()
 sig = max(abs(Q[0, y].sum(0) - Q[1, y].sum(0)).max() for y in [0, 1])
 say(f"  (c) CONTROL: signaling gate (copy x into b): B's marginal shifts by {sig:.1f}  (must be > 0)")
 
+# (d) Channel identity, not just the correlation table (fix after Codex review on PR #10).
+# The circuit above uses an entangled Phi+ as "shared randomness", which leaves a,b COHERENT for
+# x=y=0; E_wedge in pr_event_witness.py is measure-and-prepare with a CLASSICAL mixture. Z-basis
+# probabilities cannot tell these apart, so compare the channels (x,y) -> (a,b) by Choi matrix.
+import importlib.util, os
+_spec = importlib.util.spec_from_file_location("prw", os.path.join(os.path.dirname(os.path.abspath(__file__)), "pr_event_witness.py"))
+def _box_kraus():
+    # read box_kraus / P_PR from the repo's witness file without running its experiments
+    src = open(_spec.origin).read()
+    ns = {}
+    exec(src[:src.index("def apply_k")], ns)
+    return ns["box_kraus"](ns["P_PR"])
+KS = _box_kraus()
+def dm(v): return np.outer(v, v.conj())
+def dephase(rho, qs, n):
+    for q in qs:
+        P0q = op_n(np.diag([1., 0]).astype(complex), q, n); P1q = op_n(np.diag([0., 1]).astype(complex), q, n)
+        rho = P0q @ rho @ P0q + P1q @ rho @ P1q
+    return rho
+def op_n(single, q, n):
+    m = np.array([[1]], complex)
+    for i in range(n): m = np.kron(m, single if i == q else np.eye(2))
+    return m
+def ptrace_keep(rho, keep, n):
+    t = rho.reshape([2] * (2 * n)); drop = [q for q in range(n) if q not in keep]
+    for k, q in enumerate(sorted(drop, reverse=True)):
+        m = n - k
+        t = np.trace(t, axis1=q, axis2=q + m)
+    d = 2 ** len(keep); return t.reshape(d, d)
+def U_full():
+    # Toffoli on (x, y -> b) in qubit order (x, a, y, b) as a 16x16 permutation
+    U = np.zeros((16, 16))
+    for s in range(16):
+        x, a, y, b = [(s >> (3 - i)) & 1 for i in range(4)]
+        t = (x << 3) | (a << 2) | (y << 1) | (b ^ (x & y)); U[t, s] = 1
+    return U
+U = U_full()
+def circuit_channel(rho_xy, shared, deph):
+    # rho_xy on (x,y); shared: 'phi' (entangled Phi+) or 'mix' (classical (|00><00|+|11><11|)/2) on (a,b)
+    ab = dm((basis_state([0, 0]) + basis_state([1, 1])) / np.sqrt(2)) if shared == 'phi' else \
+         0.5 * (dm(basis_state([0, 0])) + dm(basis_state([1, 1])))
+    # assemble on order (x,a,y,b): rho_xy (x,y) (x) ab (a,b), then permute to x,a,y,b
+    big = np.kron(rho_xy, ab).reshape([2] * 8).transpose(0, 2, 1, 3, 4, 6, 5, 7).reshape(16, 16)
+    if deph: big = dephase(big, [0, 2], 4)          # E_wedge measures its inputs
+    big = U @ big @ U.T
+    if deph: big = dephase(big, [1, 3], 4)          # and prepares classical outputs
+    return ptrace_keep(big, [1, 3], 4)
+def choi(chan):
+    C = np.zeros((16, 16), complex)
+    for i in range(4):
+        for j in range(4):
+            Eij = np.zeros((4, 4), complex); Eij[i, j] = 1
+            C += np.kron(Eij, chan(Eij))
+    return C
+C_box = choi(lambda r: sum(K @ r @ K.conj().T for K in KS))
+C_fix = choi(lambda r: circuit_channel(r, 'mix', True))
+C_old = choi(lambda r: circuit_channel(r, 'phi', False))
+say(f"  (d) Channel check vs pr_event_witness.py E_wedge (Choi matrices, all inputs):")
+say(f"      dephased inputs/outputs + classical shared bit: max |Choi diff| = {np.abs(C_fix - C_box).max():.1e}  (identical)")
+say(f"      original coherent circuit (Phi+ shared, no dephasing): max |Choi diff| = {np.abs(C_old - C_box).max():.3f}  (NOT E_wedge;")
+say(f"      same Z-basis correlation table, different channel - parts (b),(c) certify only the table)")
+
 say("")
 say("SUMMARY")
 say("  Local selection events: order-free under a global clock, and consistent with local clocks only.")
 say("  Local-clock-only universe: CHSH capped at Tsirelson (numerical search agrees).")
-say("  Claim 2 witness: needs one tick shared by both parties (Schmidt rank 2, CHSH 4).")
+say("  Claim 2 witness: needs one tick shared by both parties (Schmidt rank 2, CHSH 4); E_wedge itself needs dephasing, see (d).")
 say("  => With no global time and only local clocks, the Claim 2 event cannot happen.")
 
 pass  # output goes to stdout; run_all.sh saves it

@@ -84,9 +84,10 @@ recorded as open, not pursued here.
 the reverse inclusion holds in the finite scope.** Copy each record into a
 register that nothing touches again and make those registers the beable.
 Bell's jump rates (Bell 1984; Vink 1993) then reproduce the record statistics
-exactly, and the realized state is TW Eq. (2). Freezing is what separates the
-classes: Bell-type models whose record beables keep moving give multi-time
-statistics no quantum read-out reproduces. Numerical check with controls: the
+exactly, and the realized state is TW Eq. (2). Freezing is sufficient, not
+shown necessary: without the copy step, a re-touched register can break
+agreement (an earlier "freezing separates the classes" converse is withdrawn,
+per Codex review on PR #10). Numerical check with controls: the
 control fires at 0.03–0.10, and copy-and-freeze restores agreement to
 integration error. No published statement of this was found, but every
 ingredient is known, so do not claim novelty. Item 2 now reduces to item 1
