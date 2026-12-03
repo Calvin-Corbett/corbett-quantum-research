@@ -228,4 +228,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Unbounded two-body dynamics during field readout](selector-field-two-body-interaction.md) constructs a normal Fock-space instrument after removing the particle cutoff. The signed switched record converges with a number-moment bound. Under bounded one-particle covariance, divergent total strength sends the output out of every fixed number sector even with the interaction.
 
+[Coulomb dynamics and the point-density readout](selector-coulomb-density-point-limit.md) gives an energy-controlled switched reader at fixed smearing. As the smearing shrinks at finite nonzero strength, compact tests retain only the fraction $e^{-nsT}$ of the Coulomb-evolved state. Divergent strength removes all compact-test weight.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
