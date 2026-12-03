@@ -4,10 +4,11 @@ M3   PASS  det(p) = -(2*p - 1)**4/16 ; negative exactly on Interval.Ropen(0, 1/2
 M4   PASS  record only after S3: det = -1/16  (< 0, entangled)
 M5a  PASS  block records perfectly readable (orthogonal branch supports)
 M5b  PASS  reader is non-disturbing on every post-event state (symbolic, with ancilla)
-M5c  PASS  R1+R2 block records interleaved: det = -1/16  (< 0, ENTANGLED)
+M5c  PASS  R1+R2 block records, both outcomes occur (P = 1/2, 1/2): conditional det(r=01) = -1/16, average det = -1/128  (< 0, ENTANGLED)
 M6   PASS  G classical throughout; AB det 0 -> -1/16  (separable -> entangled)
 M7   PASS  direct CZ(A,B), G classical: det = -1/16  (< 0, entangled)
 M8   PASS  rank-1 reader non-disturbing on post-event states; disturbs coherence (control fires); Choi(id) rank = 1
+M9   PASS  measure-and-reset: branches identical (R1 fails), yet det = 0 (separable: Theorem M uses M-C, not R1); control Z-records have orthogonal branches
 N1   PASS  det f(a,b) / (f01 f10) = -1 + exp(-c/2) : entangling Kraus iff cross-kernel c != 0 (control c=0 gives product)
 N2   PASS  entangled probes + feedback: det = -1/16 (entangled; M and P hold, I fails: G carries probe entanglement between the A and B steps)
 N3   PASS  same records, no feedback: det = 0 (separable on average, as the catalog audit 3.1 proves for monitoring-only DP)
@@ -21,4 +22,4 @@ W5   PASS  control: each closed form fails against the other model's det (the id
 W6   PASS  cross-talk family (k=1): det = (epsilon**2 + g**2 - 1)**2*(epsilon**4 + 2*epsilon**2*g**2 + 6*epsilon**2 + g**4 + 6*g**2 + 1) t^4 + O(t^5) >= 0 for every eps, g
 W7   PASS  eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2][2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, never entangles (control: differs from the joint closed form W3)
 
-mediator_axioms_exact: ALL PASS (22 checks)
+mediator_axioms_exact: ALL PASS (23 checks)
