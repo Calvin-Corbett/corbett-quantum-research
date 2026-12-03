@@ -177,3 +177,22 @@ B\sqrt{h}\,\mathbb E\sqrt{N_T}
 \le B\sqrt{h\Lambda T}.
 $$
 The same bound holds if the observed outputs include the pointer values on the grid, since those values coincide in the coupling. This verifies full-path approximation by one underlying compatible model. A fixed continuous static drift as in Section 2 falls outside this finite-state class, and the rank obstruction continues to apply there.
+
+## 14. A compactness criterion for one continuum pointer
+
+Consider one fixed external control schedule and nested dyadic grids $G_n$ of a fixed interval $[0,T]$. Suppose each grid has a causal classical realization with a common finite upper bound $m$ on pointer states. Precisely, at each cut the past pointer and record history and the future pointer and rebased record history are conditionally independent given the pointer at that cut. Rebasing subtracts the record value at the cut from the future record. Assume the observed laws on each fixed coarse grid converge, as the fine grid is refined, to the sampled marginals of a specified continuous-path law. The grid realizations themselves can vary with the mesh. Finally assume a uniform regularity estimate on the hidden dynamics:
+$$
+\Pr_n(S_s\ne S_t)\ \le\ \Lambda |t-s|,\qquad s,t\in G_n.
+$$
+
+There is then one continuous-record realization with at most $m$ pointer labels and almost surely finitely many pointer changes on $[0,T]$. To see this, label each grid's states in the same finite alphabet, padding with unused labels. On each fixed coarse grid the joint laws of labels and observations are tight because the observation marginals converge and the label space is finite. Weak compactness followed by diagonal extraction gives a single subsequence with compatible joint limits on all coarse grids. Apply the countable Kolmogorov extension theorem to their union $G$. Both compactness and the extension step use Polish finite-dimensional spaces. [Prokhorov and Kolmogorov extension theorems](https://arxiv.org/abs/1911.12979).
+
+The finite-state cut property passes to this limit. For any label $i$, bounded continuous cylinder tests $f$ of the past, $g$ of the rebased future, and $I=\mathbf 1_{\{S_t=i\}}$, each fine-grid law satisfies
+$$
+\mathbb E[f g I]\,\mathbb E[I]=\mathbb E[f I]\,\mathbb E[g I].
+$$
+All terms converge since the labelled coordinate is discrete and rebasing is continuous on finite record coordinates. Bounded cylinder tests then determine the measures on the countable histories, giving the cut property at every $t\in G$. The observed marginal on $G$ is the restriction of the specified continuous-path law, so it has an almost surely unique continuous extension.
+
+The pointer estimate also passes to $G$. On $G_n$, the number of adjacent label changes is nondecreasing under grid refinement and has expectation at most $\Lambda T$. Its limit is therefore finite almost surely. A finite-alphabet function on a dense ordered set with a bounded number of changes across finite partitions admits right and left limits at all interior times. Define the pointer on $[0,T)$ by its right limits and retain its given label at $T$. At each dyadic time $t<T$, the regularity estimate forces agreement with the right limit almost surely: along $t_k\downarrow t$, the indicators of disagreement converge almost surely and have expectations bounded by $\Lambda(t_k-t)$. Countability gives simultaneous agreement on $G$. The resulting pointer is right-continuous with left limits and has an expected number of changes at most $\Lambda T$.
+
+For a cut off the grid, take dyadic cuts decreasing to that time. Finite past and future cylinder tests at real times can be approximated by tests at dyadic times from the right, choosing the approximating times on the appropriate side of each approximating cut. Continuity of the record and right continuity of the pointer give convergence of all four expectations in the cut identity by bounded convergence. At the right endpoint use the original dyadic cut. This proves the same conditional independence for the continuous-time histories. The argument supplies a realization for the fixed schedule and makes no selection of transition kernels simultaneously across alternative interventions. In particular, it adds an explicit uniform pointer regularity premise to the grid approximation criterion of Section 12.
