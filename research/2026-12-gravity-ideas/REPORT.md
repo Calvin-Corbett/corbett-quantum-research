@@ -40,7 +40,7 @@ Verdicts: **KILLED** (contradicted by experiment or math), **KNOWN** (in the lit
 
 ### SURVIVES (so far)
 
-Two calculations passed every check run here and no published version was found in this search. Both are small. Neither is a claim about nature.
+Two calculations passed every check run here and no published version was found in the first search. **A second search (3 December) found #2 in print; only #1 remains, and it is small.** Neither is a claim about nature.
 
 1. **I47: the "rate peak at r_s/R = 2/3" depends on bookkeeping.** Checked in `i47_rate.py`:
    - With the conversation's counting (all energy slowed by the surface clock rate), the peak is exactly 2/3 (analytic, plus a numeric control).
@@ -48,7 +48,7 @@ Two calculations passed every check run here and no published version was found 
    - Counting energy as seen from outside (the mass M itself, which already includes the redshift), there is no peak.
    - Controls: no-gravity limit → 1; conversation's rule reproduced on the same grid.
    - Nearest prior art: Hsu (2006), which combines the same speed limit with gravity but not with the redshift.
-2. **I67: in a BMV-type experiment, the simplest Penrose collapse beats the entangling phase.** Checked in `i67_bmv_dp.py`, setup 10⁻¹⁴ kg, 250 µm split, 200 µm closest approach:
+2. **I67 — MOVED TO KNOWN (3 December 2026 novelty audit).** The conclusion is published: Aspelmeyer, *C. R. Physique* 27, 1–6 (2026), DOI 10.5802/crphys.270 ("Any observation of entanglement will therefore exclude a decoherence model"). What remains here is a worked numerical example of that argument. Original entry: **in a BMV-type experiment, the simplest Penrose collapse beats the entangling phase.** Checked in `i67_bmv_dp.py`, setup 10⁻¹⁴ kg, 250 µm split, 200 µm closest approach:
    - The gravitational entangling phase takes 8.0 s to reach 1 radian.
    - Diósi–Penrose self-collapse takes 0.012 s.
    - Collapse loses unless its smoothing length exceeds about 0.2 mm. Experiments already require it to exceed 5×10⁻¹⁰ m, and the threshold is far larger still, so a positive BMV result at these parameters would rule the simple model out.

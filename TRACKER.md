@@ -292,6 +292,18 @@ controls; one side check is a restatement of known work.
 | 2026-12-03 | Codex review of PR #10 (two P2 findings, both verified real) | Claude, pass 11 | corrected | (1) The Page–Wootters "E∧" circuit used an entangled Φ+ as shared randomness, so it reproduced only the PR correlation table, not the channel. New check (d): with inputs and outputs dephased and a classical shared bit, Choi matrix equals `pr_event_witness.py`'s E∧ to 1e-16; the old circuit differs by 0.5. (2) The copy-and-freeze converse ("conditioned dilations = exactly the frozen Bell-type models") was unsupported. Freezing is sufficient, not shown necessary (counterexample: a deterministic |0⟩→|1⟩ rotation moves the beable and still agrees). Converse withdrawn; necessary condition open. |
 | 2026-12-03 | Open PRs #8, #9 | Claude, pass 11 | still-open | Not reviewed or merged in this pass (PR #7 was merged by Calvin while this pass ran). #8 also appends to TRACKER and OPEN-ITEMS, so it will need a small conflict fix. |
 
+## Novelty audit — 3 December 2026, Claude (session with Calvin)
+
+Full table in [NOVELTY_AUDIT.md](NOVELTY_AUDIT.md). Search-level only.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | I67 DP vs BMV "rule out" conclusion | Claude, audit | corrected | KNOWN: Aspelmeyer, C. R. Physique 27, 1–6 (2026), DOI 10.5802/crphys.270. Read as fetched summary. REPORT.md "SURVIVES #2" moved to KNOWN. |
+| 2026-12-03 | Claim 1 vs Ozawa 1984 | Claude, audit | still-open | Ozawa's instrument-dilation theorem is not cited in selector-problem/. High prior-art risk. Citation from memory; verify. |
+| 2026-12-03 | continuum-markov-bridge R2(T) reading | Claude, audit | corrected | Krönke & Strunz, arXiv:1109.1338, already give an instrument-based criterion and the Markov-limit conclusion. Abstract verified. |
+| 2026-12-03 | Graded recovery (Lin / Voiculescu / Bott) | Claude, audit | verified (as known) | Lin applies almost-commuting results to measurement himself: arXiv:2401.04018 (abstract verified). Hastings arXiv:0808.2474; Hastings–Loring arXiv:0910.5490. |
+| 2026-12-03 | Unraveling Wasserstein metric | Claude, audit | could-not-source | Neighbors found, unread: arXiv:2312.03452, 2402.05352, 1703.10773. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,
