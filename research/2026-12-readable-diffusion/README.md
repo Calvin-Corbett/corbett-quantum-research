@@ -154,6 +154,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A transparent moving detector at fixed radius](selector-transparent-moving-front.md) gives a prescribed smooth potential that transmits each local crossing with the required meter phase. With strict deadline slack it returns the occupied packet with vanishing error even at a fixed sufficiently large radius.
 
+[Resonant transmission below the ray deadline](selector-resonant-fixed-radius-deadline.md) constructs a fixed-radius regime where two smooth transmission resonances deliver the full mark at the geometric reach deadline. The ray deadline is strictly later in this regime.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
