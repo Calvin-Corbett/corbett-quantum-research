@@ -1,6 +1,6 @@
 # How fast the peak can shrink in driven fixed-radius readout
 
-For the [driven closed-channel selector](selector-driven-closed-channel-deadline.md), the peak can decrease with packet age. At fixed radius $R$, the prescribed resonant sweep still attains the geometric deadline as an infimum if $\kappa_L L^{1/3}\to\infty$. For any neutral detector with classical feedback, $\kappa_L=o(L^{-1/2})$ makes vacuum and occupation asymptotically indistinguishable by the mark. These two bounds leave a gap in the optimal peak scale.
+For the [driven closed-channel selector](selector-driven-closed-channel-deadline.md), the peak can decrease with packet age. At fixed radius $R$, the prescribed resonant sweep still attains the geometric deadline as an infimum if $\kappa_L L^{1/3}\to\infty$. For any neutral detector with classical feedback, $\kappa_L=o(L^{-1/2})$ makes vacuum and occupation asymptotically indistinguishable by the mark. A [local-residence estimate](selector-weak-peak-straight-converse.md) gives the matching cube-root exponent for straight sweeps and trajectories with a limited number of changes of speed. Unrestricted record-conditioned steering still leaves a gap.
 
 ## Setup and quantitative bound
 
