@@ -31,10 +31,10 @@ A quantum-local reader should be part of a **local realization of the record pro
 For this family those cross entries are $r,r,r,-r$. The usual vector CHSH bound applied to them gives $4r\le 2\sqrt2$. This bound concerns the **unbinned** covariance and holds for every $h>0$. In particular, the $r=\sqrt3/2$ control from section 1 passes the sign-based Tsirelson check while failing the raw moment test. An arbitrarily short interval has the same normalized obstruction because the increment law rescales exactly. This argument uses the same moment-positivity principle as macroscopic locality and Tsirelson's correlator characterization, cited below.
 
 **Sufficient construction in the Brownian family.** Let $W_1,W_2,V_0,V_1$ be independent standard Brownian streams distributed as shared classical randomness, independently of the settings. Alice uses $A_0=W_1$ or $A_1=W_2$, while Bob uses
-$
+$$
 B_0=r(W_1+W_2)+\sqrt{1-2r^2}\,V_0,\qquad
 B_1=r(W_1-W_2)+\sqrt{1-2r^2}\,V_1 .
-$
+$$
 For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting pair reproduces the original law on entire paths, since the Gaussian processes have independent increments and the prescribed cross covariance. The independent-stream control is $r=0$. At $r=1/\sqrt2$ the two private-noise coefficients vanish, but every selected pair still has a positive definite covariance. Thus $r\le 1/\sqrt2$ is exactly the shared-state local realizability range of this family. Entanglement cannot enlarge it and shared randomness already attains it.
 
 **Scope of the adaptive extension.** For settings chosen at deterministic grid times as functions of each site's own past transcript, hold the settings fixed until the next grid time and use the fresh increments of the four shared streams on that interval. Conditional on the full past of the source streams and controls, the next increments have the specified joint Gaussian law for the current settings. Concatenation therefore realizes the piecewise-controlled process locally throughout this range. This is an explicit adaptive construction in the classical model. The general quantum selector would need compatible local record instruments across refinements and a controlled continuum limit. A single positive second-moment matrix for bare records does not supply that structure or prove it follows from A0–A5 and readability.
