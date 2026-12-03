@@ -110,6 +110,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The outgoing-mode bound for long windows](selector-outgoing-mode-bound.md) makes the free lattice and spatial-continuum radius laws uniform in observation duration at subexponential control action.
 
+[Late readout in a driven bath](selector-driven-scattering-readout.md) extends the radius law to persistent local drives and gives the modified threshold after single-impurity scattering.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
