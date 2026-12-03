@@ -319,3 +319,27 @@ $$
 The nonzero diagonal Gaussian factors do not change rank. The remaining matrix is a Vandermonde matrix on the nodes $e^{-\rho j}$, which are distinct for $\rho\ne0$. Its rank is $r$ for every $r$, ruling out all bounded shared dimensions. At any fixed $r$ the bounded tests may be approximated by finite-valued local tests while preserving the nonzero determinant. If $\lambda_r$ is the smallest singular value of the displayed matrix, then TV error $\varepsilon$ for the two increments implies $\varepsilon\ge\lambda_r/(2r)$ whenever the model's allowed rank is below $r$, by the comparison in Section 3. The normalization removes $h$ from this witness. In the control $\rho=0$, independence admits a product realization with one-dimensional local memories.
 
 This is a resource constraint separate from the Bell constraint. For $0<r_{\rm Brownian}\le1/\sqrt2$, where $r_{\rm Brownian}$ denotes the correlation magnitude used in the README, the target is local with unrestricted shared randomness and still fails the bounded shared-dimension premise of Section 23. Any claimed local realization that covers time-varying settings must reproduce the single fixed-setting increment tested here, so changing the schedule cannot bypass the obstruction. Recovering a more general continuum locality theorem that admits a fresh shared noise supply would require a separate premise on how that supply is prepared and accessed.
+
+## 25. Finite shared memory fails at fixed waveform accuracy
+
+Fix one setting pair with $0<|\rho|<1$. Divide a fixed positive duration into $n$ equal windows and read all normalized increments at both sites. The target law $P_n$ is the $n$-fold product of the bivariate normal with correlation $\rho$. A spatially local candidate with shared quantum dimensions $D_A,D_B$ gives a law $Q_n$ for the same readout. This section counts every correlated resource available across the sites in the shared state.
+
+One probability domination property is stronger here than the fixed-rank test. Conditional on Alice's readout $x$, Bob has a density operator on his shared subsystem and his entire private local protocol is one POVM. Every density operator on that subsystem is bounded above by $D_B$ times the maximally mixed state. Hence
+$$
+Q_n(dx,dy)\le D_B\, Q_{n,A}(dx)\,R_{n,B}(dy),
+$$
+where $R_{n,B}$ is Bob's readout law on the maximally mixed input. This follows directly by pairing the unnormalized steered states with Bob's POVM, so it also applies to continuous readouts. A symmetric bound uses $D_A$.
+
+Let $I_\rho=-\tfrac12\log(1-\rho^2)>0$. The logarithm of the likelihood ratio of $P_n$ against its product of marginals $P_{n,A}P_{n,B}$ is a sum of independent one-window log likelihoods. Direct integration of the Gaussian density gives mean $I_\rho$ per window: the two expected quadratic terms in the log ratio cancel because each normalized coordinate has variance one and their covariance is $\rho$. The law of large numbers implies that for any $0<\gamma<I_\rho$ the event
+$$
+H_n=\left\{\frac{dP_n}{d(P_{n,A}P_{n,B})}\ge e^{n(I_\rho-\gamma)}\right\}
+$$
+has $P_n$ probability tending to one.
+
+The candidate marginals in the domination bound can be arbitrary. Fix $0<\delta<1/2$. Exclude a null support of the singular part of $Q_{n,A}$ relative to $P_{n,A}$, and exclude points where its absolutely continuous density exceeds $1/\delta$. The latter set has $P_{n,A}$ probability at most $\delta$, since the density integrates to at most one. Do the same for $R_{n,B}$ relative to $P_{n,B}$. On the intersection $E_n$ of the retained rectangle with $H_n$, the target probability is at least $1-2\delta-o(1)$, whereas the domination inequality and the likelihood ratio give
+$$
+Q_n(E_n)\le D_B\delta^{-2}e^{-n(I_\rho-\gamma)}.
+$$
+The event may depend on the candidate, as permitted in total variation. The $o(1)$ comes only from the target likelihood event and is uniform over candidates. For any fixed $\varepsilon<1$, choosing $2\delta<1-\varepsilon$ shows that TV error at most $\varepsilon$ requires $D_B\ge c_{\varepsilon,\delta} e^{n(I_\rho-\gamma)}$ for all sufficiently large $n$, and the same holds for $D_A$. Thus each local log dimension divided by $n$ has lower limit at least $I_\rho$ for a family sustaining fixed error as resolution increases.
+
+In particular, for a fixed finite shared state the distance from the full waveform law is one. The same conclusion holds for the infimum over all models with either local shared dimension bounded by one fixed constant: fix $\delta$, take $n$ arbitrarily large, and then let $\delta$ tend to zero. Each normalized increment is obtainable by local observation of two path values, so TV can only drop under the readout. This does not prevent approximation at a fixed finite reporting resolution with dimension depending on that resolution. The result also holds in the Bell-local parameter range from the README, and therefore concerns the supply of shared correlations rather than a Bell violation.
