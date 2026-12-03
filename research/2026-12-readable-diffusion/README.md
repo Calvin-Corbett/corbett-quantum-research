@@ -126,6 +126,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The sharp lattice band-speed rate](selector-sharp-band-speed-rate.md) uses paired outgoing modes for a feedback lower bound and a mixture of sweep lengths with coherent excitation storage for the matching upper bound.
 
+[The near-band-speed crossover](selector-near-band-speed.md) gives matching error orders as the speed cap crosses the lattice band speed and approaches full coverage.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
