@@ -15,7 +15,7 @@ $$
 k_n=\frac{\pi}{2}\sqrt{\frac{n^2+(n+1)^2}{2}},\qquad
 \kappa_n=\frac{\pi^2(2n+1)}{16mR}.
 $$
-At $k=k_n$, the infimum of the relative peak coefficient for exact local readout with perfect return is $\kappa_n$. The full-width square slabs attain it in the bounded-coefficient class. Smooth potentials attain the readout at every strictly larger peak, and the infimum for smooth controls is the same. At any strictly smaller peak there is a positive lower bound on full marked error in the local scattering problem, uniform in meter dimension. The result concerns a stationary crossing, separate from the converse for arbitrary time-dependent microscopic feedback.
+At $k=k_n$, the infimum of the relative peak coefficient for exact local readout with perfect return is $\kappa_n$. The full-width square slabs attain it in the bounded-coefficient class. Smooth potentials attain the readout at every strictly larger peak, and the infimum for smooth controls is the same. At any strictly smaller peak there is a positive lower bound on full marked error in the local scattering problem, uniform in meter dimension. The result concerns a stationary crossing. With time-dependent modulation, the [driven closed-channel construction](selector-driven-closed-channel-deadline.md) reaches the fixed-radius geometric deadline at every positive peak in the free Schrödinger model.
 
 ## Ordering the scattering eigenphases
 
