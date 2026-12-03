@@ -71,7 +71,7 @@ Ten items. Several were killed within a day of being proposed; four were killed 
 
 Nearly all machinery. Listing it explicitly because the assembly is the only contribution.
 
-**Standard tools, none ours:** Kraus operators, Choi matrices, Stinespring dilation, CPTP maps, quantum combs (Chiribella, D'Ariano & Perinotti, *Phys. Rev. A* 80, 022339 (2009), arXiv:0904.4483), quantum trajectories and unravelings, no-signaling, CHSH, the Tsirelson bound.
+**Standard tools, none ours:** Kraus operators, Choi matrices, Stinespring dilation, Ozawa's instrument-dilation theorem (M. Ozawa, *J. Math. Phys.* 25, 79 (1984): every completely positive instrument is a measuring process on an ancilla; the single-time case of the dilation Claim 1 uses; added by the 3 December 2026 novelty audit, title verified, paper not read), CPTP maps, quantum combs (Chiribella, D'Ariano & Perinotti, *Phys. Rev. A* 80, 022339 (2009), arXiv:0904.4483), quantum trajectories and unravelings, no-signaling, CHSH, the Tsirelson bound.
 
 **The Claim 2 witness — theirs, not ours.** The channel is **E_wedge** of Beckman, Gottesman, Nielsen and Preskill, **section VI.B of quant-ph/0102043** (PRA 64, 052309, 2001). Theirs: the channel, the proof that it is causal but not localizable via the Tsirelson bound, and a one-way classical-communication implementation closely resembling our CM-1 construction. Ours: only its deployment as an axiom-independence witness in a trajectory-theory setting.
 

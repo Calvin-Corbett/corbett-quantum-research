@@ -39,7 +39,7 @@ for every item is "we could not find this stated; is it known?"
 ## What to change
 
 1. **Cite Ozawa 1984 next to Claim 1**, as the single-time case of the comb dilation the statement already credits.
-2. **Write the map from the three locality cuts to BGNP/ESW's causal / localizable classes.**
+2. **Map from the three locality cuts to the published classes: first draft written**, `selector-problem/locality-cuts-vs-literature.md` (L ≈ branch-level local operations, H ≈ process-tensor Markov condition of Pollock et al. 2018, C′ ≈ no shared resource). It needs checking against the formal definitions.
 3. **Cite Krönke–Strunz (arXiv:1109.1338) in `continuum-markov-bridge.md`.**
 4. **Rename README §1.** "Novel work and ideas — Calvin's original contributions" asserts novelty the repo's own rules forbid. Suggested: "Work done here (novelty unverified)". Left for Calvin to decide; not changed in this PR.
 5. Read the three unraveling-metric neighbors (item 10).
