@@ -81,3 +81,5 @@ $$
 At $v=0$ use the limiting value $q_0=1-b$, and at $v\ge2g$ the tail is zero. The bound-state weight contributes to the part which can be captured locally, even at sublinear growing radius. At $g=1$, $\lambda=1.5$, $v=1$ the tail is approximately $0.359319$, giving a limiting equal-prior label error of about $0.179660$.
 
 Standalone calculations checked the closed impurity tail against spectral quadrature at 42 settings, and finite-chain propagation from site zero approached the stated tail. A separate time-dependent finite-chain calculation verified the driven gauge endpoint with a maximum residual below $5.3\times10^{-13}$. The proof applies to spatially confined excitation-preserving drives. A background that interacts with the outgoing packet outside the detector region, or returns it to the region, requires a separate estimate.
+
+The [exterior-echo construction](selector-exterior-echo-readout.md) shows how a drive outside the detector can return wave amplitudes and gives a matching readout bound in terms of the exterior drive's reach.
