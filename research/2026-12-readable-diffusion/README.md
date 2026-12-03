@@ -224,4 +224,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Spatial summability for a field reader](selector-field-mode-summability.md) gives a normal Fock-space instrument for square-summable linear probe strengths and a vacuum obstruction when that sum diverges. The independently controlled timing error can vanish even in the obstructed case.
 
+[Bounded nonlinear interactions during field monitoring](selector-field-bounded-interaction.md) preserve the spatial summability criterion. A divergent covariance removes all finite-rank output weight uniformly over input states. A Weyl-Lipschitz Hamiltonian retains the signed readout limit while the interaction acts during each cycle.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
