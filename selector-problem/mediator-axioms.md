@@ -357,16 +357,18 @@ master equation ρ' = D[c]ρ − i[F, cρ + ρc†] + D[F]ρ.
 | W4 | local at k = g = 1 (and, scaling t → kt, at every g² = k, the only set where W2 is zero), all t: det = (cosh 8t − cos 8t)(cosh 8t + cos 8t − 2) e^{−16t}/64 ≥ 0, since cosh τ + cos τ = 2 Σ τ^{4n}/(4n)! | PROVED (closed form + scaling) |
 | W5 | control: each closed form fails against the other model's determinant | control fires |
 
-For local records at general k and g, at all times, the argument is a citation plus a SKETCH, not
-a computation. KTM show that such a channel "cannot create entanglement". The sketch: each Trotter
-step is a weak local measurement whose record is complete at once (I holds), followed by
-classically controlled local feedback. Each step then preserves separability by Theorem M, and
-the set of separable states is closed. Its unproved premises:
-- ~~the record is continuous, so G is not finite-dimensional~~: closed, since Theorem M covers
-  continuous record labels (remark after its proof);
-- the Wiseman–Milburn equation, including its D[F] term, is the limit of discrete
-  measure-then-feedback steps;
-- the limit preserves separability.
+For local records at general k and g, at all times: **PROVED modulo one cited limit theorem**.
+KTM 2014 state the same conclusion ("cannot create entanglement"). The argument:
+- Discretize time. Each step is a weak measurement of Z_A, with a continuous record that is
+  complete at once (I holds), followed by the feedback unitary exp(−i g Z_B I_A dt) on B, and the
+  same with A and B swapped. Each step is a local instrument plus classically controlled local
+  unitaries, so it preserves separability by Theorem M, which covers continuous labels. So does
+  any finite product of steps.
+- The Wiseman–Milburn feedback master equation, including its D[F] term, is the dt → 0 limit of
+  exactly these steps: Wiseman & Milburn, PRL 70, 548 (1993), and *Quantum Measurement and
+  Control* (Cambridge University Press, 2009). This is the cited step; it was not re-derived here.
+- In finite dimensions the separable states form a closed set, so a pointwise limit of
+  separability-preserving maps preserves separability.
 
 The review's float scan (g ∈ [0.05, 3], t ≤ 3) found no negative determinant. That is regression
 evidence, not proof.
@@ -375,8 +377,8 @@ evidence, not proof.
 the outcome is joint versus local records, not discrete versus continuous time:
 
 - with a joint record plus feedback, A and B entangle immediately for any nonzero feedback;
-- with local records plus the same kind of feedback, they do not: proved at leading order and on
-  g² = k, and sketched in general;
+- with local records plus the same kind of feedback, they do not: exact at leading order and on
+  g² = k, and proved in general modulo the cited Wiseman–Milburn limit;
 - the joint record alone, with g = 0, is the monitoring-only case, separable on average, as the
   catalog audit §3.1 proves.
 
@@ -408,7 +410,7 @@ each record still steers only one side.
   g ∈ [0.05, 3], t ≤ 3) found no negative determinant.
 
 Within measure-and-feedback models of this kind, records correlated with both masses are
-*necessary*, by the local-record sketch above. They are not *sufficient*: W7 proves that at one
+*necessary*, by the local-record argument above. They are not *sufficient*: W7 proves that at one
 point. Necessity outside measure-and-feedback models is not shown. In this family, entanglement
 appeared only with one joint record that steers **both** masses (W1/W3). That is the DP structure: the field Φ_c sourced
 by the records acts on every mass. Section 4a's placement refines accordingly. The non-classical
