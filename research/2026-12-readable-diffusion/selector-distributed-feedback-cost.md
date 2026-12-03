@@ -1,6 +1,6 @@
 # One-way and two-way feedback for an exact distributed reader
 
-The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. With messages in both directions, an exact reader can use less than one ebit when the excitation has unequal weights. If the first receiver can already read the mark before replying, the exact cost is the entanglement of the excitation itself. The distinction holds for the full marked instrument, including its action on states entangled with an external reference.
+The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. With messages in both directions, an exact reader can use less than one ebit when the excitation has unequal weights. If the first receiver can already read the mark before replying, the exact cost is the entanglement of the excitation itself. The distinction holds for the full marked instrument, including its action on states entangled with an external reference. With arbitrary early interaction, the read-and-restore cost is still optimal to leading order for a vanishing excitation tail.
 
 Fix a cut of the two-region [continuously transported mode](selector-transported-label-locality.md). Use logical bath states
 $$
@@ -74,7 +74,7 @@ $
 \epsilon_{\rm pre}\ \ge\
 \frac{1-\sqrt{1-(\lambda-p)_+^2/\beta}}2 .
 $
-The same bound applies if Bob performed local operations during the phase, by data processing. Thus any exact protocol using a resource below the preparation threshold $\lambda\le p$ must allow a reverse message while the mark is still unresolved at the receiver. Whether such interaction actually improves the cost remains open.
+The same bound applies if Bob performed local operations during the phase, by data processing. Thus any exact protocol with $\lambda>p$ must allow a reverse message while the mark is still unresolved at the receiver. Whether such interaction actually improves the cost remains open.
 
 Standalone numerical checks covered 600 positive matrix pairs for the block norm inequality and 264 random receiver prefixes satisfying the deterministic-conversion bound, including 198 with $\lambda>p$. The fidelity compression identity agreed to within $1.2\times10^{-15}$. In the threshold construction the two receiver states had zero fidelity for all five split probabilities checked.
 
@@ -93,11 +93,78 @@ $$
 1-\lambda\ \ge\ \frac{q}{4p},\qquad
 h_2\!\left(\frac{q}{4p}\right)\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(q).
 $$
-For the entropy lower bound, every allowed Schmidt spectrum is majorized by $(1-q/(4p),q/(4p),0,\dots)$. The bounds give the order $q\log_2(1/q)$ for small positive $q$. The optimal cost within the displayed interval remains open. The one-way threshold remains one ebit for every positive $q$. At $q=0$ the logical mark is a local occupation and requires no shared entanglement.
+For the entropy lower bound, every allowed Schmidt spectrum is majorized by $(1-q/(4p),q/(4p),0,\dots)$. These bounds give the order $q\log_2(1/q)$ for small positive $q$. The next result determines the leading coefficient. The one-way threshold remains one ebit for every positive $q$. At $q=0$ the logical mark is a local occupation and requires no shared entanglement.
 
 The two lower bounds on entropy also apply to the entanglement of formation of a mixed resource. In any pure decomposition of that resource, every component of positive weight must separately give the deterministic mark and pure bath output on both $v$ and $u$. These constraints already fix the marked instrument on their span, since the fine Kraus operators of each mark annihilate the other codeword. The respective pure-state lower bound therefore applies to every decomposition.
 
 An exact pure catalyst returned in the same state on both marks cannot supply the missing resource by itself. Entropy of entanglement is additive on the bath and catalyst, since the conditional bath states are pure. If the catalyst were returned, monotonicity on average would require $h_2(1-x(z))\ge z h_2(q)$. At fixed $q>0$ and small $z$, the left side is of order $z^2\log(1/z)$ and the right side is linear in $z$.
+
+## Sharp small-tail cost with arbitrary early interaction
+
+The lower bound can be strengthened using the effect of replacing a pure resource by its largest Schmidt product component. This gives the leading coefficient of the entanglement cost even when classical messages can travel in both directions before either lab knows the mark.
+
+Let $s=1-\lambda$ be the Schmidt tail of the auxiliary resource $|\eta\rangle$. Run the proposed exact protocol with its largest Schmidt product component $|\pi\rangle$ instead, so $|\langle\pi|\eta\rangle|^2=1-s$. The resulting marked instrument on the bath has product Kraus operators after refinement. Write $a$ for its probability of reporting one on vacuum and $\tau_1$ for its unnormalized bath output on input $u$ with mark one. Since the original protocol gives mark zero on $v$, its one-mark effect annihilates $|v\rangle|\eta\rangle$. The component of $|v\rangle|\pi\rangle$ orthogonal to that vector has squared norm $s$, so $a\le s$. On input $u$, the effect for mark one and the pure bath output $u$ has eigenvalue one on $|u\rangle|\eta\rangle$. Positivity then gives
+$
+\langle u|\tau_1|u\rangle\ge 1-s .
+$
+Both statements use the same protocol with two choices of the resource state.
+
+For the product-resource run, compress the physical output to the two specified local modes. In a refined one-mark branch let $A_k\otimes B_k$ be its compressed product Kraus operator, and $y_k=(A_k\otimes B_k)|u\rangle$. If the two singular values of the coefficient matrix of $y_k$ are $d_{1,k}\ge d_{2,k}$, its unnormalized pure-state negativity is $n_k=d_{1,k}d_{2,k}$. This is the two-Schmidt-coefficient case of [Vidal and Werner's negativity](https://arxiv.org/abs/quant-ph/0102117). The determinant formula and the column norm bound from the [product reader analysis](selector-distributed-label-reader.md) give
+$
+\begin{aligned}
+n_k&=\sqrt{pq}\,|\det A_k|\,|\det B_k|\\
+   &\le \sqrt{pq}\,\|(A_k\otimes B_k)|00\rangle\|\,
+                       \|(A_k\otimes B_k)|11\rangle\|.
+\end{aligned}
+$
+Thus $N=\sum_k n_k\le\sqrt{pq\,a}\le\sqrt{pq\,s}$ by Cauchy–Schwarz. The squared norms on $|11\rangle$ sum to at most one by trace nonincrease. The input $|11\rangle$ is only used to bound the physical Kraus operators and can lie outside the required code. With $w_k=\|y_k\|^2$, the trace inequality for singular values gives
+$
+|\langle u|y_k\rangle|^2
+ \le \big(\sqrt p\,d_{1,k}+\sqrt q\,d_{2,k}\big)^2
+ \le p\,w_k+2\sqrt{pq}\,n_k.
+$
+Use $\sum_k w_k\le1$ to obtain
+$
+1-s\ \le\ p+2pq\sqrt{s},\qquad
+s\ \ge\ \underline s(q):=\big(\sqrt{q+p^2q^2}-pq\big)^2 .
+$
+This improves $q/(4p)$ for every $0<q<1/2$ and agrees with it at the balanced split. For example, at $q=0.1$ the previous tail lower bound was $0.02778$ and this one is $0.05702$. A stronger implicit finite-$q$ bound follows by retaining the singular-value difference. Summing $d_{1,k}^2-d_{2,k}^2=\sqrt{w_k^2-4n_k^2}$ gives at most $\sqrt{w^2-4N^2}$ by concavity, with $w=\sum_k w_k\le1$. The resulting overlap bound is increasing in $N$ up to $N=\sqrt{pq}$ when $w=1$, so
+$
+1-s\ \le\ \frac12+\frac{p-q}{2}\sqrt{1-4pqs}+2pq\sqrt{s}.
+$
+
+For the asymptotic result, the explicit bound is enough. The Schmidt spectrum is majorized by $(1-\underline s(q),\underline s(q),0,\ldots)$, while read-and-restore uses $(p,q)$. As $q\downarrow0$,
+$
+\frac{\underline s(q)}q=1-2\sqrt q+O(q),\qquad
+h_2(\underline s(q))\ \le\ E_{\min}^{\rm two\text{-}way}\ \le\ h_2(q),\qquad
+\frac{E_{\min}^{\rm two\text{-}way}}{h_2(q)}\longrightarrow 1.
+$
+Early two-way communication could still improve the cost at fixed weights. The difference from the read-and-restore upper bound is at most of order $q^{3/2}\log(1/q)$ as the tail vanishes. The same entropy lower bound applies to entanglement of formation for a mixed resource by the pure-decomposition argument above.
+
+In the [continuous-time spin-chain example](selector-transported-label-locality.md), the tail outside a radius-$R$ block obeys $q_R(t)\sim 2(|g|t)^{2(R+1)}/((R+1)!)^2$. Thus as $|g|t\downarrow0$ the optimal pure-resource entanglement across that cut is asymptotic to
+$
+\frac{4(R+1)}{((R+1)!)^2}(|g|t)^{2(R+1)}
+\log_2\!\frac{1}{|g|t}.
+$
+This is a statement at each cut with delayed feedback available. It counts the resource for a single exact mark and conditional bath output.
+
+A standalone check tested the determinant and overlap inequalities on 800 random product instruments. It also checked that the explicit tail bound matches the older bound at $q=1/2$ and approaches the read-and-restore value with the stated leading coefficient.
+
+## Protocols that retain an orthogonal resource label
+
+There is also an exact obstruction to a broad class of early-interaction protocols. Suppose that for every refined terminal product branch $K_\ell=A_\ell\otimes B_\ell$, at least one lab retains the auxiliary Schmidt labels in mutually orthogonal local output subspaces. The lab may depend on the transcript. More precisely, on that lab the images of the local inputs $|i,r\rangle$ for $i=0,1$ belong to orthogonal subspaces for distinct Schmidt labels $r$. This includes arbitrary rounds of diagonal local filters with feedforward in the occupation and Schmidt bases. Local environments can be retained when applying the criterion.
+
+Write $\lambda_r$ for the resource weights. Orthogonality implies that in a branch whose report is one, $K_\ell|00,rr\rangle=0$ separately for each $r$, since the weighted sum on the supplied resource vanishes. Each product factor can only vanish by killing at least one local vacuum vector. Thus $K_\ell|u,rr\rangle$ is product or zero. For occupied input on the actual resource the pure branch output is
+$
+|\chi_\ell\rangle=\sum_r|\chi_{\ell,r}\rangle,\qquad
+|\chi_{\ell,r}\rangle=\sqrt{\lambda_r} K_\ell|u,rr\rangle .
+$
+Trace out the lab with the orthogonal labels. The other lab's reduced state is a sum of rank-one operators with separate traces $\|\chi_{\ell,r}\|^2$. Its largest eigenvalue is at least any one of those traces. Exact output on the bath also factors out $u$ in that pure branch, so the same eigenvalue is at most $p\|\chi_\ell\|^2$. In a zero-mark branch the occupied input is annihilated, and orthogonality again makes every $|\chi_{\ell,r}\rangle$ zero separately. Completeness of the fine branches therefore yields
+$
+\lambda_r=\sum_{\ell:\,m=1}\|\chi_{\ell,r}\|^2
+  \ \le\ p\sum_{\ell:\,m=1}\|\chi_\ell\|^2=p
+$
+for every $r$. The same construction that reads the local occupations and swaps in the resource attains this threshold. To improve on its cost, a protocol would need both early reverse communication and at least one fine terminal branch in which neither lab retains the Schmidt labels in orthogonal output subspaces.
 
 ## Timing in a continuum selector
 
