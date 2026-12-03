@@ -870,3 +870,33 @@ $$
 In particular it is strictly below one at every finite time.
 
 The two matrices $J_t$ and $V_t$ split the total detector effect. The affinity of the two public record laws is $\exp[-g^2(x-x')^\top J_t(x-x')/8]$. The additional coherence factor from the unreported detector variables is $\exp[-g^2(x-x')^\top V_t(x-x')/8]$. Their product gives the unconditional dephasing factor from Section 51. At small $t$, $t-v_\lambda(t)=\kappa^2t^3/(3\lambda)+O(t^5)$, so the first distinguishability in the public record is of order $t^{3/2}$ in TV, while unconditional dephasing starts at order $t$. At large $t$, $v_\lambda(t)$ tends to $\sqrt\lambda/\kappa$, leaving a bounded hidden exponent and a growing public information exponent. This gives an explicit calibration for the alternative boundary meter, without treating its public record as an exact sector label.
+
+## 53. A finite statistic for the public online quantum filter
+
+For the constant commuting probes of Sections 51–52, the joint public report can be filtered online using the two-dimensional statistic $m_t=\mathbb E[U_t\mid Y_{[0,t]}]$ under the centered reference. The kernel in Section 52 satisfies $\partial_t k_t(s)=-(\kappa^2v_\lambda(t)/\lambda)k_t(s)$, and $k_t(t)=\kappa v_\lambda(t)/\lambda$. Differentiating the deterministic-kernel stochastic integral gives, in matrix coordinates,
+$$
+dm_t=\kappa V_t C_*^{-1}(dY_t-\kappa m_t\,dt).
+$$
+The parenthesized process is a reference martingale with covariance rate $C_*$. Indeed, subtracting the conditional drift makes its increments have conditional mean zero, and the finite-variation subtraction leaves the quadratic variation unchanged. Thus $m_t$ is a reference Gaussian martingale with bracket $J_t=tI-V_t$, and
+$$
+J'_t=\kappa^2V_t C_*^{-1}V_t .
+$$
+The same identity follows by differentiating the eigenvalue formula in Section 52. The statistic uses the joint report for joint state inference. The physical coupling and local report generation in Section 51 remain spatially local.
+
+For input $\eta$, let $\sigma_t(Y)$ be the unnormalized quantum state on the public reference space, so that $\operatorname{tr}\sigma_t$ is the physical path likelihood. For a block $P_x\eta P_{x'}$, Sections 51–52 give its scalar multiplier as
+$$
+\exp\!\left[
+\frac g2(x+x')^\top m_t
+-\frac{g^2}{4}(x^\top J_t x+x'^\top J_t x')
+-\frac{g^2}{8}(x-x')^\top V_t(x-x')
+\right].
+$$
+Apply Itô's rule to these block multipliers and use $J'_t+V'_t=I$. With $X_i$ denoting the two commuting probe operators on the joint system, the resulting linear filter is
+$$
+d\sigma_t
+=\frac g2\sum_i(X_i\sigma_t+\sigma_t X_i)\,dm_{i,t}
+-\frac{g^2}{8}\sum_i[X_i,[X_i,\sigma_t]]\,dt .
+$$
+The same block calculation holds with a retained reference. In particular the public-record state is $\sigma_t/\operatorname{tr}\sigma_t$ on branches of positive likelihood, and needs only current $m_t$ and the deterministic time to be computed.
+
+The quadratic-variation matrix $J'_t$ distinguishes publicly accessible measurement from hidden dephasing. It starts at zero and tends to the identity, while the total dephasing generator is constant from the start. Equivalently the joint public filter is a Gaussian measurement with time-dependent information rates given by $J'_t$, together with unobserved dephasing of rate matrix $I-J'_t=V'_t$. These matrices are positive, since each eigenvalue of $V'_t$ is a squared hyperbolic secant. This is an equivalent description of the filter for the two fixed probes. It does not show that the same two-dimensional statistic suffices after probe rotations or a general quantum intervention, which can change the form of the hidden detector state conditioned on the report.
