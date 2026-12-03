@@ -11,6 +11,8 @@ c_*\,\Gamma^{-1/4}\log\Gamma
 $$
 The upper bound uses the same pulse and action allowance as the [two-sweep construction](selector-uneven-adaptive-coverage.md#two-sweeps-that-redistribute-an-excitation). The age limit precedes the large-deadline limit. The rate concerns the returned bath state together with its mark and arbitrary references.
 
+[The nearby-speed bounds](selector-near-band-speed.md) give the crossover below and above the lattice band speed, including the approach to full coverage.
+
 ## Lower bound from pairs of opposite velocity bands
 
 Write $d=1-|v|/V$ for distance from the edge of the normalized velocity band. By the [arcsine velocity law](https://arxiv.org/abs/quant-ph/0408140), the mass on one sign with $d\in[h,2h]$ is comparable to $\sqrt h$ for small $h$. Define
