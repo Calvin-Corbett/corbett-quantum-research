@@ -101,6 +101,31 @@ field. So (b) lives in item 1's territory, and the discrete question is now
 (a) alone — whether every ancilla measurement admits jump rates of the
 Bell/Gambetta form. Item 2 stays open, now one sub-question narrower.
 
+*Reality-check pass, 3 December 2026 — sub-question (a) settled in the
+repo's scope; full analysis in
+[claim1-tw-subquestion-a.md](claim1-tw-subquestion-a.md):* every
+finite-dimensional discrete-event conditioned dilation admits a
+Tilloy–Wiseman-class formulation — the beable is the system
+configuration plus the ancilla pointer values in their measurement
+bases, the dynamics is Bell's jump process with rates derived from
+quantum transition probabilities (Bell 1984; Dürr, Goldstein, Tumulka &
+Zanghì, *J. Phys. A* 38, R1–R43 (2005)), the record is the pointer
+beable at event times, and the conditional state is the conditional
+wavefunction (Dürr–Goldstein–Zanghì 1992). Record statistics match by
+equivariance plus pointer correlation; the conditional state equals the
+Lüders state for non-degenerate measurements and refines it for
+degenerate ones (the same refinement inside TW's own construction).
+Machine-checked exactly: single-qubit Bell rates and equivariance
+(σ_x, σ_y), CNOT-interaction rates and equivariance
+(amplitude-independent), and a two-event sequential example whose
+beable-process joint distribution equals the Born joint distribution
+cell for cell (9/50, 16/50, 16/50, 9/50), with a sabotage control
+(halved rate fails the master equation). With (b) settled in pass 7,
+the reverse inclusion holds in the repo's proved scope, so Claim 1 is
+an iff there. What remains of item 2 is the continuum: the analog of
+(a) for a continuous ancilla and general measurement, and (b) in the
+continuum — both in item 1's territory.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.

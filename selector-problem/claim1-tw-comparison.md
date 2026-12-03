@@ -1,9 +1,12 @@
 # Does "conditioned dilation" collapse to the Tilloy–Wiseman class?
 
-Analysis pass, 2 December 2026 (Jett, pass 5). Tilloy & Wiseman 2021 read
-in full text (arXiv:2105.06115v3; *Quantum* 5, 594 (2021)). Companion to
-OPEN-ITEMS.md item 2 and to *The Selector Problem, Working Statement v3*
-§1 and §6. This file states the gap precisely; it does not close it.
+Analysis pass, 2 December 2026 (Jett, pass 5), updated 3 December 2026
+(pass 10). Tilloy & Wiseman 2021 read in full text (arXiv:2105.06115v3;
+*Quantum* 5, 594 (2021)). Companion to OPEN-ITEMS.md item 2 and to *The
+Selector Problem, Working Statement v3* §1 and §6. This file states the
+gap precisely; pass 10 closes sub-question (a) in the repo's discrete
+scope (see [claim1-tw-subquestion-a.md](claim1-tw-subquestion-a.md)) —
+the gap now lives only in the continuum.
 
 ## The two classes
 
@@ -67,6 +70,30 @@ make the record a linear functional of the hidden variables?
   wavefunction models with discontinuous collapses (TW refs. [53–55]) —
   so discreteness alone is not the obstruction. But whether *every*
   discrete conditioned dilation admits such transition rates is unshown.
+  *Reality-check pass, 3 December 2026 — settled in the repo's scope;
+  full analysis in
+  [claim1-tw-subquestion-a.md](claim1-tw-subquestion-a.md).* Every
+  finite-dimensional discrete-event conditioned dilation admits a
+  Tilloy–Wiseman-class formulation: the beable is the system
+  configuration plus the ancilla pointer values in their measurement
+  bases, the dynamics is Bell's jump process with rates derived from
+  quantum transition probabilities (Bell 1984; Dürr et al. 2005,
+  *J. Phys. A* 38, R1–R43), the record is the pointer beable at event
+  times, and the conditional state is the conditional wavefunction
+  (Dürr–Goldstein–Zanghì 1992). Record statistics match by equivariance
+  plus pointer correlation; the conditional state equals the
+  Lüders-conditioned state for non-degenerate measurements and refines
+  it for degenerate ones (the same refinement inside TW's own
+  construction). Machine-checked exactly: single-qubit Bell rates and
+  equivariance, CNOT-interaction rates and equivariance
+  (amplitude-independent), and a two-event sequential example whose
+  beable-process joint distribution equals the Born joint distribution
+  cell for cell (9/50, 16/50, 16/50, 9/50), with a sabotage control
+  (halved rate fails the master equation). The stochastic jump process,
+  not a deterministic guidance equation, is inside the TW class exactly
+  as TW §6.5 frame the discrete case. The continuum analog of (a) — a
+  continuous ancilla, a general non-position measurement — is open and
+  lives in item 1's territory.
 - **(b) linearity.** In TW's construction the noise is a linear
   functional of the hidden variables (§5.5). A generic conditioned
   dilation's record is an arbitrary function of the hidden outcome.
@@ -127,12 +154,17 @@ make the record a linear functional of the hidden variables?
 
 ## Verdict
 
-Item 2 stays open, but is now precisely stated — and narrower than it was.
-The inclusion TW ⊆ conditioned dilation holds in the broad sense (modulo
-item 1's continuum scope); the reverse inclusion is TW §6.5's open question
-restated in this repo's terms, with Kent (2017) settled as not a selector
-(pass 6) and the linearity sub-question (b) settled in the repo's discrete
-scope and a genuine obstruction only in the continuum (pass 7,
-claim1-tw-linearity.md). What remains is sub-question (a) alone in the
-discrete scope, plus (b) in the continuum. Claim 1 remains weaker than the
-iff v2 asserted. Do not tighten the v3 wording.
+Item 2 is closed in the repo's proved scope and open only in the
+continuum. The inclusion TW ⊆ conditioned dilation holds in the broad
+sense (modulo item 1's continuum scope); the reverse inclusion now holds
+in the finite-dimensional, discrete-event scope — sub-question (a)
+settled this pass (Bell jump rates + conditional wavefunction,
+claim1-tw-subquestion-a.md) and sub-question (b) settled in the same
+scope in pass 7 (one-hot lemma, claim1-tw-linearity.md) — with Kent
+(2017) settled as not a selector (pass 6). So within the repo's proved
+scope, Claim 1 is the iff v2 asserted: a selector is a conditioned
+dilation is a Tilloy–Wiseman-class theory. What remains is the continuum
+analog of (a) plus (b) in the continuum — both in item 1's territory.
+The statement file's §1 "What is not proved", §4 named gap, and §6
+question 3 are updated to record the scope split. Do not read the iff
+outside the discrete scope.

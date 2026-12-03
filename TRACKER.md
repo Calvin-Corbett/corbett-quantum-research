@@ -149,7 +149,10 @@ Theorem pass: the TONS realization proof written out in full (new file
 proved under rectangular TONS and refuted under the direct RLW
 generalization. PR #5 is merged (2026-12-03T00:59:27Z, by
 Calvin-Corbett) — the branch `sourcing/pass-1` now carries pass 8 plus
-this pass beyond master, so a new PR is opened for the stack.
+this pass beyond master. A new PR for the stack was attempted three
+times and each attempt failed with a service restart before completing;
+no PR was created (verified: the only open PR is #7, a different
+branch). The stack is pushed and verified; the PR still needs opening.
 
 | Date | File / claim | Checked by | Result | Notes |
 |---|---|---|---|---|
@@ -162,6 +165,37 @@ this pass beyond master, so a new PR is opened for the stack.
 | 2026-12-02 | Guryanova et al. 2017 (two-party NBTS ⇒ classical) | Jett, pass 9 | verified | Y. Guryanova, R. Silva, A. J. Short, P. Skrzypczyk, N. Brunner & S. Popescu, "Exploring the limits of no backward in time signalling", arXiv:1708.00669 (2017; v6 2019) — arXiv abstract page. No journal version found; cited as arXiv only. |
 | 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 9 | corrected | Pass-9 verdict appended: bipartite case closed (theorem proved); multipartite splits — (R) proved, (D) refuted; remaining question is terminological. Statement file §4 status (sketch → proved), §5 multipartite bullet, §6 steps 1–2 updated. |
 | 2026-12-02 | Pass-8 hidden_files copies vs branch | Jett, pass 9 | corrected | hidden_files/pass8/OPEN-ITEMS.md and TRACKER.md are the pre-pass-8 bases, not the pushed versions (branch is +1648/+2801 chars: the pass-8 appendices). Pass-9 edits were based on fresh branch reads, not those copies. The pass-8 run log's "byte-identical to staged copies" claim does not hold for those two files; the branch is authoritative. |
+
+## Pass 10 — 3 December 2026, Jett (Muse Spark)
+
+Reverse-inclusion pass: OPEN-ITEMS item 2 sub-question (a) — whether
+every discrete conditioned dilation admits transition rates from quantum
+transition probabilities — settled in the repo's proved scope (new file
+`selector-problem/claim1-tw-subquestion-a.md`). With pass 7's closure
+of (b) in the same scope, the reverse inclusion holds in the
+finite-dimensional, discrete-event scope: Claim 1 is an iff there.
+Branch head before this pass verified at 7c36d8af (Pass 9). The PR for
+the stack (passes 8–10) is opened after this push; its number is in the
+pass-10 run log.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Pass-9 tracker intro ("a new PR is opened for the stack") | Jett, pass 10 | corrected | The PR was never opened — create_pull_request failed 3x in pass 9 with service restarts; verified this pass (only open PR is #7, a different branch). Intro replaced with the accurate wording (attempted 3x, failed, no PR created). The correction staged in pass 9 (push_args2.json) is folded into this pass's push. |
+| 2026-12-03 | OPEN-ITEMS item 2 sub-question (a) — Bell jump rates (new file claim1-tw-subquestion-a.md) | Jett, pass 10 | verified | Construction: beable = system configuration + ancilla pointer values in their measurement bases; Bell jump rates from the joint Hamiltonian; record = pointer beable at event times; conditional state = conditional wavefunction. Record statistics match by equivariance + pointer correlation; conditional state equals the Lüders state for non-degenerate measurements, refines it for degenerate ones (same refinement as inside TW's own construction). Stochastic jump rates are inside the TW class exactly as TW §6.5 frame the discrete case. Adaptive strategies handled conditionally on the realized past (same move as the TONS adaptive remark). Caveats recorded: rates diverge where the source configuration's probability vanishes (jump occurs a.s. before the singularity); the generating Hamiltonian is not unique (existence is what (a) asks). |
+| 2026-12-03 | Bell jump rates + equivariance, machine checks A1/A2 (single qubit, σ_x / σ_y) | Jett, pass 10 | verified | Sympy, symbolic: T₀→₁ = ω·tan(ωt/2), T₁→₀ = 0; master equations hold identically with P₀ = cos²(ωt/2); numeric spot check at ω=2, t=0.7. Own calculation, not repo code. |
+| 2026-12-03 | Bell jump rates + equivariance, machine check B (CNOT interaction) | Jett, pass 10 | verified | Sympy, symbolic in the branch amplitude a: H = (π/4τ)(I−Z_S)(I−X_A) generates the CNOT over τ (Schrödinger verified component-wise); T₁₀→₁₁ = (π/τ)·tan(πt/2τ), all other rates zero, independent of a; master equations hold identically; at t=τ, ψ₁₀ = 0 exactly (pointer correlation) and ψ₁₁ = a — the CNOT output. |
+| 2026-12-03 | Two-event sequential example, machine check C | Jett, pass 10 | verified | Exact Fractions: Born joint distribution (9/50, 16/50, 16/50, 9/50) equals the beable-process joint distribution cell for cell — P(k₁) from equivariance, conditional wavefunction from pointer correlation, rotation statistics from equivariance, event-2 statistics from check B. |
+| 2026-12-03 | Sabotage control, machine check D | Jett, pass 10 | verified | Halving the Bell rate leaves a nonzero master-equation residual −(ω/4)·sin(ωt): the check can fail, and does. |
+| 2026-12-03 | Bell 1984 journal version | Jett, pass 10 | verified | "Beables for quantum field theory", CERN-TH.4035/84 (1984); published *Phys. Rep.* 137, 49–54 (1986) (IOP record). Pass 7 verified the preprint against TW's bibliography; the journal version is confirmed this pass. |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2005, Bell-type QFTs (jump-rate construction) | Jett, pass 10 | verified | "Bell-Type Quantum Field Theories", *J. Phys. A: Math. Gen.* 38, R1–R43 (2005), DOI 10.1088/0305-4470/38/4/R01, arXiv:quant-ph/0407116 (IOP + arXiv). §2.7 minimal jump rates. |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2005, stochastic jumps (jump-rate theory) | Jett, pass 10 | verified | "Quantum Hamiltonians and Stochastic Jumps", *Commun. Math. Phys.* 254, 129–166 (2005), arXiv:quant-ph/0303056 (Tumulka bibliography + arXiv record). |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2004, Bohmian mechanics and QFT | Jett, pass 10 | verified | *Phys. Rev. Lett.* 93, 090402 (2004), arXiv:quant-ph/0303156 (arXiv page + Cambridge reference list). \|Ψ\|²-distributed Markov process. |
+| 2026-12-03 | Dürr–Goldstein–Zanghì 1992, conditional (effective) wavefunction | Jett, pass 10 | verified | "Quantum equilibrium and the origin of absolute uncertainty", *J. Stat. Phys.* 67, 843–907 (1992), arXiv:quant-ph/0308039 (Springer page + arXiv full text; abstract names the effective wavefunction of a subsystem as the crucial ingredient). |
+| 2026-12-03 | Dürr–Goldstein–Zanghì 2004, operators as observables (measurement argument) | Jett, pass 10 | verified | "Quantum equilibrium and the role of operators as observables in quantum theory", *J. Stat. Phys.* 116, 959–1055 (2004) (Cambridge reference list). Born statistics from the beable analysis. |
+| 2026-12-03 | OPEN-ITEMS item 2 | Jett, pass 10 | corrected | Pass-10 verdict appended: (a) settled in the repo's scope; reverse inclusion holds in the discrete scope; Claim 1 is an iff there. Remaining: the continuum analog of (a) + (b) in the continuum, both in item 1's territory. |
+| 2026-12-03 | claim1-tw-comparison.md (a) bullet + verdict | Jett, pass 10 | corrected | (a) bullet replaced with the pass-10 closure and a pointer to claim1-tw-subquestion-a.md; verdict rewritten (item 2 closed in the discrete scope, open only in the continuum); header updated. "Do not tighten the v3 wording" replaced with the scope-qualified version. |
+| 2026-12-03 | selector-statement-v3.md §1, §4, §6 | Jett, pass 10 | corrected | §1 "What is not proved" now records the discrete-scope closure with the continuum caveat; §4 named gap updated (discrete done, continuum open); §6 question 3 answered yes in the discrete scope, open in the continuum. |
+| 2026-12-03 | Selector README idea range (I29–I41) | Jett, pass 10 | corrected | Stale after the I42–I43 additions (Claude Code 5953553594a0, on this branch); corrected to I29–I43. Gravity ideas I44–I71 live on PR #7's branch (claude/gravity-ideas-2026-12-02), not on this branch; that branch already updates the indexes to I71. |
 
 ## How to add rows
 
