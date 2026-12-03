@@ -69,7 +69,7 @@ If $\log\Gamma<T_{\rm geom}$, choose a compact velocity window strictly between 
 
 In the free interaction picture compress the relative generator onto the complement of $o$ in every history. The difference in generator norm is at most twice its coupling to $o$, so it is $O(L^{-N})$ uniformly. Record operations are common bath-independent isometries. Duhamel on the common clock gives a vanishing difference even for growing classical trees. In the compressed process the component along $o$ has exactly the vacuum record statistics and stays orthogonal to the remainder. It therefore contributes at least $|\langle o,w\rangle|^2$ times the vacuum mark-zero probability to the occupied mark-zero probability. Vanishing error would make the latter probability tend to zero and the former tend to one. This contradiction proves the geometric lower bound. It is the fixed-radius version of the [missed-velocity argument](selector-moving-detector-readout.md#velocities-missed-throughout-the-trajectory).
 
-The strict ray gap is therefore a microscopic effect at fixed radius, with a geometric optimum already achieved by a prescribed path. It is compatible with the [ray deadline theorem](selector-returned-packet-deadline.md) for radii growing faster than $\sqrt L$.
+The strict ray gap is therefore a microscopic effect at fixed radius, with a geometric optimum already achieved by a prescribed path. At the corresponding full-width paired resonances, the [stationary scattering peak bound](selector-stationary-scattering-peak.md) proves an exact local minimum even for matrix-valued meter couplings. It is compatible with the [ray deadline theorem](selector-returned-packet-deadline.md) for radii growing faster than $\sqrt L$.
 
 ## Numerical check
 
