@@ -1155,3 +1155,40 @@ In a **phase refinement**, draw an independent Brownian path $H$ of covariance r
 Both refinements factor under subdivision: for the first, additive increments multiply the Gaussian likelihoods, and for the second they add the phase. Each extra record may be frozen and copied in its own realization. When the extra record is discarded, the public instruments agree as completely positive maps, not just as laws on each prepared sector. Consequently they also give the same public predictions for finite sequences of quantum interventions or probe choices controlled only by the public history, by composing the common interval instruments. If the additional record is exposed or used in the control policy, the two refined instruments can be distinguished, already by testing its correlation with the input sector on one interval.
 
 This gives a concrete reason why reconstructing one public continuum instrument does not reconstruct the selection record at a finer hidden granularity. Admissible hidden readouts and which hidden variables are counted as selections must be specified separately. In particular a passive copy of a mark is a claim within a specified refinement, rather than an operational identification of that refinement from public records alone.
+
+## 67. Continuous tradeoff between hidden information and correctable phase
+
+The two refinements of Section 66 belong to a continuous family. Fix a constant-probe interval and define $F_x=D_{\rm hid}^{1/2}x$. Use an independent standard Brownian path $Z$ as the hidden reference. For angle $\theta\in[0,\pi/2]$ multiply the public sector amplitude by the solution of
+$$
+dK_{\theta,x}=\tfrac12 e^{i\theta}K_{\theta,x} F_x^\top dZ
+-\tfrac18|F_x|^2 K_{\theta,x}\,dt,\qquad K_{\theta,x}(0)=1.
+$$
+The explicit solution is
+$$
+K_{\theta,x}(t)=\exp\!\left[
+\tfrac12e^{i\theta}F_x^\top Z_t
+-\tfrac t8(1+e^{2i\theta})|F_x|^2
+\right].
+$$
+This defines a pure refinement with multiplicative amplitudes on adjacent increments. Its squared amplitude is the Brownian likelihood for hidden drift $\cos\theta F_x$. Its cross average satisfies
+$$
+\mathbb E[K_{\theta,x}\overline{K_{\theta,x'}}]
+=\exp[-t|F_x-F_{x'}|^2/8]
+$$
+for every angle, either by the Gaussian moment formula or by Itô multiplication. Thus every choice gives the same public instrument when the hidden record is discarded. The informative and pure-phase cases are $\theta=0$ and $\theta=\pi/2$.
+
+If the hidden path is made available for a final sector-diagonal phase correction, apply the inverse phases of the amplitudes in the displayed solution. This is a specified controlled intervention using the hidden record, not part of the passive marginal experiment. After correction and averaging over the hidden path, the factor left on the block $x,x'$ is the affinity of the two hidden drift laws:
+$$
+\exp[-t\cos^2\theta\,|F_x-F_{x'}|^2/8].
+$$
+At the pure-phase endpoint all of this hidden dephasing is correctable, whereas at the informative endpoint the remaining hidden factor is unchanged by a phase correction. The ordinary public measurement disturbance is still present. This construction proves the correction statement with access to the full hidden record; it makes no claim that distributed parties with only restricted access can compute the same correction.
+
+For discrimination between fixed sectors from the public and hidden records jointly, the two noises are independent in each sector and the drift differences combine. Their exact TV is
+$$
+2\Phi\!\left(
+\tfrac{\sqrt t}{2}
+\sqrt{(x-x')^\top C^{-1}(x-x')
++\cos^2\theta\,|F_x-F_{x'}|^2}
+\right)-1.
+$$
+This gives a continuously tunable family of hidden refinements, with the same public instrument and different record-assisted continuations. It also shows that the extra dephasing inferred from the public instrument cannot determine how much hidden sector information was created, even when the record has a causal construction compatible with every reporting refinement.
