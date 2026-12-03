@@ -3002,3 +3002,55 @@ The number pairs are disjoint within each residue. Bob uses projection onto the 
 For the acceptance map, identify each retained $g_{n,h}$ with $|n+\Delta\rangle$. Applied to the desired tangent it converges in norm to the identity on that vector. Applied to $\Omega$, its output divided by $\sqrt h$ converges to $\overline{z_0}\,e$. In fact the $n$th coefficient in the rescaled vacuum output is $\overline{z_0}d_n/\sqrt{1+h|z_0d_n/c_n|^2}$. The bound by $|z_0d_n|$ gives convergence by summability even though $d_n/c_n$ grows with number. Thus the rescaled compression of the label effect on the vacuum and one-photon space converges to $\zeta\zeta^*$. It has the unit one-photon block of the optimal joint scale and the required vacuum and cross entries.
 
 The compensated critical-loss expansion of Section 120 now gives the same complete first-order mark map as the full-strength joint receiver for this direction, including the optical-loss term. The construction uses three classical outcomes from Alice, her local number residue measurement and Bob's conditional local projection. Forgetting the added outcomes preserves the original public instrument. Together with the obstruction, three is the minimum number of messages for either coordinate direction with fixed normal resources. The construction specifies full strength for one label effect. Simultaneous full-strength effects for different directions would also have to obey the joint POVM constraint.
+
+## 125. Unused field modes can supply the resources for the full joint rate
+
+Fix a known setting pair, hold the probes constant on a reporting window, and supply the full public waveform as receiver side information as in Section 122. Critical vacuum loss of order at most the window length is allowed on both hidden arms. Access to a growing but finite number of the other temporal modes of that same window, and a single Alice-to-Bob message of $O(\log\log(1/h))$ bits, suffices to recover **every joint first-order mark map of Section 120**. This uses the auxiliary entanglement of the detector field. It recovers the joint benchmark at the specified signal loss, including the loss contribution if that benchmark has false declarations.
+
+### Restricting the joint measurement to a finite Alice subspace
+
+Let $P_N$ restrict Alice's compensated physical signal mode to photon numbers $0,\ldots,N$, with $d=N+1$. It acts trivially on Bob. Apply it to the vectors $\Omega,e_A,e_B$ of Section 122. Their truncated versions are still orthogonal because their number differences are $0,+1,-1$. Let their squared norms be $p_0,p_A,p_B$. In the number basis of that section,
+$$
+p_0=1-q^{N+1},\quad
+p_A=1-q^N[(N+1)-Nq],\quad
+p_B=1-q^{N+1}[(N+2)-(N+1)q] .
+$$
+Write $J_N$ for the map from the vacuum and one-photon rate space whose columns are the three truncated vectors divided by their respective squared norms. Its adjoint sends the three original vectors to the three coordinate vectors, and $\|J_N\|^2=(\min_i p_i)^{-1}$.
+
+For the desired finite family $K_j$ of Section 120 use the physical effects
+$$
+E_{j,N,h}=c_{N,h}J_N D_h K_j D_h J_N^*,\qquad
+D_h=\operatorname{diag}(\sqrt h,I_W),\qquad
+c_{N,h}=\frac{\min_i p_i}{1+C\sqrt h}.
+$$
+For a sufficiently large fixed $C$, their sum is bounded by identity because the one-photon blocks of the $K_j$ sum to at most identity. The residual outcome is inconclusive. These effects are supported inside the Alice cutoff, and their rescaled compressions to the **original** three vectors are exactly $c_{N,h}K_j$. Thus there is no vacuum misclassification from truncation. As $N\to\infty$ and $h\to0$, the coefficient $c_{N,h}$ tends to one. The first-order expansion of Section 120 applies uniformly to this sequence of effects: their norms are bounded and their vacuum probabilities are $O(h)$. It recovers the specified joint mark maps, including the critical optical background.
+
+If Alice could move this $d$-dimensional cutoff register to Bob, he could perform the effects above locally. A maximally entangled pair of dimension $d$ and the $d^2$-outcome teleportation measurement implement this transfer, including when the register is entangled with Bob's original signal and the system. Alice's only quantum operation on the signal before that transfer is the projection onto her cutoff. One classical message can encode its failure or the teleportation outcome. [Bennett et al.](https://doi.org/10.1103/PhysRevLett.70.1895).
+
+### Supplying the entangled register from the same field
+
+In a fixed-probe window the sector-dependent displacement is in the constant temporal mode. Conditional on the full public waveform, orthonormal temporal modes perpendicular to it give independent additional pairs of squeezed hidden modes with the same covariance and common, removable displacements. Choose $L$ such pairs. The compensation on each arm uses its known public shift, multiplied by that arm's transmission amplitude if applied after loss. The resulting auxiliary pairs are independent of the signal and the sector conditional on the public waveform. They have the same centered preparation and loss law for every waveform.
+
+In the absence of loss, measuring the total photon number on each side gives identical outcomes $n$. Conditional on that value the pair of local $L$-mode registers is maximally entangled in dimension
+$$
+D_L(n)=\binom{n+L-1}{L-1}.
+$$
+Indeed each vector of occupations with sum $n$ has the same amplitude proportional to $\lambda^n$. This is the established total-number concentration of two-mode squeezed states. [Duan et al.](https://arxiv.org/abs/quant-ph/9912017). The sites agree in advance on an ordering of the occupation vectors and divide them into blocks of size $d$. Their local block tests have correlated outcomes on the maximally entangled state. If both use the corresponding full block, local relabeling supplies a maximally entangled pair in dimension $d$. Only the final incomplete block is unusable, with weight below $d/D_L(n)$. For $n\ge1$ the original dimension is at least $L$. The grouping uses local total and block outcomes, with no need to transmit a block address on the no-loss branch.
+
+When the auxiliary arms also suffer uniform pure loss, compare their **received** totals. Alice appends hers, capped at a finite $M$, to the teleportation outcome. Bob uses the transferred register only when that total equals his own, both sides had full blocks, and Alice's signal cutoff succeeded. In particular a loss on only one arm cannot pass the total-number comparison. On the branch where no auxiliary photon was lost, the vacuum-environment Kraus operator in each input total-number sector attenuates all vectors by the same scalar. Thus every accepted full block there is still an exact maximally entangled register. Alice may perform her local teleportation measurement before the comparison is made at Bob.
+
+The total input number $n$ has mean of order $L$ and second moment of order $L^2$, for fixed $q$. Conditional on $n$, total lost numbers on the two arms are independent binomials with parameters $n,\epsilon_A$ and $n,\epsilon_B$. Equivalently the total-count loss effects on each fixed-number space are scalars, so this statement also holds for the coherent superposition within that space. Hence the probability of losing at least one photon on **both** arms is bounded by $\epsilon_A\epsilon_B\,\mathbb E[n^2]=O(h^2 L^2)$. This bounds every incorrect auxiliary acceptance due to equal nonzero losses. It also bounds the trace of any marked contribution from that branch uniformly on signal inputs, because the auxiliary state is independent of the signal after public compensation.
+
+The probability of a successful no-loss resource is at least
+$$
+1-(1-q)^L-d/L-O(L/M)-O(hL).
+$$
+The subtractions bound the zero-total event, the incomplete block, the total exceeding the cap, and any loss, respectively. This lower bound tends to one with $d/L\to0$, $L/M\to0$ and $hL\to0$.
+
+### The induced continuum instrument and resources
+
+For example take $d=\lceil\log(1/h)\rceil+1$, $L=d^2$, $M=L^2$ at small $h$, in the fixed time units of the detector. Then $N=d-1$ tends to infinity, the probability of a good auxiliary register tends to one, and the whole marked error due to incorrect auxiliary acceptance is $O(h^2L^2)=o(h)$ per window. On good branches the teleportation is exact on the cutoff signal, so the mark maps are those of $E_{j,N,h}$ with the sector-independent good-resource probability as a multiplier. The auxiliary failure probability need only tend to zero, since the intended marked maps already have size $O(h)$ per window. Incorrect acceptance requires the stronger $o(h)$ bound proved above. Both facts are needed for the limiting rates.
+
+One classical message with at most $(M+1)d^2+1$ values can send the capped total and the correction index, or failure. Its bit length is $O(\log\log(1/h))$, in addition to the shared public compensation data. The number of orthogonal mode pairs used per window is $O(\log^2(1/h))$. At fixed resolution these are finite operations on outgoing fields. They use ideal access to increasingly many temporal modes, reliable communication of the correction, and the one-way delivery convention. Bob can use the mark only after receiving that message.
+
+The complete readout, including resource failures, preserves the public instrument after its extra outcomes are discarded. On bounded horizons the first-order accepted maps and their complementary no-declaration maps converge to the joint benchmark. One can use the same finite-sector comparison as in Sections 110 and 114: the good-resource multiplier tends to one uniformly for the fixed setting pair, the normalized cutoff effects have the prescribed rate matrices, and the incorrect-resource map contributes $o(h)$ in integrated trace norm per window. The growing auxiliary system is essential to the resource accounting in this construction. Sections 123–124 give a different limit on protocols with a fixed normal auxiliary state and only two Alice messages.
