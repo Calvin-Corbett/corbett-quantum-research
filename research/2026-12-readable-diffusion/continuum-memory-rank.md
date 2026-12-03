@@ -484,3 +484,32 @@ Hence neither sampled pair is jointly Gaussian, and the sign of the mixed third 
 The difference can be witnessed with a bounded statistic. The normalized product $Z=(A_h/\sqrt h)(B_h/\sqrt h)^2$ has $\mathbb E[Z^2]\le\sqrt{315}$ by Cauchy–Schwarz and the respective standard normal fourth and eighth moments. Replacing $Z$ by its clipping to $[-L,L]$ changes either expectation by at most $\sqrt{315}/L$. Thus a fixed finite $L$ gives a strictly positive gap uniformly in $h$, and a corresponding positive TV lower bound by dividing that gap by $2L$. Repeating the policy on independent windows using each window's own midpoint increment gives independent clipped witnesses. Their empirical average distinguishes the two sampled laws with both errors tending to zero as the number of windows grows, even while each window shrinks.
 
 The distinction arises from the dependence of the covariance rate on Bob's local record inside the cell. A reporting criterion for this feedback class must use conditional output laws or further information about the coupling of the covariance rate with the observed process. Replacing each cell by a Gaussian with its mean covariance loses that information.
+
+## 33. Exact comparison with one feedback record retained
+
+A conditional comparison remains possible for the one-sided feedback in Section 32 if the feedback record is retained at its actual resolution. Fix Alice's setting at one and let Bob's policy be a predictable functional of Bob's own Brownian path $B$, with no dependence on Alice's record. Assume the local feedback realization exists, as it does for the finite within-cell decisions in Section 32. Write $c_t(B)=r(-1)^{y_t(B)}$ for its instantaneous cross-covariance rate. The two continuous martingales $A,B$ have unit variance rates, and $[A,B]_t=\int_0^t c_u(B)\,du$. Define
+$$
+Z_t=(1-r^2)^{-1/2}\left(A_t-\int_0^t c_u(B)\,dB_u\right).
+$$
+Its bracket is $t$ and its cross bracket with $B$ vanishes. By the vector Brownian martingale characterization, $(B,Z)$ is a pair of independent standard Brownian motions. Since the coefficient is a predictable functional of $B$ alone, the stochastic integral is measurable with respect to that path. Conditional on $B$, Alice's normalized increments on cells $I_j$ of widths $h_j$ are therefore independent Gaussian variables of common variance $1-r^2$, with means
+$$
+m_j(B)=h_j^{-1/2}\int_{I_j} c_t(B)\,dB_t .
+$$
+An external common seed can be included in the retained data by conditioning on the seed and requiring the same Brownian law for each seed.
+
+Compare two such policies with coefficients $c_t(B),c'_t(B)$, using their common Wiener law for the retained Bob path. Write
+$$
+S_B=\sum_j h_j^{-1}\left(\int_{I_j}(c_t(B)-c'_t(B))\,dB_t\right)^2 .
+$$
+The conditional Gaussian means differ by a vector of squared length $S_B$. Equal-covariance Gaussian comparison, by projecting onto the difference of the means, gives exactly
+$$
+\operatorname{TV}(P,Q)
+=\mathbb E_B\!\left[2\Phi\!\left(\frac{\sqrt{S_B}}{2\sqrt{1-r^2}}\right)-1\right]
+$$
+for the joint readout consisting of Bob's full path and Alice's sampled increments. The equality integrates the conditional TV because both laws have the same first marginal. In particular, TV tends to zero exactly when $S_B$ tends to zero in probability, and to one exactly when $S_B$ diverges in probability. Itô isometry gives the readily checked sufficient estimate
+$$
+\mathbb E S_B=\sum_j h_j^{-1}\mathbb E\int_{I_j}(c_t(B)-c'_t(B))^2\,dt .
+$$
+For a uniform grid of width $h$ this is $4r^2/h$ times the expected total disagreement time of the two settings.
+
+If Bob's record is also reduced to endpoint samples, marginalization gives the same expression only as an upper bound. The conditional Gaussian means must then be mixed over Bob's unreported paths, and the two mixtures may agree more closely. This is why a covariance average is not an adequate general replacement for the retained feedback record. The statement does not cover feedback depending on both records, or distinguish one-sided policies for which both reduced records happen to have the same law.
