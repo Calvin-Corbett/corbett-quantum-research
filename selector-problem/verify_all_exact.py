@@ -56,6 +56,11 @@ EXACT = [
      "Event order gauge on the NS set",
      "EXACT (rational)",
      "both orders realize every NS box; signaling picks exactly one"),
+    ("mediator_axioms_exact.py",
+     "Mediator G with selection events (mediator-axioms.md)",
+     "PROVED (symbolic) + WITNESS (controls fire)",
+     "rank-1 records interleaved -> separable; block records, late records, "
+     "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
 ]
 
 STILL_FLOAT = [
