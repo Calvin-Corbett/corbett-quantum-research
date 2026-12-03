@@ -164,6 +164,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The cube-root peak scale for a straight detector](selector-weak-peak-straight-converse.md) proves the matching exponent using the time spent by the evolving packet in the tube. It also bounds record-conditioned trajectories with a limited number of straight legs.
 
+[The cube-root peak scale under unrestricted steering](selector-weak-peak-unrestricted-converse.md) transfers the matching exponent to arbitrary finite classical record trees and moving trajectories. Descendant records preserve a uniform localized free propagator, which bounds the actual residence time in the tube.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
