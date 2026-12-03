@@ -60,7 +60,7 @@ For a nonuniform discrete register, one can instead use $H(\Lambda)\ge I(G;\wide
 $$
 \liminf_{n\to\infty}\frac{H(\Lambda)}{n\log n}\ge\frac{1-9\varepsilon}{2}.
 $$
-The alphabet and entropy bounds measure different aspects of the same shared register. A nonuniform register can spend less entropy on exceptional runs.
+The alphabet and entropy bounds measure different aspects of the same shared register. A nonuniform register can spend less entropy on exceptional runs. A [sharper one-sample decoder and a four-branch construction](selector-classical-entropy-at-fixed-error.md) determine the exact leading Shannon entropy at fixed error.
 
 ## One finite classical codebook works for all settings
 
