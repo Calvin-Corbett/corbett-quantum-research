@@ -1,0 +1,18 @@
+T1  frozen registers (system + 3 record registers, weak measurements, precession between)
+    records (0, 0, 0):  Bell beable law 0.445885   quantum read-out 0.445841
+    records (0, 0, 1):  Bell beable law 0.295903   quantum read-out 0.295897
+    records (0, 1, 0):  Bell beable law 0.031340   quantum read-out 0.031330
+    records (0, 1, 1):  Bell beable law 0.022461   quantum read-out 0.022460
+    records (1, 0, 0):  Bell beable law 0.157296   quantum read-out 0.157335
+    records (1, 0, 1):  Bell beable law 0.022385   quantum read-out 0.022388
+    records (1, 1, 0):  Bell beable law 0.022683   quantum read-out 0.022697
+    records (1, 1, 1):  Bell beable law 0.002049   quantum read-out 0.002051
+    max |Bell - quantum| = 4.36e-05   (also == unread law: 4.58e-15)
+T2  Bell current between R1=0 and R1=1 under later dynamics: 0.00e+00  (frozen)
+T3  TW-Eq.(2) system state vs selector's conditioned state: max diff 4.38e-14; purity defect 6.7e-16
+C1  CONTROL: R1 re-touched after writing (R2 fails)
+    max |Bell memory law - quantum read-at-write law| = 0.0998   (must be > 0)
+    max |quantum read-at-write - unread| = 0.2999   (reading disturbs: R2 fails)
+C2  copy-and-freeze on the C1 model (R1 copied into a fresh untouched register at write time)
+    copy check: copy window is a pure CNOT? True
+    max |Bell law on frozen copies - quantum read-at-write law of C1| = 2.08e-05

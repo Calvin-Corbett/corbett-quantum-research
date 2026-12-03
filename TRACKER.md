@@ -153,6 +153,19 @@ Gravity-ideas pass on branch `claude/gravity-ideas-2026-12-02`: Calvin's I44–I
 | 2026-12-02 | I69 magic numbers | Claude (Opus 5.5), pass 7 | verified | No power relations among 1e17, 4.2e42, 1e120; random baseline 31%. 4.2e42 = alpha (M_P/m_e)^2 identity. Weyl 1919 1e40 remark and Zel'dovich 1967: could-not-source. |
 | 2026-12-02 | I70 3 October 1999 | Claude (Opus 5.5), pass 7 | could-not-source | No physics event found that day; 1999 Nobel announced 12 Oct 1999. |
 
+## Pass 8 — 3 December 2026, Claude (session with Calvin)
+
+Hunt for an open item that is not already published: literature check
+first, then the math. Two new results are numerically checked with
+controls; one side check is a restatement of known work.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | OPEN-ITEMS item 2: reverse inclusion, discrete case (new file `selector-problem/copy-and-freeze.md`) | Claude, pass 8 | still-open (narrowed) | Copy-and-freeze: every finite conditioned dilation is a Bell-type beable model with frozen record registers. Checks: Bell vs quantum read-out agree to integration error (8.7e-5, 4.4e-5, 2.2e-5 at dt 4e-4, 2e-4, 1e-4); TW Eq. (2) state agrees to 4e-14. Control (register re-touched) fires at 0.03–0.10 over 7 models; copy-and-freeze restores agreement below 1e-4. A first test design used an uninformative write (Z⊗Y), so its control could not fire; it was found and replaced. No published statement found (3 searches); ingredients are Bell 1984, Vink 1993 (PRA 48, 1808) and Gambetta–Wiseman 2003/quant-ph/0306145. Not claimed novel. Item 2 now reduces to item 1 (continuum). |
+| 2026-12-03 | Foliation / order-of-parts result: prior-art risk | Claude, pass 8 | verified (as known) | Page–Wootters check (`page_wootters_clocks_check.py`): the order of local selection ticks is unobservable (6e-16 over 200 trials). This is standard local-operation commutation, shown in a timeless setting by Giovannetti–Lloyd–Maccone, PRD 92, 045033 (2015). Prior-art note added to OPEN-ITEMS item 8. With local clocks only, an optimizer reaches CHSH 2.828427 (Tsirelson); the E∧ witness needs a shared tick (Schmidt rank 2, CHSH 4). That is a reformulation, not a derivation. |
+| 2026-12-03 | Spacetime toy LITERATURE_OPEN Q2: stability map (e26) | Claude, pass 8 | verified | Ring: weak symmetric fixed point (J=0.69) has 9 growing modes (dimerization); strong one (J=1.16) has 0, and the loop reaches it from 3 starts. 4×4 torus: one symmetric fixed point from 2 starts, nearly all-to-all (0.57 neighbor, 0.30 farthest), 27 growing modes, led by direction anisotropy. 3×4 torus: lopsided before any kick, 11 growing modes. One setting (h=0.5, τ=1, k=4); symmetric starts only. Generic rich-get-richer mechanism, so it is new only because the loop is unpublished. |
+| 2026-12-03 | Open PR #7 (gravity ideas I44–I71) | Claude, pass 8 | still-open | Not reviewed or merged in this pass. It also appends to TRACKER and OPEN-ITEMS, so whichever PR merges second will need a conflict fix. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

@@ -1,0 +1,14 @@
+ring12 h=0.5 tau=1.0 k=4.0: symmetric fixed point, residual 7.7e-11 after 69 iters (2s)
+  pair class (dr,dc)=(0, 1): J = 0.68605  (12 pairs)
+  pair class (dr,dc)=(0, 2): J = 0.11236  (12 pairs)
+  pair class (dr,dc)=(0, 3): J = 0.01280  (12 pairs)
+  pair class (dr,dc)=(0, 4): J = 0.00110  (12 pairs)
+  pair class (dr,dc)=(0, 5): J = 0.00008  (12 pairs)
+  pair class (dr,dc)=(0, 6): J = 0.00002  (6 pairs)
+  unsymmetrized map residual at this point: 5.7e-11
+  Jacobian 66x66 computed (3s)
+  damped-map |eigenvalues| top 6: [1.7857 1.7628 1.7628 1.6581 1.6581 1.3994]
+  DF eigenvalues (real part) top 6: [3.6189 3.5426 3.5426 3.1936 3.1936 2.3315]
+  UNSTABLE modes: 9 of 66   (DF eigenvalue > 1 <=> mode grows)
+  leading mode on nearest-neighbour links: [((0, 1), 1.0), ((0, 11), -1.0), ((1, 2), -1.0), ((2, 3), 1.0), ((3, 4), -1.0), ((4, 5), 1.0), ((5, 6), -1.0), ((6, 7), 1.0), ((7, 8), -1.0), ((8, 9), 1.0), ((9, 10), -1.0), ((10, 11), 1.0)]
+  leading mode largest weight off the links: 0.037

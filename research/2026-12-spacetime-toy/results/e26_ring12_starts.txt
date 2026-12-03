@@ -1,0 +1,9 @@
+start exact ring J=1 iters=137 resid=7.5e-11
+  link-mean trajectory every 20 steps: [0.9161, 0.686, 0.6861, 0.689, 1.1569, 1.1569, 1.1569]
+  per distance: d1: mean 1.1569 spread 1.6e-11  d2: mean 0.2387 spread 6.7e-12  d3: mean 0.0299 spread 5.3e-12  d4: mean 0.0014 spread 2.4e-12  d5: mean 0.0000 spread 1.5e-13  d6: mean 0.0000 spread 1.2e-14
+start ring J=0.5 iters=128 resid=9.1e-11
+  link-mean trajectory every 20 steps: [0.6579, 0.686, 0.6861, 0.7711, 1.1568, 1.1569, 1.1569]
+  per distance: d1: mean 1.1569 spread 6.5e-12  d2: mean 0.2387 spread 2.6e-11  d3: mean 0.0299 spread 3.9e-11  d4: mean 0.0014 spread 1.7e-11  d5: mean 0.0000 spread 6.8e-13  d6: mean 0.0000 spread 2.8e-14
+start ring J=2 iters=61 resid=8.2e-11
+  link-mean trajectory every 20 steps: [1.6056, 1.1569, 1.1569, 1.1569]
+  per distance: d1: mean 1.1569 spread 8.9e-16  d2: mean 0.2387 spread 1.6e-15  d3: mean 0.0299 spread 1.3e-15  d4: mean 0.0014 spread 1.6e-15  d5: mean 0.0000 spread 1.2e-15  d6: mean 0.0000 spread 1.3e-15

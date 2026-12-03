@@ -32,3 +32,10 @@ python3 -c "import e25; e25.main(20, (0.25, 0.75), ())" > ../results/e25_n20_sin
 python3 e25.py pairs 16 0.25 2,3,4,5,6,7,8 10 > ../results/e25_pairs_n16_h025.txt
 python3 e25.py pairs 16 0.0 2,3,4,5,6,7,8 10  > ../results/e25_pairs_n16_h0.txt
 python3 check_dilution_h0.py > ../results/check_dilution_h0.txt
+echo "== e26 (stability map, LITERATURE_OPEN Q2)"
+python3 e26.py ring12 0.5 1.0 4 1     > ../results/e26_ring12.txt
+python3 e26.py ring12 0.5 1.0 4 2     > ../results/e26_ring12_start2.txt
+python3 e26_ring_starts.py            > ../results/e26_ring12_starts.txt
+python3 e26.py torus3x4 0.5 1.0 4 1   > ../results/e26_torus3x4.txt
+python3 e26.py torus4x4 0.5 1.0 4 1   > ../results/e26_torus4x4_start1.txt
+python3 e26.py torus4x4 0.5 1.0 4 2.5 > ../results/e26_torus4x4_start2.5.txt
