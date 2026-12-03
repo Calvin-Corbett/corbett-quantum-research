@@ -122,6 +122,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The full adaptive selector optimum](selector-adaptive-instrument-optimum.md) gives a moment SDP lower bound and proves that balanced path mixtures attain it, including the symmetric two-sweep lattice example.
 
+[Uneven velocity coverage](selector-uneven-adaptive-coverage.md) bounds the full adaptive error from a tail missed by every path. At the lattice band speed, two sweeps with a carried excitation slot give a better decay rate than controls that preserve each occupied velocity.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
