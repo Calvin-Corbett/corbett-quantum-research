@@ -142,6 +142,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Certified continuum sweep allocation](selector-certified-sweep-allocation.md) gives a finite joint program with a converging error bracket for the optimal prescribed sweep and for randomized paths.
 
+[The neutral-meter deadline with record-conditioned motion](selector-feedback-neutral-deadline.md) proves the same threshold for vanishing full marked error when the detector steers using live meter records in the continuum ray model.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
