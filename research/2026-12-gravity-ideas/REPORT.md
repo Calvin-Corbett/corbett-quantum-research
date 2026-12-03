@@ -51,8 +51,8 @@ Two calculations passed every check run here and no published version was found 
 2. **I67: in a BMV-type experiment, the simplest Penrose collapse beats the entangling phase.** Checked in `i67_bmv_dp.py`, setup 10⁻¹⁴ kg, 250 µm split, 200 µm closest approach:
    - The gravitational entangling phase takes 8.0 s to reach 1 radian.
    - Diósi–Penrose self-collapse takes 0.012 s.
-   - Collapse loses unless its smoothing length exceeds about 0.2 mm. Experiments already require it to exceed 5×10⁻¹⁰ m, and the threshold is far larger still, so a positive BMV result at these parameters would rule the simple model out.
-   - Controls: the collapse-energy formula matches a Monte Carlo integral to 1.5%; the threshold search reproduces the direct table.
+   - Collapse loses unless its smoothing length exceeds about 0.2 mm. Experiments already require it to exceed 5×10⁻¹⁰ m (XENONnT 2026: R₀ > 4.9×10⁻¹⁰ m at 90% CL; Donadi et al. 2021: R₀ > 0.54×10⁻¹⁰ m), and the threshold is far larger still, so a positive BMV result at these parameters would rule the simple model out.
+   - Controls: the collapse-energy formula matches a Monte Carlo integral to 1.5%; the threshold search reproduces the direct table. Independently verified 3 December 2026 (`i67_bmv_verification.md`): every number reproduces from scratch, the E_G formula is exact by quadrature, and the Trillo–Navascués caveat does not apply at this geometry.
    - Search: one targeted search; close relatives exist (Trillo & Navascués 2025 show Diósi–Penrose itself makes some entanglement at short range). Weakest possible "survives".
 
 ---
@@ -422,7 +422,7 @@ Pass 5 (`TRACKER.md`; `selector-problem/OPEN-ITEMS.md` item 7) already translate
 3. They are **sharper** in one bookkeeping respect: they separate shared classical noise, readable records and feedback, which pins the Diósi–Penrose loophole on feedback. That is a modest, checkable contribution to an argument others are having; it is not a new theorem.
 4. **The most useful next step:** state the mediation premise inside the selector framework (add the mediator as a system with its own events). Then the selector's R2 and GGS's classicality could be compared as theorems, not just as definitions. *Done 3 December 2026 in [selector-problem/mediator-axioms.md](../../selector-problem/mediator-axioms.md): R2 alone is strictly weaker than GGS classicality (coarse readable records still mediate entanglement); R2 plus complete records at every round is GGS's classicality in quantum theory, and the resulting separability theorem is prior art (GGS 2022; Krisnanda et al. 2017).*
 
-**New calculation** (`i67_bmv_dp.py`; see SURVIVES above). With BMV-type parameters, the simplest Diósi–Penrose collapse erases each superposition in 0.012 s, while the entangling phase needs 8 s. Diósi–Penrose with any smoothing length below ~0.2 mm predicts no entanglement in that run. So the two-mass test is also a collapse test, independent of the mediation argument.
+**New calculation** (`i67_bmv_dp.py`; see SURVIVES above). With BMV-type parameters, the simplest Diósi–Penrose collapse erases each superposition in 0.012 s, while the entangling phase needs 8 s. Diósi–Penrose with any smoothing length below ~0.2 mm predicts no entanglement in that run. So the two-mass test is also a collapse test, independent of the mediation argument. Independent verification 3 December 2026 (`research/2026-12-gravity-ideas/i67_bmv_verification.md`) reproduces every number from scratch and checks the Trillo–Navascués caveat against the full model: no DP entanglement at this geometry for σ below ~0.52 mm. The threshold is ~0.2 mm in the repo's effective-radius convention, ~0.1 mm in the Gaussian-smearing convention.
 
 ### I68 — Fully quantum links in the spacetime loop — OPEN; not built
 
