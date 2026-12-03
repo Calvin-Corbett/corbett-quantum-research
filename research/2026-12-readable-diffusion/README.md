@@ -148,6 +148,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Smaller detectors and contact time](selector-contact-time-ray-comparison.md) transfer the threshold for radii above $L^{1/2}$ when unusually long contact is confined to a small velocity set. This includes prescribed paths with waits or returns and feedback policies with a controlled family of trajectories.
 
+[A conditional hold that breaks the ray approximation](selector-adaptive-hold-phase.md) shows that the unrestricted comparison can fail at and below $L^{3/4}$, even above the square-root radius scale. A narrow-window scan followed by a force pulse makes the kinetic phase observable in the final mark.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
