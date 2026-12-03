@@ -48,4 +48,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Time-grid consistency and adapted readers](time-grid-consistency.md) establishes a terminal path instrument under CP marginal consistency and gives a control that rules out inferring an online reader from it.
 
+[An adapted quantum reader](adapted-quantum-reader.md) gives an explicit qubit monitoring instrument with passive output copying, compatible grids and a two-site Bell control.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
