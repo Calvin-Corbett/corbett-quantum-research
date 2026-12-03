@@ -4,6 +4,8 @@ A moving detector with radius $R_L$ at packet age $L$ needs total coupling actio
 
 Use the [moving detector model](selector-moving-detector-readout.md) with either nearest-neighbor lattice hopping or free Schrödinger evolution on the line, a known normalized seed, $R_L=L^\alpha$ for $1/2<\alpha<1$, and observation time $\gamma L$ with fixed $\gamma$. The local controls preserve excitation number and may select a finite-rank mode inside the detector. The total supported interaction action is the time integral of its operator norm. For feedback the bound $A_L$ holds along each history. As in the previous constructions, the control model has no independent peak cap. The upper bounds below use one charged slot that moves with the detector.
 
+[Peak-limited sweeps](selector-peak-limited-sweep.md) give a finite-duration pulse construction and quantify the effect of residence time when the control also has a peak cap.
+
 ## A lower bound for arbitrary classical feedback
 
 First approximate the fixed seed in norm by a normalized seed $v$ whose smooth momentum amplitude is supported in finitely many intervals away from the zeros of $E''(k)$, where $E(k)=2g\cos k$ for the lattice and $E(k)=k^2/(2m)$ for the spatial line. For any observation position $x$ the oscillatory phase is $kx-\tau E(k)$ at age $\tau\ge L$. The [second-derivative oscillatory-integral bound](https://www.math.ucla.edu/~tao/247b.1.07w/notes8.pdf) gives, uniformly in $x$,
