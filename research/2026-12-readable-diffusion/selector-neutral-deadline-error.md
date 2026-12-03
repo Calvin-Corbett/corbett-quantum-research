@@ -2,6 +2,8 @@
 
 Just below the exact neutral-meter deadline, the optimal label error is quadratic in the time shortfall and the optimal full quantum error is linear. The two leading constants can be computed from the occupied velocity density on the part of the band where the peak limits the sweep. Measuring only labels can hide the larger residual coherence between the vacuum and occupied codewords.
 
+[The all-deadline label frontier](selector-neutral-label-frontier.md) gives an exact allocation formula away from the small-shortfall limit and allows the sweep to stop before the far edge.
+
 Use the [optimized neutral sweep model](selector-neutral-sweep-optimization.md), with the whole occupied packet on a positive regular velocity band $I=[v_-,v_+]$ strictly below the physical speed cap $b$. Its normalized velocity density $f$ is smooth on the band and bounded above and below by positive constants. Use prescribed scaled paths, including fixed paths with returns, and smooth position-diagonal controls with neutral apparatus. Classical control feedback is allowed along the prescribed path. First take the large-age limit within this model, then approach the exact deadline. The full error is half diamond distance against ideal marked readout of the vacuum and occupied codewords.
 
 Set $g=4\kappa$ for balanced control with peak coefficient $\kappa$, and $g=2\kappa$ if the vacuum generator is zero. Put $\ell_0=\pi/(2g)$, and define the peak-limited part of the band by
