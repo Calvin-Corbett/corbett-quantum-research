@@ -79,6 +79,53 @@ weakening the axioms (A5 → Kent's light-cone restriction, A0 → endogenous
 choices, R → retrospective readability) — a framework-scope decision,
 recorded as open, not pursued here.
 
+*Reality-check pass, 2 December 2026 — sub-question (b) settled in the
+repo's scope, a genuine obstruction in the continuum; full analysis in
+[claim1-tw-linearity.md](claim1-tw-linearity.md):* in the
+finite-dimensional discrete-event scope — the repo's proved scope — (b) is
+closed by a one-hot lemma: every function g on a finite outcome set
+{1, …, d} is the linear functional ⟨g, e_k⟩ of the one-hot hidden
+variable, and the hidden variables jump with rates from quantum transition
+probabilities (Bell, CERN TH.4035/84 (1984); Gambetta–Askerud–Wiseman,
+PRA 69, 052104 (2004)). Linearity never blocks the reverse inclusion
+there. In the continuous case (b) is a genuine obstruction: for the record
+r = x² on one bath oscillator, ṙ = 2x·v(x, t) takes different values at the
+two preimages — verified symbolically for ψ(x, t) = e^{−x²/2}(1 + x e^{−it}):
+at t = π/4, r = 1, ṙ = −0.4142 at x = +1 vs +2.4142 at x = −1 — so no
+closed velocity guidance law for r exists; and a non-invertible record
+gives mixed conditional states, while TW's invertible linear record
+(Fourier-type transform, TW §2) gives pure ones. The coordinate-enlargement
+reply (adjoin g(x) as a coordinate) fails in the continuous case: it
+produces no physical configuration space with a current-derived velocity
+field. So (b) lives in item 1's territory, and the discrete question is now
+(a) alone — whether every ancilla measurement admits jump rates of the
+Bell/Gambetta form. Item 2 stays open, now one sub-question narrower.
+
+*Reality-check pass, 3 December 2026 — sub-question (a) settled in the
+repo's scope; full analysis in
+[claim1-tw-subquestion-a.md](claim1-tw-subquestion-a.md):* every
+finite-dimensional discrete-event conditioned dilation admits a
+Tilloy–Wiseman-class formulation — the beable is the system
+configuration plus the ancilla pointer values in their measurement
+bases, the dynamics is Bell's jump process with rates derived from
+quantum transition probabilities (Bell 1984; Dürr, Goldstein, Tumulka &
+Zanghì, *J. Phys. A* 38, R1–R43 (2005)), the record is the pointer
+beable at event times, and the conditional state is the conditional
+wavefunction (Dürr–Goldstein–Zanghì 1992). Record statistics match by
+equivariance plus pointer correlation; the conditional state equals the
+Lüders state for non-degenerate measurements and refines it for
+degenerate ones (the same refinement inside TW's own construction).
+Machine-checked exactly: single-qubit Bell rates and equivariance
+(σ_x, σ_y), CNOT-interaction rates and equivariance
+(amplitude-independent), and a two-event sequential example whose
+beable-process joint distribution equals the Born joint distribution
+cell for cell (9/50, 16/50, 16/50, 9/50), with a sabotage control
+(halved rate fails the master equation). With (b) settled in pass 7,
+the reverse inclusion holds in the repo's proved scope, so Claim 1 is
+an iff there. What remains of item 2 is the continuum: the analog of
+(a) for a continuous ancilla and general measurement, and (b) in the
+continuum — both in item 1's territory.
+
 *3 December 2026 (Claude, tracker pass 11) — copy-and-freeze, full note in
 [copy-and-freeze.md](copy-and-freeze.md). Unreviewed.* **The discrete form of
 the reverse inclusion holds in the finite scope.** Copy each record into a
@@ -160,6 +207,56 @@ the repo (not in the statement, OPEN-ITEMS, or the catalog). It cannot
 be attacked, proved, or refuted until someone writes down what it
 claims. Quarantine stands; the next step is a statement, not a proof
 attempt.
+
+*Reality-check pass, 2 December 2026 — statement written, naive form
+refuted; full analysis in
+[interactive-completeness-statement.md](interactive-completeness-statement.md):*
+the conjecture is reconstructed as: every no-signaling interactive
+behavior (ABNS — each party's full output string independent of the
+other's full input string) admits a sequential classical-mediation
+realization, generalizing CM-1 round by round. That naive form is
+**false**: an explicit two-round counterexample (round 1 independent
+uniform bits; round 2 a_2 = b_1 ⊕ y_2, b_2 = a_1 ⊕ x_2) satisfies ABNS
+and arrow-of-time exactly, yet no total order of the events admits a
+sequential realization — A_2 must come after B_2 (its rule would need
+y_2) and B_2 after A_2 (its rule would need x_2), a cycle. The
+mechanism is conditioning exposing future-setting dependence that the
+marginals hide (the one-round version: a PR box's P(a|x,y,b) depends on
+y while P(a|x,y) does not). The surviving sharpened claim is a proof
+sketch, not a conjecture: every **TONS** behavior (time-ordered
+no-signaling, Ramanathan–Liu–Wu 2025, Def. 1) admits a
+classical-mediation realization — TONS implies the conditional
+sequential no-signaling the construction consumes, and the round-by-round
+CM-1 argument (S1–S3 per step) goes through. Remaining: write the proof
+out (zero-support forcing per round; TONS ⇒ SNS as a lemma) and check
+the multipartite case, where Purves & Short (arXiv:1809.06620, 2018)
+show three-party NBTS does not imply a classical causal ordering. Item 6
+is no longer "unstated" — it is a refuted naive form plus a theorem
+sketch plus a multipartite open question.
+
+*Reality-check pass, 2 December 2026 — the TONS form is now a theorem,
+and the multipartite version splits; full proof in
+[tons-realization-lemma.md](tons-realization-lemma.md):* Lemma 1
+(TONS ⇒ SNS, with the Ramanathan et al. Eq. (2) citations pinned to
+exact lines) and Lemma 2 (zero-support forcing: Σ M^A_t = M^0_t, so a
+zero denominator forces every continuation cell to zero) close the
+statement file's §4 open steps. The theorem: every TONS behavior admits
+a classical-mediation realization in round order A_1, B_1, A_2, B_2, …,
+by induction on the events with the chain rule telescoping to the
+target — machine-checked exactly (Fractions) on a 2-round PR-box
+example with round dependence. Multipartite: no canonical multipartite
+TONS exists in the literature (Ramanathan et al. and Bourdoncle et al.
+are bipartite), so two definitions are stated and the verdict splits.
+Under **rectangular** TONS (prefix marginals depend only on input
+prefixes) the theorem lifts to any number of parties in round-robin
+order (machine-checked on a 3-party GHZ-parity example). Under the
+**direct RLW generalization** it is **false** already at n = 1: the
+Purves–Short behavior (a uniform, b = a ⊕ y ⊕ z, c = a ⊕ x ⊕ y) is
+(D)-TONS yet admits no classical-mediation realization in any order or
+mixture of orders — the second event in every order needs the third
+party's setting. The bipartite case of item 6 is closed; the remaining
+multipartite question is terminological (which definition is "the"
+multipartite TONS), not mathematical.
 
 ## 7. Unbuilt model space — never attempted
 
@@ -279,7 +376,35 @@ float-regression originals were validated only at sampled parameter
 values and inherit the doubt — none have been re-examined under the
 stronger standard.
 
+*Reality-check pass, 3 December 2026 — C4 and E4 promoted to exact,
+the general audit's first two entries closed; full analysis in
+[item9-c4-e4-audit.md](item9-c4-e4-audit.md), checks in
+[item9_c4_e4_exact.py](item9_c4_e4_exact.py):* the AD-1/AD-1' joint
+distribution now has a closed form in (prep angle α, dephasing q,
+M2 angles θ₀, θ₁) — P(k₁,k₂,k₃) = P_Z(k₁)·P_θ(k₂|k₁)·P₃(k₃|k₁,k₂) with
+P₃ = 1/2 + (−1)^{k₂+k₃}(1−2q)·sin θ_{k₁}/2 — proved symbolically
+against the direct Kraus/Lüders computation (no diagonalization), and
+an exact reimplementation of the spectral-jump enumerator equals it on
+an exact grid spanning the range (α ∈ {π/8, π/6, π/4},
+q ∈ {0, 1/4, 1/2, 3/4, 1}, θ₀, θ₁ ∈ {0, π/4, π/2}),
+including the degenerate endpoints q = 0, 1 and θ = 0; the randomized
+case (E4) likewise over (α, q, μ). Sabotage controls have support
+across the range: dropping the small E2 branch fires on (0,1); E2
+using q/2 fires on (0,1]; and the q ↔ 1−q swap in E2 — the blind spot
+exhibited, not hypothesized — is *exactly invisible* at the repo's
+sampled point q = 1/2 (the two channels coincide there) and fires
+everywhere else with TVD |2q−1|·Σ P_Z|sin θ|. The shipped C4/E4 could
+never have seen that sabotage. C4 and E4 are promoted; the Monte Carlo
+lines in the original scripts stay as float regression evidence, but
+are no longer what the enumerator stands on. Still open: M2
+(`core_note_checks.py`, MC-vs-exact comb), V1/V2
+(`correlated_control.py`, MC vs exact), O2 (`objectivity_tier.py`,
+20000 sampled isometries), and the remaining float-regression
+originals. Naming note: item 9's "V2" is `correlated_control.py`'s V2;
+`pr_event_witness.py`'s V2 is already exact per STATUS_DELTA.md.
+
 ---
 
 **Nothing above is a plan.** Work stopped here by decision, not because
 these closed.
+

@@ -114,7 +114,117 @@ Reality-check pass: Kent 2017 examined as a selector under A0–A5+R
 | 2026-12-02 | claim1-tw-comparison.md Kent bullet | Jett, pass 6 | corrected | "Unexamined" status replaced with the pass-6 verdict and a pointer to kent-2017-selector-status.md; DOI normalized to canonical case (10.1103/PhysRevA.96.062121). |
 | 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 6 | corrected | Pass-6 Kent verdict appended; item still open, now with no remaining named candidate separator. |
 
-## Pass 7 — 2 December 2026, Claude (Opus 5.5)
+## Pass 7 — 2 December 2026, Jett (Muse Spark)
+
+Reality-check pass: OPEN-ITEMS item 2 sub-question (b) — linearity of the
+record in the hidden variables — settled in the repo's discrete scope,
+shown to be a genuine obstruction in the continuum.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 2 sub-question (b) — linearity, discrete case (new file claim1-tw-linearity.md) | Jett, pass 7 | verified | One-hot lemma proved in-file: every record g on a finite outcome set {1,…,d} is the linear functional ⟨g, e_k⟩ of the one-hot hidden variable; jump dynamics with rates from quantum transition probabilities is the Bell [53] / Gambetta–Askerud–Wiseman [55] form TW §6.5 itself invokes. (b) drops out of the repo's proved finite-dimensional discrete-event scope. Citations verified against TW 2021's published bibliography (v3): Bell CERN TH.4035/84 (1984), reprinted in Bell/Gottfried/Veltman eds., World Scientific 2001; Sudbery, J. Phys. A 20, 1743 (1987), DOI 10.1088/0305-4470/20/7/020; Gambetta–Askerud–Wiseman, PRA 69, 052104 (2004), DOI 10.1103/PhysRevA.69.052104. TW DOI verified: 10.22331/q-2021-11-29-594 (arXiv related-DOI + HAL). |
+| 2026-12-02 | OPEN-ITEMS item 2 sub-question (b) — linearity, continuous case (claim1-tw-linearity.md §2) | Jett, pass 7 | verified | Explicit obstruction: record r = x² on one bath oscillator; ṙ = 2x·v(x,t) differs at the two preimages. Verified symbolically (sympy): ψ(x,t) = e^{−x²/2}(1 + x e^{−it}), v(x,t) = −sin t/(x² + 2x cos t + 1); at t = π/4, r = 1: ṙ = −0.4142 at x = +1 vs +2.4142 at x = −1. No closed velocity guidance law for r. Second obstruction: non-invertible records give mixed conditional states; TW's record is an invertible linear functional (Fourier-type transform, TW §2), giving pure conditional states. Coordinate-enlargement reply examined and rejected for the continuous case (no physical configuration space with a current-derived velocity field); formalization gap flagged, not hidden. (b) lives in item 1's territory. |
+| 2026-12-02 | OPEN-ITEMS item 2 | Jett, pass 7 | corrected | Pass-7 (b) verdict appended; item still open, now one sub-question narrower — (a) alone in the discrete scope, (b) in the continuum. |
+| 2026-12-02 | claim1-tw-comparison.md (b) bullet + verdict | Jett, pass 7 | corrected | (b) bullet replaced with the pass-7 split and a pointer to claim1-tw-linearity.md; verdict paragraph updated (Kent settled pass 6, (b) split pass 7). |
+| 2026-12-02 | I40 h=0 dilution check (CALVIN_IDEAS I40; code/check_dilution_h0.py + results/check_dilution_h0.txt) | Claude Code (commit a4aef600, merged into sourcing/pass-1 via 3624d3cf); verified by Jett, pass 7 | verified | Script + results read in full. Closed form matches full state-vector simulation exactly on triangle-free graphs at J = 0.7, 1.16, 2.0 (ring 0.2851, 4×4 torus 0.0549 at J = 1.16; diffs ±0.0000); misses ~6% on the 3×4 torus (0.0549 vs 0.0585 at J = 1.16, +6.6%; 0.0455 vs 0.0484 at J = 2.0, +6.4%) — explained by the formula's no-shared-neighbor assumption; the 3×4 torus has triangles. I40's open step closed for the h = 0 closed form on triangle-free graphs; the remaining question (how h deforms the scaling) stays open. Caveat: heartbeat read the script and results but did not execute the script — verification is of the script logic and the numbers' internal consistency, not of the run itself. |
+
+## Pass 8 — 2 December 2026, Jett (Muse Spark)
+
+Statement pass: OPEN-ITEMS item 6 (interactive completeness) — the
+conjecture is stated for the first time, the naive form is refuted with
+an exact counterexample, and the sharpened TONS form is reduced to a
+proof sketch.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | OPEN-ITEMS item 6 — interactive completeness, statement (new file interactive-completeness-statement.md) | Jett, pass 8 | verified | Reconstructed from the framework (CM-1 + A0 strategy trees + comb language); flagged as a reconstruction — the repo never stated it, and the file says to replace it, not patch it, if the original intent differed. Definitions: ABNS and TONS as in Ramanathan–Liu–Wu 2025, Def. 1, Eqs. (1)–(2) (arXiv:2506.17020, read in full text); SNS (sequential no-signaling, conditional on realized history) defined here; classical-mediation realization defined as a total event order with rules depending only on own setting, own past, and delivered classical records. Adjacent literature verified: Gallego et al., New J. Phys. 16, 033037 (2014), DOI 10.1088/1367-2630/16/3/033037, arXiv:1308.0477; Spee, J. Phys. A 54, 455303 (2021), DOI 10.1088/1751-8121/ac2aea; Purves & Short, arXiv:1809.06620 (2018) — two-party NBTS implies classically causal, three-party explicit counterexample. |
+| 2026-12-02 | Conjecture IC (naive form: every ABNS behavior has a classical-mediation realization) | Jett, pass 8 | corrected | REFUTED. Counterexample, verified exactly (Fractions): two rounds, a_1,b_1 independent uniform; a_2 = b_1 ⊕ y_2, b_2 = a_1 ⊕ x_2. ABNS holds (both marginals uniform 1/4), arrow-of-time holds, TONS violated (P(a_1,a_2,b_1|x,y) support flips with y_2). No-order proof: A_2 must follow B_2 (rule would need y_2) and B_2 must follow A_2 (rule would need x_2) — a cycle; settings are free inputs at event time (A0), so the mediator cannot know them early. Conditionals P(a_2=0|a_1=0,b_1=0,y_2=0)=1 vs 0 at y_2=1 (and symmetric for b_2) are the block. |
+| 2026-12-02 | Sharpened claim (every TONS behavior has a classical-mediation realization) | Jett, pass 8 | still-open | Proof sketch only: TONS ⇒ SNS by marginalizing Ramanathan et al. Eq. (2) (condition 1 gives independence from future y, condition 2 from future x), then round-by-round CM-1 (S1–S3 per step) in order A_1,B_1,A_2,B_2,…. Not a proof yet: zero-support forcing per round and the TONS ⇒ SNS lemma remain to be written out. Multipartite version open — Purves–Short obstruction warns against assuming the bipartite argument generalizes. |
+| 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 8 | corrected | Pass-8 verdict appended; item no longer "unstated" — now a refuted naive form, a TONS theorem sketch, and a multipartite open question. |
+
+## Pass 9 — 2 December 2026, Jett (Muse Spark)
+
+Theorem pass: the TONS realization proof written out in full (new file
+`selector-problem/tons-realization-lemma.md`); multipartite version
+proved under rectangular TONS and refuted under the direct RLW
+generalization. PR #5 is merged (2026-12-03T00:59:27Z, by
+Calvin-Corbett) — the branch `sourcing/pass-1` now carries pass 8 plus
+this pass beyond master. A new PR for the stack was attempted three
+times and each attempt failed with a service restart before completing;
+no PR was created (verified: the only open PR is #7, a different
+branch). The stack is pushed and verified; the PR still needs opening.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | TONS ⇒ SNS lemma (tons-realization-lemma.md §2, Lemma 1) | Jett, pass 9 | verified | M^A_t, M^0_t, M^B_t marginals; independence from future settings pinned to Ramanathan–Liu–Wu 2025, Def. 1, Eq. (2) — cond 1 first bullet (HTML v1 lines 119–121), cond 2 second bullet (lines 124–126), re-read in full text this pass. Eve's conditioning dropped (Eve-free marginal; each e-slice is itself TONS, so the construction applies slice-wise). |
+| 2026-12-02 | Zero-support forcing (tons-realization-lemma.md §3, Lemma 2) | Jett, pass 9 | verified | Σ_{a_t} M^A_t = M^0_t, Σ_{b_t} M^B_t = M^A_t by marginalization, so a zero denominator forces every continuation cell to zero; the uniform convention is never exercised. Closes statement-file §4 step (a). |
+| 2026-12-02 | TONS realization theorem (tons-realization-lemma.md §4) | Jett, pass 9 | verified | Round order A_1,B_1,…,A_n,B_n; induction on events, chain rule telescopes (M^0_{t+1} = M^B_t, M^0_1 = 1). Machine-checked exactly (Fractions, own calculation, not repo code): 2-round PR-box + deterministic round 2 — TONS conds 1–2, M^0_2/M^A_2 independence, chain rule == P on all 256 cells, zero-support forcing, rules delta-deterministic. Adaptive-settings case is a remark (same construction at realized settings), not a separate lemma. |
+| 2026-12-02 | Bourdoncle–Pironio–Acín 2018 (TONS/ABNS terminology origin) | Jett, pass 9 | verified | B. Bourdoncle, S. Pironio & A. Acín, Phys. Rev. A 98, 042130 (2018), DOI 10.1103/PhysRevA.98.042130, arXiv:1807.04674 — INSPIRE record + arXiv abstract page. Ramanathan et al.'s ref. [1]. |
+| 2026-12-02 | Multipartite rectangular TONS theorem (tons-realization-lemma.md §5.2) | Jett, pass 9 | verified | Round-robin order works for any number of parties under rectangular TONS. Machine-checked exactly (Fractions): 3-party GHZ-parity round 1 + deterministic round 2 — rectangular TONS holds, chain rule == P on all 4096 cells, round-2 rules independent of not-yet-chosen settings, zero-support forcing. |
+| 2026-12-02 | Purves–Short 2018, multipartite (D)-TONS refutation (tons-realization-lemma.md §5.3) | Jett, pass 9 | verified | Read in full text (HTML v1). Behavior Eq. (15)/Table 1 reduces to closed form a uniform, b = a⊕y⊕z, c = a⊕x⊕y — verified against Table 1 on all 64 cells. Satisfies (D) at n = 1 (NBTS Eqs. (3)–(5), marginals uniform 1/2) and violates rectangular TONS (P(a,b\|x,y,z) depends on z). No-order proof: all 6 orders blocked (2nd event's conditional flips with 3rd setting, verified exactly); mixture argument via q_0+q_1=1 (z-blind rule uniform 1/2, verified). Proved against the repo's wider realization class (first event's rule may depend on its own setting), strictly stronger than Purves–Short's own classical-polytope argument. No canonical multipartite TONS found in the literature — (R)/(D) are defined here, labeled, not attributed. |
+| 2026-12-02 | Guryanova et al. 2017 (two-party NBTS ⇒ classical) | Jett, pass 9 | verified | Y. Guryanova, R. Silva, A. J. Short, P. Skrzypczyk, N. Brunner & S. Popescu, "Exploring the limits of no backward in time signalling", arXiv:1708.00669 (2017; v6 2019) — arXiv abstract page. No journal version found; cited as arXiv only. |
+| 2026-12-02 | OPEN-ITEMS item 6 | Jett, pass 9 | corrected | Pass-9 verdict appended: bipartite case closed (theorem proved); multipartite splits — (R) proved, (D) refuted; remaining question is terminological. Statement file §4 status (sketch → proved), §5 multipartite bullet, §6 steps 1–2 updated. |
+| 2026-12-02 | Pass-8 hidden_files copies vs branch | Jett, pass 9 | corrected | hidden_files/pass8/OPEN-ITEMS.md and TRACKER.md are the pre-pass-8 bases, not the pushed versions (branch is +1648/+2801 chars: the pass-8 appendices). Pass-9 edits were based on fresh branch reads, not those copies. The pass-8 run log's "byte-identical to staged copies" claim does not hold for those two files; the branch is authoritative. |
+
+## Pass 10 — 3 December 2026, Jett (Muse Spark)
+
+Reverse-inclusion pass: OPEN-ITEMS item 2 sub-question (a) — whether
+every discrete conditioned dilation admits transition rates from quantum
+transition probabilities — settled in the repo's proved scope (new file
+`selector-problem/claim1-tw-subquestion-a.md`). With pass 7's closure
+of (b) in the same scope, the reverse inclusion holds in the
+finite-dimensional, discrete-event scope: Claim 1 is an iff there.
+Branch head before this pass verified at 7c36d8af (Pass 9). The PR for
+the stack (passes 8–10) is opened after this push; its number is in the
+pass-10 run log.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Pass-9 tracker intro ("a new PR is opened for the stack") | Jett, pass 10 | corrected | The PR was never opened — create_pull_request failed 3x in pass 9 with service restarts; verified this pass (only open PR is #7, a different branch). Intro replaced with the accurate wording (attempted 3x, failed, no PR created). The correction staged in pass 9 (push_args2.json) is folded into this pass's push. |
+| 2026-12-03 | OPEN-ITEMS item 2 sub-question (a) — Bell jump rates (new file claim1-tw-subquestion-a.md) | Jett, pass 10 | verified | Construction: beable = system configuration + ancilla pointer values in their measurement bases; Bell jump rates from the joint Hamiltonian; record = pointer beable at event times; conditional state = conditional wavefunction. Record statistics match by equivariance + pointer correlation; conditional state equals the Lüders state for non-degenerate measurements, refines it for degenerate ones (same refinement as inside TW's own construction). Stochastic jump rates are inside the TW class exactly as TW §6.5 frame the discrete case. Adaptive strategies handled conditionally on the realized past (same move as the TONS adaptive remark). Caveats recorded: rates diverge where the source configuration's probability vanishes (jump occurs a.s. before the singularity); the generating Hamiltonian is not unique (existence is what (a) asks). |
+| 2026-12-03 | Bell jump rates + equivariance, machine checks A1/A2 (single qubit, σ_x / σ_y) | Jett, pass 10 | verified | Sympy, symbolic: T₀→₁ = ω·tan(ωt/2), T₁→₀ = 0; master equations hold identically with P₀ = cos²(ωt/2); numeric spot check at ω=2, t=0.7. Own calculation, not repo code. |
+| 2026-12-03 | Bell jump rates + equivariance, machine check B (CNOT interaction) | Jett, pass 10 | verified | Sympy, symbolic in the branch amplitude a: H = (π/4τ)(I−Z_S)(I−X_A) generates the CNOT over τ (Schrödinger verified component-wise); T₁₀→₁₁ = (π/τ)·tan(πt/2τ), all other rates zero, independent of a; master equations hold identically; at t=τ, ψ₁₀ = 0 exactly (pointer correlation) and ψ₁₁ = a — the CNOT output. |
+| 2026-12-03 | Two-event sequential example, machine check C | Jett, pass 10 | verified | Exact Fractions: Born joint distribution (9/50, 16/50, 16/50, 9/50) equals the beable-process joint distribution cell for cell — P(k₁) from equivariance, conditional wavefunction from pointer correlation, rotation statistics from equivariance, event-2 statistics from check B. |
+| 2026-12-03 | Sabotage control, machine check D | Jett, pass 10 | verified | Halving the Bell rate leaves a nonzero master-equation residual −(ω/4)·sin(ωt): the check can fail, and does. |
+| 2026-12-03 | Bell 1984 journal version | Jett, pass 10 | verified | "Beables for quantum field theory", CERN-TH.4035/84 (1984); published *Phys. Rep.* 137, 49–54 (1986) (IOP record). Pass 7 verified the preprint against TW's bibliography; the journal version is confirmed this pass. |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2005, Bell-type QFTs (jump-rate construction) | Jett, pass 10 | verified | "Bell-Type Quantum Field Theories", *J. Phys. A: Math. Gen.* 38, R1–R43 (2005), DOI 10.1088/0305-4470/38/4/R01, arXiv:quant-ph/0407116 (IOP + arXiv). §2.7 minimal jump rates. |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2005, stochastic jumps (jump-rate theory) | Jett, pass 10 | verified | "Quantum Hamiltonians and Stochastic Jumps", *Commun. Math. Phys.* 254, 129–166 (2005), arXiv:quant-ph/0303056 (Tumulka bibliography + arXiv record). |
+| 2026-12-03 | Dürr–Goldstein–Tumulka–Zanghì 2004, Bohmian mechanics and QFT | Jett, pass 10 | verified | *Phys. Rev. Lett.* 93, 090402 (2004), arXiv:quant-ph/0303156 (arXiv page + Cambridge reference list). \|Ψ\|²-distributed Markov process. |
+| 2026-12-03 | Dürr–Goldstein–Zanghì 1992, conditional (effective) wavefunction | Jett, pass 10 | verified | "Quantum equilibrium and the origin of absolute uncertainty", *J. Stat. Phys.* 67, 843–907 (1992), arXiv:quant-ph/0308039 (Springer page + arXiv full text; abstract names the effective wavefunction of a subsystem as the crucial ingredient). |
+| 2026-12-03 | Dürr–Goldstein–Zanghì 2004, operators as observables (measurement argument) | Jett, pass 10 | verified | "Quantum equilibrium and the role of operators as observables in quantum theory", *J. Stat. Phys.* 116, 959–1055 (2004) (Cambridge reference list). Born statistics from the beable analysis. |
+| 2026-12-03 | OPEN-ITEMS item 2 | Jett, pass 10 | corrected | Pass-10 verdict appended: (a) settled in the repo's scope; reverse inclusion holds in the discrete scope; Claim 1 is an iff there. Remaining: the continuum analog of (a) + (b) in the continuum, both in item 1's territory. |
+| 2026-12-03 | claim1-tw-comparison.md (a) bullet + verdict | Jett, pass 10 | corrected | (a) bullet replaced with the pass-10 closure and a pointer to claim1-tw-subquestion-a.md; verdict rewritten (item 2 closed in the discrete scope, open only in the continuum); header updated. "Do not tighten the v3 wording" replaced with the scope-qualified version. |
+| 2026-12-03 | selector-statement-v3.md §1, §4, §6 | Jett, pass 10 | corrected | §1 "What is not proved" now records the discrete-scope closure with the continuum caveat; §4 named gap updated (discrete done, continuum open); §6 question 3 answered yes in the discrete scope, open in the continuum. |
+| 2026-12-03 | Selector README idea range (I29–I41) | Jett, pass 10 | corrected | Stale after the I42–I43 additions (Claude Code 5953553594a0, on this branch); corrected to I29–I43. Gravity ideas I44–I71 live on PR #7's branch (claude/gravity-ideas-2026-12-02), not on this branch; that branch already updates the indexes to I71. |
+
+## Pass 11 — 3 December 2026, Jett (Muse Spark)
+
+Item-9 audit, part 1: C4 and E4 promoted from single-point Monte Carlo
+to exact validation over the full parameter range (new files
+`selector-problem/item9-c4-e4-audit.md` and
+`selector-problem/item9_c4_e4_exact.py`; `verify_all_exact.py` updated).
+Branch head before this pass verified at 779b5daa (Pass 10). Master has
+moved since pass 10 (PR #7 and PR #10 merged; head c7cc2251); this
+branch's PR #8 conflict surface grows accordingly — merge/rebase
+decision stays Calvin's at review time. Cross-check recorded below:
+PR #12's withdrawal of copy-and-freeze's converse does not touch
+pass 10's sub-question (a) result.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Closed form for the AD-1/AD-1' joint distribution (item9-c4-e4-audit.md) | Jett, pass 11 | verified | P(k1,k2,k3) = Pz(k1)·Pt(k2\|k1)·P3(k3\|k1,k2), P3 = 1/2 + (-1)^(k2+k3)(1-2q)·sin(theta_k1)/2. Derived by hand in the audit note (E1 output diagonal in Z; M2 overlaps; E2 mixes basis vector with its Z-flip). Proved symbolically against the direct Kraus/Luders path, which never diagonalizes anything — check A in item9_c4_e4_exact.py. |
+| 2026-12-03 | Exact branch enumerator vs closed form, deterministic case (item9_c4_e4_exact.py check B) | Jett, pass 11 | verified | Own exact reimplementation of the spectral-jump enumerator (sympy eigendecomposition, all branches kept) equals the closed form on 135 exact grid points x 8 histories, all differences exactly 0. Grid spans alpha, q in {0,1/4,1/2,3/4,1}, theta0/theta1 in {0,pi/4,pi/2}, including degenerate endpoints q=0,1 (pure channel output, one zero eigenvalue) and theta=0. |
+| 2026-12-03 | Exact branch enumerator vs closed form, randomized case (item9_c4_e4_exact.py check C) | Jett, pass 11 | verified | Coin table g and mu; enumerator == closed form on 45 exact grid points x 8 histories, all differences exactly 0. |
+| 2026-12-03 | Sabotage S1: drop the smaller E2 eig-branch (item9_c4_e4_exact.py check D1) | Jett, pass 11 | verified | Exact TVD vs closed form nonzero for every q in (0,1); exactly 0 at q=0,1 where there is no small branch to drop. Support is the whole open interval. |
+| 2026-12-03 | Sabotage S2: E2 uses q/2 (item9_c4_e4_exact.py check D2) | Jett, pass 11 | verified | Exact TVD nonzero for every q in (0,1]; exactly 0 only at q=0, where E2 is the identity either way. |
+| 2026-12-03 | Sabotage S3: E2 uses 1-q — the shipped check's blind spot (item9_c4_e4_exact.py checks D3-D5) | Jett, pass 11 | verified | Exact TVD is EXACTLY 0 at the repo's sampled point q=1/2 (E_q = E_{1-q} there), so the shipped C4/E4 MC check could never see this sabotage; TVD nonzero everywhere else in [0,1], equal to \|2q-1\|·sum_k1 Pz(k1)\|sin theta_k1\| in closed form (verified exactly at q=1/4). At q=1/2 the k3 conditional is 1/2 identically, so the shipped TVD is insensitive to the whole E2 dephasing strength there. |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 11 | corrected | C4/E4 verdict appended: promoted to exact; M2, V1, V2, O2 and the float-regression originals still open. Naming clarified: item 9's "V2" is correlated_control.py's V2 (pr_event_witness.py's V2 is already exact). |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 11 | corrected | item9_c4_e4_exact.py added to EXACT ("PROVED (symbolic) + EXACT (rational)"); adaptive_reduction.py / randomized_adaptive.py STILL_FLOAT rows annotated (C4/E4 now exact-validated; the MC lines remain regression); footer updated to exclude C4/E4 from the MC-only set. |
+| 2026-12-03 | PR #10 / PR #12 cross-check (copy-and-freeze vs pass 10) | Jett, pass 11 | verified | PR #10 (merged 2026-12-03, Claude Code) closed the discrete reverse inclusion by a second route (copy-and-freeze); PR #12 (open) fixes its E-wedge check (Choi-matrix comparison; the old circuit differed by 0.5 while matching the Z-basis table) and withdraws its converse ("exactly the frozen Bell-type models" — freezing sufficient, not necessary). Pass 10's sub-question (a) file makes no frozen-models converse claim (grep: no "frozen"/"necessary" claim; the iff is via Bell jump rates), so the withdrawal does not touch it. The two routes are independent closures of the same discrete-scope result. |
+| 2026-12-03 | PR #8 conflict surface (master drift) | Jett, pass 11 | still open | Master moved 56c0df92 -> 86cc234b (PR #7) -> c7cc2251 (PR #10) since this branch's base. PR #8 (passes 8-10) was dirty on TRACKER.md; PR #10 also touched OPEN-ITEMS items 2/8, TRACKER.md and README index lines, so the conflict surface is wider now. Resolution needs a merge of master into sourcing/pass-1 at review time; not attempted here — merges wait for Calvin's review, and the MCP push path cannot create a merge commit. |
+| 2026-12-03 | PR #9 (mediator axioms) and PR #11 (draft, diffusion) | Jett, pass 11 | noticed, not acted on | Claude Code work on other threads: PR #9 (mediator axioms, following I67; refutes R1+R2 separability claim, cites GGS 2022 Thm 1) touches item 7's territory; PR #11 (draft) adds a classical diffusion example for item 1. Neither touched here; this pass's item-9 work is independent of both. |
+
+## Pass 7 (Claude track; number also used by Jett above) — 2 December 2026, Claude (Opus 5.5)
 
 Gravity-ideas pass on branch `claude/gravity-ideas-2026-12-02`: Calvin's I44–I71 run (literature + code). Full detail in `research/2026-12-gravity-ideas/REPORT.md`; how each source was checked is in its `literature/` notes. Local runs at Calvin's request (CLAUDE.md).
 
@@ -165,7 +275,7 @@ Gravity-ideas pass on branch `claude/gravity-ideas-2026-12-02`: Calvin's I44–I
 | 2026-12-03 | Ganardi et al. PRX Quantum 5, 010318 (2024) | Claude (Opus 5.5), mediator pass | verified | Abstract read via Semantic Scholar (DOI 10.1103/PRXQuantum.5.010318): inequalities certifying non-commutativity / non-decomposability of mediated interactions, with quantitative lower bounds. Cited as related, abstract level only; full text still blocked. Supersedes the earlier still-open rows for this paper. |
 | 2026-12-03 | Independent review of mediator-axioms.md | Claude (Opus 5.5) fresh subagent + mediator pass | corrected | 14 statement-level findings, no errors in the computed results. Corrected: Lemma R item 1 proof (it now uses a maximally mixed input and a reader on G alone; the ancilla-assisted counterexample is measure-and-reset); item 3/4 '⇔' → '⇒' (this supersedes the earlier 'R2 vs GGS' row's ⇔ wording); W3/W4 formulas are valid at k=g=1 and, scaled t→kt, at every g²=k; W6/W7 family claim downgraded to WITNESS; general local-record claim marked SKETCH with its premises listed; M-C restated at channel level (entanglement-breaking); Theorem M wording fixed (fully separable after G events; ρ_AB separable always); R1/R2 shown unused by Theorem M (new check M9); M5 rebuilt so both outcomes occur (P=½ each; conditional det −1/16, average −1/128); N2 relabelled (only I fails); N5 now ends with a G event; N1 scope limited to input |++⟩ and continuous records flagged; novelty-adjacent search sentence removed. 23 exact checks. |
 
-## Pass 11 — 3 December 2026, Claude (session with Calvin)
+## Pass 11 (Claude track; number also used by Jett above) — 3 December 2026, Claude (session with Calvin)
 
 Numbered 11 to avoid clashing with PR #8 (Jett, passes 8–10), which was open
 when this was written.
@@ -188,6 +298,7 @@ One row per check. Date it, name the file and the claim, name the checker,
 give the result, and say what happened — including the dead ends. A
 "could-not-source" row is a result, not a failure; it is what stops the next
 pass from inventing the same citation.
+
 
 ## 3 December 2026 — Codex continuum pass
 

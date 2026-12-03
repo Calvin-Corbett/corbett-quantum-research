@@ -18,7 +18,7 @@ Quantum theory predicts outcome probabilities but contains no mechanism selectin
 
 **What is proved.** Under the operational axioms below plus **readability**, every selector is a *conditioned quantum dilation* — quantum mechanics with hidden quantum parts. Without readability, explicit non-dilational selectors exist beneath *every* non-unitary average dynamics. Beneath exactly unitary dynamics the trajectory law is unique.
 
-**What is not proved.** v2 stated this as *"Tilloy–Wiseman exhaustiveness holds if and only if selections are readable."* That is stronger than the result. A conditioned dilation is a more general object than their Bohmian-variable representation; identifying the two requires an additional step that has not been carried out here. The honest statement is the one above. Whether "conditioned dilation" collapses to the Tilloy–Wiseman class is an **open question**, and anyone reading this as an iff is reading more than was shown.
+**What is not proved.** v2 stated this as *"Tilloy–Wiseman exhaustiveness holds if and only if selections are readable."* That is stronger than the result. A conditioned dilation is a more general object than their Bohmian-variable representation; identifying the two requires an additional step. That step has now been carried out in the finite-dimensional, discrete-event scope (pass 10, *selector-problem/claim1-tw-subquestion-a.md*): every discrete conditioned dilation admits a Tilloy–Wiseman-class formulation via Bell jump rates, so within the proved scope Claim 1 *is* the iff v2 asserted. The collapse remains open in the continuum. The honest statement outside the discrete scope is the one above: whether "conditioned dilation" collapses to the Tilloy–Wiseman class is an **open question** there, and anyone reading this as an iff outside the discrete scope is reading more than was shown.
 
 Status: PROVED as stated, modulo the named gaps (§4). The witness constructions are Diósi's, redeployed (§3).
 
@@ -114,7 +114,7 @@ A **trajectory theory** assigns to each experimental situation a stochastic proc
 ### Named gaps
 
 - **The continuum limit — the largest, and unaddressed.** Every theorem here is finite-event and finite-dimensional. Every physically serious collapse model is a continuous-time stochastic differential equation in infinite dimensions, where the distinction between a selection event and average dynamics blurs. Triage: the independence result and the anarchy results appear continuum-robust; the comb machinery and the reconstruction cascade are the fragile parts. This is the first thing a physicist should push on.
-- **Conditioned dilation vs the Tilloy–Wiseman class** — the additional step needed to turn Claim 1 into an iff. Not attempted.
+- **Conditioned dilation vs the Tilloy–Wiseman class** — the additional step needed to turn Claim 1 into an iff. Carried out in the finite-dimensional, discrete-event scope (pass 10, *claim1-tw-subquestion-a.md*: Bell jump rates + conditional wavefunction close the reverse inclusion there). The continuum analog is open and lives in the continuum-limit gap above.
 - **Granularity restatement** in R1 — sketch-grade.
 - **Interactive completeness** of the classical-mediation characterization — an open conjecture, explicitly quarantined.
 - **Lemma D** (a channel whose restriction to a tensor factor is completely the identity factorizes as Λ ⊗ id) — proved in eight lines, dimension-free, presumed folklore, **no citation found in three literature sweeps.** Either it is standard and we have failed to locate it, or it is worth stating. A reviewer who recognizes it should say so.
@@ -177,7 +177,7 @@ One substantive correction came out of the separability rebuild: using a real en
 
 1. **Is the deployment of E_wedge as an axiom-independence witness new?** The channel is BGNP's (§VI.B, quant-ph/0102043) and we claim nothing about it. What we claim is the use — importing a known causal-but-not-localizable channel into a trajectory axiomatization to show A6 is independent of A0–A5+R. Someone who knows the quantum-information literature will know in minutes whether that move has been made.
 2. **How badly does the continuum break this?** Our triage says the independence result survives and the classification machinery may not. We would rather be told this is fatal now than after more work.
-3. **Does "conditioned dilation" collapse to the Tilloy–Wiseman class?** If yes, Claim 1 becomes the iff v2 wrongly asserted. If no, Claim 1 is strictly weaker than it sounds.
+3. **Does "conditioned dilation" collapse to the Tilloy–Wiseman class?** If yes, Claim 1 becomes the iff v2 wrongly asserted. If no, Claim 1 is strictly weaker than it sounds. Answered **yes** in the finite-dimensional, discrete-event scope (pass 10, *claim1-tw-subquestion-a.md*): Bell jump rates and the conditional wavefunction close the reverse inclusion there, so Claim 1 is the iff v2 asserted within that scope. The question remains open in the continuum.
 4. **Lemma D — is it in the literature?**
 
 ### Standing rules, learned the hard way
