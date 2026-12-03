@@ -98,6 +98,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Communication and the cost of exact readout](selector-distributed-feedback-cost.md) gives the exact one-way threshold and the leading entanglement cost across a cut with arbitrary two-way feedback.
 
+[An interactive reader below one ebit](selector-interactive-reader.md) gives explicit local measurements and feedback that realize the full marked bath instrument with a $(2/3,1/3)$ pair.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
