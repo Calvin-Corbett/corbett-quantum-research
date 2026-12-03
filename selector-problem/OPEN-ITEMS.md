@@ -200,6 +200,8 @@ remaining unbuilt piece is specifically a *collapse model* with a quantum
 mediator and continuous records — not the mediator-stays-quantum idea in
 general.
 
+*Definitions pass, 2 December 2026 (I67):* the selector's versions of a classical go-between (C′ classical control, CM-1, CM-2, R1/R2, A6-L) are compared line by line with Bose et al., Marletto–Vedral, Galley–Giacomini–Selby, Kent–Pitalúa-García, Trillo–Navascués and the 2025 replies in [research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results). Summary: same on the LOCC core; weaker on mediation (the framework has no mediator-as-system); sharper only in separating shared noise, records and feedback. Name clash recorded: the framework's "event locality" (A6-L) is Martín-Martínez–Perche's *system* locality.
+
 ## 8. Scope limits on what was verified this revision
 
 - **Foliation result**: two regions, one event, probes one per site. The

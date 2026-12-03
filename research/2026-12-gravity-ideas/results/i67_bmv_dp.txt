@@ -1,0 +1,21 @@
+m = 1e-14 kg, R = 8.803e-07 m, dx = 0.00025 m, D = 0.00045 m
+entangling phase rate = 1.256e-01 rad/s -> 1 rad after 7.96 s
+
+    R0 (m)  R_eff (m)  DP 1/Gamma (s)  (1/Gamma)/t_ent
+   1.0e-15   8.80e-07       1.162e-02        1.460e-03
+   1.0e-10   8.80e-07       1.162e-02        1.460e-03
+   4.0e-10   8.80e-07       1.162e-02        1.460e-03
+   1.0e-09   8.80e-07       1.162e-02        1.460e-03
+   1.0e-08   8.80e-07       1.162e-02        1.460e-03
+   1.0e-07   8.80e-07       1.162e-02        1.460e-03
+   8.8e-07   8.80e-07       1.162e-02        1.460e-03
+   1.0e-05   1.00e-05       1.362e-01        1.710e-02
+   3.0e-05   3.00e-05       4.389e-01        5.511e-02
+   1.0e-04   1.00e-04       1.975e+00        2.480e-01
+   2.5e-04   2.50e-04       1.239e+01        1.556e+00
+
+DP self-decoherence is slower than the 1-rad entangling time only if R_eff > 2.079e-04 m
+(control: with R_eff = R, the ratio must come out < 1, i.e. DP would destroy the superposition first)
+Reading: if DP holds with any smoothing length below ~this value, a BMV-type run with these parameters
+sees no entanglement. A positive result would push R0 above it (or kill DP), independent of the
+quantum-vs-classical-mediator argument.

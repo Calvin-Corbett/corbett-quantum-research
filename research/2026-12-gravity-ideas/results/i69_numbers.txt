@@ -1,0 +1,11 @@
+check: e^2/(4pi eps0 G m_e^2) = 4.1656e+42;  alpha (M_P/m_e)^2 = 4.1656e+42  (identity)
+
+large numbers (log10): {'1e17': 17.0, '4.2e42': 42.62, '1e120': 120.0}
+power relations a ~ b^(p/q), p,q <= 4, within 2% in the exponent: 0
+Monte Carlo, 20000 sets of 3 random exponents uniform in [10, 130]:
+  P(at least one such relation by chance) = 0.311   (baseline: how cheap a 'hit' is)
+  P(>= observed 0) = 1.000
+Small numbers: 2/3, 9/8 and pi^2 are each derived (see docstring). Any two small rationals combine into
+others ((2/3)*(9/8) = 3/4, (9/8)/(2/3) = 27/16 ...), so relations among them carry no information.
+Known, cited coincidence: Dirac's large numbers (1937): ~1e40 and ~1e80 (~(1e40)^2), and 1e120 ~ (1e40)^3
+in some Lambda discussions. Those use the proton-electron ratio (2.3e39), not tonight's 4.2e42.

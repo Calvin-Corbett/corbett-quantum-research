@@ -1,0 +1,6 @@
+interference trend: +0.086 decades/yr  (x10 every 11.7 yr)
+source trend, all points incl. 1798: -0.0298 decades/yr; lines meet ~2174 at ~1.1e-09 kg
+source trend, 1988-2026 only: -0.0428 decades/yr; lines meet ~2158 at ~4.3e-11 kg
+interference trend reaches the Planck mass (2.2e-8 kg) around 2189
+GUESS, not a forecast: the fits rest on 4-5 points each.
+chart written to results/i57_chart.png
