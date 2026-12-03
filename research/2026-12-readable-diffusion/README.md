@@ -128,6 +128,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Return distance and action](selector-return-distance-action.md) gives an inverse-square bound on the sum of readout error and backward ray lag, along with matching short capture-and-release loops and their deadline.
 
+[The prescribed return deadline](selector-prescribed-return-deadline.md) proves the loop deadline is necessary even for paths that change with packet age and use arbitrarily many turns.
+
 [Optimal speed-limited readout paths](selector-speed-limited-detector.md) gives the exact reachable velocity intervals, when a reversal helps, and the resulting time and error laws.
 
 [Adaptive paths and randomized readout](selector-adaptive-detector-readout.md) proves the optimal label error is unchanged by feedback and certifies a full-instrument improvement from path randomization.
