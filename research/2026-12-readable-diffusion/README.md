@@ -118,6 +118,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The moving detector action threshold](selector-moving-action-threshold.md) shows that $\sqrt{L/R_L}$ total coupling action is necessary for a fixed improvement and sufficient to approach the swept-mode readout to fixed tolerance.
 
+[Peak-limited moving readout](selector-peak-limited-sweep.md) gives finite-duration pulses, different label and quantum error rates for a fast sweep, and the rate recovered by holding the detector on velocity rays.
+
 [One-pass action and accuracy](selector-one-pass-action-accuracy.md) gives matching inverse-square error bounds in the action multiple for sequential coherent schedules and a lossless moving readout construction on regular windows.
 
 [Feedback within a fixed bin order](selector-feedback-one-pass-action.md) proves the same inverse-square lower bound when intermediate apparatus records control the gates and the budget applies only to total action along each history.
