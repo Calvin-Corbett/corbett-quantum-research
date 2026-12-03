@@ -14,9 +14,12 @@ entangled (det rho^{T_B} < 0 <=> entangled for two qubits; Augusiak et al. 2008)
   T1  gamma = 3796/10000, t* = 117/100: certified entangled  => gamma_c > 0.3796
       (an earlier version certified gamma = 0.379; superseded)
   T2  control gamma = 2/5 at the same t*: NOT certified (det > 0 there)
-Here gamma_c means sup{gamma : rho_AB(t) entangled for some t}; T1 gives gamma_c > 0.3796.
-Separability for all t is proved at gamma = 2/5 and gamma = 1 (mediator_threshold_upper.py);
-monotonicity in gamma is not shown, so this is not a full bracket of a threshold.
+  T3  gamma = 379653/1000000, t* = 11686/10000: certified entangled => gamma_c > 0.379653
+      (det -3.17e-11 vs bound 9.4e-12; 6.7e-9 below the float tangency value 0.3796530067...)
+  T4  control gamma = 379654/1000000 at the same t*: NOT certified (det > 0, just above gamma_c)
+Here gamma_c means sup{gamma : rho_AB(t) entangled for some t}; T3 gives gamma_c > 0.379653.
+Separability for all t on a whole gamma-range (see mediator-axioms.md section 4c) is proved by
+mediator_threshold_range.py; gamma > 1 and monotonicity are not shown.
 """
 import sys
 from fractions import Fraction as F
@@ -117,6 +120,12 @@ if __name__ == "__main__":
           % (float(D1), float(b1), ok1))
     print("T2  control gamma=0.4  t*=1.17: det(partial sum) = %.6e, certified: %s (must be False)"
           % (float(D2), ok2))
-    allok = ok1 and not ok2
+    D3, b3, ok3 = certify_entangled(F(379653, 1000000), F(11686, 10000))
+    D4, b4, ok4 = certify_entangled(F(379654, 1000000), F(11686, 10000))
+    print("T3  gamma=0.379653 t*=1.1686: det(partial sum) = %.6e, bound %.2e, certified entangled: %s"
+          % (float(D3), float(b3), ok3))
+    print("T4  control gamma=0.379654 t*=1.1686: det(partial sum) = %.6e, certified: %s (must be False)"
+          % (float(D4), ok4))
+    allok = ok1 and not ok2 and ok3 and not ok4
     print("mediator_threshold_cert:", "ALL PASS" if allok else "FAILURES")
     sys.exit(0 if allok else 1)

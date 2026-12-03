@@ -67,9 +67,9 @@ which named this as the single best next step. Checks:
      explicit (one shared characteristic polynomial), and its threshold is the tangency point
      γ_c = 0.3796530067… (40-digit numerics). One model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
-     entanglement at γ = 0.3796, and separability for all time and *every* γ ∈ [0.381, 1], are
+     entanglement at γ = 0.379653, and separability for all time and *every* γ ∈ [0.381, 1], are
      both PROVED (computer-assisted). So within γ ≤ 1 the threshold is bracketed in
-     (0.3796, 0.381). γ > 1 is covered only by float scans, and monotonicity is not shown.
+     (0.379653, 0.381). γ > 1 is covered only by float scans, and monotonicity is not shown.
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -640,6 +640,12 @@ det ρ_AB^{T_B} = −2.451 × 10⁻⁷. A rigorous bound on the remainder moves 
 closed bound x^{N+1}/(N+1)!·(N+2)/(N+2−x). Separability for all time is proved separately at
 γ = 0.4 and γ = 1 (below).
 
+*Tightened (T3).* The same certifier at γ = 379653/10⁶ and t = 11686/10000 (near the tangency
+time t\*) gives det = −3.165 × 10⁻¹¹, against a remainder bound of 9.4 × 10⁻¹². So
+**γ_c > 0.379653** is proved, 6.7 × 10⁻⁹ below the numerical tangency value 0.3796530067… (below).
+Control T4: at γ = 379654/10⁶, just above that value, det = +4.7 × 10⁻⁹ and the certifier does not
+certify.
+
 **Threshold, upper side at γ = 1: PROVED (computer-assisted;
 [`mediator_threshold_upper.py`](mediator_threshold_upper.py)).** At γ = 1, ρ_AB(t) is
 separable for **all** t > 0. The time axis splits into three pieces:
@@ -722,7 +728,7 @@ Checks:
   are 0.19, 0.37 and 0.44.
 - K3: the local minimum near t\* is −1.79 × 10⁻⁹ at γ_c(1 − 10⁻⁶) and +1.79 × 10⁻⁹ at
   γ_c(1 + 10⁻⁶) (control pair), and a full scan of (0, 60] at γ_c(1 + 10⁻⁶) stays positive.
-- K4: consistent with the rigorous points, 0.3796 < γ_c < 0.381.
+- K4: consistent with the rigorous points, 0.3796 < γ_c < 0.381 (now 0.379653 < γ_c, T3).
 
 This pins the value but does not prove it. That needs an interval-Newton (Krawczyk) enclosure of
 the tangency, plus the monotonicity question below.
@@ -766,9 +772,9 @@ A first version that carried γ-intervals through the residue formula was abando
 Wrapping made it impractically slow: more than 45 000 boxes and not finished on [0.9, 1]. It also
 chose poles by "the denominator interval contains 0", which is not sound on wide γ-boxes.
 
-So, rigorously: **γ_c > 0.3796**, and the model is **separable for all time and every
+So, rigorously: **γ_c > 0.379653** (T3), and the model is **separable for all time and every
 γ ∈ [0.381, 1]**. Within γ ≤ 1 this is a proved bracket: the last entangling rate in [0, 1] lies in
-(0.3796, 0.381). Re-entrance of entanglement for γ > 1 is not excluded rigorously. Stage 1's tail
+(0.379653, 0.381). Re-entrance of entanglement for γ > 1 is not excluded rigorously. Stage 1's tail
 uses γ ≤ 1, and above 1 there is only the float scan C10 up to γ = 8 and the proved point γ = 1.
 Monotonicity in γ in general is not shown. γ_c = 0.3796530067… is known to 40 digits numerically
 (tangency, above), not rigorously. The raw
