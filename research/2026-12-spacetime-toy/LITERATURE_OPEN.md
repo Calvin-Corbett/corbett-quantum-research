@@ -55,6 +55,7 @@ Caveat: I searched abstracts, not full texts, and Google Scholar was not availab
 - *Interesting result:* the 2D torus is stable in some window of (k, t), or a ring changes into a ladder at a sharp threshold.
 - *Uninteresting result:* only the ring is stable everywhere. Still a clean negative result worth writing up.
 - *Feasibility:* 12–20 qubits.
+- *Status (3 December 2026): run as e26 at one setting.* The result is the uninteresting kind, with a mechanism attached. See the README's run table (L1) and `results/e26_*.txt`.
 
 **Q3. Is the MI distance a real distance in 2D, and can its dimension be read out, both after a quench and in the ground state?**
 - *Why open:* Leighton-Trudel tested 1D ground states only, and CCM used hand-built states.

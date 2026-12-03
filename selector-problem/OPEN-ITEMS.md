@@ -126,6 +126,21 @@ an iff there. What remains of item 2 is the continuum: the analog of
 (a) for a continuous ancilla and general measurement, and (b) in the
 continuum — both in item 1's territory.
 
+*3 December 2026 (Claude, tracker pass 11) — copy-and-freeze, full note in
+[copy-and-freeze.md](copy-and-freeze.md). Unreviewed.* **The discrete form of
+the reverse inclusion holds in the finite scope.** Copy each record into a
+register that nothing touches again and make those registers the beable.
+Bell's jump rates (Bell 1984; Vink 1993) then reproduce the record statistics
+exactly, and the realized state is TW Eq. (2). Freezing is sufficient, not
+shown necessary: without the copy step, a re-touched register can break
+agreement (an earlier "freezing separates the classes" converse is withdrawn,
+per Codex review on PR #10). Numerical check with controls: the
+control fires at 0.03–0.10, and copy-and-freeze restores agreement to
+integration error. No published statement of this was found, but every
+ingredient is known, so do not claim novelty. Item 2 now reduces to item 1
+(continuum), plus two caveats: unrecorded hidden parts leave the system state
+mixed, and TW's linearity sub-question (b) has no discrete analog.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
@@ -297,13 +312,32 @@ remaining unbuilt piece is specifically a *collapse model* with a quantum
 mediator and continuous records — not the mediator-stays-quantum idea in
 general.
 
+*Definitions pass, 2 December 2026 (I67):* the selector's versions of a classical go-between (C′ classical control, CM-1, CM-2, R1/R2, A6-L) are compared line by line with Bose et al., Marletto–Vedral, Galley–Giacomini–Selby, Kent–Pitalúa-García, Trillo–Navascués and the 2025 replies in [research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results). Summary: same on the LOCC core; weaker on mediation (the framework has no mediator-as-system); sharper only in separating shared noise, records and feedback. Name clash recorded: the framework's "event locality" (A6-L) is Martín-Martínez–Perche's *system* locality.
+
+*Mediator pass, 3 December 2026:* the mediation premise is now stated inside the framework in [mediator-axioms.md](mediator-axioms.md). G is a third system with its own selection events. Mediation (M) is a circuit of AG and BG steps, which is GGS Condition 2 and circuit locality. Results:
+- **REFUTED:** R1 + R2 on G's events plus M do *not* keep a product input separable. Records that are readable and non-disturbing but coarse leave a quantum block that still mediates entanglement (witness M5, det −1/16).
+- **PROVED, prior art:** with complete (rank-one) records after every interaction step and a product start, A and B stay separable, record-conditioned states included. This is the quantum case of GGS 2022 Thm 1. Krisnanda et al., PRL 119, 120402 (2017), proved it in a stronger discord form.
+- **R2 vs GGS:** with a reader acting on G alone, R1 ⇒ orthogonal ranges ⇒ a block-diagonal (reducible) G. Adding rank-one updates gives a commutative, simplex G, which matches GGS Def. 1 restricted to quantum theory. R2 alone is strictly weaker. *(Corrected after an independent review: the earlier wording said "⇔", and the converse is false.)*
+
+Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact checks, in `verify_all_exact.py`. Still open: the continuum (simultaneous coupling) form of mediation.
+
+*Follow-up, same day:* the Trillo–Navascués (Diósi–Penrose) step is placed in the circuit language in [mediator-axioms.md §4a](mediator-axioms.md#4a-where-the-trillonavascués-step-sits-in-the-circuit-pass-of-3-december-2026-follow-up). The feedback (classical Φ, local back-reaction) is a legitimate M-C step. The correlated-kernel monitoring is not: its record-resolved Kraus is entangling iff the A–B cross-kernel is nonzero (N1, symbolic). Any circuit must therefore break I and M-C, with Tilloy–Diósi's entangled detectors as part of G, or break M, with the monitoring as one joint A–B instrument. A discrete model (N2–N5) reproduces the audit's pattern: entangled with feedback, separable without it, separable with classical probes, separable once I is restored. This is TN's own diagnosis ("instruments ... assumed correlated") in this vocabulary. No novelty.
+
+*Second follow-up, same day:* the placement survives continuous time in a two-qubit Wiseman–Milburn feedback model ([mediator-axioms.md §4b](mediator-axioms.md#4b-the-same-split-in-continuous-time-pass-of-3-december-2026-second-follow-up), checks W1–W5, exact). With a joint record of Z_A+Z_B plus feedback, A and B entangle for every nonzero feedback strength (the t⁴ coefficient is negative, symbolically). With local records plus cross feedback, the Kafri–Taylor–Milburn structure, they never entangle (closed form at the boundary point; Trotter argument plus KTM in general). Known physics: Thomsen–Mancini–Wiseman 2002 feedback spin squeezing; KTM 2014. The general continuum limit stays open.
+Further refinement (W6–W7, exact): correlated records are necessary but not sufficient. When both records read the summed mass but each steers only one side, the model never entangles (closed form, all t). Entanglement needs a joint record fed back to *both* masses, which is the DP structure. Related: Ganardi et al., PRX Quantum 5, 010318 (2024), quantify "non-decomposability" of mediated interactions; read at abstract level only.
+
 ## 8. Scope limits on what was verified this revision
 
 - **Foliation result**: two regions, one event, probes one per site. The
   split into local parts is CM-1's sequential realization — the L-compliant
   one, but *a* decomposition. It tests order-of-parts invariance as a
   **proxy** for foliation invariance; no Lorentz transformation appears
-  anywhere in it. **Not a covariance proof.**
+  anywhere in it. **Not a covariance proof.** *Prior-art risk (tracker pass 11):*
+  order-independence of local instruments at different sites is the standard
+  commutation of local operations, and it is reproduced in a timeless
+  (Page–Wootters) setting by Giovannetti, Lloyd & Maccone, PRD 92, 045033
+  (2015). Cite these before presenting the result as the repo's own. Check
+  in [copy-and-freeze.md](copy-and-freeze.md), side check.
 - **Adversarial test of the witness**: shows the checks detect broken
   physics. It does not re-derive the theorem and cannot tell you the
   axioms are the right axioms.

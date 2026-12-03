@@ -60,6 +60,11 @@ EXACT = [
      "Item 9: C4/E4 exact validation",
      "PROVED (symbolic) + EXACT (rational)",
      "closed form proved symbolically vs direct Kraus path; branch enumerator == closed form on exact grids incl. q=0,1; S3 blind-spot sabotage exhibited"),
+    ("mediator_axioms_exact.py",
+     "Mediator G with selection events (mediator-axioms.md)",
+     "PROVED (symbolic) + WITNESS (controls fire)",
+     "rank-1 records interleaved -> separable; block records, late records, "
+     "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
 ]
 
 STILL_FLOAT = [

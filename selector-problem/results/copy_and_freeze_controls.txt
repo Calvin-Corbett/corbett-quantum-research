@@ -1,0 +1,10 @@
+trial | C1 |Bell-read| | read vs unread (R2 broken) | C2 copy-and-freeze |Bell-read|
+  0   | 0.0291      | 0.0755                     | 5.2e-05
+  1   | 0.0459      | 0.1342                     | 4.2e-05
+  2   | 0.0401      | 0.0390                     | 3.6e-05
+  3   | 0.0480      | 0.1484                     | 8.2e-05
+  4   | 0.0568      | 0.4185                     | 7.0e-05
+  5   | 0.0977      | 0.1255                     | 8.5e-05
+dt=4e-04: frozen-model max|Bell-quantum|=8.73e-05
+dt=2e-04: frozen-model max|Bell-quantum|=4.36e-05
+dt=1e-04: frozen-model max|Bell-quantum|=2.18e-05

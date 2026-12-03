@@ -94,6 +94,8 @@ Continues the numbering of [the September catalog](../2026-09-catalog/CALVIN_IDE
 
 **Status:** Adopted as a standing rule ([CLAUDE.md](../../CLAUDE.md); the same rule appears in [AI_README.md](../../AI_README.md)). Applied here: e24 turned out to overlap Hamma, Markopoulou et al. (2009), so it was not extended; a literature search ([LITERATURE_OPEN.md](LITERATURE_OPEN.md)) chose the next question, Q5, which was run as e25. A worked example of checking instead of re-deriving: PR #5's h = 0 dilution formula (I40) was tested against full simulation (`code/check_dilution_h0.py`). It matches exactly (0.2851 ring, 0.0549 degree-4) on graphs without triangles, and misses by about 6% on the 3×4 torus, whose short direction wraps into triangles that the formula assumes away.
 
+*(I44–I71, the gravity ideas of the evening of 2 December 2026, are in [research/2026-12-gravity-ideas/CALVIN_IDEAS.md](../2026-12-gravity-ideas/CALVIN_IDEAS.md).)*
+
 ## Attribution boundary
 
 Calvin supplied the questions, the push toward determinism, the light-speed idea and the instruction to iterate. The assistant supplied the pilot-wave and network equations, the specific feedback rules, the code and the readings of the results. Every physics ingredient is published work (see README).

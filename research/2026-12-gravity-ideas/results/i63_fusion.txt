@@ -1,0 +1,14 @@
+=== Sun's core vs reactors (representative values) ===
+system                             T (keV)   n (m^-3)  tau_E (s)  nT tau (keV s m^-3)  pressure (Pa)
+Sun core                              1.35   1.45e+32   3.16e+14             6.18e+46       3.14e+16
+tokamak (JET/ITER class)             12.93   1.00e+20   3.00e+00             3.88e+21       4.14e+05
+laser ICF hot spot (NIF class)        5.17   1.00e+31   1.00e-10             5.17e+21       1.66e+16
+Lawson ignition (D-T): n T tau_E >~ 3e21 keV s m^-3. The Sun's 'confinement time' is the photon-diffusion /
+Kelvin-Helmholtz scale (~1e7 yr), so it clears any Lawson-type bound by a huge margin while its fusion
+power density is tiny (~276 W/m^3 at the centre, standard solar model).
+
+=== Where G enters: virial temperature ===
+G M_sun mu m_p / (k R_sun) = 1.43e+07 K  (order-of-magnitude core temperature; SSM central T = 1.57e7 K)
+G M^2 / R^4 = 1.13e+15 Pa  (pressure scale; SSM central pressure ~2.3e16 Pa)
+The ratio of reactor confinement pressure to stellar pressure only re-expresses these virial relations;
+you can back out G from a star's (M, R, T), but the reactor contributes nothing to that.

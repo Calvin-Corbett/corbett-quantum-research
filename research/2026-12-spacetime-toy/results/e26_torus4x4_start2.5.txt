@@ -1,0 +1,14 @@
+torus4x4 h=0.5 tau=1.0 k=4.0: symmetric fixed point, residual 9.0e-11 after 121 iters (131s)
+  pair class (dr,dc)=(0, 1): J = 0.57333  (32 pairs)
+  pair class (dr,dc)=(0, 2): J = 0.43872  (16 pairs)
+  pair class (dr,dc)=(1, 1): J = 0.43872  (32 pairs)
+  pair class (dr,dc)=(1, 2): J = 0.35588  (32 pairs)
+  pair class (dr,dc)=(2, 2): J = 0.29812  (8 pairs)
+  unsymmetrized map residual at this point: 7.3e-11
+  Jacobian 120x120 computed (265s)
+  damped-map |eigenvalues| top 6: [1.9505 1.9505 1.9505 1.5302 1.5302 1.5302]
+  DF eigenvalues (real part) top 6: [4.1683 4.1683 4.1683 2.7673 2.7673 2.7673]
+  UNSTABLE modes: 27 of 120   (DF eigenvalue > 1 <=> mode grows)
+  leading mode on nearest-neighbour links: [((0, 1), -0.449), ((0, 3), -0.749), ((0, 4), 0.198), ((0, 12), 1.0), ((1, 2), -0.749), ((1, 5), 0.198), ((1, 13), 1.0), ((2, 3), -0.449), ((2, 6), 0.198), ((2, 14), 1.0), ((3, 7), 0.198), ((3, 15), 1.0), ((4, 5), -0.449), ((4, 7), -0.749), ((4, 8), 1.0), ((5, 6), -0.749), ((5, 9), 1.0), ((6, 7), -0.449), ((6, 10), 1.0), ((7, 11), 1.0), ((8, 9), -0.449), ((8, 11), -0.749), ((8, 12), 0.198), ((9, 10), -0.749), ((9, 13), 0.198), ((10, 11), -0.449), ((10, 14), 0.198), ((11, 15), 0.198), ((12, 13), -0.449), ((12, 15), -0.749), ((13, 14), -0.749), ((14, 15), -0.449)]
+  leading mode largest weight off the links: 0.725
+  mode mean on row-direction links -0.599, column-direction links +0.599

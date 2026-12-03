@@ -1,0 +1,24 @@
+M1   PASS  no G events: det(rho_AB^TB) = -1/16  (< 0, entangled)
+M2   PASS  rank-1 records interleaved: det = 0  (>= 0, separable)
+M3   PASS  det(p) = -(2*p - 1)**4/16 ; negative exactly on Interval.Ropen(0, 1/2)
+M4   PASS  record only after S3: det = -1/16  (< 0, entangled)
+M5a  PASS  block records perfectly readable (orthogonal branch supports)
+M5b  PASS  reader is non-disturbing on every post-event state (symbolic, with ancilla)
+M5c  PASS  R1+R2 block records interleaved: det = -1/16  (< 0, ENTANGLED)
+M6   PASS  G classical throughout; AB det 0 -> -1/16  (separable -> entangled)
+M7   PASS  direct CZ(A,B), G classical: det = -1/16  (< 0, entangled)
+M8   PASS  rank-1 reader non-disturbing on post-event states; disturbs coherence (control fires); Choi(id) rank = 1
+N1   PASS  det f(a,b) / (f01 f10) = -1 + exp(-c/2) : entangling Kraus iff cross-kernel c != 0 (control c=0 gives product)
+N2   PASS  entangled probes + feedback: det = -1/16 (entangled; M and P hold, I fails: G carries probe entanglement between the A and B steps)
+N3   PASS  same records, no feedback: det = 0 (separable on average, as the catalog audit 3.1 proves for monitoring-only DP)
+N4   PASS  classically correlated probes + feedback: det = 0 (separable: the quantum probe correlation is the resource)
+N5   PASS  entangled probes, complete G record after the A step (I restored) + feedback: det = 0 (separable, Theorem M)
+W1   PASS  joint record + feedback: det = -8*g**2*k*(g**4 + 4*g**2*k + k**2) t^4 + O(t^5) (< 0 for every g, k > 0; control g = 0 -> 0)
+W2   PASS  local records + cross feedback: det = (g**2 - k)**2*(g**4 + 6*g**2*k + k**2) t^4 + O(t^5) (>= 0; zero only at g^2 = k, settled in W4)
+W4   PASS  local, g^2 = k: det = (cosh 8t - cos 8t)(cosh 8t + cos 8t - 2) e^{-16t}/64 >= 0 for all t (cosh+cos = 2 sum tau^{4n}/(4n)!): never entangles
+W3   PASS  joint, g^2 = k: det = -e^{-8t} sin^2(4t) [1 + e^{-16t} - 2 e^{-8t} cos^2(4t)]/32, bracket = (1-e^{-8t})^2 + 2 e^{-8t} sin^2(4t) > 0: entangled for all t > 0 except t = n pi/4
+W5   PASS  control: each closed form fails against the other model's det (the identity tests in W3/W4 can fail)
+W6   PASS  cross-talk family (k=1): det = (epsilon**2 + g**2 - 1)**2*(epsilon**4 + 2*epsilon**2*g**2 + 6*epsilon**2 + g**4 + 6*g**2 + 1) t^4 + O(t^5) >= 0 for every eps, g
+W7   PASS  eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2][2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, never entangles (control: differs from the joint closed form W3)
+
+mediator_axioms_exact: ALL PASS (22 checks)

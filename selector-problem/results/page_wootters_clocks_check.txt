@@ -1,0 +1,29 @@
+PART 1  Global clock. Qubits: A, B, record M_A, record M_B. Random entangled A,B;
+        random local measurement bases; selection = basis change + CNOT into the record.
+  200 random trials: max difference in record statistics across orders = 6.11e-16
+  history-state constraint residual (max) = 5.61e-16
+  RESULT: order of local selection ticks is unobservable. KNOWN (Giovannetti-Lloyd-Maccone 2015).
+
+PART 2  Local clocks only: history state sum_{tA,tB} |tA>|tB> U_A(tA) U_B(tB) psi0.
+        Consistency needs every path through the (tA,tB) grid to give the same state.
+  (a) local events, 100 trials, all interleavings: max path spread = 3.51e-16  -> consistent
+  (b) CHSH from local-clock selection events, 12 optimized restarts (2 qubits/side):
+      best found = 2.828427   Tsirelson 2*sqrt(2) = 2.828427   PR box = 4
+  (c) CONTROL: two 'local' events that both touch qubit B: path spread = 0.666  (must be > 0)
+
+PART 3  Claim 2 witness: BGNP E_wedge = PR-box channel. Qubits: x(A), a(A), y(B), b(B).
+        Correlation table built with an entangled Phi+ on (a,b) and one Toffoli(x,y -> b); the channel itself is checked in (d).
+  (a) operator Schmidt rank of Toffoli across the A|B cut = 2  (1 would mean a product of local ops)
+  (b) CHSH of E_wedge on one global tick = 4.000000
+      no-signaling: A's marginal vs B's input max diff = 0.0e+00; B's vs A's input = 0.0e+00
+  (c) CONTROL: signaling gate (copy x into b): B's marginal shifts by 1.0  (must be > 0)
+  (d) Channel check vs pr_event_witness.py E_wedge (Choi matrices, all inputs):
+      dephased inputs/outputs + classical shared bit: max |Choi diff| = 1.1e-16  (identical)
+      original coherent circuit (Phi+ shared, no dephasing): max |Choi diff| = 0.500  (NOT E_wedge;
+      same Z-basis correlation table, different channel - parts (b),(c) certify only the table)
+
+SUMMARY
+  Local selection events: order-free under a global clock, and consistent with local clocks only.
+  Local-clock-only universe: CHSH capped at Tsirelson (numerical search agrees).
+  Claim 2 witness: needs one tick shared by both parties (Schmidt rank 2, CHSH 4); E_wedge itself needs dephasing, see (d).
+  => With no global time and only local clocks, the Claim 2 event cannot happen.
