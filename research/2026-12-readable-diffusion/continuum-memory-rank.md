@@ -1681,3 +1681,27 @@ $$
 for the antisymmetric signed flows $J_{ji}$ of the chain, with zero diagonal. The Hamiltonian is Hermitian, drives the real vector $\psi$ by the balance equation, and has exactly the stated minimal rates. The full-support populations remain positive on any bounded horizon.
 
 These are conditions on projection of an existing configuration process. They do not assert that reading a coarse quantum pointer performs that mathematical projection without changing the experiment. For the continuum selector, a proposed change of record granularity must account for both retained probability flux and retained predictive history before the coarse record can be identified with a minimal jump law.
+
+## 94. An exact criterion and error bound for coarse Bell path laws
+
+Use the partition and directed fluxes $A_{BC}$ of Section 93. Write $p_B(t)$ for the common coarse occupation and $r_{iC}(t)=\sum_{j\in C}q_{ij}(t)$ for a fine state's total rate into the other block. Distinguish the projected path law $P$ from the block-minimal law $Q$, assumed to exist and be equivariant as in Section 84. Assume both paths are nonexplosive with integrable coarse flux. Set the two time-dependent rate averages on $\{p_B>0\}$ to
+$$
+\bar r_{BC}=\frac{A_{BC}}{p_B},\qquad
+q^*_{BC}=\frac{[A_{BC}-A_{CB}]_+}{p_B}.
+$$
+Set them to zero at zero occupation. Let $\lambda_{BC}(t,\mathcal H_{t-})$ be the predictable conditional intensity of the projected path given its own coarse history, while it is in $B$. This is the conditional average of $r_{iC}$ given that history, rather than merely its average given the present block.
+
+There is a path-TV bound that separates the two errors:
+$$
+\operatorname{TV}(P,Q)
+\le\sum_{B\ne C}\int_0^T
+\left[
+\min(A_{BC},A_{CB})
++\mathbb E_P\!\left(\mathbf1_{\{B_{t-}=B\}}|\lambda_{BC}(t,\mathcal H_{t-})-\bar r_{BC}(t)|\right)
+\right]dt .
+$$
+To prove it, start both paths in the same initial block and use shared Poisson marks for each directed pair. The projected path can be realized on its own history filtration with the indicated conditional intensities; the comparison needs the usual well-defined conditional holding-time construction for these rates. Before the first mismatch the two histories agree. The mismatch hazard is therefore bounded by the expected absolute difference of their rates along the projected history. Insert $\bar r_{BC}$ in that difference. The contribution from $\bar r_{BC}-q^*_{BC}$ is the canceled flux, since multiplying by the occupation gives $A_{BC}-[A_{BC}-A_{CB}]_+$. Conditional Jensen also bounds the history term by the directly testable microscopic heterogeneity $\sum_{i\in B}p_i|r_{iC}-\bar r_{BC}|$. Taking counts of both directed pairs in the displayed bound reflects that cancellation removes traffic in both directions.
+
+For equality of the two path laws, cancellation must vanish almost everywhere because the expected directed jump-count measures then agree. In addition $\lambda_{BC}=\bar r_{BC}$ must hold on occupied blocks almost everywhere in the projected path law, by uniqueness of the predictable jump compensator of the common law. These conditions are sufficient by the bound. This is a weaker requirement than equality of all the microscopic outgoing rates: only the average given each actually observed history has to be the same as the current-block average.
+
+There is a quantitative converse for the canceled-flux term when crossing counts have bounded second moments. For one ordered pair let $F=\int_0^T\min(A_{BC},A_{CB})\,dt$ and suppose the expected square of the number of $B\to C$ crossings is at most $K$ under each law. In a maximal path coupling these counts agree whenever the paths agree. Cauchy–Schwarz therefore gives $F\le2\sqrt{K\operatorname{TV}(P,Q)}$. Thus a positive canceled flux bounded away from zero prevents coarse path convergence when those count moments stay bounded, even if the occupation laws match exactly. These comparisons concern pure projection of an existing configuration process without additional quantum probes of the fine state.
