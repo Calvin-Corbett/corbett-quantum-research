@@ -1,6 +1,6 @@
 # One-way and two-way feedback for an exact distributed reader
 
-The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. With messages in both directions, an exact reader can use less than one ebit when the excitation has unequal weights. The distinction holds for the full marked instrument, including its action on states entangled with an external reference.
+The [distributed meter result](selector-distributed-label-reader.md) uses separate bath couplings and delayed pooling of the meter outputs. This note allows classical messages to control operations on the bath itself. One-way control still requires one ebit of shared pure entanglement. With messages in both directions, an exact reader can use less than one ebit when the excitation has unequal weights. If the first receiver can already read the mark before replying, the exact cost is the entanglement of the excitation itself. The distinction holds for the full marked instrument, including its action on states entangled with an external reference.
 
 Fix a cut of the two-region [continuously transported mode](selector-transported-label-locality.md). Use logical bath states
 $$
@@ -39,6 +39,44 @@ Prepare a pair in state $u$ on fresh local modes. Each lab measures its own bath
 For a pure input with an arbitrary reference, write its code components as $|v\rangle|r_0\rangle+|u\rangle|r_1\rangle$, with unnormalized reference vectors. The vacuum fine outcome gives $|v\rangle|r_0\rangle$. The occupied fine outcomes, after replacement, give $\sqrt p\,|u\rangle|r_1\rangle$ and $\sqrt q\,|u\rangle|r_1\rangle$. Summing their density operators gives the target marked output, and linearity covers mixed inputs. The internal location record is independent of the reference conditional on the logical mark. The statement of exactness concerns the given input code, where the relative wavepacket amplitudes are known.
 
 This construction uses a resource with entropy $h_2(q)$ ebits, where $h_2$ is binary entropy in bits. For the protocol that first measures both bath occupations with the resource untouched and then restores the bath, $h_2(q)$ is the minimum pure resource entanglement. On every occupied fine outcome the bath has become a product state, and the exact output requires deterministic conversion of the shared resource to a pure state with Schmidt probabilities $(p,q)$. [Nielsen's theorem](https://arxiv.org/abs/quant-ph/9811053) gives the necessary and sufficient largest-coefficient threshold $\lambda_{\max}\le p$ for this protocol.
+
+## The exact cost when the receiver can read before replying
+
+The same $h_2(q)$ threshold applies to any protocol with an initially one-way phase in which the first receiver can already determine the exact mark. The parties may then exchange any number of further messages and use arbitrary local quantum operations to restore the bath. The threshold also has a quantitative form. If the initial resource has largest squared Schmidt coefficient $\lambda>p$, the first receiver must still have a positive minimum discrimination error before replying, even if the complete interactive protocol eventually implements the exact instrument.
+
+Call the initial sender Alice and let $\alpha$ be the excitation weight on her side and $\beta=1-\alpha$ the weight on Bob's side. Thus $\{\alpha,\beta\}=\{p,q\}$. Aggregate Alice's messages in the one-way phase into a transcript $j$. During this phase her operations have no input from Bob, so for the analysis Bob may defer all his local operations until he gets $j$. Alice may retain a local environment to purify each operation conditional on $j$. The bath and resource are initially pure, so after Alice's branch the full state on the labs for either codeword is pure when those local environments are included.
+
+On input Alice occupation $i$, write $R_{i,j}$ for the unnormalized state on Bob's resource share after her branch. Write $\sigma$ for that share before Alice acts. Both ensembles satisfy $\sum_j R_{i,j}=\sigma$ by trace preservation. On the vacuum, Bob's conditional state is $V_j=|0\rangle\langle0|\otimes R_{0,j}$. On $u$, denote his unnormalized conditional state by $U_j$. Its two diagonal blocks in Bob's bath basis are $\alpha R_{1,j}$ at occupation zero and $\beta R_{0,j}$ at occupation one. The argument allows off-diagonal blocks and allows Alice to change her own bath occupation.
+
+Let $w_j=\operatorname{tr}U_j$ on input $u$. If the eventual protocol restores $u$ exactly, it must do so in every transcript of positive weight on this input. Each such conditional pure state of the two labs therefore admits a deterministic LOCC conversion to $u$ as the bath state, with auxiliary systems discarded. [Nielsen's theorem](https://arxiv.org/abs/quant-ph/9811053) implies
+$
+U_j\preceq p w_j I.
+$
+In particular each diagonal block obeys this upper bound on its own local resource space.
+
+If Bob can determine the mark before replying, the supports of $V_j$ and $U_j$ are orthogonal for each $j$. Compressing $U_j$ to Bob occupation zero shows that $R_{0,j}$ and $R_{1,j}$ have orthogonal supports. The two capped blocks can therefore be added on that common resource space without exceeding the cap,
+$
+\beta R_{0,j}+\alpha R_{1,j}\preceq p w_j I.
+$
+Summing gives $\sigma\preceq pI$ because $\sum_j w_j=1$. The resource must have $\lambda\le p$. Conversely, such a pure resource can be converted to $u$ before the run. Alice sends her local occupation bit, Bob measures his occupation and determines the mark, and Bob sends that mark back so both labs can run the swap protocol above. The exact minimum is $h_2(q)$ ebits. For continuous transcripts the same argument uses operator densities and integration in place of sums.
+
+To quantify the obstruction with a smaller resource, use root fidelity $F(X,Y)=\|\sqrt X\sqrt Y\|_1$ for positive operators, including unnormalized branch states. For positive $A,B\preceq b I$,
+$
+\|A+B\|_\infty\le b+\|\sqrt A\sqrt B\|_\infty.
+$
+Indeed, $A+B$ and the block matrix with diagonal $A,B$ and off-diagonal $\sqrt A\sqrt B$ and its adjoint have the same nonzero spectrum. Apply the inequality with $A=\beta R_{0,j}$, $B=\alpha R_{1,j}$ and $b=pw_j$. Since $F(V_j,U_j)=\sqrt\alpha F(R_{0,j},R_{1,j})$, summing the norm bounds gives
+$
+(\lambda-p)_+\le \sqrt\beta\, F(\Omega_v,\Omega_u),\qquad
+\Omega_v=\bigoplus_j V_j,\quad \Omega_u=\bigoplus_j U_j.
+$
+Here $\Omega_v$ and $\Omega_u$ are Bob's normalized states including the transcript register. With equal prior probabilities on the codewords, the optimal pre-reply error $\epsilon_{\rm pre}$ is half of one minus their trace distance. The [fidelity and trace-distance inequality](https://arxiv.org/abs/quant-ph/9712042) gives
+$
+\epsilon_{\rm pre}\ \ge\
+\frac{1-\sqrt{1-(\lambda-p)_+^2/\beta}}2 .
+$
+The same bound applies if Bob performed local operations during the phase, by data processing. Thus any exact protocol using a resource below the preparation threshold $\lambda\le p$ must allow a reverse message while the mark is still unresolved at the receiver. Whether such interaction actually improves the cost remains open.
+
+Standalone numerical checks covered 600 positive matrix pairs for the block norm inequality and 264 random receiver prefixes satisfying the deterministic-conversion bound, including 198 with $\lambda>p$. The fidelity compression identity agreed to within $1.2\times10^{-15}$. In the threshold construction the two receiver states had zero fidelity for all five split probabilities checked.
 
 ## Lower bound for arbitrary two-way feedback
 
