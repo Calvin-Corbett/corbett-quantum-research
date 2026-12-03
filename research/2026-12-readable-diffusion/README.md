@@ -58,4 +58,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [A local Weyl record instrument](weyl-record-instrument.md) applies the spacelike ordering and adapted reader tests to two regions of a common scalar field.
 
+[Field-only readability](field-only-readability.md) gives a faithfulness obstruction to exact recovery of an unrecorded Gaussian selection and a sharp-read control.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
