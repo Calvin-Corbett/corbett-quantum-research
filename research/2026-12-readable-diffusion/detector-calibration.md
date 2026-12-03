@@ -32,6 +32,30 @@ A commutator and each anticommutator contribute zero to this trace. Each residua
 
 If the residual vanishes for all pure states, every putative residual Kraus operator maps every ray to itself. Such an operator is scalar, by applying it to basis vectors and their superpositions. In exact data it suffices to test an orthonormal basis and the $d-1$ normalized superpositions of its first vector with each other basis vector. The basis tests force every residual Kraus operator to be diagonal in that basis, and the superpositions force all diagonal entries to agree. Therefore the model permits no additional **state-disturbing** hidden Lindblad jump when the reconstructed channels exhaust the measured dissipative flow. A blind identity jump remains possible at any rate because its jump and compensator cancel identically. This is a distinction between excluding hidden disturbances in a calibrated Markov model and proving that all events, including dynamically silent events, are enumerated. Informational incompleteness, unknown upstream effects of the calibration, and unmodeled memory are outside the inference.
 
-## 3. Prior work and relation to the selector
+## 3. A finite-precision bound on hidden dissipative dynamics
+
+Use the same finite-dimensional Markov model and let $\bar\ell$ be residual population leakage averaged over Haar pure states, or over an exact projective 2-design. Write each residual Kraus operator as $L_j=c_j I+A_j$ with $c_j=\operatorname{tr}L_j/d$ and $\operatorname{tr}A_j=0$. The scalar parts drop out of the pure-state leakage. The first and second Haar moments, $\mathbb E P=I/d$ and $\mathbb E(P\otimes P)=(I+F)/(d(d+1))$ for the swap $F$, give
+
+$
+\bar\ell=\sum_j\frac{\operatorname{tr}(A_j^\dagger A_j)}{d+1}.
+$
+
+This is the state-averaged short-time fidelity-loss identity applied to the residual generator. In particular, subtraction removes the known dissipators before the average is interpreted. A residual Hamiltonian contributes zero and cannot be estimated by this measurement.
+
+The scalar shift in a Lindblad operator changes the dissipator only by a Hamiltonian term. Absorb those terms into an effective Hamiltonian and write the residual dissipative generator as $\mathcal R_{\rm diss}=\sum_j\mathcal G_{A_j(\cdot)A_j^\dagger}$. The trace-norm inequality for left and right multiplication holds also after tensoring with an identity. It bounds the CP sum and its two compensator terms by $2\|\sum_j A_j^\dagger A_j\|_\infty$ in diamond norm. For the CP part this uses the usual diamond norm identity for a CP map. Since the operator norm of the positive sum is bounded by its trace,
+
+$
+\|\mathcal R_{\rm diss}\|_\diamond\le 2(d+1)\bar\ell.
+$
+
+If calibration and statistical error give a defensible upper bound $U$ on $\bar\ell$, compare the full generator with the one retaining the recovered dissipators and the **same effective Hamiltonian** but dropping the residual dissipators. The integral identity for the difference of semigroups and contractivity of CPTP propagators give a diamond distance at time $T$ bounded by $\min\{2,2(d+1)UT\}$. This controls the residual dissipative effect even on an input entangled with a reference. It does not bound the unknown Hamiltonian, the rate of scalar jumps, or the physical identity of the channels.
+
+**Finite time-step control.** For a total generator with a validated bound $B\ge\|\mathcal L\|_\diamond$, estimate its mean leakage from the average of $1-\operatorname{tr}[P e^{h\mathcal L}(P)]$, divided by $h$. The integral remainder $e^{h\mathcal L}-I-h\mathcal L$ has diamond norm at most $h^2 B^2/2$ by integrating CPTP propagators against $\mathcal L^2$. The slope bias is therefore at most $h B^2/2$. Add this allowance, a statistical upper error on the measured slope, and the uncertainty from subtracting recovered dissipators when forming $U$. This is an error budget, not an experimental estimate.
+
+**Dimension control.** A single blind channel $L=\sqrt\gamma\,|1\rangle\langle1|$ has $\bar\ell=\gamma(d-1)/(d(d+1))$. On $(|1\rangle+|2\rangle)/\sqrt2$ its generator output has trace norm $\gamma/2$. Thus an average can hide a fixed disturbance on a two-dimensional sector as $d$ grows. A general worst-case bound in terms of the average alone must allow dimension dependence. The opposite control $L=c I$ has $\bar\ell=0$ and zero dissipative effect at every $c$, while the rate of the associated blind events is unrestricted.
+
+The average fidelity identity is established. See [Pedersen, Møller and Mølmer](https://arxiv.org/abs/quant-ph/0701138) and [Abad et al. on Lindblad contributions to average gate fidelity](https://doi.org/10.22331/q-2025-04-03-1684). The application here uses the residual after calibration to bound the operational effect of unseen dissipative dynamics.
+
+## 4. Prior work and relation to the selector
 
 [Amini, Pellegrini and Rouchon](https://arxiv.org/abs/1312.0418) model continuous-time filtering with imperfect observation. [Rudinger et al.](https://arxiv.org/abs/2103.03008) use instrument tomography to characterize both quantum output and classical outcome. [Maciejewski, Zimborás and Oszmaniec](https://arxiv.org/abs/1907.08518) discuss the inversion of known classical readout noise. The linear recovery above uses that established logic on outcome-resolved rate maps. The residual population-flow check supplies the additional selector test. It isolates which claim can be constrained by calibration and which still requires a physical premise about the semantics of selection and the availability of the record.
