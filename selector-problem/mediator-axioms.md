@@ -336,6 +336,35 @@ A one-search check (OpenAlex, 2024–) did not turn up a paper that connects DP 
 induced entanglement to feedback spin squeezing explicitly. That connection is noted here, not
 claimed, and a fuller search has not been done.
 
+**Record correlation is necessary but not sufficient (W6–W7).** Two channels:
+c₁ = √k (Z_A + ε Z_B), fed back as F₁ = g Z_B, and c₂ = √k (Z_B + ε Z_A), fed back as
+F₂ = g Z_A. At ε = 0 this is the local model. At ε = 1 *both* records read the summed mass, but
+each record still steers only one side.
+
+- W6 (symbolic in ε and g, k = 1): det = (ε² + g² − 1)²(ε⁴ + 2ε²g² + 6ε² + g⁴ + 6g² + 1) t⁴ + O(t⁵),
+  which is ≥ 0 for every ε.
+- W7 (ε = g = k = 1, all t, closed form): det = e^{−24t}[2cosh 12t − 2cosh 8t + 2cos 8t − 2]
+  [2cosh 12t + 2cosh 8t − 2cos 8t − 2]/256. The second bracket is ≥ 0 because cos ≤ 1. The
+  first has all Taylor coefficients positive: the t^{2n} coefficient is 12^{2n} − 2·8^{2n} for
+  odd n and 12^{2n} for even n, checked for n ≤ 6 and true in general since (3/2)² > 2. So
+  det > 0 for all t > 0, and this model **never entangles**.
+
+Records that are correlated with both masses are therefore *necessary*: with local records, each
+Trotter step obeys Theorem M. They are not *sufficient*. In this family, entanglement needs one
+joint record that steers **both** masses (W1/W3). That is the DP structure: the field Φ_c sourced
+by the records acts on every mass. Section 4a's placement refines accordingly. The non-classical
+ingredient is a correlated record **and** its feedback to both sides. Neither alone is enough
+(N3: correlated records without feedback; W7: correlated records each fed back to one side).
+
+**Related, read at abstract level only.** Ganardi, Panwar, Pandit, Wołoncewicz & Paterek,
+PRX Quantum 5, 010318 (2024), derive inequalities whose violation certifies *non-decomposability*
+of interactions through a mediator, which they describe as an "open system generalisation of
+non-commuting unitaries". They also give a lower bound on its degree, including from A–B
+correlations alone. That is the quantitative form of the property TN describe as dynamics that
+"might not factor into a sequence of pair-wise interactions", and of what M here asks for as a
+circuit. The full text was blocked (APS 403) and no arXiv version was found, so whether their
+measure separates the joint and cross-talk models above is **not checked**.
+
 **Limits.** This is a two-qubit model with commuting diagonal operators and ideal detection
 efficiency. TN's continuum kernel and Gaussian wave packets are not modelled. The g² = k point is
 where the joint model's ZZ rate 2g√k equals its decoherence rate k + g² (AM–GM). That is the
@@ -343,7 +372,7 @@ analogue of the minimal-decoherence condition, which is why both closed forms we
 
 ## 5. Evidence
 
-`mediator_axioms_exact.py`: 20 checks (M1–M8, N1–N5, W1–W5), sympy, exact rational or symbolic. Separability is
+`mediator_axioms_exact.py`: 22 checks (M1–M8, N1–N5, W1–W7), sympy, exact rational or symbolic. Separability is
 certified by det ρ^{T_B} ≥ 0 for 2 × 2 systems (Augusiak, Demianowicz & Horodecki, PRA 77,
 030301(R) (2008)). The A–B marginal is 2 × 2 in every case, including M5, where G is a qutrit.
 Every claimed zero (M2, M3 at p = ½, M5b, M8) comes with a nonzero control from the same code

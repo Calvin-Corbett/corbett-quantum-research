@@ -63,6 +63,10 @@ the AB marginal is still 2x2, so the same certificate applies.
       symbolic in k, g; closed form at g^2=k); local records plus cross
       feedback (Kafri-Taylor-Milburn structure) never do (leading order
       symbolic; closed form at g^2=k). W5: the closed-form tests can fail.
+  W6-W7 record cross-talk: both records read the summed mass but each steers
+      one side only -> never entangles (t^4 coefficient >= 0 symbolically;
+      closed form > 0 for all t at eps=g=k=1). Correlated records are
+      necessary, not sufficient.
 """
 import sys
 import sympy as sp
@@ -357,7 +361,7 @@ def rho_series(lam, k, g, N=5):
 
 
 def lead(lam):
-    d = sp.expand(ptranspose_B(rho_series(lam, k_, g_), 2, 2).det())
+    d = sp.expand(ptranspose_B(rho_series(lam, k_, g_), 2, 2).det(method="berkowitz"))
     return [sp.factor(d.coeff(t_, n)) for n in range(5)]
 
 
@@ -407,6 +411,50 @@ check("W5", sp.simplify(sp.together(dJ - formL)) != 0
       and sp.simplify(sp.together(dL - formJ)) != 0,
       "control: each closed form fails against the other model's det "
       "(the identity tests in W3/W4 can fail)")
+
+# W6-W7  Record cross-talk is necessary but not sufficient.
+# Two channels: c1 = sqrt(k)(Z_A + eps Z_B) with feedback F1 = g Z_B, and
+# c2 = sqrt(k)(Z_B + eps Z_A) with F2 = g Z_A. eps = 0 is the local (KTM)
+# model; eps = 1 makes BOTH records read the summed "mass", but each record
+# still steers only one side.
+eps_ = sp.symbols("epsilon", real=True)
+
+
+def lam_xtalk(x, y, k, g, e=eps_):
+    a, b, a2, b2 = zz(x[0]), zz(x[1]), zz(y[0]), zz(y[1])
+    tot = 0
+    for (cx, cy, Fx, Fy) in [((a + e * b), (a2 + e * b2), b, b2),
+                             ((b + e * a), (b2 + e * a2), a, a2)]:
+        cx, cy, Fx, Fy = sp.sqrt(k) * cx, sp.sqrt(k) * cy, g * Fx, g * Fy
+        tot += -(cx - cy) ** 2 / 2 - (Fx - Fy) ** 2 / 2 \
+            - sp.I * (Fx * (cx + cy) - (cx + cy) * Fy)
+    return tot
+
+
+cx_ = lead(lambda x, y, k, g: lam_xtalk(x, y, 1, g))
+check("W6", cx_[:4] == [0, 0, 0, 0]
+      and sp.simplify(cx_[4] - (eps_ ** 2 + g_ ** 2 - 1) ** 2
+                      * (eps_ ** 4 + 2 * eps_ ** 2 * g_ ** 2 + 6 * eps_ ** 2
+                         + g_ ** 4 + 6 * g_ ** 2 + 1)) == 0,
+      "cross-talk family (k=1): det = %s t^4 + O(t^5) >= 0 for every eps, g" % cx_[4])
+dX = ptranspose_B(rho_XY(lambda x, y, k, g: lam_xtalk(x, y, 1, 1, 1)), 2, 2).det()
+cosh12 = (Xs ** 12 + Xs ** -12) / 2
+F1p = 2 * cosh12 - 2 * cosh8 + 2 * cos8 - 2
+F2p = 2 * cosh12 + 2 * cosh8 - 2 * cos8 - 2
+formX = Xs ** -24 * F1p * F2p / 256
+# Taylor coefficients of F1'/2 = cosh12t - cosh8t + cos8t - 1 are
+# 12^{2n} - 8^{2n} + (-1)^n 8^{2n} > 0 (n odd: 12^{2n} - 2*8^{2n} > 0).
+tt = sp.symbols("tt")
+ser = sp.series(sp.cosh(12 * tt) - sp.cosh(8 * tt) + sp.cos(8 * tt) - 1, tt, 0, 14).removeO()
+coef_ok = all(ser.coeff(tt, 2 * n) * sp.factorial(2 * n)
+              == 12 ** (2 * n) - 8 ** (2 * n) + (-1) ** n * 8 ** (2 * n)
+              and 12 ** (2 * n) - 8 ** (2 * n) + (-1) ** n * 8 ** (2 * n) > 0
+              for n in range(1, 7))
+check("W7", sp.simplify(sp.together(dX - formX)) == 0 and coef_ok
+      and sp.simplify(sp.together(dX - formJ)) != 0,
+      "eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2]"
+      "[2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, "
+      "never entangles (control: differs from the joint closed form W3)")
 
 print()
 allok = all(ok for _, ok in results)
