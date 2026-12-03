@@ -90,6 +90,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Fourier readout with an evolving bath](selector-fourier-moving-bath.md) extends the number pointer to concurrent bath motion and bounded smooth interactions. It proves global guidance through the pulse and recovers the number encoded at the earlier cut even if occupation changes during readout.
 
+[Number-changing dynamics during encoding](selector-number-changing-encoder.md) gives a conservation criterion for the fixed positive Fourier pulse and an exact transported coupling for a nonlinear two-mode bath.
+
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
 [Continuum instruments with coherent memory](continuum-memory-rank.md#16-a-common-limit-with-coherent-quantum-memory) gives sufficient temporal composition and tightness conditions. [The spatial locality test](continuum-memory-rank.md#23-which-locality-premise-survives-the-continuum-construction) separately identifies the common local factorization needed to retain Bell locality.
