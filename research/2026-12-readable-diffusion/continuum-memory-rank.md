@@ -1370,3 +1370,35 @@ After dividing by a common norm bound, each of the two maps on the right is a tr
 For initial support at total excitation at most $M$, all branches of the term with $m$ insertions and at most $k$ accepted jumps stay below $M+mb+k$. The corresponding contributions of any two higher cutoffs agree, both on the full waveform and in the exact accepted timestamp coordinates. First truncate the Hamiltonian expansion at a fixed order, then take the jump-count tail small for those finitely many orders, and finally choose the excitation cutoffs large enough for branch equality. Energy projection of the initial state, as in Section 77, extends the resulting Cauchy convergence uniformly to each mean-energy ball, including reference-entangled inputs. The limit is normalized and CP because it is a variation limit of the cutoff instruments; the signed series is only an estimate for that limit. The accepted marks remain exact and copyable.
 
 This argument permits excitation mixing between jumps through a bounded finite-band Hamiltonian. It does not cover an unbounded driving Hamiltonian or a diffusive probe with unbounded excitation-transfer terms. Those require control of stochastic, rather than bounded drift, insertions or a different cutoff estimate.
+
+## 79. Linear unbounded oscillator drives with readable jump records
+
+Extend Section 78 to the local Hamiltonian drive
+$$
+H_i(t)=f_i(t)a_i^\dagger+\overline{f_i(t)}a_i ,
+$$
+with bounded complex predictable coefficient $f_i$ chosen from the site's observed past. Keep the raising and lowering jumps of Section 77 and its bounded number-preserving diffusive probes. Compress the drives and jumps at finite oscillator cutoffs. The drive is unbounded as the cutoff increases, so the uniform bounded-Hamiltonian expansion of Section 78 cannot be used directly.
+
+Let $N=N_A+N_B$ and start with a finite second moment of $N+1$. All finite-cutoff models obey a common bound
+$$
+\sup_{t\le T}\mathbb E\operatorname{tr}[(N+1)^2\rho_t]
+\le C_T\operatorname{tr}[(N+1)^2\rho_0].
+$$
+For the drive contribution, the coefficients of the commutator of $(N+1)^2$ with a one-level shift are of size at most a constant times $(n+1)^{3/2}$, from the difference of neighboring squares times the ladder coefficient. Cauchy–Schwarz on adjacent number amplitudes bounds its quadratic form in absolute value by a constant times the second number moment. Upward jumps contribute at most a constant times $(n+1)^2$ because their intensity is linear and the change in the squared excitation is linear. Downward jumps contribute nonpositively, and the number-preserving probes do not change the moment in expectation. The estimates are uniform in the cutoff and predictable coefficients. Gronwall gives the stated bound.
+
+For a high cutoff $L$ compare its full instrument with the same cutoff model using only the low-level drive $P_M H P_M$, with $P_M$ the projection onto total excitation at most $M<L$. One may instead apply the corresponding local cutoff to each site's drive to retain an explicitly local comparison; the following estimate is unchanged after summing the two local tails. Write $\Delta H$ for the difference of the high and low compressed drives. Its nonzero matrix elements only connect adjacent levels near or above the lower cutoff. Accordingly
+$$
+\Delta H^2\ \le\ C(N+1)\mathbf1_{\{N\ge M\}}
+$$
+as a quadratic form, up to an immaterial one-level shift of the indicator convention. The estimate follows by bounding the squared norm of each one-level shift separately. For a positive state $\rho$ with an untouched reference,
+$$
+\|[\Delta H,\rho]\|_1
+\le 2\sqrt{\operatorname{tr}(\rho)\,\operatorname{tr}(\rho\,\Delta H^2)} .
+$$
+Insert this commutator once in the path-instrument comparison by variation of constants. Before the insertion use the true high-drive instrument; afterward use the low-drive continuation on the same public prefix, which is contractive. Integrating over the prefix and applying Cauchy–Schwarz and the uniform second-moment bound gives an output variation error of order
+$$
+C_T\sqrt{\operatorname{tr}[(N+1)^2\rho_0]/M}.
+$$
+The comparison retains full waveforms and exact accepted timestamps, since the drift insertion adds no reported event.
+
+For each fixed $M$, the low-level drive is bounded and finite-band, so Section 78 gives its cutoff limit. The uniform error above then proves a Cauchy limit for the full linear drive on inputs with bounded second moment, including reference extensions. For a class with only a common first-moment bound, project the initial state to a fixed finite number range, use the trace-norm compression estimate of Section 77, and then let that initial range grow. This gives uniform convergence on each first-moment energy ball without assuming a uniform second moment there. The limiting instrument retains the exact accepted marks and their passive reader. This extends the readable oscillator class to coherent linear driving, but keeps the diffusive probes number preserving.
