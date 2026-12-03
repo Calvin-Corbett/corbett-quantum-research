@@ -56,4 +56,6 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Spacelike order independence](spacelike-record-order.md) gives a continuous-time marked control and shows why testing outcome-resolved maps is stronger than testing averaged channels.
 
+[A local Weyl record instrument](weyl-record-instrument.md) applies the spacelike ordering and adapted reader tests to two regions of a common scalar field.
+
 Specify the quantum local-instrument premise in the selector's language for continuous interventions. In particular, determine what consistency across time refinements suffices for an adapted output algebra and a persistent local reader. Separately, test whether the existing locality axiom constrains that instrument or only the averaged channel.
