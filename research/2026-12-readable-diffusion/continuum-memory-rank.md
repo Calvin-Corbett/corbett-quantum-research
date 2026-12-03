@@ -74,3 +74,23 @@ A classical $m$-state register can be realized as an $m$-dimensional diagonal qu
 Write $M=\pi\sqrt T$ for the radius of the scaled endpoint's mixing support and $L=\log(1/\varepsilon)$. The intermediate regime in Theorem 3 of [Ma, Wu, and Yang](https://arxiv.org/html/2404.08913v2#S3.SS1) gives a stronger upper bound than midpoint quantization when $T$ is large and the requested tolerance is small. Their local moment matching construction bounds $\chi^2$ by $\exp(-c m^2/M^2)$ for $3\sqrt\kappa M\le m\le\kappa M^2$, with universal constants $\kappa,c>0$. By Cauchy–Schwarz, TV is at most $\tfrac12\sqrt{\chi^2}$. Taking $m=\lceil K M\sqrt{1+L}\rceil$ with a sufficiently large universal $K$ achieves waveform TV at most $\varepsilon$ whenever $1+L\le c_0 M^2$ for a sufficiently small universal $c_0>0$ and $M$ sufficiently large. This gives a classical register of dimension $O(\sqrt{T(1+L)})$ in that regime, since the common bridge preserves the endpoint TV bound. The large-$m$ regime of the same theorem can be used when $L$ is larger.
 
 The rank test also gives an accuracy-dependent quantum converse at each fixed $\ell>0$. Take $r=1+\lfloor\sqrt{\ell L/2}\rfloor$. If $D^2<r$, the argument in Section 3 gives waveform TV at least $e^{-(r-1)^2/\ell}/(2r)\ge \sqrt{\varepsilon}/(2r)$. This exceeds $\varepsilon$ whenever $2r\sqrt{\varepsilon}<1$, which holds for all sufficiently small $\varepsilon$ at fixed $\ell$. Thus $D\ge \sqrt r=\Omega_\ell(L^{1/4})$ as $\varepsilon\to0$. Combining this with Section 4 yields an explicit gap at fixed duration between the quantum lower bound $\Omega_T(L^{1/4})$ and the classical upper bound $O_T(L/\log L)$. The Gaussian-mixture approximation theorem applies on the construction side. The converse here allows general quantum memories and only uses the two-window cut.
+
+## 8. A stronger fixed-duration converse
+
+The Fourier frequencies in Section 3 can be kept below one, removing the frequency-dependent growth of the Gaussian damping exponent. Use $f_j(x)=e^{ijx/r}$ and $g_k(x)=e^{-ikx/r}$ for $0\le j,k<r$, with $r\ge2$. The new cut matrix is $AGA$ with $A_{jj}=\exp[-(j/r)^2/(2\ell)]$ and $G_{jk}=\mathbb{E}e^{i(j-k)Z/r}$. Its smallest eigenvalue is at least $e^{-1/\ell}\lambda_{\min}(G)$.
+
+To bound the Gram eigenvalue, let $P(w)$ be any polynomial of degree at most $r-1$ with coefficient vector of Euclidean norm one. Write $B^2=\mathbb{E}|P(e^{iZ/r})|^2$. Divide $[-\pi,\pi]$ into $r$ equal intervals and choose a point $z_s$ from the middle half of each interval with $|P(e^{iz_s/r})|\le\sqrt{2r}\,B$. Such a point exists since the middle half has probability $1/(2r)$. For $w_s=e^{iz_s/r}$, distinct points have angular separation at least $\pi/r^2$ and at most $\pi$, so their chord distance is at least $2/r^2$. The sum of absolute coefficients of each Lagrange basis polynomial
+$$
+\prod_{t\ne s}\frac{w-w_t}{w_s-w_t}
+$$
+is at most $r^{2(r-1)}$, by multiplying the bounds $1+|w_t|=2$ for its numerator factors. Interpolating and bounding coefficient Euclidean norm by coefficient absolute sum gives
+$$
+1\le r\sqrt{2r}\,B\,r^{2(r-1)}.
+$$
+Taking the infimum of $B^2$ yields $\lambda_{\min}(G)\ge \tfrac12 r^{-(4r-1)}$ (conjugating the coefficient vector leaves the set of trial vectors unchanged).
+
+If $D^2<r$, the rank-deficient comparison from Section 3 now gives waveform TV at least $e^{-1/\ell}/(4r^{4r})$. For fixed $\ell>0$ and sufficiently large $L=\log(1/\varepsilon)$, choose $r=\lfloor L/(8\log L)\rfloor$. Then $\ell^{-1}+\log 4+4r\log r<L$, so that this lower bound exceeds $\varepsilon$. Consequently
+$$
+D=\Omega_\ell\!\left(\sqrt{L/\log L}\right).
+$$
+For a purely classical register the cut rank is bounded by its number of states, so this same test requires $\Omega_\ell(L/\log L)$ states. This matches the classical construction in Section 4 in order at fixed duration. For quantum memory there is a square-root gap in dimension between the lower bound and the available classical construction.
