@@ -108,6 +108,8 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [The full marked instrument at ballistic scale](selector-ballistic-instrument.md) gives the sharp diamond-error limit and the fourth-power radius law for small error.
 
+[The outgoing-mode bound for long windows](selector-outgoing-mode-bound.md) makes the free lattice and spatial-continuum radius laws uniform in observation duration at subexponential control action.
+
 [The balanced-cut entanglement gap](selector-ppt-relaxation.md) gives the exact PPT cost and certifies a lower bound of $0.812608$ ebits for local protocols with any number of communication rounds.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
