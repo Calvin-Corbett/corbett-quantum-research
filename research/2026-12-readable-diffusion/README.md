@@ -96,7 +96,7 @@ For $0\le r\le 1/\sqrt2$ each local stream has variance rate $1$. Every setting 
 
 [Distributed readout of a transported label](selector-distributed-label-reader.md) identifies the shared entanglement needed for exact separate couplings with delayed meter pooling, and gives sharp coherence loss with a partially entangled pair.
 
-[Communication and the cost of exact readout](selector-distributed-feedback-cost.md) proves that one-way bath feedback still needs one ebit at a distributed cut, and bounds the smaller cost possible with two-way feedback after the record exchange.
+[Communication and the cost of exact readout](selector-distributed-feedback-cost.md) gives the exact one-way threshold and the leading entanglement cost across a cut with arbitrary two-way feedback.
 
 [A continuum memory-rank test](continuum-memory-rank.md) gives a readable record with no finite-dimensional realization across a cut unless another memory resource is supplied.
 
