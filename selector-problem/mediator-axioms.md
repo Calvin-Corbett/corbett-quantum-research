@@ -64,8 +64,8 @@ which named this as the single best next step. Checks:
      driven by both A and B. It is proved modulo the cited Zeno-limit theorem.
    - At finite rates, behaviour depends on the model: one model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
-     entanglement at γ = 0.379 and separability for all time at γ = 1 are both PROVED
-     (computer-assisted).
+     entanglement at γ = 0.379 and separability for all time at γ = 0.4 and γ = 1 are all
+     PROVED (computer-assisted).
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -624,8 +624,19 @@ t ≈ 0.753, where the margin vanishes. Rigour note: the series tails are evalua
 floating point, not interval arithmetic. They are about 10⁻³², more than 25 orders of magnitude
 below the margins they protect.
 
-So the threshold is now bracketed rigorously at two points: entangled at γ = 0.379, separable
-for all time at γ = 1. The location γ_c ≈ 0.380 and separability on (0.380, 1) remain
+**Also at γ = 2/5: PROVED.** The same script, run as
+`python mediator_threshold_upper.py 2/5 12 300` (window T = 12, series order 300, about 13
+minutes), certifies separability for all t > 0:
+- a degree-1200 exact determinant on (0, ½];
+- 3930 interval grid points on [½, 12];
+- √3·‖ρ(12) − ρ_∞‖_F ≤ 0.088 < 1/5 after that. The slowest decay rate is γ/2 = 0.2, and the
+  steady state is the same, with eigenvalues 2/9 and 1/3.
+
+Raw output: `research/2026-12-gravity-ideas/results/mediator_threshold_upper_gamma0.4.txt`.
+The run is too slow for the default suite, which certifies γ = 1 and runs the control.
+
+So the threshold is now bracketed rigorously: **entangled at γ = 0.379, separable for all time
+at γ = 0.4 and γ = 1**. The location γ_c ≈ 0.380 and separability on (0.380, 1) remain
 floating-point results.
 
 *Earlier attempt at the upper side, a dead end (kept for the record).* Z_A and Z_B are conserved, so ρ_AB = I/4 + E, and

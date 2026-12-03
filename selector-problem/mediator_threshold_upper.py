@@ -44,8 +44,8 @@ import sympy as sp
 
 T0 = time.time()
 GAM = F(sys.argv[1]) if len(sys.argv) > 1 else F(1)
-N = 120
-TMAX = F(5)
+N = int(sys.argv[3]) if len(sys.argv) > 3 else 120
+TMAX = F(sys.argv[2]) if len(sys.argv) > 2 else F(5)
 
 
 def add(a, b): return (a[0] + b[0], a[1] + b[1])
@@ -249,8 +249,8 @@ def is_pd_iv(P, c):
     return True
 
 
-TAU5 = tau(fr(TMAX))   # tau is increasing in t, so tau(t) <= tau(5) on the grid
-print('tau(5) =', mpmath.nstr(TAU5, 5))
+TAU5 = tau(fr(TMAX))   # tau is increasing in t, so tau(t) <= tau(T) on the grid
+print('tau(T) =', mpmath.nstr(TAU5, 5))
 t = fr(DELTA)
 pts = 0
 while t < fr(TMAX):
@@ -320,8 +320,8 @@ for key in keys:
         re_i, im_i = sp.Rational(sp.re(xi)), sp.Rational(sp.im(xi))
         dd = sub(s, (F(int(re_i.p), int(re_i.q)), F(int(im_i.p), int(im_i.q))))
         diff2 += dd[0] ** 2 + dd[1] ** 2
-dist = mpmath.sqrt(fr(diff2)) + tau(mpf(5))
+dist = mpmath.sqrt(fr(diff2)) + tau(fr(TMAX))
 lhs = mpmath.sqrt(3) * dist
-print("sqrt3 * (||S_N(5) - rho_inf||_F + tau(5)) = %s  vs m = 1/5" % mpmath.nstr(lhs, 6))
+print("sqrt3 * (||S_N(T) - rho_inf||_F + tau(T)) = %s  vs m = 1/5  (T = %s)" % (mpmath.nstr(lhs, 6), TMAX))
 assert lhs < mpf(1) / 5
-print("CERTIFIED: separable for all t > 0 at gamma = 1.  total %.1fs" % (time.time() - T0))
+print("CERTIFIED: separable for all t > 0 at gamma = %s.  total %.1fs" % (GAM, time.time() - T0))
