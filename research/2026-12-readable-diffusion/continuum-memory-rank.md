@@ -1658,3 +1658,26 @@ $$
 \varepsilon+2D(\sqrt{\delta}+\delta)\ \ge\ \frac b{1+q}.
 $$
 The constants $b,q$ depend on $T$ and $\gamma$, not on the mesh. In particular, making both the read error and the coarse instrument disturbance vanish is impossible even along finer meshes. This is a failure of exact R1/R2 compatibility for the **original hidden return assignment** and the specified quantum instrument. A redesigned dilation can supply different exact marks, and preserving only final emission probabilities would be a weaker requirement than the CP-instrument preservation used here.
+
+## 93. When coarse configuration labels preserve minimal Bell dynamics
+
+Group fine configurations into a partition of coarse blocks. For distinct blocks $B,C$, let
+$$
+A_{B C}(t)=\sum_{i\in B,\ j\in C}[J_{ji}(t)]_+
+$$
+be the directed probability flux of the projected fine process. Assume the relevant fluxes are integrable. Applying Bell's minimal-rate rule **after** grouping instead uses the block current $\sum_{i\in B,j\in C}J_{ji}=A_{BC}-A_{CB}$, so its directed flux is $[A_{BC}-A_{CB}]_+$. The excess in each direction of the projected process over the block-minimal one is precisely $\min(A_{BC},A_{CB})$. This follows directly from antisymmetry of the fine current and is positive whenever there is simultaneous opposing cross-block current. In particular, equality of occupation probabilities or signed block current does not establish equality of the two path laws: the expected number of directed block crossings is already different.
+
+Absence of cancellation is necessary but does not by itself make the projected configuration Markov. The conditional coarse intensity from a block $B$ into $C$ is
+$$
+\mathbb E\!\left[\left.\sum_{j\in C}q_{ij}(t)\ \right|\ 
+\text{past coarse path},\ i_t\in B\right],
+$$
+where $i=i_{t-}$ is the actual fine state. Its value can depend on the observed entrance history even at a fixed time and in the same block. A sufficient extra condition is strong lumpability: for every pair of blocks the sum of outgoing rates into the target block is constant across the possible source states within the source block, at each time. Then the projected path is a Markov chain with these sums as rates. If there is also no opposing cross-block flux, these rates equal the minimal block rates on positive-occupation blocks, since averaging the common sum against the fine occupations gives $A_{BC}$.
+
+The two conditions are independent. For a no-cancellation example, use four fine states $a,b,c,d$ with only the jumps $c\to a$, $a\to d$, and $b\to d$ of rates $1,2,3$, respectively, and a full-support initial law. Group $\{a,b\}$ into one block and leave the other states separate. Seeing entrance to the grouped block from $c$ reveals that the fine state is $a$ and fixes the outgoing hazard at two. Seeing that the path started in the grouped block and has not left leaves positive conditional weight on $b$, so the hazard is strictly greater than two. Both histories occur at the same positive times, and all inter-block currents are one-directional. This example can be realized by finite-dimensional Bell dynamics with a time-dependent Hamiltonian: let $p_i(t)$ be the Markov populations, set $\psi_i(t)=\sqrt{p_i(t)}$, and use the off-diagonal entries
+$$
+H_{ji}(t)=\frac{iJ_{ji}(t)}{2\sqrt{p_i(t)p_j(t)}}
+$$
+for the antisymmetric signed flows $J_{ji}$ of the chain, with zero diagonal. The Hamiltonian is Hermitian, drives the real vector $\psi$ by the balance equation, and has exactly the stated minimal rates. The full-support populations remain positive on any bounded horizon.
+
+These are conditions on projection of an existing configuration process. They do not assert that reading a coarse quantum pointer performs that mathematical projection without changing the experiment. For the continuum selector, a proposed change of record granularity must account for both retained probability flux and retained predictive history before the coarse record can be identified with a minimal jump law.
