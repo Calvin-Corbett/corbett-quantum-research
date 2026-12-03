@@ -79,6 +79,20 @@ weakening the axioms (A5 → Kent's light-cone restriction, A0 → endogenous
 choices, R → retrospective readability) — a framework-scope decision,
 recorded as open, not pursued here.
 
+*3 December 2026 (Claude, tracker pass 11) — copy-and-freeze, full note in
+[copy-and-freeze.md](copy-and-freeze.md). Unreviewed.* **The discrete form of
+the reverse inclusion holds in the finite scope.** Copy each record into a
+register that nothing touches again and make those registers the beable.
+Bell's jump rates (Bell 1984; Vink 1993) then reproduce the record statistics
+exactly, and the realized state is TW Eq. (2). Freezing is what separates the
+classes: Bell-type models whose record beables keep moving give multi-time
+statistics no quantum read-out reproduces. Numerical check with controls: the
+control fires at 0.03–0.10, and copy-and-freeze restores agreement to
+integration error. No published statement of this was found, but every
+ingredient is known, so do not claim novelty. Item 2 now reduces to item 1
+(continuum), plus two caveats: unrecorded hidden parts leave the system state
+mixed, and TW's linearity sub-question (b) has no discrete analog.
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
@@ -208,7 +222,12 @@ general.
   split into local parts is CM-1's sequential realization — the L-compliant
   one, but *a* decomposition. It tests order-of-parts invariance as a
   **proxy** for foliation invariance; no Lorentz transformation appears
-  anywhere in it. **Not a covariance proof.**
+  anywhere in it. **Not a covariance proof.** *Prior-art risk (tracker pass 11):*
+  order-independence of local instruments at different sites is the standard
+  commutation of local operations, and it is reproduced in a timeless
+  (Page–Wootters) setting by Giovannetti, Lloyd & Maccone, PRD 92, 045033
+  (2015). Cite these before presenting the result as the repo's own. Check
+  in [copy-and-freeze.md](copy-and-freeze.md), side check.
 - **Adversarial test of the witness**: shows the checks detect broken
   physics. It does not re-derive the theorem and cannot tell you the
   axioms are the right axioms.
