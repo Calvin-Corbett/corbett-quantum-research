@@ -46,6 +46,7 @@ if len(_sys.argv) == 1:
 
 from fractions import Fraction as F
 import itertools, time, sys
+sys.set_int_max_str_digits(0)   # exact rationals at small gamma exceed the default 4300-digit cap
 import mpmath
 from mpmath import iv, mpf
 import sympy as sp

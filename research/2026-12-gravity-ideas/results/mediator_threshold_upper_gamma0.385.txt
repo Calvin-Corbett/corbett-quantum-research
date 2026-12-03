@@ -1,0 +1,10 @@
+series built 5.3s
+det polynomial degree 1200 built 1545.7s
+(0,1/2] certified by det method with 3 boxes, 1547.8s
+tau(T) = 1.5317e-99
+[1/2,12] certified with 5210 grid points, 1906.7s
+PT_inf: [[1/4, 1/36, 1/36, 1/36], [1/36, 1/4, 1/36, 1/36], [1/36, 1/36, 1/4, 1/36], [1/36, 1/36, 1/36, 1/4]]
+leading minors of PT_inf - I/5: [1/20, 7/4050, 19/364500, 2/1366875]
+control: PT_inf - I/4 not positive definite (minors [0, -1/1296, 1/23328, -1/559872])
+sqrt3 * (||S_N(T) - rho_inf||_F + tau(T)) = 0.096388  vs m = 1/5  (T = 12)
+CERTIFIED: separable for all t > 0 at gamma = 77/200.  total 1909.3s
