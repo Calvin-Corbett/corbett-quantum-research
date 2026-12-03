@@ -343,3 +343,21 @@ $$
 The event may depend on the candidate, as permitted in total variation. The $o(1)$ comes only from the target likelihood event and is uniform over candidates. For any fixed $\varepsilon<1$, choosing $2\delta<1-\varepsilon$ shows that TV error at most $\varepsilon$ requires $D_B\ge c_{\varepsilon,\delta} e^{n(I_\rho-\gamma)}$ for all sufficiently large $n$, and the same holds for $D_A$. Thus each local log dimension divided by $n$ has lower limit at least $I_\rho$ for a family sustaining fixed error as resolution increases.
 
 In particular, for a fixed finite shared state the distance from the full waveform law is one. The same conclusion holds for the infimum over all models with either local shared dimension bounded by one fixed constant: fix $\delta$, take $n$ arbitrarily large, and then let $\delta$ tend to zero. Each normalized increment is obtainable by local observation of two path values, so TV can only drop under the readout. This does not prevent approximation at a fixed finite reporting resolution with dimension depending on that resolution. The result also holds in the Bell-local parameter range from the README, and therefore concerns the supply of shared correlations rather than a Bell violation.
+
+## 26. A finite-resolution construction using coherent shared memory
+
+For the fixed-setting experiment in Section 25, there is a quantum construction with finite shared dimension at any fixed reporting resolution and asymptotic log dimension linear in the number of windows. Let $q=|\rho|\in(0,1)$ and choose squeezing parameter $s>0$ with $\tanh(2s)=q$. Homodyne measurements of the position quadrature on a two-mode squeezed vacuum have centered Gaussian covariance proportional to
+$$
+\begin{pmatrix}\cosh(2s)&\sinh(2s)\\\sinh(2s)&\cosh(2s)\end{pmatrix}.
+$$
+Rescale the local quadratures to unit variance and flip one sign if $\rho<0$. This gives exactly the target pair for one normalized window. Use one pair of modes per window before compression. The two-mode covariance is the usual oscillator construction. [Adesso, *Generic entanglement and standard form for $N$-mode pure Gaussian states*](https://arxiv.org/abs/quant-ph/0701074).
+
+The squared Schmidt coefficients of one pair are $p_k=(1-\lambda)\lambda^k$ for $k\ge0$, where $\lambda=\tanh^2s$. Write
+$$
+\mu=\sinh^2s=\tfrac12\left((1-\rho^2)^{-1/2}-1\right),
+\qquad
+g(\mu)=(1+\mu)\log(1+\mu)-\mu\log\mu .
+$$
+Then $g(\mu)$ is the entropy of the geometric law $p_k$. In the $n$-pair Schmidt expansion, retain only strings $k^n$ with $-\log p^{\otimes n}(k^n)\le n(g(\mu)+\gamma)$ for a fixed $\gamma>0$. The law of large numbers gives retained mass tending to one. Each retained string has weight at least $e^{-n(g(\mu)+\gamma)}$, so there are at most $e^{n(g(\mu)+\gamma)}$ of them. Normalize the truncated pure state. Its squared overlap with the original product state is exactly the retained mass, so its trace distance tends to zero. Compress both Schmidt supports into finite local memories and restrict the homodyne POVMs to these supports. Their joint normalized increment law tends in TV to the target by contraction under measurement. The local measurement sequence may also be implemented by local embedding followed by homodyne readout in each window, with no communication between sites.
+
+It follows that, for this fixed setting pair, asymptotic log dimension per window is at least $I_\rho$ by Section 25 and at most $g(\mu)$ by the squeezed-state construction. Both constants are in nats. This establishes exponential order at any fixed positive accuracy tolerance below one, while leaving the exact quantum rate open. The state and restricted POVMs here realize a single fixed correlation. They do not give a setting-independent finite-memory construction that implements every pair of PR #11's alternative settings on demand.
