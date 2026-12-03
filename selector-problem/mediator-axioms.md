@@ -130,6 +130,16 @@ whole state is fully separable again. Each record-conditioned branch is one term
 separable too. Type-(b) steps work the same way with A and B swapped. P supplies a fully
 separable start. Directly after an (a) step, ρ_AB = Σ_k Tr_G X_k ⊗ β_k is separable. ∎
 
+*Continuous record labels.* The proof uses only that each G event's average channel has the
+measure-and-prepare form, with its branches as the terms. If the record is a continuous label x
+(for example a Gaussian homodyne outcome) on a finite-dimensional G, the event's channel is
+E(Y) = ∫ Tr[M(dx) Y] σ_x for a POVM M and prepared states σ_x. That is entanglement-breaking, and
+the same argument runs with integrals in place of sums. Holevo, *Probl. Inf. Transm.* 44, 171
+(2008), arXiv:0802.0235, gives this representation in infinite dimensions too (cited at record
+level; the full text was not read). So Theorem M holds with continuous records. The record is a
+classical label, as v3 §2 item 8 treats selection records, not a quantum register that would
+make G infinite-dimensional.
+
 **Controls, one per premise.** Each one breaks exactly one premise of Theorem M, and each one fires.
 
 | check | premise broken | result |
@@ -260,9 +270,8 @@ reading behind it) has two steps:
    values and kernel entries, that the record-resolved Kraus operator is entangling across A | B
    **exactly when the A–B cross-kernel is nonzero**. So, from the product input |++⟩, every
    record-conditioned A–B state is entangled. Some inputs, such as |00⟩, stay product. The
-   records in N1 are continuous (Gaussian), which is outside the finite-dimensional framework.
-   The step from N1 to Theorem M therefore assumes the theorem carries over to a continuous
-   record register; that is not proved here. Theorem M's conditional clause says no circuit obeying M + P + M-C + I can do that.
+   records in N1 are continuous (Gaussian). Theorem M covers continuous record labels (see the
+   remark after its proof), so the step from N1 to "no M + P + M-C + I circuit" holds. Theorem M's conditional clause says no circuit obeying M + P + M-C + I can do that.
    This holds whether or not there is feedback.
 
 **So any circuit for the DP model must break one premise, and there are two ways to read it.**
@@ -353,7 +362,8 @@ a computation. KTM show that such a channel "cannot create entanglement". The sk
 step is a weak local measurement whose record is complete at once (I holds), followed by
 classically controlled local feedback. Each step then preserves separability by Theorem M, and
 the set of separable states is closed. Its unproved premises:
-- the record is continuous, so G is not finite-dimensional as Theorem M assumes;
+- ~~the record is continuous, so G is not finite-dimensional~~: closed, since Theorem M covers
+  continuous record labels (remark after its proof);
 - the Wiseman–Milburn equation, including its D[F] term, is the limit of discrete
   measure-then-feedback steps;
 - the limit preserves separability.
