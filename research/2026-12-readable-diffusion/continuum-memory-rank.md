@@ -2549,3 +2549,49 @@ On a horizon with $T>\delta$ this tends to zero exactly when $\epsilon_h=o(h)$. 
 For sufficiency under feedback, compare with the finite-mesh receiver which thins true flags by the same $q_h$ and has zero false-positive probability. Until the first false flag the two procedures can use identical local operations and noise. More formally the two instruments have the same CP contribution from the event in which a shared independent false-positive coin never fires. The remaining trace mass is bounded by the number of windows times $\epsilon_h$. Thus their difference in integrated trace norm, also with a reference on the input, is at most $2\lceil T/h\rceil\epsilon_h$. This comparison is valid even when a single false flag would change all subsequent settings. When $\epsilon_h=o(h)$ the noisy and correctly thinned procedures have the same continuum limit. Perfectly flagged erasures with $q>0$ preserve a positive exact rate.
 
 As one coding mechanism, repeat the flag over $m$ independent uses of a binary symmetric channel with crossover $p<1/2$ and take majority. Both errors are at most $\exp[-2m(1/2-p)^2]$, so a sufficiently large multiple of $\log(1/h)$ makes them $o(h)$. [Hoeffding's inequality](https://doi.org/10.1080/01621459.1963.10500830). Conversely for any $m$-use classical binary code on that channel, the probability of any received word under flag $0$ is at least $(p/(1-p))^m$ times its probability under flag $1$. This holds for random encodings as well, by comparing any two codewords before averaging. The decoded success test inherits that inequality. If $q_h$ stays bounded away from zero, $\epsilon_h=o(h)$ therefore requires $m$ at least of logarithmic order. This coding result assumes the additional channel uses fit within the modeled delivery latency. Every finite noisy code still has full support. Exactness here is a property of the limit as the per-window error vanishes.
+
+## 117. Unheralded loss changes which sector labels can be exact
+
+Use the fixed-setting detector of Section 69 and give the receiver the full public waveform. After the fields leave the probes, attenuate the hidden modes independently by beam splitters with vacuum environments that the receiver cannot access. Assume the losses are constant over temporal modes, in the locally rescaled oscillator coordinates of Section 104. Measuring the two surviving hidden fields jointly is allowed. The loss and any subsequent measurements, when discarded, leave the public CP instrument unchanged. The question here is what readout can still be added to that instrument.
+
+After removing the common public displacement, the two signal modes were in a two-mode squeezed vacuum $|\Psi_\lambda\rangle$, displaced in sector $x$ by real amplitudes $\sqrt t\,\ell_A(x),\sqrt t\,\ell_B(x)$ on a prefix of length $t$. The temporal modes orthogonal to the constant mode carry no sector displacement. Uniform loss respects that decomposition. [Caruso et al. on Gaussian channel dilations](https://arxiv.org/abs/1009.1108).
+
+### Loss on both arms eliminates exact declarations
+
+Let the two power transmissivities satisfy $0<\eta_A,\eta_B<1$. In units with vacuum position and momentum variance $1/2$, write $V$ for the zero-displacement signal covariance, $\Omega$ for the two-mode symplectic matrix and $K=\operatorname{diag}(\sqrt{\eta_A}I_2,\sqrt{\eta_B}I_2)$. The output uncertainty matrix is
+$$
+V_{\rm out}+i\Omega/2
+=K(V+i\Omega/2)K^\top+(I-K^2)(I+i\Omega)/2.
+$$
+Both summands are positive. A vector in the kernel of the second selects a linear combination of the two local annihilation operators, since both vacuum noise contributions have positive coefficients. If it were also in the kernel of the first, the corresponding attenuated linear combination of $a$ and $b$ would annihilate $|\Psi_\lambda\rangle$. This cannot happen for a nonzero combination: $\langle a^\dagger b\rangle=0$ and each occupation is $\lambda^2/(1-\lambda^2)>0$. Thus the output uncertainty matrix is strictly positive. By Williamson decomposition both symplectic eigenvalues exceed $1/2$, so the output is unitarily equivalent to two nonvacuum thermal states and has zero kernel. Every displaced sector state has this same support. [Gaussian thermal decomposition in Holevo's optical-channel treatment](https://link.springer.com/article/10.1007/s41745-022-00321-0).
+
+At a fixed public waveform an effect of zero probability in one sector therefore has zero probability in every sector. Additional common auxiliary modes do not alter the support argument. Since the public laws of the sectors are mutually absolutely continuous at finite time, no joint receiver on the surviving fields can give an exact declaration with positive probability at a finite cut. A declaration at a finite stopping time would also be a positive-probability declaration by some deterministic finite cut. This excludes it for an outgoing-field receiver with memory. The loss environments and any direct access to the system are outside this readout.
+
+There is also a rate bound for approximate declarations. For a true sector $x$ and a wrong sector $z$, the joint classical-public and lossy-hidden states have relative entropy $K_{xz}t$ for a finite constant $K_{xz}$ at fixed losses. The public Gaussian drift divergence is $t(x-z)^\top C^{-1}(x-z)/2$. For the hidden part their covariances are identical. After a common public-dependent displacement and Williamson transform, each pair differs only by displacements $\sqrt t\,\Delta\alpha_i$ of the same thermal modes. A thermal density with weights $(1-\xi_i)\xi_i^n$, $0<\xi_i<1$, has logarithm affine in number. Its relative entropy from a displaced copy to the centered state is $(-\log\xi_i)t|\Delta\alpha_i|^2$. This follows by unitary invariance of entropy and the displacement change of the mean number. Adding the public and hidden contributions gives the claimed $K_{xz}t$.
+
+Let $p_t$ be a declaration's probability in $x$ and $q_t$ its probability in $z$. Relative entropy contracts under the binary decision. The binary divergence is at least $p_t\log(p_t/q_t)-p_t$. Consequently
+$$
+q_t\ \ge\ p_t\exp[-1-K_{xz}t/p_t].
+$$
+In particular $p_t\ge c\,t$ forces $q_t\ge c\,e^{-1-K_{xz}/c}t$. Fixed unheralded loss on both arms excludes a positive rate of correct declarations together with an asymptotically vanishing wrong rate, even if the measurement is redesigned for each prefix.
+
+### One vacuum-loss arm leaves a pure collective mode
+
+For a contrasting geometry, take Alice's arm perfect and Bob's transmissivity $0<\eta<1$. Denote his surviving annihilator by $b'=\sqrt\eta\,b+\sqrt{1-\eta}\,e$ with $e$ the vacuum environment. The squeezed-state relation $b|\Psi_\lambda\rangle=\lambda a^\dagger|\Psi_\lambda\rangle$ shows that the zero-displacement post-loss state is annihilated by
+$$
+c=\frac{b'-\sqrt\eta\,\lambda a^\dagger}{\sqrt{1-\eta\lambda^2}}.
+$$
+Together with $d=(a-\sqrt\eta\,\lambda b'^\dagger)/\sqrt{1-\eta\lambda^2}$ this is a pair of commuting canonical modes. The $c$ mode is in vacuum, so it factors from $d$. Directly from the squeezed covariance, $d$ is centered thermal with occupation $(1-\eta)\lambda^2/(1-\lambda^2)>0$. After the sector displacement the state in these modes is a coherent state $|\sqrt t\,u_x\rangle$ on $c$ tensored with a displaced faithful thermal state on $d$, where
+$$
+u_x=\frac{\sqrt\eta}{\sqrt{1-\eta\lambda^2}}\big(\ell_B(x)-\lambda\ell_A(x)\big).
+$$
+This is a joint Gaussian decoding of the two surviving modes. A separate local receiver does not automatically have that decoding available.
+
+Here is the sharp order of exact conclusive success in this geometry. For a target sector $x$ and a set of wrong sectors, let $u_1,\ldots,u_k$ be their distinct coherent displacements. If $u_x$ equals any of them then error-free success on $x$ is impossible. Otherwise every conclusive effect must annihilate the span of their coherent vectors tensored with the entire thermal-mode Hilbert space, because the wrong thermal factors are faithful. The projection off that span tensored with identity attains the maximum success for the single target. For real displacements its probability is
+$$
+\big\|(I-P_{\rm wrong})|\sqrt t\,u_x\rangle\big\|^2
+=\frac{t^k}{k!}\prod_{j=1}^k (u_x-u_j)^2\,[1+O(t)] .
+$$
+To compute it, divide the coherent Gram determinant including the target by the Gram determinant of the wrong vectors. For $n$ distinct real $u_i$, the entries of that Gram matrix are $e^{-tu_i^2/2}e^{-tu_j^2/2}\sum_{l\ge0}t^l u_i^l u_j^l/l!$. Cauchy–Binet shows that its first nonzero determinant term has powers $0,\ldots,n-1$, and equals $t^{n(n-1)/2}$ times the squared Vandermonde determinant divided by $\prod_{l=0}^{n-1}l!$. Taking the ratio gives the formula. Coherent states with distinct real means are therefore linearly independent at every positive time, consistent with the pure-state unambiguous discrimination criterion. [Chefles](https://arxiv.org/abs/quant-ph/9807022).
+
+For the equal-gap binary probes of Section 105 the decoded response is proportional to $x_A+\lambda x_B$, with four distinct values. A full joint-sector label has three wrong values and maximum probability of order $t^3$. A declaration of Alice's label has two wrong values and probability of order $t^2$. Two half-weight complement effects attain the latter order simultaneously for both labels. If Bob's probe value is fixed and known, there is just one wrong value and the linear order survives. Thus a nonzero vacuum loss on one arm can retain finite-time exact labels, while removing the immediate positive declaration rate for the two-binary-probe task. With both arms attenuated the pure sector-dependent mode is lost and the support obstruction of the first part applies.
