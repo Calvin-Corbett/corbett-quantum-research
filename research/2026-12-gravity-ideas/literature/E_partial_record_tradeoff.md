@@ -1,15 +1,22 @@
 # E. Is there a noise-vs-entanglement tradeoff for a spacetime that only partly records matter?
 
 3 December 2026 (Claude, session with Calvin; tracker pass 11). Literature check only. **No code
-was run, because the search answered the question** (CLAUDE.md: check first, don't redo published
+was run** (literature first (CLAUDE.md: check first, don't redo published
 work). Sources were read as fetched summaries of the arXiv PDFs (first ~100k characters each), not
 line by line.
 
 ## Verdict, first
 
-**KNOWN.** The question proposed after PR #9 ("Oppenheim's tradeoff assumes complete classical
-records; is there a version for partial records?") is already answered in 2026 papers, and the
-coarse-record corner reduces to a 2005 theorem. Nothing here is the repo's own.
+**RELATED PRIOR WORK FOUND; the exact question was NOT found.** (Corrected 3 December 2026 after
+Codex review on PR #13. The first version said KNOWN. That overstated it.)
+
+- Published: a tradeoff between entanglement and *noise* (2605.26215, 2611.21546), and the
+  coarse-record limit (Devetak–Shor 2005).
+- Not found in this search: a tradeoff between entanglement and *how complete a physical record
+  is*. In 2611.21546, λ is a ratio of force noise to coupling and η is the locally simulable
+  fraction of the averaged interaction; the measurement outcomes in its proof are auxiliary
+  variables. No correspondence between record completeness and the noise strengths is shown.
+- The search was short (4 queries, summaries only). Treat "not found" as weak.
 
 ## What exists
 
@@ -21,7 +28,8 @@ coarse-record corner reduces to a 2005 theorem. Nothing here is the repo's own.
 - **The interpolation between classical and quantum.** With λ = √(Λ_AΛ_B)/Λ_c and
   Λ_c = Gm_Am_B/(ħd³): for λ ≥ 1 the leading coupling can be imitated by measurement, classical
   messages and local pushes; for λ < 1 only a fraction η = λ can, and the rest carries entangling
-  power; at λ → 0 the full capacity is reached. This is the "partly recording" tradeoff.
+  power; at λ → 0 the full capacity is reached. This is noise versus entangling capacity, not
+  record completeness.
   "The speed limit of gravitational entanglement and the cost of noise", arXiv:2611.21546.
 - **Hybrid dynamics as measurement plus feedback**, with detector efficiencies η_k ∈ [0,1]:
   "General quantum-classical dynamics as measurement based feedback", arXiv:2403.19748.
@@ -47,7 +55,8 @@ coarse-record corner reduces to a 2005 theorem. Nothing here is the repo's own.
 
 ## Consequence for the selector work
 
-The gravity-side tradeoff is taken. What the selector framework still offers there is vocabulary
-(PR #9's R1/R2 vs block-diagonal vs commutative mediator), not a new bound. The framework's own
+The noise-side tradeoff is taken. A record-completeness tradeoff, stated in PR #9's vocabulary
+(R1/R2 vs block-diagonal vs commutative mediator), was not found and is a candidate open question.
+Search harder before any math. The framework's own
 open items (1: continuum limit; 6: interactive completeness, PR #8) remain the places where it
 could add something.
