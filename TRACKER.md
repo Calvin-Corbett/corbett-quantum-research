@@ -292,6 +292,15 @@ controls; one side check is a restatement of known work.
 | 2026-12-03 | Codex review of PR #10 (two P2 findings, both verified real) | Claude, pass 11 | corrected | (1) The Page–Wootters "E∧" circuit used an entangled Φ+ as shared randomness, so it reproduced only the PR correlation table, not the channel. New check (d): with inputs and outputs dephased and a classical shared bit, Choi matrix equals `pr_event_witness.py`'s E∧ to 1e-16; the old circuit differs by 0.5. (2) The copy-and-freeze converse ("conditioned dilations = exactly the frozen Bell-type models") was unsupported. Freezing is sufficient, not shown necessary (counterexample: a deterministic |0⟩→|1⟩ rotation moves the beable and still agrees). Converse withdrawn; necessary condition open. |
 | 2026-12-03 | Open PRs #8, #9 | Claude, pass 11 | still-open | Not reviewed or merged in this pass (PR #7 was merged by Calvin while this pass ran). #8 also appends to TRACKER and OPEN-ITEMS, so it will need a small conflict fix. |
 
+## Pass 12 (Claude track) — 3 December 2026, Claude (session with Calvin)
+
+All open PRs merged at Calvin's request (#8, #9, #11, #12, #13; #13's verdict
+corrected first). Then a first step on item 1.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Item 1: frozen records vs bath memory (`selector-problem/continuum-markov-bridge.md`) | Claude, pass 12 | still-open | Memory coupling ε re-touching a record: R2 violation ~ ε^1.05, uncopied Bell mismatch ~ ε^0.98; both 0 at ε = 0 (control; integration error halves with dt); copy-and-freeze removes the mismatch at every ε. Reading: R2 = memoryless record sector; Markovian carry-over argued via Attal–Pautrat, not proved. Wiseman–Gambetta 2008 (arXiv:0806.3101) and Diósi (arXiv:0710.5489) cited from abstracts. One model only. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

@@ -1,0 +1,30 @@
+# Continuum bridge check (OPEN-ITEMS item 1): is "frozen records" the same thing as a memoryless bath?
+# Model: system qubit writes a record into register R1; afterwards a bath-memory coupling
+# eps * X_S X_R1 lets the system touch the record again (eps = 0: memoryless / Markov-like).
+# For each eps: (i) R2 violation = |read-at-write law - unread law|, (ii) Bell-beable mismatch
+# = |Bell record law - read-at-write law| with NO copy step, (iii) the same after copy-and-freeze.
+# Control: eps = 0 must give zero for (i) and (ii) up to integration error; dt halving shown.
+import os, numpy as np
+src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'copy_and_freeze_check.py')).read()
+exec(src[:src.index('# ---------------- T1/T2')])
+n = 4; regs = [1, 2, 3]; psi0 = np.zeros(16, complex); psi0[0] = 1
+n2 = 5; p0 = np.zeros(32, complex); p0[0] = 1
+Pa = op(np.diag([0., 1]).astype(complex), 1, n2); Hc = (np.pi / 2) * Pa @ (np.eye(32) - op(X, 4, n2))
+def trial(eps, dt):
+    W = [(free(n) + write(0, 1, n), 1.0, 1), (free(n) + eps * two(X, 0, X, 1, n), 0.7, None),
+         (free(n) + write(0, 2, n), 1.0, 2), (free(n), 0.7, None), (free(n) + write(0, 3, n), 1.0, 3)]
+    r = run(n, regs, W, psi0, dt=dt)
+    W2 = [(free(n2) + write(0, 1, n2), 1.0, None), (Hc, 1.0, 4), (free(n2) + eps * two(X, 0, X, 1, n2), 0.7, None),
+          (free(n2) + write(0, 2, n2), 1.0, 2), (free(n2), 0.7, None), (free(n2) + write(0, 3, n2), 1.0, 3)]
+    f = run(n2, [4, 2, 3], W2, p0, dt=dt)
+    return (np.abs(r['read'] - r['unread']).max(), np.abs(r['bell'] - r['read']).max(), np.abs(f['bell'] - r['read']).max())
+print("eps (memory) | R2 violation | Bell mismatch, no copy | Bell mismatch, copy-and-freeze")
+rows = []
+for eps in [0.0, 0.05, 0.1, 0.2, 0.4, 0.8]:
+    a, b, c = trial(eps, 5e-4); rows.append((eps, a, b, c))
+    print(f"  {eps:4.2f}       | {a:.5f}      | {b:.5f}                | {c:.1e}")
+e = np.array([r[0] for r in rows[1:]]); 
+for name, col in (("R2 violation", 1), ("Bell mismatch", 2)):
+    y = np.array([r[col] for r in rows[1:4]]); s = np.polyfit(np.log(e[:3]), np.log(y), 1)[0]
+    print(f"small-eps scaling of {name}: ~ eps^{s:.2f}")
+print("dt check at eps=0 (must shrink with dt):", ", ".join(f"dt={d:.0e}: {trial(0.0, d)[1]:.1e}" for d in (1e-3, 5e-4)))

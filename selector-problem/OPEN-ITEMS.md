@@ -18,6 +18,15 @@ and that would be a good outcome.**
 
 *Reality-check pass, 2 December 2026:* the continuum *machinery* exists — what is unattempted is the translation of this project's axioms into it. Hudson & Parthasarathy's quantum stochastic calculus gives unitary dilations of quantum dynamical semigroups (R. L. Hudson and K. R. Parthasarathy, "Quantum Itô's formula and stochastic evolutions", Commun. Math. Phys. 93, 301–323 (1984), DOI 10.1007/BF01258530; the 1986 follow-up states explicitly that these evolutions dilate quantum dynamical semigroups). Attal & Pautrat take the discrete repeated-interaction picture to the continuous limit and derive the quantum Langevin equation as the limit (S. Attal and Y. Pautrat, Ann. Henri Poincaré 7, 59–104 (2006), DOI 10.1007/s00023-005-0242-8, arXiv:math-ph/0311002). Continuous measurement theory (A. Barchielli and M. Gregoratti, Quantum Trajectories and Measurements in Continuous Time, Springer, 2009; H. M. Wiseman and G. J. Milburn, Quantum Measurement and Control, Cambridge Univ. Press, 2009) supplies the record-resolved conditional dynamics — the stochastic Schrödinger equation — as the continuum analog of a conditioned dilation, and Tilloy & Diósi (2016, 2017) build continuous-time collapse models on exactly that machinery. So "nothing has been done" now means: no one has translated R1/R2 and the event-locality conditions into continuous time and checked which of Claim 1, Claim 2, and the comb machinery survive. The triage above (independence robust, comb fragile) is still a conjecture, not a result. The restricted finite-dimensional continuous-time construction in the catalog (flagged_semigroup_note.md) is a first step in that translation, not a closure.
 
+*3 December 2026 (Claude-track pass 12) — first continuum step, in
+[continuum-markov-bridge.md](continuum-markov-bridge.md). Unreviewed.* Not a
+closure. Proposed reading: the discrete Claim 1 result should carry over for
+memoryless (Markovian) baths, where each record is frozen at birth, and should
+fail together with R2 for baths with memory. One check: R2 violation and
+Bell mismatch both grow linearly in a memory coupling (ε^1.05, ε^0.98), vanish
+at ε = 0, and copy-and-freeze removes the mismatch. The limit itself
+(convergence as the step goes to zero) is still open.
+
 ## 2. Claim 1 is weaker than it sounds — the gap is named but not closed
 
 With readability, every selector is a *conditioned dilation*. Tilloy–
