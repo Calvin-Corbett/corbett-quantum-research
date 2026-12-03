@@ -424,3 +424,21 @@ $$
 For every fixed $r>0$, sampled TV tends to zero exactly when the timing error is $o(h)$. An error of order a nonzero fraction of the report width can therefore remain visible even though both mesh and timing error go to zero.
 
 If $\delta/h\to\infty$, the TV tends to one. The disagreement interval then contains a diverging number of entire cells. On these cells, the signs agree with probabilities $1/2+\arcsin(r)/\pi$ in one model and $1/2-\arcsin(r)/\pi$ in the other, or the reverse. Averaging the independent agreement indicators and testing against $1/2$ distinguishes the models with both errors tending to zero by Chebyshev's inequality. The result identifies the joint reporting and control-resolution requirement for this example. Section 28's exact-waveform singularity remains even in the regime where sampled TV vanishes.
+
+## 30. What a reporting grid can identify about a whole control schedule
+
+For two deterministic schedules, write $a_j,b_j\in[-r,r]$ for the signed covariance rates averaged over reporting cell $j$ under the two schedules. For example, in one schedule the rate being averaged is $r(-1)^{x_t y_t}$. Cell widths may vary. After normalizing increments by the square root of the cell width, the sampled laws $P,Q$ are products of centered bivariate normals with unit variances and respective correlations $(a_j)$ and $(b_j)$. Define
+$$
+S=\sum_j(a_j-b_j)^2.
+$$
+There are constants $0<c_r\le C_r<\infty$, uniform over schedules and grids for fixed $r<1$, such that
+$$
+1-e^{-c_r S}\ \le\ \operatorname{TV}(P,Q)\
+\le\ \sqrt{1-e^{-2C_r S}}.
+$$
+
+To obtain the estimates, rotate each Gaussian pair to its sum and difference coordinates. Each coordinate is a centered normal with variance $1+a_j$ or $1-a_j$ in the first model and $1+b_j$ or $1-b_j$ in the second. For centered scalar Gaussians of variances $v,w$, integration of the square root of the two densities gives affinity $\left(2\sqrt{vw}/(v+w)\right)^{1/2}$. Its negative logarithm is $\tfrac14\log(1+(v-w)^2/(4vw))$. Here $v,w\in[1-r,1+r]$, so the negative logarithm summed over both coordinates is bounded above and below by constant multiples of $(a_j-b_j)^2$. Independence across cells makes the affinities multiply. For any two densities with affinity $F$, the integrated minimum is at most $F$, and Cauchy–Schwarz applied to the difference of square roots gives $\operatorname{TV}\le\sqrt{1-F^2}$. This gives the displayed bounds.
+
+Thus along a sequence of refined grids, TV goes to zero exactly when $S$ goes to zero, and TV goes to one exactly when $S$ diverges. Signed differences can cancel *within* one cell before the square is taken. For instance, fix Bob's setting at one and, in each cell, let Alice use zero for the first half and one for the second. Compare the reversed half-cell order. Both give every cell average zero, so the sampled law agrees exactly for any grid width. The full waveform laws instead have opposite deterministic covariations at the midpoint of the first cell, which separates them by TV one. This follows by the same quadratic-covariation test as Section 28, applied only up to that midpoint.
+
+This gives an operational reporting condition for deterministic covariance-changing controls. Agreement of all currently sampled records means agreement of these cell averages. Exact identification of within-cell control order still requires finer observations, a restriction on schedules, or an observable beyond the reporting grid. Adaptive policies generally do not give a product Gaussian law after averaging over a cell, so the criterion is not asserted for that case.
