@@ -30,18 +30,20 @@ Claim 1 result should and should not carry over, and checks the dividing line nu
 ## Check (`markov_bridge_check.py`, output in `results/markov_bridge_check.txt`)
 
 One system qubit; a record written into register R1; then a memory coupling ε·X_S X_R1 lets the
-system touch R1 again; two more records follow. Exact forward-equation computation, dt = 5e-4.
+system touch R1 again; two more records follow. "R2 violation" is the change in the final-time
+law of all three registers caused by reading each record at its write time (same observable with
+and without the reader; corrected after Codex review on PR #15). Exact forward-equation computation, dt = 5e-4.
 
 | ε (memory) | R2 violation | Bell mismatch, no copy | Bell mismatch, copy-and-freeze |
 |---|---|---|---|
 | 0 (control) | 0.00000 | 0.00011 | 4.0e-05 |
-| 0.05 | 0.0159 | 0.0087 | 4.0e-05 |
-| 0.1 | 0.0325 | 0.0174 | 3.9e-05 |
-| 0.2 | 0.0679 | 0.0341 | 3.9e-05 |
-| 0.4 | 0.1445 | 0.0633 | 3.5e-05 |
-| 0.8 | 0.2999 | 0.0997 | 5.2e-05 |
+| 0.05 | 0.0154 | 0.0087 | 4.0e-05 |
+| 0.1 | 0.0307 | 0.0174 | 3.9e-05 |
+| 0.2 | 0.0609 | 0.0341 | 3.9e-05 |
+| 0.4 | 0.1170 | 0.0633 | 3.5e-05 |
+| 0.8 | 0.1983 | 0.0997 | 5.2e-05 |
 
-- Small-ε scaling: R2 violation ~ ε^1.05, Bell mismatch ~ ε^0.98. Both are first order in memory.
+- Small-ε scaling: R2 violation ~ ε^0.99, Bell mismatch ~ ε^0.98. Both are first order in memory.
 - Control: at ε = 0 both vanish up to integration error, which halves with dt (2.2e-4 at 1e-3,
   1.1e-4 at 5e-4).
 - Copy-and-freeze removes the mismatch at every ε. It does so by adding a fresh register, i.e. by

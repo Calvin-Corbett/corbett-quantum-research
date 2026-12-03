@@ -299,7 +299,7 @@ corrected first). Then a first step on item 1.
 
 | Date | File / claim | Checked by | Result | Notes |
 |---|---|---|---|---|
-| 2026-12-03 | Item 1: frozen records vs bath memory (`selector-problem/continuum-markov-bridge.md`) | Claude, pass 12 | still-open | Memory coupling ε re-touching a record: R2 violation ~ ε^1.05, uncopied Bell mismatch ~ ε^0.98; both 0 at ε = 0 (control; integration error halves with dt); copy-and-freeze removes the mismatch at every ε. Reading: R2 = memoryless record sector; Markovian carry-over argued via Attal–Pautrat, not proved. Wiseman–Gambetta 2008 (arXiv:0806.3101) and Diósi (arXiv:0710.5489) cited from abstracts. One model only. |
+| 2026-12-03 | Item 1: frozen records vs bath memory (`selector-problem/continuum-markov-bridge.md`) | Claude, pass 12 | still-open | Memory coupling ε re-touching a record: R2 violation ~ ε^0.99, uncopied Bell mismatch ~ ε^0.98; both 0 at ε = 0 (control; integration error halves with dt); copy-and-freeze removes the mismatch at every ε. Reading: R2 = memoryless record sector; Markovian carry-over argued via Attal–Pautrat, not proved. Wiseman–Gambetta 2008 (arXiv:0806.3101) and Diósi (arXiv:0710.5489) cited from abstracts. One model only. |
 
 ## How to add rows
 

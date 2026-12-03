@@ -1,10 +1,10 @@
 eps (memory) | R2 violation | Bell mismatch, no copy | Bell mismatch, copy-and-freeze
   0.00       | 0.00000      | 0.00011                | 4.0e-05
-  0.05       | 0.01585      | 0.00874                | 4.0e-05
-  0.10       | 0.03250      | 0.01735                | 3.9e-05
-  0.20       | 0.06789      | 0.03405                | 3.9e-05
-  0.40       | 0.14452      | 0.06333                | 3.5e-05
-  0.80       | 0.29985      | 0.09972                | 5.2e-05
-small-eps scaling of R2 violation: ~ eps^1.05
+  0.05       | 0.01541      | 0.00874                | 4.0e-05
+  0.10       | 0.03074      | 0.01735                | 3.9e-05
+  0.20       | 0.06089      | 0.03405                | 3.9e-05
+  0.40       | 0.11703      | 0.06333                | 3.5e-05
+  0.80       | 0.19831      | 0.09972                | 5.2e-05
+small-eps scaling of R2 violation: ~ eps^0.99
 small-eps scaling of Bell mismatch: ~ eps^0.98
 dt check at eps=0 (must shrink with dt): dt=1e-03: 2.2e-04, dt=5e-04: 1.1e-04

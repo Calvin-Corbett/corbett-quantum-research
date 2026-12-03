@@ -1,7 +1,9 @@
 # Continuum bridge check (OPEN-ITEMS item 1): is "frozen records" the same thing as a memoryless bath?
 # Model: system qubit writes a record into register R1; afterwards a bath-memory coupling
 # eps * X_S X_R1 lets the system touch the record again (eps = 0: memoryless / Markov-like).
-# For each eps: (i) R2 violation = |read-at-write law - unread law|, (ii) Bell-beable mismatch
+# For each eps: (i) R2 violation = the SAME final-time observable (R1,R2,R3 values at the end) with vs
+# without reading each record at its write time (fixed after Codex review on PR #15: the first version
+# compared the write-time R1 outcome with the final-time R1 value, which mixes in ordinary record evolution), (ii) Bell-beable mismatch
 # = |Bell record law - read-at-write law| with NO copy step, (iii) the same after copy-and-freeze.
 # Control: eps = 0 must give zero for (i) and (ii) up to integration error; dt halving shown.
 import os, numpy as np
@@ -17,7 +19,10 @@ def trial(eps, dt):
     W2 = [(free(n2) + write(0, 1, n2), 1.0, None), (Hc, 1.0, 4), (free(n2) + eps * two(X, 0, X, 1, n2), 0.7, None),
           (free(n2) + write(0, 2, n2), 1.0, 2), (free(n2), 0.7, None), (free(n2) + write(0, 3, n2), 1.0, 3)]
     f = run(n2, [4, 2, 3], W2, p0, dt=dt)
-    return (np.abs(r['read'] - r['unread']).max(), np.abs(r['bell'] - r['read']).max(), np.abs(f['bell'] - r['read']).max())
+    rho = sum(r['branches'].values()); D = 2 ** n
+    bitsall = np.array(list(product([0, 1], repeat=n))); fin = np.zeros(8)
+    for st in range(D): fin[int("".join(map(str, bitsall[st][regs])), 2)] += rho[st, st].real
+    return (np.abs(fin - r['unread']).max(), np.abs(r['bell'] - r['read']).max(), np.abs(f['bell'] - r['read']).max())
 print("eps (memory) | R2 violation | Bell mismatch, no copy | Bell mismatch, copy-and-freeze")
 rows = []
 for eps in [0.0, 0.05, 0.1, 0.2, 0.4, 0.8]:
