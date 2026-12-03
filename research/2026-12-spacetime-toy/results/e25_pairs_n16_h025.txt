@@ -1,0 +1,11 @@
+e25 PAIR SCAN  n=16, h_d=0.25, background h=0.5, 10 seeds 100-109
+excess < 0: the two defects end up closer than their separate effects add up to (pull); > 0: push
+  sep=2: excess +0.1663 +- 0.1754 (std err)  pull in 9/10 seeds | per seed [-0.009, -0.009, -0.009, -0.009, -0.009, 1.745, -0.009, -0.009, -0.009, -0.009]
+  sep=3: excess +0.0100 +- 0.0000 (std err)  pull in 0/10 seeds | per seed [0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01]
+  sep=4: excess +0.0710 +- 0.0862 (std err)  pull in 4/10 seeds | per seed [0.083, 0.057, -0.118, 0.083, 0.083, -0.118, 0.795, -0.118, 0.083, -0.118]
+  sep=5: excess +0.0598 +- 0.0378 (std err)  pull in 3/10 seeds | per seed [0.134, 0.134, -0.114, -0.114, 0.134, 0.134, 0.134, 0.134, -0.114, 0.134]
+  sep=6: excess +0.1292 +- 0.0804 (std err)  pull in 6/10 seeds | per seed [-0.019, -0.019, -0.089, -0.019, 0.53, -0.019, 0.152, 0.152, -0.019, 0.642]
+  sep=7: excess +0.0991 +- 0.0687 (std err)  pull in 0/10 seeds | per seed [0.01, 0.108, 0.01, 0.01, 0.01, 0.01, 0.108, 0.01, 0.01, 0.707]
+  sep=8: excess +0.1397 +- 0.0996 (std err)  pull in 8/10 seeds | per seed [-0.01, -0.01, -0.01, -0.01, -0.01, 0.737, -0.01, -0.01, -0.01, 0.737]
+
+[total 1459s]

@@ -2,6 +2,16 @@
 
 Calvin directs most of this work through AI models. These rules apply to every session.
 
+A fuller rulebook, `AI_README.md`, is proposed in PR #5. It overlaps these rules.
+
+## Running code locally
+
+**Decided by Calvin, 2 December 2026:** AI may clone the repo and run its code locally, including GPU
+runs, when Calvin asks for it in the session. This overrides the "never run repo code / no local
+checkout" line in `AI_README.md` (PR #5). Without such a request, default to reading and editing only.
+Local runs still follow the rules below: a new branch, a PR, raw output saved in `results/`, and each
+script added to `run_all.sh` so the run can be reproduced.
+
 ## Work at the frontier, don't redo published work
 
 - **Check the literature before building or running anything new.** Search for the model and the

@@ -92,3 +92,10 @@ The Periwal et al. platform could run one step of Q1/Q2 in principle (set J, mea
 - Q4 (blocks instead of single qubits) is the step this folder's README already names as next.
 - Q5 (matter defects bending the loop's geometry) is the cheapest question that is directly
   gravity-like, and it avoids the two-particles-on-one-point artifact found in e24.
+
+## Status
+
+- **Q5 was run as `e25.py` (2 December 2026).** One defect leaves a local dent (about 2 links wide) that the
+  feedback reshapes relative to a single burst; identical at 16 and 20 particles. Two defects show no
+  attraction: they push or break the ring when close, are exactly additive when far, and the loop has several
+  settled states in between. See the README table rows M5 and M5b.
