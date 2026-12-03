@@ -18,6 +18,8 @@ $$
 $$
 The upper and lower bounds apply respectively to the $\limsup$ and $\liminf$ as packet age tends to infinity at each $\Gamma$. Their constants can depend on the packet and the two powers. The large-deadline limit follows the age limit.
 
+[Finite preparation width](selector-finite-preparation-width.md) gives the best rates over seeds on a fixed number of sites, including coefficients retuned for each deadline.
+
 ## Lower bounds for the full quantum output
 
 The union of all trajectories misses deficits $d<1/\Gamma$ on both signs. This gives protected weight of order $\Gamma^{-\alpha}$. The [common protected mode argument](selector-uneven-adaptive-coverage.md#a-tail-protected-on-all-paths) and the static small-tail law give a lower bound of order $\Gamma^{-\alpha/2}$.
