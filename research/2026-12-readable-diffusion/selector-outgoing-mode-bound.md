@@ -79,3 +79,5 @@ On the spatial line up to a vanishing norm error choose a normalized smooth mode
 Standalone Fourier calculations sampled the protected lattice mode up to twelve packet ages and checked the real-line Gaussian kernel against quadrature at 18 parameter choices. The maximum continuum discrepancy was below $9\times10^{-12}$. The analytic estimates give the uniform-in-time assertion, including windows beyond the sampled durations. Interacting or reflecting backgrounds, moving detector regions and separate peak caps remain outside this free, fixed-region result.
 
 The [driven-bath extension](selector-driven-scattering-readout.md) treats a persistent localized interaction during the readout. It also gives the modified velocity tail for a packet prepared by scattering from a single lattice impurity.
+
+The [moving-detector construction](selector-moving-detector-readout.md) gives matching classical and full-instrument limits for a prescribed moving region. Its coherent meter accesses the velocity interval swept by the trajectory.
