@@ -79,7 +79,7 @@ weakening the axioms (A5 → Kent's light-cone restriction, A0 → endogenous
 choices, R → retrospective readability) — a framework-scope decision,
 recorded as open, not pursued here.
 
-*Pass 8, 3 December 2026 — copy-and-freeze, full note in
+*3 December 2026 (Claude, tracker pass 11) — copy-and-freeze, full note in
 [copy-and-freeze.md](copy-and-freeze.md). Unreviewed.* **The discrete form of
 the reverse inclusion holds in the finite scope.** Copy each record into a
 register that nothing touches again and make those registers the beable.
@@ -222,7 +222,7 @@ general.
   split into local parts is CM-1's sequential realization — the L-compliant
   one, but *a* decomposition. It tests order-of-parts invariance as a
   **proxy** for foliation invariance; no Lorentz transformation appears
-  anywhere in it. **Not a covariance proof.** *Prior-art risk (pass 8):*
+  anywhere in it. **Not a covariance proof.** *Prior-art risk (tracker pass 11):*
   order-independence of local instruments at different sites is the standard
   commutation of local operations, and it is reproduced in a timeless
   (Page–Wootters) setting by Giovannetti, Lloyd & Maccone, PRD 92, 045033

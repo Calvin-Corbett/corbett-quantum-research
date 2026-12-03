@@ -1,8 +1,20 @@
 # Copy-and-freeze: every conditioned dilation is a Bell-type beable theory (discrete case)
 
-Pass 8, 3 December 2026 (Claude, session with Calvin). Companion to
+3 December 2026 (Claude, session with Calvin; tracker "Pass 11"). Companion to
 [OPEN-ITEMS.md](OPEN-ITEMS.md) item 2 and [claim1-tw-comparison.md](claim1-tw-comparison.md).
 **Unreviewed. Do not claim novelty** (see "Prior art" below).
+
+**Relation to PR #8 (Jett, passes 8–10, open at time of writing).** That PR's
+`claim1-tw-subquestion-a.md` independently reaches the same discrete-scope conclusion with the same
+tool, Bell jump rates. The two were done separately and agree. This note adds two things:
+
+1. **It removes PR #8's pointer-stability assumption.** PR #8 assumes the measured ancilla's beable
+   "stays at its outcome value", and its exact check uses only fresh ancillas that are never touched
+   again. If a dilation touches a written ancilla again, the assumption fails. Bell's process then
+   gives record statistics that differ from the Lüders ones by 0.03–0.10 (control C1 below), and
+   R2 is not "trivially satisfied for beables". Copy-and-freeze repairs this for every dilation.
+2. **It checks the actual jump process end to end.** The joint record law is computed by integrating
+   Bell's master equation on (configuration, memory), not assembled from per-event pieces.
 
 ## Result, stated first
 
