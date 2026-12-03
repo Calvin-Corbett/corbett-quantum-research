@@ -600,13 +600,16 @@ outside the restricted proposition anyway.)
 **Finite monitoring rates are model-dependent** (WITNESS, float; C8, C9). Proposition Z is a
 statement about the limit γ → ∞ only.
 
-- *Qutrit, disjoint transitions:* a finite threshold, γ_c ≈ 0.3797 g. Here γ_c means
-  sup{γ : entangled at some t}; the value comes from a bisection in uncommitted scratch runs.
-  The second review's float runs agree: γ = 0.379 goes negative first at t ≈ 1.14, while
-  0.3797 and 0.38 never do. Below it, A and B entangle (minimum partial-transpose eigenvalue
-  −1.4 × 10⁻² at γ = 0.30). Above it they did not entangle in uncommitted scans at γ = 0.38, 0.4,
-  1, 4, 16 and 64, including early times (minimum above −2 × 10⁻¹⁶). The committed check C8
-  tests only γ = 0.30 and 0.40.
+- *Qutrit, disjoint transitions:* a finite threshold, γ_c ≈ 0.37965 g. Here γ_c means
+  sup{γ : entangled at some t}. The value comes from the committed bisection C11, a float
+  computation; the second review's independent float runs agree. Below it, A and B entangle
+  (minimum partial-transpose eigenvalue −1.4 × 10⁻² at γ = 0.30; C8). Above it:
+  - the committed scan C10 covers 18 values of γ from 0.38 to 8 on a fine early-time grid, for
+    t ≤ 60, and finds no entanglement (worst minimum −1.1 × 10⁻¹⁶, numerical zero);
+  - its control at γ = 0.36 goes to −3.2 × 10⁻³.
+
+  This is float evidence that the set of separable γ is upward-closed (monotone) on [0.38, 8].
+  It is not a proof.
 - *Qubit, Z records* (also no shared transition; A's coupling is diagonal in the record basis):
   no threshold up to γ = 64. A transient entanglement appears at early times: at γ = 64 the
   minimum is near γt ≈ 2.75 and it stays negative up to γt ≈ 3.7; the minimum eigenvalue at γ = 64 is −1.65 × 10⁻⁷. It vanishes only in
@@ -669,6 +672,9 @@ minutes), certifies separability for all t > 0:
 
 Raw output: `research/2026-12-gravity-ideas/results/mediator_threshold_upper_gamma0.4.txt`.
 The run is too slow for the default suite, which certifies γ = 1 and runs the control.
+
+(C10, a float scan over 18 values of γ in [0.38, 8], supports upward-closure but does not
+prove it.)
 
 So, rigorously: **γ_c > 0.379**, and the model is **separable for all time at γ = 0.4 and at
 γ = 1**. This is not yet a rigorous bracket of a threshold. That needs separability for *every*

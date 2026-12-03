@@ -249,5 +249,34 @@ w64 = worst(liou(H, [np.sqrt(64.0 / 2) * k(I, Z, I)]), rho0.reshape(-1), minpt2,
 print("C9  qubit Z records gamma=64: min PT eigenvalue %.2e (< 0: transient entanglement)" % w64)
 ok &= w64 < -1e-12
 
+# C10 Monotonicity evidence (float, not proof): qutrit model, gamma on a grid in [0.38, 8],
+#     fine early-time grid; min PT eigenvalue over t in (0, 60] must stay >= -1e-12 for all.
+#     Control: gamma = 0.36 (below gamma_c) must go clearly negative with the same routine.
+def scan_min(gam):
+    Lg = liou(H3, [np.sqrt(gam) * k3(I, np.diag(v).astype(complex), I)
+                   for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])])
+    return worst(Lg, rho3.reshape(-1), minpt3, 12, [(0.5, 1000), (2.0, 1000), (60.0, 3000)])
+
+
+gscan = sorted(set([0.38, 0.385, 0.39, 0.4, 0.42, 0.45, 0.5, 0.6, 0.7, 0.8, 1.0, 1.2, 1.5,
+                    2.0, 3.0, 4.0, 6.0, 8.0]))
+mins = {g: scan_min(g) for g in gscan}
+ctrl = scan_min(0.36)
+worst_scan = min(mins.values())
+print("C10 gamma scan [0.38, 8] (%d values): worst min PT eigenvalue %.2e ; control gamma=0.36: %.2e"
+      % (len(gscan), worst_scan, ctrl))
+ok &= worst_scan > -1e-12 and ctrl < -1e-4
+
+# C11 committed bisection for gamma_c := sup{gamma : entangled at some t} (float).
+lo_g, hi_g = 0.36, 0.38
+for _ in range(14):
+    mid_g = 0.5 * (lo_g + hi_g)
+    if scan_min(mid_g) < -1e-12:
+        lo_g = mid_g
+    else:
+        hi_g = mid_g
+print("C11 bisection: gamma_c in [%.5f, %.5f]" % (lo_g, hi_g))
+ok &= 0.379 < lo_g < hi_g < 0.381
+
 print("i67_mediator_zeno:", "ALL PASS" if ok else "FAILURES")
 sys.exit(0 if ok else 1)
