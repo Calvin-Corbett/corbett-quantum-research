@@ -132,6 +132,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Refocusing terminal clock bins with a compact positive lens](selector-compact-terminal-clock-lens.md) restores the release positions at a common read time by a finite harmonic pulse in each detached guide. It bounds spatial truncation and lens timing errors on the full field.
 
+[An autonomous program clock for terminal optical refocusing](selector-autonomous-terminal-clock-lens.md) keeps the dispersive detached state in the translating-clock comparison and extends the compact lens to a semibounded static Hamiltonian. It gives explicit clock mass and smoothing scales for terminal passivity.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
