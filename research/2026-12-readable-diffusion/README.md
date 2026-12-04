@@ -100,6 +100,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp continuum rate for chiral counting and feedback](selector-chiral-sharp-feedback-rate.md) gives linear error in source width plus detector flight time for a fixed schedule, with matching worst-case dependence on the number of prescribed interventions. The proof compares exact count histories, and gives a square-root bound for their coherent amplitudes.
 
+[A positive-energy lead with an exact-label exit detector](selector-positive-energy-exit-feedback.md) uses overlapping smooth apertures to retain the linear feedback limit in a semibounded field. The detector delivers the original calibrated label, with a uniform bandwidth estimate for the full count instrument.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
