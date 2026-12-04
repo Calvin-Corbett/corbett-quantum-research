@@ -248,4 +248,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite density meters for a continuum point reader](selector-point-reader-finite-density-meter.md) realize the guard with simultaneous one-body density couplings during Coulomb evolution. Disjoint transition shells bound the backaction uniformly across dyadic levels and give a joint record and state limit with explicit meter-duration scaling.
 
+[Pinning the clicked packet during a density measurement](selector-point-reader-pinned-density-meter.md) uses a matched local scalar trap to keep the carrier in every meter's plateau. The complete record converges for any vanishing guard duration, with the timing requirement moved to the trigger and the specified trap strength.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
