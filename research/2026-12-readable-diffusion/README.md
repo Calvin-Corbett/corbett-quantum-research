@@ -118,6 +118,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Actual first crossings and the detector's reported times](selector-actual-crossing-time-match.md) matches outgoing trajectories to completed counts, controls backward crossings and gives a bound on the discrepancy between actual crossing times and reported labels.
 
+[Fixed exit planes and the readable time-bin scale](selector-fixed-plane-crossing-bins.md) matches first crossings at a plane chosen before the run and proves a sharp binned-clock discrepancy of order $h/\Delta$ at mesoscopic resolution.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
