@@ -84,6 +84,8 @@ To see the sharp regime, take $h/\Delta\to0$, $\Delta/\sqrt h\to0$ and $Mh^{3/2}
 
 The criterion $Mh\Delta\to\infty$ for raw passivity in this range holds without assuming $Mh^2\to0$ along the whole sequence. Sufficiency follows directly from (7). If $Mh\Delta$ fails to diverge, it has a bounded subsequence. Along that subsequence $Mh^2=(Mh\Delta)(h/\Delta)\to0$, so the lower bound applies and stays positive. The example uses a fixed delay after writing, Gaussian private tags and access to arbitrary number-preserving terminal optical tests. It leaves open lower bounds outside the controlled active-curvature regime and for receivers with restricted interference range.
 
+A [compact positive lens](selector-compact-terminal-clock-lens.md) subsequently gives passivity at the same mass and bin scales by changing the post-write guide dynamics.
+
 ## 4. Numerical checks
 
 I evaluated (3) with a smooth bump transfer angle and the translated aperture weights. For this shape $c_0=0.20546640$, so the analytic strip witness floor $\eta c_0/2$ is $0.00428055$ per normalized selected guide. The minima over 61 sampled boundaries in $[-1/24,1/24]$ were $0.00854026$, $0.00854617$ and $0.00854833$ for $\theta_j=16,32,64$. Direct integration over the two Fourier intervals and the separate integral with the explicit Fourier transforms of the constant modes agreed within $9\times10^{-18}$ at the checked boundary. Doubling the release-coordinate quadrature resolution changed the reported witness values by less than $10^{-9}$.
