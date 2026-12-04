@@ -94,6 +94,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Mode requirements for a shrinking selector source](selector-point-source-mode-bandwidth.md) proves matching switching and mode-width scalings for a coherent chiral source. The bounded-drive sign family also gives an exact common Fock-space dimension test at fixed retained weight.
 
+[A shrinking chiral source with noncommuting quantum jumps](selector-noncommuting-chiral-point-limit.md) bounds the continuum error in the exact outgoing times, marks and conditional emitter state. The count instrument converges uniformly under a transit-time switch budget, and a fast scalar pulse train gives a strict vacuum-count gap.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
