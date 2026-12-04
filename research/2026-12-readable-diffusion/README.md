@@ -226,6 +226,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The diffusive limit of Bell pointer motion](selector-diffusive-bell-traffic.md) derives the Brownian innovation from fresh pointer configurations and the measurement drift from their actual flips. Directed flip counts and their Gaussian fluctuations retain pulse dependence even when the readable record and conditional state agree.
 
+[Reading the initial signs of the diffusive innovation](selector-reading-diffusive-innovation.md) gives a sharp marked-readout obstruction under private pulse reversals. An early reader can restore the outgoing marginal, while its joint correlation with the original input signs fails both on the cell grid and after Brownian accumulation.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
