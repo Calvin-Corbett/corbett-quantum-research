@@ -238,4 +238,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Feedback latency of a point reader](selector-point-reader-feedback-latency.md) gives the exact recoverable fraction for a fixed aperture. A controller matched to the evolved mode needs delay $o(\epsilon)$ for full first-count recovery. An undrifted transfer needs $o(\epsilon^2)$. A spectator Hardy estimate extends the aperture result to Coulomb dynamics.
 
+[Finite control pulses for a point reader](selector-point-reader-finite-control-pulse.md) constructs an aperture-supported pulse while the Coulomb dynamics continues and controls repeated detection with dead times. The one-particle optimum links aperture capture to the integrated control norm.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
