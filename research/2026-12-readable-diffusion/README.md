@@ -246,4 +246,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Guarded scalar release for overlapping particles](selector-point-reader-guarded-scalar-release.md) uses a local occupancy measurement to select a release radius after a count. A Hardy estimate controls the mean energy across radii and gives trace-norm convergence for the complete Coulomb record.
 
+[Finite density meters for a continuum point reader](selector-point-reader-finite-density-meter.md) realize the guard with simultaneous one-body density couplings during Coulomb evolution. Disjoint transition shells bound the backaction uniformly across dyadic levels and give a joint record and state limit with explicit meter-duration scaling.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
