@@ -92,6 +92,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite-mode control from an unconfined source](selector-unconfined-source-mode-tightness.md) proves uniform terminal mode tails from the integrated omitted source coupling and a particle-number bound, including adaptive controls. An orthogonal resonant-drive control has bounded energy and no uniform finite-mode tail.
 
+[Mode requirements for a shrinking selector source](selector-point-source-mode-bandwidth.md) proves matching switching and mode-width scalings for a coherent chiral source. The bounded-drive sign family also gives an exact common Fock-space dimension test at fixed retained weight.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
