@@ -128,6 +128,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Passive clock copies in the dispersive outgoing field](selector-dispersive-outgoing-count-passivity.md) retains the detached optical guides in the continuum comparison. It bounds the disturbance of copying either their transported release bins or their raw terminal position bins after dispersive spreading.
 
+[A guide-mass lower bound for raw terminal clock bins](selector-dispersive-raw-bin-lower-bound.md) uses one-photon interference across a terminal bin boundary. In the controlled curvature regime, it matches the dispersive spreading term for grids narrower than the square root of the detector scale.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

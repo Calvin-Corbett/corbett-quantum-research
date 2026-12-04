@@ -67,7 +67,7 @@ $$
 $$
 Indeed $\int A=|I|$. On a fixed enlargement of $I$, $A\le1$ and each grid cell integrates the truncated inverse-square tail to at most $4\Sigma$. The Gaussian mass of $A$ outside this enlargement is $O_T(h)$, which is bounded by $C_T\Sigma/\Delta$ in the stated range. For the sum over $n$ the remaining factors are bounded by $C_T B^{2n} n|I|^{n-1}/n!$. Equations (2) and (6) give (1).
 
-In fixed units a sufficient regime for the raw-position disturbance to go to zero is $h/\Delta\to0$, $Mh^{3/2}\to\infty$ and $Mh\Delta\to\infty$. With the transported release observable the last condition is unnecessary. These are sufficient scalings for the stated apparatus. The optimal curvature for raw terminal positions remains open. The estimate compares optical tests of terminal output. Extending it to copying a trajectory-dependent first-passage observable would require a quantum instrument for that observable.
+In fixed units a sufficient regime for the raw-position disturbance to go to zero is $h/\Delta\to0$, $Mh^{3/2}\to\infty$ and $Mh\Delta\to\infty$. With the transported release observable the last condition is unnecessary. These are sufficient scalings for the stated apparatus. A [scalar-source lower bound](selector-dispersive-raw-bin-lower-bound.md) establishes when the spreading term is necessary for finer grids in the controlled curvature regime. The estimate compares optical tests of terminal output. Extending it to copying a trajectory-dependent first-passage observable would require a quantum instrument for that observable.
 
 ## 3. Numerical check of the propagation step
 
