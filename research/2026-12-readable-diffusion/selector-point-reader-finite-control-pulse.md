@@ -13,7 +13,7 @@ $$
 G(a,b)=i\sum_{k\ge0}\bigl(
  |0,k+1\rangle\langle1,k|-|1,k\rangle\langle0,k+1|\bigr),
 $$
-where the two coordinates refer to normalized orthogonal orbitals $a,b$. The pairs are disjoint, preserve total number, and have generator norm one. The operation is identity-generated on all other modes. On the paired vectors $e^{-i\theta G}$ sends $|1,k\rangle$ to $\cos\theta\,|1,k\rangle+\sin\theta\,|0,k+1\rangle$. At $\theta=\pi/2$ this is the required transfer, including an occupied receiving orbital.
+where the two coordinates refer to normalized orthogonal orbitals $a,b$. The pairs are disjoint, preserve total number, and have generator norm one. The unitary acts trivially on all other modes. On the paired vectors $e^{-i\theta G}$ sends $|1,k\rangle$ to $\cos\theta\,|1,k\rangle+\sin\theta\,|0,k+1\rangle$. At $\theta=\pi/2$ this is the required transfer, including an occupied receiving orbital.
 
 Write $U_1(t)$ for the one-particle kinetic propagator and $U_{\rm kin}(t)$ for its second quantization on the fixed sector. Put
 $$
@@ -52,7 +52,7 @@ One can then resume monitoring and compare complete records through a fixed hori
 
 ## 3. Sharp one-particle action and aperture bound
 
-Consider a one-particle control starting after the latency $\tau_\epsilon$. Its self-adjoint control Hamiltonian $C_\epsilon(t)$ is supported inside the aperture during the pulse, meaning $C_\epsilon(t)=P_{R,u}C_\epsilon(t)P_{R,u}$. The pulse duration is $\sigma_\epsilon=o(\epsilon)$, and its action is $A_\epsilon=\int\|C_\epsilon(t)\|dt\to A<\infty$. Let $\tau_\epsilon/\epsilon\to\lambda\in[0,\infty]$ with $\tau_\epsilon\to0$, and use the aperture probability $p_R(\lambda)$ of the [latency calculation](selector-point-reader-feedback-latency.md). The best limiting probability of ending in the fixed packet $\chi_u$ is
+Consider a one-particle control starting after the latency $\tau_\epsilon$. Its self-adjoint control Hamiltonian $C_\epsilon(t)$ is supported inside the aperture during the pulse, meaning $C_\epsilon(t)=P_{R,u}C_\epsilon(t)P_{R,u}$. The pulse duration is $\sigma_\epsilon=o(\epsilon)$, and its action obeys $\int\|C_\epsilon(t)\|dt\le A_\epsilon$ with $A_\epsilon\to A<\infty$. Let $\tau_\epsilon/\epsilon\to\lambda\in[0,\infty]$ with $\tau_\epsilon\to0$, and use the aperture probability $p_R(\lambda)$ of the [latency calculation](selector-point-reader-feedback-latency.md). The best limiting probability of ending in the fixed packet $\chi_u$ is
 $$
 p_R(\lambda)\,\sin^2\!\bigl(\min(A,\pi/2)\bigr).
 \tag{3}
