@@ -150,6 +150,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The energy cost of resolving a private clock bin](selector-energy-optimal-fine-clock.md) optimizes the fine-bin success coefficient over pointer shapes and quantum receivers at fixed kinetic variance. It quantifies the loss when the fourth momentum moment is bounded for finite detector dynamics.
 
+[Exact fine-bin accuracy for a smooth private pointer](selector-smooth-pointer-exact-accuracy.md) solves the two-moment accuracy optimization and identifies the reciprocal-quartic pointer. The optimized fixed-budget shape satisfies the momentum conditions of the finite transduction and feedback pulses.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

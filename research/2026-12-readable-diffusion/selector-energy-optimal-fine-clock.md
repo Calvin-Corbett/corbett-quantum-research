@@ -60,6 +60,8 @@ For a band edge $\Lambda K$ with $\Lambda$ sufficiently large, the squared high-
 
 For attainability in order, taper the optimal spectrum by an even smooth cutoff equal to one for $|\kappa_k|\le\Lambda K$ and zero for $|\kappa_k|\ge2\Lambda K$, then normalize. Choose the cutoff nonincreasing in $|\kappa_k|$, so the variance remains at most $K^2$. The omitted amplitude sum is at most $O(1/\Lambda)$ of its optimal value, while the fourth moment is $O(\Lambda K^4)$. With direct position readout of this smooth pointer, the fine-bin coefficient tends to its squared peak. Taking $\Lambda$ proportional to $Q$ with a small enough constant gives relative loss $O(1/Q)$ at the required fourth moment. This supplies smooth nearly optimal pointers and quantifies the accompanying growth in the derivative norm used by the physical model.
 
+The [exact two-moment optimization](selector-smooth-pointer-exact-accuracy.md) gives the leading coefficient at every fixed fourth-moment budget and an explicit pointer compatible with the finite transduction.
+
 ## 3. Physical interpretation of the resource
 
 For pointer mass $\mu$, the kinetic energy in fluctuations is $E_{\rm fluc}=K^2/(2\mu)$. Thus for large $KL$ a fixed positive success probability at shrinking $\delta$ requires energy of order at least $1/(\mu\delta^2)$. A mean momentum boost uses kinetic energy without increasing this variance. The statement concerns a translation pointer with a uniform prior and applies separately from the [coherent slot and pointer bound](selector-quantum-timing-resolution-bound.md), where the release slot can supply additional time information.
