@@ -54,7 +54,7 @@ $$
  H(r)=h^{-1}|w_r\rangle\langle w_r|\otimes
        (|\phi_r\rangle\langle\phi_r|-|\phi_0\rangle\langle\phi_0|).
 $$
-It vanishes at zero. The trace of $\int_0^h |H'(s)|\,ds$ is at most $(1+\alpha/2)/\sigma$, using the pure Gaussian translation speed $1/\sigma$ and the slot trace-norm speed $\alpha/h$. Adding that positive operator to an envelope of the constant-pointer curve gives an upper bound. Ignoring the pointer gives the slot-only lower bound. Dephasing the slot contracts the same error estimate. Thus the coherent advantage survives at finite width, for instance at $\alpha=\pi/3$ and $\sigma/h\ge8$. This is a two-guide example. Whether the particular periodically repeated source aperture has a strict gain is determined by its own envelope.
+It vanishes at zero. The trace of $\int_0^h |H'(s)|\,ds$ is at most $(1+\alpha/2)/\sigma$, using the pure Gaussian translation speed $1/\sigma$ and the slot trace-norm speed $\alpha/h$. Adding that positive operator to an envelope of the constant-pointer curve gives an upper bound. Ignoring the pointer gives the slot-only lower bound. Dephasing the slot contracts the same error estimate. Thus the coherent advantage survives at finite width, for instance at $\alpha=\pi/3$ and $\sigma/h\ge8$. This is a two-guide example. A [complete periodic aperture calculation](selector-periodic-release-slot-coherence-gain.md) finds a strict gain for the quintic release profile at three Gaussian pointer widths.
 
 ## 3. A finite-block bracket for the periodic detector
 
