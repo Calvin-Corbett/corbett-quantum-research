@@ -144,6 +144,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite release-write pulses for dispersive feedback](selector-dispersive-causal-write-pulses.md) extends adaptive optical-versus-private reads to compact finite counters in the autonomous quadratic detector. It bounds the spatial smoothing error at each release while paying dispersion only on the still-active field.
 
+[Shifted clock grids and the limit of passive resolution](selector-shifted-grid-resolution-limit.md) reconstructs fine time-bin occupations from jointly saved coarse grids. It quantifies their accumulated optical disturbance and gives the exact-resolution obstruction for normal nonvacuum states.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

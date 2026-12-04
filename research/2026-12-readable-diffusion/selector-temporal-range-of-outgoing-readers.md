@@ -79,3 +79,5 @@ On a unit interval with sixteen bins and flat intensity, a direct discrete delay
 | $1/4$ | 0.33102 | 0.20684 |
 
 These are finite-grid checks of the regimes, with no inference of a continuum leading constant. For direct copies with coherent access to the optical output, the future tester's temporal reach must be small compared with the bins to guarantee passivity in this class. For optical-only access after an inaccessible pointer, the pointer's localization supplies another sufficient condition. These conditions are separate from the [time resolution needed to match an actual first crossing](selector-fixed-plane-crossing-bins.md). Each refers to a particular continuation on the detached output.
+
+[Shifted clock grids](selector-shifted-grid-resolution-limit.md) extend the delay comparison to a joint tape of several bin origins, with a fine-grid limit on passive copying.
