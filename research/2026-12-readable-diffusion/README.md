@@ -232,4 +232,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Point-density counts with local particle removal](selector-point-density-count-and-removal.md) identifies the escaping weight as the first-count probability. Removing the particle in the resolved region yields trace-norm convergence of the position and time record together with the state of the Coulomb-interacting survivors.
 
+[A particle-number-preserving point reader](selector-point-reader-number-preserving-release.md) uses a local mode-transfer unitary to release the detected particle into a fixed-width orbital. The complete count record and final state converge in trace norm. Feedback retaining a particle in a shrinking click neighborhood leaves an escaping branch and incurs an inverse-square localization energy cost.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
