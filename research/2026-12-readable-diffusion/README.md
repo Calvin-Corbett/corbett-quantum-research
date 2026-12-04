@@ -218,6 +218,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A crossing timestamp carried by a one-way field](selector-outgoing-crossing-clock.md) gives a finite-width emitter whose exit record is passively readable downstream. Its joint instrument converges at order the source width, and a semibounded energy version bound controls a refining partition read.
 
+[A stationary detector for the outgoing crossing clock](selector-stationary-crossing-meter.md) uses finite density-to-qubit gates at a fixed position to copy the original time bin. It gives a sharp boundary-error scale for nonnegative bin gates and a refining positive-energy implementation with explicit peak coupling and readout delay.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
