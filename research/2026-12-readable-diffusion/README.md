@@ -140,6 +140,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [One private decoder for a continuum count instrument](selector-uniform-private-count-decoder.md) proves the uniform criterion over input references, gives an exact channel-fidelity formulation and constructs a one-photon separation between unreferenced and reference-stable passivity.
 
+[Causal count reads and feedback in the continuum](selector-causal-count-reads-feedback.md) bounds the joint error from replacing successive optical reads by private reads under adaptive feedback. For chiral release counts the linear private-clock bound is uniform in the number of checkpoints.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

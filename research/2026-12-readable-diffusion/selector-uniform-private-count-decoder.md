@@ -34,6 +34,8 @@ For the converse, use an optimal common POVM and dilate it to an orthogonal priv
 
 In the exact case $p_{\rm unif}=1$, the support of every $\omega_b(\rho)$ over all allowed inputs lies in the 1-eigenspace of the same $M_b$. These eigenspaces are orthogonal for distinct outcomes. Thus the completed private record can be read by a single projective measurement on the joint supports. This is an operational condition on the preparation and future access. A dynamics that selects a realized history is a separate question.
 
+A [causal comparison for repeated reads](selector-causal-count-reads-feedback.md) treats private decoders that must be available at each feedback deadline.
+
 ## 2. The closest channel with an exactly readable count
 
 For the unrestricted input set there is also an exact channel-fidelity identity. With root fidelity $F$ and with $\mathcal B$ ranging over channels satisfying $\mathcal D\mathcal B=\mathcal B$, one has
