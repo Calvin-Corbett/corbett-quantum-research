@@ -108,6 +108,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A stored detector record for continuum feedback](selector-stored-exit-clock-feedback.md) writes time bins into finite registers and uses them in coherent feedback without intermediate projective reads. A read-only offset retains the analog-report convergence rate with arbitrary measurable feedback.
 
+[A positive-energy program clock for the stored exit record](selector-autonomous-program-clock.md) executes detector and feedback pulses with one time-independent Hamiltonian. A clock-mollifier comparison retains the linear continuum error at sufficient clock and guide mass.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
