@@ -136,6 +136,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A finite terminal writer for the refocused count record](selector-finite-terminal-count-writer.md) adds smooth spatial counting pulses and a finite tape to the autonomous lens. It proves terminal tape accuracy and passivity with the physical kinetic term present throughout the write.
 
+[A finite passive record of first-crossing bins](selector-finite-first-crossing-bin-record.md) extends the terminal writer to the high-carrier trajectory model. It matches the new tape to actual first crossings at every plane in a fixed exit interval and bounds disturbance to the retained optical field.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
