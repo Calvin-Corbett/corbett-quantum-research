@@ -86,6 +86,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Fixed-channel stability of early quantum records](selector-fixed-channel-record-stability.md) repairs approximate birth-time independence using a gap of the complementary input response. It gives a matching inverse-gap obstruction for populated environments and separates weakly occupied noise from an adaptively amplified record defect.
 
+[Repairing record release times in a fixed quantum process](selector-fixed-process-release-repair.md) imposes all birth-time constraints together without altering the unmarked adaptive experiment. Orthogonal corrections give a root-sum-square bound and extend to all real cuts when a common finite terminal environment is available.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
