@@ -152,6 +152,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Exact fine-bin accuracy for a smooth private pointer](selector-smooth-pointer-exact-accuracy.md) solves the two-moment accuracy optimization and identifies the reciprocal-quartic pointer. The optimized fixed-budget shape satisfies the momentum conditions of the finite transduction and feedback pulses.
 
+[Fine clock resolution with a coherent release slot](selector-joint-slot-fine-clock-coefficient.md) gives an exact operator formula for the joint receiver's fine-bin coefficient, brackets its periodic bulk limit and constructs a two-guide coherence advantage.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
