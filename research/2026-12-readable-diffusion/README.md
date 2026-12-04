@@ -84,6 +84,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Reconstructing continuum selectors from approximate records](selector-approximate-record-reconstruction.md) gives a quantitative repair of finite marked causality and an exact subsequential continuum dilation from tight, calibrated finite tests. A qubit control shows why a near-causal mark can stay far from any exact repair that keeps the public channel fixed.
 
+[Fixed-channel stability of early quantum records](selector-fixed-channel-record-stability.md) repairs approximate birth-time independence using a gap of the complementary input response. It gives a matching inverse-gap obstruction for populated environments and separates weakly occupied noise from an adaptively amplified record defect.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
