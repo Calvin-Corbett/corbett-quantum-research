@@ -4,9 +4,9 @@ An overlapping many-particle input does not have to supply a clear aperture in a
 
 This extends the [scalar release](selector-point-reader-scalar-release.md) for [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11) to arbitrary overlapping inputs on a fixed particle sector. The additional resource is an occupancy measurement, with a recorded outcome used for feedback. The release Hamiltonian is a scalar potential. The occupancy measurement is a separate local instrument. For the general measurement-feedback framework see [Bouten and van Handel](https://arxiv.org/abs/math-ph/0511021).
 
-## 1. A local test that certifies an empty annulus
+## 1. A local test that certifies space around the clicked particle
 
-Use the same Coulomb Hamiltonian $H_n$ on the unit three-torus, and choose $H_n+c_n\ge I$ to control the kinetic form. Let $g_\epsilon$ be the density probe supported within $\epsilon$ about $u$, with squared strength $S_\epsilon\to s>0$. Fix dyadic radii $r_j=2^{-j}r_0$, with $r_0$ small enough for a single torus chart. Take real smooth radial cutoffs $h_{j,u}(x)$ equal to one in $B_{r_j}(u)$ and zero outside $B_{2r_j}(u)$, with first derivatives bounded by $C/r_j$.
+Use the same Coulomb Hamiltonian $H_n$ on the unit three-torus, and choose $H_n+c_n\ge I$ to control the kinetic form. Let $g_\epsilon$ be the rescaling of a fixed smooth compactly supported density-probe shape, supported within $\epsilon$ about $u$, with squared strength $S_\epsilon\to s>0$. Fix dyadic radii $r_j=2^{-j}r_0$, with $r_0$ small enough for a single torus chart. Take real smooth radial cutoffs $h_{j,u}(x)$ equal to one in $B_{r_j}(u)$ and zero outside $B_{2r_j}(u)$, with first derivatives bounded by $C/r_j$.
 
 On the full matter sector put
 $$
