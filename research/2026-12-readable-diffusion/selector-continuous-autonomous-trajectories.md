@@ -73,7 +73,7 @@ $$
                       +h^{-3}\delta_h^2\right].
 \tag{3}
 $$
-Here $D_h$ is the maximum detector word dimension and $\delta_h$ is the uniform clock reference error. At $\delta_h=O_T(h^2)$ the bound is $O_T(h)$ at the apparatus scales. The selected completed record and final emitter test therefore converge as before, now for a trajectory law in continuous clock and guide positions. This gives existence at each finite apparatus resolution. Uniqueness and convergence of the full microscopic paths as the detector resolution shrinks remain open.
+Here $D_h$ is the maximum detector word dimension and $\delta_h$ is the uniform clock reference error. At $\delta_h=O_T(h^2)$ the bound is $O_T(h)$ at the apparatus scales. The selected completed record and final emitter test therefore converge as before, now for a trajectory law in continuous clock and guide positions. This gives existence at each finite apparatus resolution. A [first-crossing comparison](selector-actual-crossing-time-match.md) subsequently matches actual plane crossings to detector timestamps at sufficient carrier scales. Uniqueness and convergence of the full microscopic paths remain open.
 
 ## 4. A continuous guide check
 

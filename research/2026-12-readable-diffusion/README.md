@@ -116,6 +116,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Continuous positions in the autonomous record selector](selector-continuous-autonomous-trajectories.md) constructs a weak Bell trajectory law for continuous clock and guide coordinates with variable particle number. It keeps the uniform late-change estimate for completed words.
 
+[Actual first crossings and the detector's reported times](selector-actual-crossing-time-match.md) matches outgoing trajectories to completed counts, controls backward crossings and gives a bound on the discrepancy between actual crossing times and reported labels.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
