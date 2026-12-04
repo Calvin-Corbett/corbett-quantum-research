@@ -188,6 +188,13 @@ not-localizable channel as an axiom-independence witness in a trajectory
 axiomatization. Nobody with the relevant literature knowledge has looked.
 This is the single cheapest thing a physicist could settle. *Reality-check pass, 2 December 2026:* a targeted literature search found no prior deployment of BGNP's E_wedge — or any causal-but-not-localizable channel — as an axiom-independence witness in a trajectory axiomatization. Status remains "unknown", not "verified new"; the search narrows the question but does not settle it.
 
+*Reality-check pass, 3 December 2026 (Jett, pass 15):* a second independent
+search ("causal but not localizable" + axiom-independence-witness
+deployments) returned only BGNP itself and the LOSE resource-theory
+literature — no deployment of any causal-but-not-localizable channel as an
+axiom-independence witness found. Status still "unknown", not "verified
+new".
+
 ## 5. Lemma D — proved in-file; unitary case sourced, general-channel citation still open
 
 *A channel whose restriction to a tensor factor is completely the identity
@@ -224,6 +231,14 @@ imply it. Choi–Johnston–Kribs 2009 (*J. Phys. A* 42, 245303,
 DOI 10.1088/1751-8113/42/24/245303) is the multiplicative-domain-in-QEC
 reference, adjacent. Status: the *statement* still has no direct
 citation; the *proof* is now grounded in a published theorem.
+
+*Citation sweep #6, 3 December 2026 (Jett, pass 15):* the novelty audit's
+KSW / Koashi–Imoto parenthetical checked — Kretschmann–Schlingemann–Werner,
+*IEEE Trans. Inf. Theory* 54, 1708–1717 (2008), is a continuity bound for
+Stinespring dilations, not an exact factorization; Koashi–Imoto, *Phys.
+Rev. A* 66, 022318 (2002), is about operations preserving a known family of
+states. Neither states Lemma D. Full assessment in `lemma-D-proof.md`. Six
+sweeps, still no direct citation for the general-channel statement.
 
 ## 6. Interactive completeness — quarantined conjecture
 
@@ -367,7 +382,9 @@ Further refinement (W6–W7, exact): correlated records are necessary but not su
   order-independence of local instruments at different sites is the standard
   commutation of local operations, and it is reproduced in a timeless
   (Page–Wootters) setting by Giovannetti, Lloyd & Maccone, PRD 92, 045033
-  (2015). Cite these before presenting the result as the repo's own. Check
+  (2015), arXiv:1504.04215 (verified 3 December 2026, pass 15: title,
+  authors, venue — the Page–Wootters-based "Quantum Time"). Cite these
+  before presenting the result as the repo's own. Check
   in [copy-and-freeze.md](copy-and-freeze.md), side check.
 - **Adversarial test of the witness**: shows the checks detect broken
   physics. It does not re-derive the theorem and cannot tell you the
@@ -493,4 +510,5 @@ and the remaining float-regression originals.
 
 **Nothing above is a plan.** Work stopped here by decision, not because
 these closed.
+
 
