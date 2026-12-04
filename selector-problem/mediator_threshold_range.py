@@ -5,7 +5,7 @@ Two-qubit facts used: PT := rho_AB^{T_B} has at most one negative eigenvalue, so
    det PT > 0  =>  PT > 0  =>  separable                    (Augusiak, Demianowicz, Horodecki 2008).
 
 Stage 1 (0 < t <= TE): det PT = t^9 q(t, gamma); exact Taylor coefficients d_n(gamma), n <= K, from
-   grange_early.py (JSON rationals), plus a Cauchy tail on |t| <= R; q > tail on (t, gamma) boxes.
+   mediator_threshold_coeffs.py (JSON rationals), plus a Cauchy tail on |t| <= R; q > tail on (t, gamma) boxes.
 Stage 2 (TE <= t <= TL): closed form PT(t; g0) = sum_k c_k e^{l_k t} at grid points g0 (interval roots,
    exact pole selection), certified PT(a; g0) - s I > 0 by interval LDL^T, then two Lipschitz bounds:
      (time)  ||PT(t) - PT(a)||_op <= (4 + 2 gamma) |t - a|   (||L rho||_1 <= 2||H||_op + 2 gamma, ||H||_op <= 2)
@@ -13,9 +13,9 @@ Stage 2 (TE <= t <= TL): closed form PT(t; g0) = sum_k c_k e^{l_k t} at grid poi
                                                             ||D rho||_1 <= 2; ||Y^{T_B}||_op <= ||Y||_2 <= ||Y||_1)
 Stage 3 (t >= TL): |PT_ij(t) - PT_ij(inf)| <= sum_{k: l_k != 0} |c_k| e^{Re(l_k) TL}; Weyl vs PT_inf > I/5.
 
-Recorded runs: [2/5, 1] (72513 stage-1 boxes, 76 gamma pieces, ~71 min) and [381/1000, 2/5] (90765 boxes,
-30 pieces, ~87 min); see
-research/2026-12-gravity-ideas/results/mediator_threshold_range_0.4_1.txt and ..._0.381_0.4.txt.
+Recorded runs: [2/5, 1] (72513 stage-1 boxes, 76 gamma pieces, ~71 min), [381/1000, 2/5] (90765 boxes,
+30 pieces, ~87 min) and [3797/10000, 381/1000] (156935 boxes, 37 pieces, 1078525 t-steps, ~230 min); see
+research/2026-12-gravity-ideas/results/mediator_threshold_range_0.4_1.txt, ..._0.381_0.4.txt, ..._0.3797_0.381.txt.
 Rigour notes: interval arithmetic (mpmath.iv, 40 digits) for every bound; float eigenvalues only choose
 the shift s, and the certificate is the interval LDL^T of PT - sI. The Lipschitz walk compares float
 margins with 5% slack (margins >= 1e-7, rounding ~1e-16). Poles are selected exactly (sympy rem), and

@@ -67,9 +67,9 @@ which named this as the single best next step. Checks:
      explicit (one shared characteristic polynomial), and its threshold is the tangency point
      γ_c = 0.3796530067… (40-digit numerics). One model has a threshold monitoring rate,
      the other entangles transiently at every rate tested (WITNESS). For the threshold model,
-     entanglement at γ = 0.379653, and separability for all time and *every* γ ∈ [0.381, 1], are
+     entanglement at γ = 0.379653, and separability for all time and *every* γ ∈ [0.3797, 1], are
      both PROVED (computer-assisted). So within γ ≤ 1 the threshold is bracketed in
-     (0.379653, 0.381). γ > 1 is covered only by float scans, and monotonicity is not shown.
+     (0.379653, 0.3797), a width of 5 × 10⁻⁵. γ > 1 is covered only by float scans, and monotonicity is not shown.
    - A necessary-and-sufficient condition is open.
 
 Also established: mediation (M) alone constrains nothing, since any A–B interaction fits in three
@@ -728,12 +728,12 @@ Checks:
   are 0.19, 0.37 and 0.44.
 - K3: the local minimum near t\* is −1.79 × 10⁻⁹ at γ_c(1 − 10⁻⁶) and +1.79 × 10⁻⁹ at
   γ_c(1 + 10⁻⁶) (control pair), and a full scan of (0, 60] at γ_c(1 + 10⁻⁶) stays positive.
-- K4: consistent with the rigorous points, 0.3796 < γ_c < 0.381 (now 0.379653 < γ_c, T3).
+- K4: consistent with the rigorous bracket 0.379653 < γ_c < 0.3797 (T3 and the range certificate).
 
 This pins the value but does not prove it. That needs an interval-Newton (Krawczyk) enclosure of
 the tangency, plus the monotonicity question below.
 
-**A whole γ-range: PROVED (computer-assisted) for γ ∈ [0.381, 1].**
+**A whole γ-range: PROVED (computer-assisted) for γ ∈ [0.3797, 1].**
 [`mediator_threshold_range.py`](mediator_threshold_range.py) certifies that ρ_AB(t; γ) is separable
 for *every* t > 0 and *every* γ ∈ [GA, GB]. There are three stages.
 
@@ -757,10 +757,14 @@ for *every* t > 0 and *every* γ ∈ [GA, GB]. There are three stages.
 Two runs:
 - [2/5, 1]: 72 513 stage-1 boxes, 76 γ-pieces, 207 750 t-steps, about 71 minutes;
 - [381/1000, 2/5]: 90 765 stage-1 boxes, 30 γ-pieces, 231 406 t-steps, about 87 minutes. The
-  margin near 0.381 is about 10⁻⁴, so the t-steps are short.
+  margin near 0.381 is about 10⁻⁴, so the t-steps are short;
+- [3797/10000, 381/1000]: 156 935 stage-1 boxes, 37 γ-pieces, 1 078 525 t-steps, about 230 minutes.
+  The lower end is 4.7 × 10⁻⁵ above γ_c, so the walk crosses the near-tangent dip at t ≈ 1.17 in
+  many short steps. The cost grows like 1/√(γ − γ_c), not 1/(γ − γ_c), because the margin is
+  quadratic in t − t\* near the dip.
 
 Raw output: `research/2026-12-gravity-ideas/results/mediator_threshold_range_0.4_1.txt` and
-`…/mediator_threshold_range_0.381_0.4.txt`.
+`…/mediator_threshold_range_0.381_0.4.txt` and `…/mediator_threshold_range_0.3797_0.381.txt`.
 
 Controls, run in the script's driver mode, which also certifies [9/10, 1]. Both must fail:
 - the range [0.379, 0.38], which contains γ_c, fails in stage 2 at γ = 0.379, t ≈ 1.135, inside the
@@ -773,8 +777,8 @@ Wrapping made it impractically slow: more than 45 000 boxes and not finished on 
 chose poles by "the denominator interval contains 0", which is not sound on wide γ-boxes.
 
 So, rigorously: **γ_c > 0.379653** (T3), and the model is **separable for all time and every
-γ ∈ [0.381, 1]**. Within γ ≤ 1 this is a proved bracket: the last entangling rate in [0, 1] lies in
-(0.379653, 0.381). Re-entrance of entanglement for γ > 1 is not excluded rigorously. Stage 1's tail
+γ ∈ [0.3797, 1]**. Within γ ≤ 1 this is a proved bracket: the last entangling rate in [0, 1] lies in
+(0.379653, 0.3797), and the numerical tangency 0.3796530067… sits inside it. Re-entrance of entanglement for γ > 1 is not excluded rigorously. Stage 1's tail
 uses γ ≤ 1, and above 1 there is only the float scan C10 up to γ = 8 and the proved point γ = 1.
 Monotonicity in γ in general is not shown. γ_c = 0.3796530067… is known to 40 digits numerically
 (tangency, above), not rigorously. The raw
