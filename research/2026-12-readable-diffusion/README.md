@@ -126,6 +126,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Private clock records and the full outgoing count train](selector-many-count-private-clock-records.md) relates terminal count-copy disturbance to private distinguishability of the whole count pattern. Individual calibrated arrival tags give a linear many-count bound with feedback. A shared sum pointer leaves a two-particle count ambiguity coherent.
 
+[Passive clock copies in the dispersive outgoing field](selector-dispersive-outgoing-count-passivity.md) retains the detached optical guides in the continuum comparison. It bounds the disturbance of copying either their transported release bins or their raw terminal position bins after dispersive spreading.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
