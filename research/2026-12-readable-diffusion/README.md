@@ -148,6 +148,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Optimal private-clock decoding below the pointer width](selector-optimal-subresolution-clock-decoding.md) bounds the success of all fine-bin decoders on the physical pointer and slot, transfers it to first crossings, and gives the optimal Gaussian success and the bin-center Fourier correction.
 
+[The energy cost of resolving a private clock bin](selector-energy-optimal-fine-clock.md) optimizes the fine-bin success coefficient over pointer shapes and quantum receivers at fixed kinetic variance. It quantifies the loss when the fourth momentum moment is bounded for finite detector dynamics.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

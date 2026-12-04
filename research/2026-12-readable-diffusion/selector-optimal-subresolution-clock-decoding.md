@@ -73,6 +73,8 @@ $$
 $$
 Subtracting the two expressions before expanding their shared Gaussian normalization gives $P_\star-P_{\rm pos}\sim z^3/(24\sqrt{2\pi})$ as $z\to0$ and $\sigma/L\to0$. If a collection of shifted coarse bins encodes an effective width $\delta=\Delta/m_{\rm shifts}$, the leading pointer-only success is proportional to $\Delta/(m_{\rm shifts}\sigma)$ in this regime.
 
+The [energy-constrained shape optimization](selector-energy-optimal-fine-clock.md) gives the best leading coefficient across pointer shapes and the cost of bounding their fourth momentum moment.
+
 For independent, labelled arrivals with independent private states and bin priors, the optimal success of the ordered bin vector is the product of the single-arrival successes. A product POVM attains that value. The discrimination dual bounds it above: tensor the single-arrival positive dual dominating operators, which dominate every product hypothesis and have product trace. One can take the finite-band limit in trace norm for the Gaussian states. For $n$ arrivals with the same prior, an unordered count vector has success between $P_\star^n$ and $n!P_\star^n$: randomly assigning a guessed count vector back to the labelled arrivals succeeds at least a $1/n!$ fraction of its correct cases. This corollary uses independent arrivals. [Yuen, Kennedy and Lax](https://ntrs.nasa.gov/citations/19750041402).
 
 ## 4. Independent numerical checks
