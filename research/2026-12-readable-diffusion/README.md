@@ -104,6 +104,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A dispersive lead with compact source and detector couplings](selector-compact-dispersive-exit-feedback.md) establishes the exact-label continuum feedback limit for a positive quadratic dispersion and finite-duration compact transfer pulses. Only the field still available to the apparatus enters the dispersion estimate.
 
+[A finite-resolution Hamiltonian pointer for the outgoing clock](selector-finite-resolution-exit-pointer.md) transduces the clock into a physical pointer with a joint continuum bound for arbitrary measurable feedback on the reported time. A latent-coordinate test separates that result from access to the underlying label.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
