@@ -220,6 +220,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A stationary detector for the outgoing crossing clock](selector-stationary-crossing-meter.md) uses finite density-to-qubit gates at a fixed position to copy the original time bin. It gives a sharp boundary-error scale for nonnegative bin gates and a refining positive-energy implementation with explicit peak coupling and readout delay.
 
+[Repeated emissions and a passive outgoing clock](selector-repeated-outgoing-counts.md) couples fresh propagating modes to a stationary number or parity meter without a hard occupation cutoff. It bounds whole-record aliasing and gives joint continuum convergence and vanishing delay for semibounded, synchronized source and detector pulses.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
