@@ -244,4 +244,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Scalar-potential release after a point count](selector-point-reader-scalar-release.md) gives a one-particle construction confined to the aperture. The pulse attains the inverse-duration integrated force and inverse-square potential-variation orders required for rapid finite-width release.
 
+[Guarded scalar release for overlapping particles](selector-point-reader-guarded-scalar-release.md) uses a local occupancy measurement to select a release radius after a count. A Hardy estimate controls the mean energy across radii and gives trace-norm convergence for the complete Coulomb record.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
