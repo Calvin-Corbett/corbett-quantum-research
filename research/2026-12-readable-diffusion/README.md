@@ -122,6 +122,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A quantum lower bound on reading a crossing time](selector-quantum-timing-resolution-bound.md) proves a matching timing-resolution limit for any pointer-and-slot quantum decoder and computes an optimal parity-readout benchmark by Fourier blocks.
 
+[How far an outgoing interferometer can reach across a clock bin](selector-temporal-range-of-outgoing-readers.md) gives matching displacement bounds for the disturbance of a direct clock copy and shows how an inaccessible Gaussian pointer changes the accessible interference.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
