@@ -214,6 +214,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A clock condition for Bell collision counts](selector-collision-clock-limit.md) proves joint trace-norm convergence of the timed Bell record and final quantum state for fresh count pointers. Pulse-phase calibration gives order $h$. A scalar control exposes a raw-clock gap, and a peak bound gives the exact leading timing cost.
 
+[Reading a Bell jump inside a weak collision](selector-intracollision-clock-readability.md) shows that a single timestamp threshold disturbs a continuum endpoint count law. A cancellation test gives an order-one lower bound for accurate whole-record readers, including adaptive repair. The calculation also identifies the sharp per-cell error scale at which repair can mask the effect in the final counts.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
