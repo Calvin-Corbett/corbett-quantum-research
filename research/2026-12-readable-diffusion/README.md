@@ -134,6 +134,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [An autonomous program clock for terminal optical refocusing](selector-autonomous-terminal-clock-lens.md) keeps the dispersive detached state in the translating-clock comparison and extends the compact lens to a semibounded static Hamiltonian. It gives explicit clock mass and smoothing scales for terminal passivity.
 
+[A finite terminal writer for the refocused count record](selector-finite-terminal-count-writer.md) adds smooth spatial counting pulses and a finite tape to the autonomous lens. It proves terminal tape accuracy and passivity with the physical kinetic term present throughout the write.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
