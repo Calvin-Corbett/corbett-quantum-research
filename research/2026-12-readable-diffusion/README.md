@@ -82,6 +82,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A Bell-pair test for positive marked data](selector-marked-choi-test.md) identifies the operational equivalence needed to use delayed labels in the reconstruction. It gives a contextual record example that passes passive readout and fails equivalence on the named system ports.
 
+[Reconstructing continuum selectors from approximate records](selector-approximate-record-reconstruction.md) gives a quantitative repair of finite marked causality and an exact subsequential continuum dilation from tight, calibrated finite tests. A qubit control shows why a near-causal mark can stay far from any exact repair that keeps the public channel fixed.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
