@@ -67,7 +67,7 @@ $$
  d(\rho_{\rm opt},\rho_{\rm priv})\le C_T\min(1,\sigma/\Delta).
                                                                \tag{2}
 $$
-The full tape may be retained in (2), including any outcomes already used for feedback. The bound is uniform in the number of release groups. Each captured photon contributes only one bin error to the comparison, even if the release mesh is arbitrarily fine. In the output statistics, progressively reading the old public outcomes is a common channel applied to both descriptions. This argument uses chiral coordinate stability and a common release schedule. Extending it to physical repeated read pulses with appreciable optical dispersion requires a further dynamical comparison.
+The full tape may be retained in (2), including any outcomes already used for feedback. The bound is uniform in the number of release groups. Each captured photon contributes only one bin error to the comparison, even if the release mesh is arbitrarily fine. In the output statistics, progressively reading the old public outcomes is a common channel applied to both descriptions. This argument uses chiral coordinate stability and a common release schedule. The [finite dispersive write comparison](selector-dispersive-causal-write-pulses.md) extends this to the physical quadratic guides with smooth pulses and an autonomous clock.
 
 ## 3. A deadline and an isolation condition
 
