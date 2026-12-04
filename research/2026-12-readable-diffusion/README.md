@@ -212,6 +212,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Exact readability and hidden marks](continuum-memory-rank.md#63-a-drift-only-diffusion-cannot-be-an-exact-finite-time-label-reader) explains why passive access to a noisy waveform does not establish R1 for a hidden label. [The hybrid continuum example](continuum-memory-rank.md#74-a-hybrid-continuum-selector-with-explicitly-readable-local-marks) combines diffusive trajectories with local jumps whose separate marks can be read exactly and passively.
 
+[A clock condition for Bell collision counts](selector-collision-clock-limit.md) proves joint trace-norm convergence of the timed Bell record and final quantum state for fresh count pointers. Pulse-phase calibration gives order $h$. A scalar control exposes a raw-clock gap, and a peak bound gives the exact leading timing cost.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
