@@ -114,6 +114,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Completed records under a finer selector](selector-refined-completed-record-law.md) proves the late-change bound uniformly over finite smooth position readouts of the clock and field. Matching unfinished write histories requires more control of hidden hazards than matching the signs of the quantum currents.
 
+[Continuous positions in the autonomous record selector](selector-continuous-autonomous-trajectories.md) constructs a weak Bell trajectory law for continuous clock and guide coordinates with variable particle number. It keeps the uniform late-change estimate for completed words.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
