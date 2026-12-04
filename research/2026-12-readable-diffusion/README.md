@@ -242,4 +242,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [One-body feedback for a point reader](selector-point-reader-one-body-control.md) recovers the full count instrument by shifting spectator orbitals through a local sequence of modes. The occupied-target test bounds spectator-preserving fidelity, and the strong spectator limit requires growing mode rank and one-particle action $\pi$.
 
+[Scalar-potential release after a point count](selector-point-reader-scalar-release.md) gives a one-particle construction confined to the aperture. The pulse attains the inverse-duration integrated force and inverse-square potential-variation orders required for rapid finite-width release.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
