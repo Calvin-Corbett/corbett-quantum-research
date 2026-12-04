@@ -156,6 +156,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Does slot coherence help in the periodic exit detector?](selector-periodic-release-slot-coherence-gain.md) computes the bulk coefficients with angle-space measurement and domination bounds, including controlled time sampling and pointer truncation. It finds strict coherence gains for a complete periodic release profile.
 
+[Broad pointers and the coherence gain of a release slot](selector-broad-pointer-slot-scaling.md) derives matching broad-pointer coefficients for coherent and dephased slots. The aperture onset controls the fractional timing exponent and the size of the coherence correction.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
