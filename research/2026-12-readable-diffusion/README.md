@@ -146,6 +146,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Shifted clock grids and the limit of passive resolution](selector-shifted-grid-resolution-limit.md) reconstructs fine time-bin occupations from jointly saved coarse grids. It quantifies their accumulated optical disturbance and gives the exact-resolution obstruction for normal nonvacuum states.
 
+[Optimal private-clock decoding below the pointer width](selector-optimal-subresolution-clock-decoding.md) bounds the success of all fine-bin decoders on the physical pointer and slot, transfers it to first crossings, and gives the optimal Gaussian success and the bin-center Fourier correction.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

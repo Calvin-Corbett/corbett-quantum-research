@@ -77,3 +77,5 @@ For $m=16$, the optimal quantum errors and the errors from directly reading the 
 | $1$ | 0.495428 | 0.497085 |
 
 The line-Gaussian position values agree with the wrapped shift law at the displayed precision for this ring length. Increasing the momentum cutoff from $|\sigma k|\simeq 8$ to $10$ left the values unchanged at that precision. An independent full Hermitian eigensolve on a small ring agreed with the block formula. In the wide-bin, pointer-only control, integrating the exact pair overlap across a boundary gives the lower coefficient $\int_0^\infty(1-\sqrt{1-e^{-v^2}})\,dv\simeq0.62854$ in units of $\sigma/\Delta$. The block computation gives about $0.64783$ at the two smallest ratios shown. The measurement improves the constant while retaining the timing-resolution scale.
+
+[Optimal sub-resolution decoding](selector-optimal-subresolution-clock-decoding.md) extends the binary obstruction to a vanishing probability of a correct fine-bin label and gives the Gaussian fine-bin coefficient.
