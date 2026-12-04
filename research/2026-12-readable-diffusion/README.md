@@ -110,6 +110,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A positive-energy program clock for the stored exit record](selector-autonomous-program-clock.md) executes detector and feedback pulses with one time-independent Hamiltonian. A clock-mollifier comparison retains the linear continuum error at sufficient clock and guide mass.
 
+[A completed-record selector for the autonomous detector](selector-autonomous-completed-record-law.md) defines a minimal-current tape process and bounds the probability of any late change by the clock's leakage into old write zones. It gives stable completed histories, approximate passive copying and an endpoint-agreement counterexample.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
