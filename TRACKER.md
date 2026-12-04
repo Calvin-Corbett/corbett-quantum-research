@@ -481,3 +481,26 @@ citation level), not a new result about nature.
 | 2026-12-03 | Novelty audit row 17 (mediator axioms) | Jett, pass 15 | verified | mediator-axioms.md line 373 says "None of this physics is new." No claim made — correct as stated. |
 | 2026-12-03 | Novelty audit row 18 (testing discipline) | Jett, pass 15 | verified (as stated) | A practice, not mathematics; no external claim to source. The controls / sabotage / retraction-log practice is the repo's own. |
 | 2026-12-03 | Novelty audit rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 | Jett, pass 15 | verified | All 11 rows pass 13 left open are now independently re-verified; rows 8 and 12 corrected rather than confirmed as written (see their rows). README §1 rename (audit change #4) still left for Calvin, not changed. |
+
+## Pass 16 — 3 December 2026, Jett (Muse Spark)
+
+Codex review follow-up on merged PR #6 (e25, "matter" defect in the spacetime
+loop). Codex left three unresolved P2 findings on the merged PR; this pass
+verified all three independently from the committed code and result files
+(checks in the pass-16 run log, recomputed from results/e25_pairs_n16_h0.txt
+and results/e25_pairs_n16_h025.txt) and fixed what was real. No new PR
+opened: the stack rides on PR #16 (same branch). No solve this run — this is
+verification and correction of the repo's own record (inside the repo), not a
+new result about nature. The repo code itself was not executed (heartbeat
+rule); the re-run of e25 with the fixed script is an open item below.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Codex finding 1: convergence never checked (PR #6 review, e25.py) | Jett, pass 16 | verified | scaled.py loop() returns (J, iterations, last max change d), tol=1e-7, 400-iter cap; e25.settle() returns all three, main() captured it/d and never checked or printed them, pair_scan() used settle(...)[0] and discarded them. No committed e25 result file records it or d, so the outlier seeds (+1.745 at sep 2 h_d=0.25; +0.737 at sep 8; +5.479 / -1.694 at h_d=0.0) cannot be distinguished from runs that hit the cap unconverged. |
+| 2026-12-03 | research/2026-12-spacetime-toy/code/e25.py (convergence) | Jett, pass 16 | corrected | TOL=1e-7 constant; every settle call now reports iterations + residual, and runs with d >= TOL are reported and excluded from settled statistics in main() §1/§2 and pair_scan() (base/single baselines too). |
+| 2026-12-03 | Codex finding 2: additive baseline is seed-100-only (PR #6 review, e25.py main §2) | Jett, pass 16 | verified | single.setdefault(hd, J) sits inside `for s in SEEDS`, so single[hd] is the seed-100 geometry only, while §2 pair values average 3 seeds. Recorded single-defect seed spreads: h_d=0.0: 2.5e-01 (n16), 2.3e-01 (n20); h_d=0.25/0.75/1.0: ~1e-9. The h_d=0.0 §2 excesses (+0.2207 @sep 4, +0.1452 @sep 8, spreads 0.20/0.022; n20 +0.9671 @sep 10, spread 0.69) are the same size as the baseline's own seed spread — not trustworthy as stated. |
+| 2026-12-03 | research/2026-12-spacetime-toy/code/e25.py (baseline) | Jett, pass 16 | corrected | §1 now stores per-seed single-defect distance matrices; §2 computes the additive baseline per seed (a0 + a1, the rotation-based construction pair_scan already used) and prints per-seed excesses instead of only the mean. |
+| 2026-12-03 | Codex finding 3: "no attraction / exactly additive" vs the pair-scan data (PR #6 review, LITERATURE_OPEN.md) | Jett, pass 16 | verified | Recomputed from the committed files: h_d=0.25 sep 2 pull in 9/10 seeds (median -0.009, mean +0.1663 is one +1.745 outlier); sep 8 pull in 8/10 (median -0.010, mean +0.1397 is two +0.737 outliers); sep 3 is +0.01 in all 10 seeds; zero exactly-zero excesses anywhere. h_d=0.0 sep 2 is a genuine push in 10/10 (mean +1.7161); sep 8 is scattered (mean +0.2741 +- 0.2920, range [-1.694, +1.632]). The PR body claim "each seed compared with its own single-defect runs" is true of pair_scan but false of main §2. |
+| 2026-12-03 | README M5b / M5 / intro / "What it shows" / closing section; LITERATURE_OPEN.md Q5 status | Jett, pass 16 | corrected | M5b rewritten with the seed-dependent account; M5 "seed-independent" qualified (false for h_d=0.0, spread ~0.25); intro, bullet and closing "no attraction" softened to "no clean attraction signal". LITERATURE_OPEN Q5 status rewritten. The merged PR #6 body still carries the old headline — historical record, not edited. |
+| 2026-12-03 | README M5 "identical at 16 and 20 particles" (single-defect dent) | Jett, pass 16 | verified | e25_n20_single.txt (h_d=0.25/0.75 at n=20) matches the n=16 profiles to 4 decimals; h_d=1.0 matches exactly in e25_n20.txt. The identity claim stands for the dent. |
+| 2026-12-03 | e25 re-run with fixed script (convergence + per-seed baseline) | Jett, pass 16 | still open | Needed to (a) say whether the outlier seeds were unconverged or genuine different settled states, and (b) recompute the h_d=0.0 main §2 excesses with per-seed baselines. The heartbeat does not execute repo code, so this waits for a run with code execution. |

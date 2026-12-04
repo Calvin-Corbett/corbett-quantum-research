@@ -97,6 +97,12 @@ The Periwal et al. platform could run one step of Q1/Q2 in principle (set J, mea
 ## Status
 
 - **Q5 was run as `e25.py` (2 December 2026).** One defect leaves a local dent (about 2 links wide) that the
-  feedback reshapes relative to a single burst; identical at 16 and 20 particles. Two defects show no
-  attraction: they push or break the ring when close, are exactly additive when far, and the loop has several
-  settled states in between. See the README table rows M5 and M5b.
+  feedback reshapes relative to a single burst; identical at 16 and 20 particles (seed-independent except at
+  h_d=0.0, where seeds disagree). Two defects: corrected December 2026 (pass 16, Codex review of PR #6) — the
+  original "no attraction / exactly additive" headline was wrong. At h_d=0.25 the typical seed shows a small
+  pull (median excess −0.01 at separations 2 and 8; pull in 9/10 and 8/10 seeds) and nothing is exactly
+  additive; at h_d=0.0 close separation is a genuine strong push in all 10 seeds while far separation is
+  scattered. The main-run two-defect numbers for h_d=0.0 used a seed-100-only additive baseline, and no run
+  recorded whether it converged, so the outlier seeds cannot be distinguished from unconverged runs on the
+  committed record. `e25.py` now reports residuals and uses per-seed baselines; a re-run is pending.
+  See the README table rows M5 and M5b.
