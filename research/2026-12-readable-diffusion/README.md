@@ -240,4 +240,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite control pulses for a point reader](selector-point-reader-finite-control-pulse.md) constructs an aperture-supported pulse while the Coulomb dynamics continues and controls repeated detection with dead times. The one-particle optimum links aperture capture to the integrated control norm.
 
+[One-body feedback for a point reader](selector-point-reader-one-body-control.md) recovers the full count instrument by shifting spectator orbitals through a local sequence of modes. The occupied-target test bounds spectator-preserving fidelity, and the strong spectator limit requires growing mode rank and one-particle action $\pi$.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
