@@ -19,6 +19,8 @@ To prove the identity, dilate any private measurement to an orthogonal register 
 
 Exact passivity corresponds to a perfect private record. If $D=0$, every cross-block matrix element of $\rho$ vanishes. These elements are inner products of the partial private vectors obtained by projecting $|\Psi\rangle$ against vectors in distinct $P_b S$. Their closed spans are the supports of $\omega_b$, which are therefore orthogonal. The square-root conversion in (1) can be necessary. In an equal two-branch superposition with pure private states of overlap $c$, one has $D=|c|/2$ and $1-p_*=(1-\sqrt{1-|c|^2})/2$.
 
+The [uniform channel criterion](selector-uniform-private-count-decoder.md) extends this to one common private decoder across allowed inputs and their retained references.
+
 ## 2. A linear bound with a private tag for each arrival
 
 Use the finite-width chiral reference with bounded emitter couplings, outgoing retarded coordinates in an interval $I$ of length $L$, a fixed finite channel alphabet and the lossless transfers from the [exit-pointer construction](selector-finite-resolution-exit-pointer.md). Retain the optical output, release slots and coherent feedback registers. Each guide translates its internal pointer by its known calibration offset before the pointer becomes private, so the physical stored coordinate is $q_i=r_i+Z_i$. Feedback and further writing can use $q_i$ as a control. The tag coordinates are conserved after writing and remain inaccessible to the terminal receiver. This physical calibration permits retaining coherent release slots in the receiver. The count being copied here is the time-bin occupation vector with channel summed out.
