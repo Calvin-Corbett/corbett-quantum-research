@@ -236,4 +236,6 @@ This is the local realizability range with an abstract shared classical resource
 
 [Memory and energy of a coarse point reader](selector-point-reader-coarse-memory-energy.md) proves matching bounds for the release energy when the feedback receives only a spatial bin. The unresolved click state occupies order $(\delta/\epsilon)^3$ modes, and bounded-energy reversible feedback requires memory of that dimension.
 
+[Feedback latency of a point reader](selector-point-reader-feedback-latency.md) gives the exact recoverable fraction for a fixed aperture. A controller matched to the evolved mode needs delay $o(\epsilon)$ for full first-count recovery. An undrifted transfer needs $o(\epsilon^2)$. A spectator Hardy estimate extends the aperture result to Coulomb dynamics.
+
 The general question is whether the selector axioms supply the temporal, spatial and record premises in a physically specified continuum model. The examples above establish sufficient constructions and counterexamples in restricted classes.
