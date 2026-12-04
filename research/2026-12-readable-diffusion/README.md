@@ -224,6 +224,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Continuum feedback from delayed outgoing counts](selector-delayed-count-feedback.md) gives a joint record-and-state bound of order cell width plus detector delay for count-triggered quantum instruments. It controls adaptive semibounded source dynamics and tests the role of the rate bound and the clock label available to the controller.
 
+[The diffusive limit of Bell pointer motion](selector-diffusive-bell-traffic.md) derives the Brownian innovation from fresh pointer configurations and the measurement drift from their actual flips. Directed flip counts and their Gaussian fluctuations retain pulse dependence even when the readable record and conditional state agree.
+
 [Time resolution of quantum jump records](selector-microphase-jump-record.md) derives the phase-marked limit, a necessary and sufficient criterion for binned convergence, and the extra symmetric traffic created by fast sign changes of the quantum current.
 
 [Time resolution of a continuous homodyne instrument](selector-homodyne-reader-resolution.md) gives an exact operational criterion in terms of the retained temporal modes. One rapidly modulated qubit detector has the same dephasing at every speed, while whole-period and half-period reports have different limiting information.
