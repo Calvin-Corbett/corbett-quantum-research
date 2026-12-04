@@ -112,6 +112,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A completed-record selector for the autonomous detector](selector-autonomous-completed-record-law.md) defines a minimal-current tape process and bounds the probability of any late change by the clock's leakage into old write zones. It gives stable completed histories, approximate passive copying and an endpoint-agreement counterexample.
 
+[Completed records under a finer selector](selector-refined-completed-record-law.md) proves the late-change bound uniformly over finite smooth position readouts of the clock and field. Matching unfinished write histories requires more control of hidden hazards than matching the signs of the quantum currents.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
