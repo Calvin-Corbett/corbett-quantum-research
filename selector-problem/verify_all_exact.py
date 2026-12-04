@@ -75,6 +75,13 @@ EXACT = [
      "per-fiber jump averages == channels (spectral identity, exact); "
      "Bob marginal 1/2+3sqrt2/16 flat across Z/X/skip; two-step average "
      "== mixture channel; Choi gap 3/64 exactly, control 0"),
+    ("item9_o2_exact.py",
+     "Item 9: O2 exact validation",
+     "PROVED (theorem) + EXACT (sympy)",
+     "monotonicity floor f_k >= c is Nielsen & Chuang Thm 9.6 (Uhlmann), "
+     "tight exactly; O1/O3/O4 asserted exactly; independent 20000-draw "
+     "re-run over extended cells and all subsystems, no violations; "
+     "E2/E3 controls fire"),
 ]
 
 STILL_FLOAT = [
@@ -83,7 +90,7 @@ STILL_FLOAT = [
     ("correlated_control.py", "A6 correlated control (V1/V2/V2b/V3 now exact-validated by item9_v1_v2_exact.py; MC lines remain regression)"),
     ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
-    ("objectivity_tier.py", "OB-1 / OBJ (O2 samples 20000 isometries)"),
+    ("objectivity_tier.py", "OB-1 / OBJ (O2 now exact-validated by item9_o2_exact.py; MC lines remain regression)"),
     ("objectivity_redteam.py", "OBJ red team"),
     ("gauge_empirical_split.py", "GP gauge/empirical split"),
     ("access_boundary.py", "GP-3 access relativity"),
@@ -121,13 +128,13 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (O2) are validations of an")
+    print("Monte Carlo checks are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
     print("correctly recorded as regression evidence. C4, E4, M2, M1, V1,")
-    print("V2, V2b and V3 have been promoted: the enumerators and averages")
-    print("they validated are now validated exactly (item9_c4_e4_exact.py,")
-    print("item9_m2_exact.py, item9_v1_v2_exact.py);")
-    print("their MC lines remain regression evidence.")
+    print("V2, V2b, V3 and O2 have been promoted: the enumerators, averages")
+    print("and floor they validated are now validated exactly")
+    print("(item9_c4_e4_exact.py, item9_m2_exact.py, item9_v1_v2_exact.py,")
+    print("item9_o2_exact.py); their MC lines remain regression evidence.")
     return 0 if allok else 1
 
 

@@ -506,6 +506,8 @@ regression evidence, but are no longer what the enumerator stands on.
 Still open: O2 (`objectivity_tier.py`, 20000 sampled isometries),
 and the remaining float-regression originals.
 
+*Reality-check pass, 3 December 2026 — O2 promoted to proved, the general audit's last named entry closed; full analysis in [item9-o2-audit.md](item9-o2-audit.md), checks in [item9_o2_exact.py](item9_o2_exact.py):* the monotonicity floor f_k >= c is a theorem, not a sampled fact — fidelity is non-decreasing under trace-preserving quantum operations (Nielsen & Chuang, Theorem 9.6, via Uhlmann's theorem), and partial trace is one, so the floor holds for every isometry, every N, every c, every subsystem; the tightness isometry attains f_1 = c exactly, so the bound is sharp. Independently re-verified by sampling (different seed, 20000 draws/cell, extended cells N = 1..4, c = 0.0/0.3/0.6/0.9, all subsystems, no violations; one cell cross-checked with a second Haar construction). Controls fire: mismatched pairs violate the floor in 408/5000 cases, and a non-isometric branch map collapses f_1 to 0 exactly. O1/O3/O4 are now asserted exactly (product identity in sympy; trace-distance formula derived from the definition; ceiling table recomputed at 50 digits). The Monte Carlo lines in the original script stay as float regression evidence, but are no longer what the floor stands on. **Still open: only the remaining float-regression originals** — every named entry of the general audit (C4, E4, M2, M1, V1, V2, V2b, V3, O2) is now backed by something exact.
+
 ---
 
 **Nothing above is a plan.** Work stopped here by decision, not because

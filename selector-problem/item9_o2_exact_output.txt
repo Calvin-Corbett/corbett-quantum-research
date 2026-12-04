@@ -1,0 +1,73 @@
+A  O1 SBS product identity, exact (sympy): f = c**(1/N), f**N == c
+  PASS  O1 N=1 c=0 — product=0
+  PASS  O1 N=1 c=3/10 — product=3/10
+  PASS  O1 N=1 c=3/5 — product=3/5
+  PASS  O1 N=2 c=0 — product=0
+  PASS  O1 N=2 c=3/10 — product=3/10
+  PASS  O1 N=2 c=3/5 — product=3/5
+  PASS  O1 N=3 c=0 — product=0
+  PASS  O1 N=3 c=3/10 — product=3/10
+  PASS  O1 N=3 c=3/5 — product=3/5
+  PASS  O1 N=4 c=0 — product=0
+  PASS  O1 N=4 c=3/10 — product=3/10
+  PASS  O1 N=4 c=3/5 — product=3/5
+B  O3 redundancy trade, exact; trace-distance formula from definition
+  PASS  O3 D = sqrt(1-F^2) from definition — D=Abs(sin(th))
+  PASS  O3 f1*f2 == c symbolically
+  PASS  O3 c=3/10 f1=0.3000 f2=1.000 D=0 — D=0.0000
+  PASS  O3 c=3/10 f1=0.5477 f2=0.5477 D=0.8367 — D=0.8367
+  PASS  O3 c=3/10 f1=0.9500 f2=0.3158 D=0.9488 — D=0.9488
+  PASS  O3 c=3/5 f1=0.6000 f2=1.000 D=0 — D=0.0000
+  PASS  O3 c=3/5 f1=0.7746 f2=0.7746 D=0.6325 — D=0.6325
+  PASS  O3 c=3/5 f1=0.9500 f2=0.6316 D=0.7753 — D=0.7753
+C  O4 ceiling table recomputed exactly (50-digit), vs printed floats
+  PASS  O4 c=0 N=2 — exact=1.0000 printed=1.0000
+  PASS  O4 c=0 N=10 — exact=1.0000 printed=1.0000
+  PASS  O4 c=0 N=100 — exact=1.0000 printed=1.0000
+  PASS  O4 c=1/10 N=2 — exact=0.9487 printed=0.9487
+  PASS  O4 c=1/10 N=10 — exact=0.6075 printed=0.6075
+  PASS  O4 c=1/10 N=100 — exact=0.2121 printed=0.2121
+  PASS  O4 c=3/10 N=2 — exact=0.8367 printed=0.8367
+  PASS  O4 c=3/10 N=10 — exact=0.4626 printed=0.4626
+  PASS  O4 c=3/10 N=100 — exact=0.1542 printed=0.1542
+  PASS  O4 c=3/5 N=2 — exact=0.6325 printed=0.6325
+  PASS  O4 c=3/5 N=10 — exact=0.3116 printed=0.3116
+  PASS  O4 c=3/5 N=100 — exact=0.1008 printed=0.1008
+  PASS  O4 c=9/10 N=2 — exact=0.3162 printed=0.3162
+  PASS  O4 c=9/10 N=10 — exact=0.1444 printed=0.1444
+  PASS  O4 c=9/10 N=100 — exact=0.0459 printed=0.0459
+D  O2 independent re-run: seed 20261203, 20000 draws/cell, all subsystems
+  PASS  O2 N=1 c=0.0 min f over all subsystems — min f=0.026208 at k=1 (S=0), margin +0.026208 (vacuous: floor 0)
+  PASS  O2 N=1 c=0.3 min f over all subsystems — min f=0.301162 at k=0 (S=0), margin +0.001162
+  PASS  O2 N=1 c=0.6 min f over all subsystems — min f=0.600615 at k=0 (S=0), margin +0.000615
+  PASS  O2 N=1 c=0.9 min f over all subsystems — min f=0.900012 at k=1 (S=0), margin +0.000012
+  PASS  O2 N=2 c=0.0 min f over all subsystems — min f=0.335306 at k=1 (S=0), margin +0.335306 (vacuous: floor 0)
+  PASS  O2 N=2 c=0.3 min f over all subsystems — min f=0.449371 at k=1 (S=0), margin +0.149371
+  PASS  O2 N=2 c=0.6 min f over all subsystems — min f=0.662955 at k=0 (S=0), margin +0.062955
+  PASS  O2 N=2 c=0.9 min f over all subsystems — min f=0.913553 at k=0 (S=0), margin +0.013553
+  PASS  O2 N=3 c=0.0 min f over all subsystems — min f=0.653611 at k=0 (S=0), margin +0.653611 (vacuous: floor 0)
+  PASS  O2 N=3 c=0.3 min f over all subsystems — min f=0.711792 at k=0 (S=0), margin +0.411792
+  PASS  O2 N=3 c=0.6 min f over all subsystems — min f=0.802455 at k=1 (S=0), margin +0.202455
+  PASS  O2 N=3 c=0.9 min f over all subsystems — min f=0.939025 at k=3 (S=0), margin +0.039025
+  PASS  O2 N=4 c=0.0 min f over all subsystems — min f=0.801793 at k=0 (S=0), margin +0.801793 (vacuous: floor 0)
+  PASS  O2 N=4 c=0.3 min f over all subsystems — min f=0.806671 at k=3 (S=0), margin +0.506671
+  PASS  O2 N=4 c=0.6 min f over all subsystems — min f=0.875009 at k=3 (S=0), margin +0.275009
+  PASS  O2 N=4 c=0.9 min f over all subsystems — min f=0.962907 at k=2 (S=0), margin +0.062907
+  PASS  O2 N=2 c=0.6 min f over all subsystems — min f=0.670835 at k=0 (S=0), margin +0.070835
+E  Controls
+  PASS  E1 V is an isometry, c=3/10
+  PASS  E1 tightness f_1 == c exactly, c=3/10 — f_1=3/10
+  PASS  E1 f_S == 1 and f_2 == 1, c=3/10
+  PASS  E1 V is an isometry, c=3/5
+  PASS  E1 tightness f_1 == c exactly, c=3/5 — f_1=3/5
+  PASS  E1 f_S == 1 and f_2 == 1, c=3/5
+  PASS  E2 mismatched pairs DO violate the floor — violations 408/5000, min f=0.1581 (floor 0.6)
+  PASS  E3 W is NOT an isometry, c=3/10 — W^dagger W=Matrix([[1, -3*sqrt(91)/91], [-3*sqrt(91)/91, 109/91]])
+  PASS  E3 joint overlap collapses to 0, c=3/10 — <u0|u1>=0
+  PASS  E3 f_1 == 0 < c, floor violated, c=3/10 — f_1=0 (floor 3/10)
+  PASS  E3 W is NOT an isometry, c=3/5 — W^dagger W=Matrix([[1, -3/4], [-3/4, 17/8]])
+  PASS  E3 joint overlap collapses to 0, c=3/5 — <u0|u1>=0
+  PASS  E3 f_1 == 0 < c, floor violated, c=3/5 — f_1=0 (floor 3/5)
+
+RESULT: all checks pass — O2 promoted: floor is a theorem (N&C Thm 9.6),
+independently re-verified by sampling, tight, and the controls fire.
