@@ -170,6 +170,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite apertures for a shared-jitter continuum clock](selector-jitter-reference-finite-aperture.md) accounts for momentum spent on localizing the reference and for erasure by a finite capture window. It gives an exact RMS-aperture limit and matching large-jitter hard-slit bounds.
 
+[Reading the differential clock before capture](selector-differential-clock-before-capture.md) constructs a finite relative-coordinate meter insensitive to common translation. It bounds motion during the pulse and the gain of a reader confined to a moving common-position window.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
