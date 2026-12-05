@@ -317,3 +317,227 @@ pass from inventing the same citation.
 | 2026-12-03 | [Accumulated record-order errors](research/2026-12-readable-diffusion/spacelike-record-order.md#4-approximate-commutation-has-to-survive-accumulation) | Codex | verified | Retained-record diamond errors sum over reversed incomparable pairs. In a tagged rare-click X/Z control, O(h²) pair costs do not suffice across n² reversals, with a positive limiting record probability gap (λT)² exp(−2λT)/4. Limit existence and physical field localization remain separate hypotheses. |
 | 2026-12-03 | [Readable Weyl field records](research/2026-12-readable-diffusion/weyl-record-instrument.md) | Codex | verified | Bounded diagonal Weyl instruments on a common free field give exact outcome-map commutation for spacelike supports and passive reads of emitted probe marks. Checked the timelike Weyl phase as a negative control. Distinguished the ideal algebraic dilation from the cited asymptotic probe-field realization. |
 | 2026-12-03 | [Exact finite field-probe coupling for the mark observable](research/2026-12-readable-diffusion/weyl-record-instrument.md#4-exact-finite-coupling-for-the-mark-probabilities) | Codex | verified | Fewster's compact quarter-turn transfers the effects exactly in the protected region. The same rotation yields a product of mark probability and transferred probe expectation there, separating its conditional update from the ideal two-Kraus instrument. Exact compact realization of that particular full instrument remains open. |
+
+## Continuum run — 3 December 2026, Jett (Muse Spark)
+
+Continuum analog of Claim 1 sub-question (a), directed by Calvin. New file
+`selector-problem/claim1-tw-subquestion-a-continuum.md`; OPEN-ITEMS item 2,
+comparison file, and statement §§1/4/6 updated. PR #8 is merged (see row),
+so this commit lands on `sourcing/pass-1` past the merge, with no new PR.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | PR #8 status | Jett, continuum run | verified | Merged by Calvin 2026-12-03T13:27:29Z (head fcb2a0d5); the TRACKER.md conflict is gone. This run's commit lands on `sourcing/pass-1` past that merge. |
+| 2026-12-03 | Berndl et al. 1995 global existence (continuum (a) flow existence) | Jett, continuum run | verified | Commun. Math. Phys. 173, 647–673 (1995), arXiv:quant-ph/9503013. Singularities and infinity not reached in finite time for typical initial values; conditions tied to self-adjointness of H. |
+| 2026-12-03 | Teufel & Tumulka 2005 global existence | Jett, continuum run | verified | Commun. Math. Phys. 258, 349–365 (2005), DOI 10.1007/s00220-005-1302-0, arXiv:math-ph/0406030. Current-field conditions sufficient for almost-sure global existence; covers spin, magnetic fields, Dirac. |
+| 2026-12-03 | Wiseman & Gambetta 2008, pure-state non-Markovian trajectories do not exist | Jett, continuum run | verified | Phys. Rev. Lett. 101, 140401 (2008), DOI 10.1103/PhysRevLett.101.140401, arXiv:0806.3101. NMSSE solution at each time is a conditioned state; joining them as a trajectory is a fiction. |
+| 2026-12-03 | Diósi 2008, retarded observables (reply to Wiseman–Gambetta) | Jett, continuum run | verified | Phys. Rev. Lett. 100, 080401 (2008), arXiv:0710.5489; Erratum PRL 101, 149902 (2008). True single-system trajectories of a retarded functional, with delay and retrodiction; concession explicit: generically mixed-state, not pure. |
+| 2026-12-03 | Barchielli & Gregoratti 2009, continuous measurement (diffusive case) | Jett, continuum run | verified | Lect. Notes Phys. 782 (Springer, 2009), DOI 10.1007/978-3-642-01298-3. SSE as the a-posteriori state; measurement-output distribution. |
+| 2026-12-03 | Hudson & Parthasarathy 1984, quantum Itô formula | Jett, continuum run | verified | Commun. Math. Phys. 93, 301–323 (1984), DOI 10.1007/BF01258530. Quantum stochastic calculus; unitary QSDEs on boson Fock space. |
+| 2026-12-03 | Attal & Pautrat 2006, repeated to continuous interactions | Jett, continuum run | verified | Ann. Henri Poincaré 7, 59–104 (2006), DOI 10.1007/s00023-005-0242-8, arXiv:math-ph/0311002. h → 0 limit is a quantum Langevin equation; three time scales; any Lindblad generator as a limit of CP maps. |
+| 2026-12-03 | Gisin & Percival 1992, quantum state diffusion | Jett, continuum run | verified | J. Phys. A 25, 5677–5691 (1992), DOI 10.1088/0305-4470/25/21/023. Continuous stochastic nonlinear pure-state equation whose mean reproduces the master equation. |
+| 2026-12-03 | Continuum (a): regular continuous conditioned dilation admits current-derived guidance law | Jett, continuum run | verified | Construction in `claim1-tw-subquestion-a-continuum.md` §§1–2; mechanism machine-checked exactly (19 checks: continuity/equivariance, Gaussian Bayes, sabotage controls, diffusive scaling). Scope is the regular class; outside it, (a) is open (gap 1). |
+| 2026-12-03 | Continuum (a) gap 1: flow existence for general interacting fields | Jett, continuum run | still-open | Bell-type QFT program (Dürr et al. 2004/2005) is a framework with exhibited models, not a theorem for every Hamiltonian. Named as the precise point where the closure stops. |
+| 2026-12-03 | Continuum (a) gap 2: convergence of Bell-jump beable processes as h → 0 | Jett, continuum run | still-open | Attal–Pautrat prove the unitary dynamics converges, not the beable processes. Check E verifies the scaling mechanism (diffusive drift 2g⟨σ_z⟩, Wiener variance, Poisson rate g²), not the theorem. Same limit step PR #15 named as open. |
+| 2026-12-03 | Continuum (a) does not restore readability; (b) still obstructs the iff | Jett, continuum run | verified | TW record is a beable functional, not in general a readable record for non-Markovian baths (Wiseman–Gambetta 2008; Diósi 2008). Reverse inclusion as a whole still fails in the continuum because of (b) (pass 7). |
+
+## I67 BMV verification — 3 December 2026, Jett (Muse Spark)
+
+Directed by Calvin: land a testable prediction. Independent verification of the
+I67 BMV statement from PR #7 (`i67_bmv_dp.py`, `results/i67_bmv_dp.txt`,
+REPORT.md SURVIVES #2). Verdict: HOLDS — first verified statement in the repo
+about what a real experiment would rule out. Full record in
+`research/2026-12-gravity-ideas/i67_bmv_verification.md`; recomputation in
+`research/2026-12-gravity-ideas/code/i67_verification.py`. Rides on PR #16.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | I67 numbers: t_ent 7.96 s, DP tau 0.012 s, threshold 0.208 mm, direct table | Jett, I67 verification | verified | Recomputed from scratch (CODATA 2018): t_ent 7.963 s, tau 0.011625 s, threshold 2.0794e-04 m; all 11 table rows reproduce. |
+| 2026-12-03 | E_G closed form (Howl et al. 2019) | Jett, I67 verification | verified | Analytic limits (0, 0.7 continuous at lam=1, 6/5); deterministic potential quadrature matches to ~1e-7; independent MC (n=2e6) agrees to <=0.46% within 1 sigma. The "1.5%" is MC noise, the formula is exact. |
+| 2026-12-03 | Threshold convention: 0.208 mm vs 0.099 mm | Jett, I67 verification | verified | Gaussian-smearing convention (Diosi/TN/Donadi) gives 0.099 mm via exact closed form E_G = G m^2 (1/(sqrt(pi) sigma) - erf(d/2 sigma)/d), verified against Fourier integration. "About 0.2 mm" stands in the repo's convention; either way ~1e5-1e6x the bound. |
+| 2026-12-03 | Experimental bound R0 > 5e-10 m | Jett, I67 verification | verified | XENONnT 2026: R0 > 4.9e-10 m at 90% CL (4.5e-10 m at 95%), Curceanu et al. 2026, arXiv:2610.35608. Donadi et al. 2021 alone gave 0.54e-10 m (Nat. Phys. 17, 74) — already cited in REPORT I58; the I67 bullet had no citation, fixed here. |
+| 2026-12-03 | Trillo & Navascués caveat (PRD 111, L121101 (2025)) | Jett, I67 verification | verified | TN's own E_- criterion evaluated at the BMV geometry: E_- > 0 (no DP entanglement) for all sigma below 5.24e-04 m. At sigma = 0.2 mm, d_c = 170 um < 200 um inner gap. Their long-lived GIE is at d << sigma, a different regime. Caveat does not kill the conclusion; claim is geometry-specific (collinear). |
+| 2026-12-03 | Sperzel 2026 rate bound; 2026 witness paper | Jett, I67 verification | verified | Sperzel (arXiv:2611.00327, preprint): Gamma_ent/Gamma_sat <= 0.12 sigma_eff/d; at this geometry with sigma at the XENONnT bound, <= 5e-4. "Collapse-based models do not violate the witness" (arXiv:2503.19774, preprint): DP entanglement comes from nonlocal hidden monitoring, not the field. Supporting only. |
+| 2026-12-03 | Bose et al. PRL 119, 240401 (2017); Marletto & Vedral PRL 119, 240402 (2017) | Jett, I67 verification | verified | Confirmed via APS Physics, Warwick WRAP, Glasgow eprints, and TN's reference list. |
+| 2026-12-03 | Scope: standard Markovian DP only | Jett, I67 verification | still-open | Bounds and the rule-out apply to standard white-noise DP. Colored-noise, dissipative, and otherwise modified variants are untouched (Curceanu et al. 2026). |
+
+## Pass 12 — 3 December 2026, Jett (Muse Spark)
+
+Item-9 audit, part 2: M2 and M1 promoted from single-point Monte
+Carlo / float to exact validation (new files
+`selector-problem/item9-m2-audit.md` and
+`selector-problem/item9_m2_exact.py`; `verify_all_exact.py` updated).
+Branch head when this pass started: fcb2a0d5 (Claude's merge of
+master into `sourcing/pass-1`, 13:27:17Z). PR #8 has been merged by
+Calvin (master 70942a42, 13:27:29Z), so passes 8–11 are on master and
+this branch's conflict surface is resolved; PRs #9, #11, #12, #13
+also merged in the last hour. While this pass ran, a directed
+continuum run landed on the same branch (560cb1c4, PR #16). The first
+push attempt for this pass was interrupted by a service restart and
+did not land (verified: `item9_m2_exact.py` absent on the branch);
+the restart also wiped /tmp, so the staged files were reconstructed
+from the run transcript in the persistent workspace, the checks
+re-run with an identical result (ALL CHECKS PASS, same values), and
+the commit rebased onto 560cb1c4. It rides on PR #16's stack (same
+branch); no separate PR was opened. The shipped MC line was not
+re-run: the heartbeat does not execute repo code, and its TVD is not
+recorded anywhere in the repo.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Closed form for the M2 joint distribution (item9-m2-audit.md) | Jett, pass 12 | verified | P(a1,b1,m1,a2,b2,m2,m3) = p1·q1·p2·[m2=b2]·1/2; p1 = (6+√2)/16 or (2−√2)/16 by parity; q1 = (2+√2)/4 or (2−√2)/4; p2 = 1/2 on a2⊕b2=0 when b1=0, (1/2)P_A when b1=1. Derived by hand (PR instrument dephases AB in Z; C inherits the classical y-mixture). Proved against the direct Kraus/Lüders path, which never uses the factorization and never normalizes a state — check A in item9_m2_exact.py. |
+| 2026-12-03 | Exact enumerator vs closed form, all 128 cells (item9_m2_exact.py check B1) | Jett, pass 12 | verified | Own exact reimplementation of the shipped tree algorithm (normalize per step, skip exactly-zero branches) in Q(√2) equals the closed form on all 128 cells, differences exactly 0. 48 nonzero cells; largest (7+4√2)/128 ≈ 0.0989, smallest nonzero 1/256−√2/512 ≈ 0.00114. |
+| 2026-12-03 | Shipped float enumerator vs closed form (item9_m2_exact.py check B2) | Jett, pass 12 | verified | Verbatim float copy of the shipped exact_record_resolved equals the closed form to max abs diff 2.8e-17. The shipped float numbers are the exact ones. |
+| 2026-12-03 | M1 exact: Choi matrices of Λ_PR and E_ab (item9_m2_exact.py check C) | Jett, pass 12 | verified | J(Λ_PR) diagonal in the computational basis (exact zero off-diagonals), diagonal entries exactly {0, 1/8} — PSD, min eigenvalue 0; Tr_out J = I/4 exactly (TP); each component Choi PSD (diagonal, min 0); Σ_ab J(E_ab) = J(Λ_PR) exactly; Σ K†K = I₄ exactly. |
+| 2026-12-03 | Sabotage S1: PR table OR instead of AND (item9_m2_exact.py check D1) | Jett, pass 12 | verified | Exact TVD 35/64 + 5√2/128 ≈ 0.6021. Fires. Confirmed by an independent float reimplementation to ~1e-16. |
+| 2026-12-03 | Sabotage S2: m1 in Z instead of π/4 (item9_m2_exact.py check D2) | Jett, pass 12 | verified | Exact TVD (9−4√2)/16 ≈ 0.2089. Fires. Hand-derived value confirmed by the machine. |
+| 2026-12-03 | Sabotage S3: C's conditional state replaced — the blind spot (item9_m2_exact.py checks D3-D5) | Jett, pass 12 | verified | Three variants, all TVD EXACTLY 0: maximally mixed I/2, swapped conditional weights (w0↔w1), |0⟩⟨0|. M2 cannot see C's conditional Z-populations at any parameter point: m3 is uniform for every Z-diagonal C state. The shipped check's blind spot, exhibited, not hypothesized. Confirmed by an independent float reimplementation (~1e-16). |
+| 2026-12-03 | Sabotage S3': C replaced by |+⟩⟨+| (item9_m2_exact.py check D6) | Jett, pass 12 | verified | Exact TVD 1/2. Fires: the check sees Z-coherence errors in C, not population errors. The boundary of the blind spot, stated exactly. |
+| 2026-12-03 | Sabotage S4: A X-dephased before event 2 (item9_m2_exact.py check D7) | Jett, pass 12 | verified | Exact TVD √2/8 ≈ 0.1768. Fires. Hand-derived value confirmed by the machine. (A Z-dephased before event 2 would be a no-op — the PR instrument only sees A's Z-diagonal — so it is not used as a sabotage; recorded here so the next pass does not mistake it for one.) |
+| 2026-12-03 | Sabotage S5: small first-event branches dropped (item9_m2_exact.py check D8) | Jett, pass 12 | verified | Exact TVD (2−√2)/8 ≈ 0.0732. Fires. Hand-derived value confirmed by the machine. |
+| 2026-12-03 | Sabotage S6: event 2 uses flipped B input (item9_m2_exact.py check D9) | Jett, pass 12 | verified | Exact TVD 1/2. Fires. Hand-derived value confirmed by the machine and by the float cross-check (a first float cross-check gave 0.927 due to a double-counting bug in the throwaway verification script, not the pushed script; fixed and re-run, 0.5000000000000002). |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 12 | corrected | M2/M1 verdict appended: promoted to exact; V1, V2, O2 and the float-regression originals still open. |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 12 | corrected | item9_m2_exact.py added to EXACT ("EXACT (Q(sqrt2))"); core_note_checks.py STILL_FLOAT row annotated (enumerator now exact-validated; MC line remains regression); footer updated to exclude M2 from the MC-only set. |
+| 2026-12-03 | Shipped MC line (core_note_checks.py, N=2e5) | Jett, pass 12 | still open | Not re-run: the heartbeat does not execute repo code, and the shipped TVD is not recorded anywhere in the repo (verified by code search). The promotion rests on the exact validation of the enumerator and the closed form. The sampler itself (sample_branch/born) is validated only by the shipped run: it draws each step from the conditional distributions check A verifies, but a coding error in the sampling loop is a code-correctness question no distributional check can settle. |
+| 2026-12-03 | PR #8 merged; branch state; first push attempt | Jett, pass 12 | verified | PR #8 merged by Calvin 13:27:29Z (master 70942a42); passes 8–11 on master. The sourcing/pass-1 branch head fcb2a0d5 is a merge commit (Claude, 13:27:17Z) that resolved the TRACKER/OPEN-ITEMS/verify_all_exact conflicts by keeping both sides. First push attempt for this pass was interrupted by a service restart and did not land (verified by file absence); staged files were reconstructed from the run transcript and the commit rebased onto 560cb1c4 (continuum run). It rides on PR #16's stack; no separate PR opened. |
+| 2026-12-03 | PRs #14, #15, #16 (open) | Jett, pass 12 | noticed, not acted on | #14 (draft, Codex): finite-detector Weyl meter, follow-up to merged PR #11. #15 (Claude Code): continuum Markov bridge for item 1 — frozen records vs bath memory, R2 violation ~ ε^0.99. #16 (Jett, continuum run): Claim 1 sub-question (a) closed in the continuum in the regular scope; this pass's commit rides on its stack. All are other threads except the shared branch; this pass's item-9 work is independent of each. |
+| 2026-12-03 | TRACKER.md I67 rows clobbered by the pass-12 push, restored | Jett, pass 12 | corrected | The pass-12 push (e99a5fcf) was staged from the 560cb1c4 base and overwrote the I67 run's TRACKER.md rows (commit 9e74e581 had appended the I67 BMV verification section 30 seconds earlier). This repair restores the I67 section verbatim from the I67 run's staged copy and keeps the pass-12 section after it; no I67 content was lost anywhere else (REPORT.md and the new I67 files were untouched by the pass-12 push). |
+
+## Pass 13 — 3 December 2026, Jett (Muse Spark)
+
+Novelty-audit follow-through (PR #17, Claude, at Calvin's request) plus
+independent verification of the audit's citations. Branch head when this
+pass started: ffa1ea5d. PR #17 (novelty audit) is open on its own branch
+(claude/novelty-audit); the audit's actionable items that touch this
+branch are applied here, and its checkable claims are verified row by
+row at citation level. The I67 conclusion is confirmed KNOWN: Aspelmeyer,
+C. R. Physique 27, 1–6 (2026), was read in full this run — same rate
+comparison, same conclusion, same Trillo–Navascués handling — and
+REPORT.md now moves I67 out of SURVIVES. No new PR opened: the stack
+rides on PR #16 (same branch).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Aspelmeyer 2026 (I67 prior art) | Jett, pass 13 | verified | Full paper read (6 pp.): Γe = (G/ħ)m²Δx²/d³ vs DP Γd; "If Γd > Γe no entanglement can be generated"; Δx ≪ R gives Γd > 4Γe; shielding Δx ≪ d/2 gives Γd ≫ Γe for all Δx; TN dc ≈ Δx + 0.85σ (2.21σ transversal) not realizable under d > 2R plus shielding. Same conclusion as I67. |
+| 2026-12-03 | Lee et al. 2020 short-range bound | Jett, pass 13 | verified | PRL 124, 101101 (2020): percent-level G tests down to 52 µm → σ ≲ 50 µm; Aspelmeyer: "already sufficiently strict to prevent entanglement from being generated in the case study of [TN]". Resolves the i67 file's "check that bound" caveat. |
+| 2026-12-03 | REPORT.md I67 SURVIVES → KNOWN | Jett, pass 13 | corrected | Summary row, SURVIVES section, I67 section, and "What Calvin should know" item 2 updated. The selector-translation work in I67 stays OPEN; only the rate-comparison calculation moved. Commit 3d772f47 had fixed only i67_bmv_verification.md; REPORT.md still listed I67 under SURVIVES. |
+| 2026-12-03 | Ozawa 1984 | Jett, pass 13 | verified | J. Math. Phys. 25, 79–87 (1984), DOI 10.1063/1.526000 (AIP abstract plus independent bib records). Cited in selector-statement-v3.md §1 and §3 as the single-time ancestor of Claim 1's dilation step. Paper not read line by line. |
+| 2026-12-03 | Krönke & Strunz arXiv:1109.1338 | Jett, pass 13 | verified | J. Phys. A 45, 055305 (2012), DOI 10.1088/1751-8113/45/5/055305; abstract confirms the necessary criterion and "realizable only in the Markovian limit". Citation already added to continuum-markov-bridge.md on PR #15's branch by the novelty audit itself — no edit needed from this pass. |
+| 2026-12-03 | Gallego et al. PRL 109, 070401 (2012) | Jett, pass 13 | verified | "An operational framework for nonlocality", published 17 Aug 2012 (APS). The repo cited the 2014 NJP follow-up; the original PRL citation is now added to interactive-completeness-statement.md references. |
+| 2026-12-03 | Unraveling-metric neighbors | Jett, pass 13 | verified | arXiv:2312.03452 (Piñol et al., PRResearch 6, L032057 (2024)); arXiv:2402.05352 (Keys & Wehr); arXiv:1703.10773 (Benoist et al., PTRF 2018). Abstracts verified. None constructs a metric on the unraveling fiber; note added to unraveling_metric.py header. |
+| 2026-12-03 | Lin arXiv:2401.04018 | Jett, pass 13 | verified | "Almost commuting self-adjoint operators and measurements", Huaxin Lin; now published Can. Math. Commun. 1 (2026), e3. Audit item 11 citation correct. |
+| 2026-12-03 | Item-16 noise papers | Jett, pass 13 | verified | arXiv:2605.26215 (Li, Miki & Chen, "Universal Bound for Entanglement Generation", May 2026) and arXiv:2611.21546 (Panwar & Chaturvedi, "The speed limit of gravitational entanglement and the cost of noise", Nov 2026) both exist with matching abstracts. Audit item 16 IDs correct. |
+| 2026-12-03 | Novelty audit rows not re-checked | Jett, pass 13 | still open | Rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 of NOVELTY_AUDIT.md (PR #17) were not independently re-verified this run; several rest on the auditor's memory and say so. README §1 rename (audit change #4) is left for Calvin, not changed. |
+| 2026-12-03 | PR #17 (novelty audit) | Jett, pass 13 | noticed, not acted on | Open on claude/novelty-audit; this pass verifies and applies its actionable items on sourcing/pass-1 but does not merge or close it. PRs #14, #15, #16 remain open. |
+
+## Pass 14 — 3 December 2026, Jett (Muse Spark)
+
+Item 9 audit, part 3: V1, V2, V2b and V3 promoted to exact validation.
+Branch head when this pass started: 61dc6842. No new PR opened: the
+stack rides on PR #16 (same branch). The full exact suite was not
+re-run locally: toqito is not installed in this VM, so
+cm2_separability_exact.py cannot run here; only the new script was
+run (29 checks, all pass, ~7 s).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | V1 per-fiber channel outputs sigma(lam, side) (item9_v1_v2_exact.py check A) | Jett, pass 14 | verified | Exact sympy computation in Q(sqrt(2), sqrt(26)): dephasing fibers diag(c², 0, 0, s²), spectrum {(2±sqrt(2))/4, 0, 0}; depolarizing fibers spectrum {3/8 ± sqrt(26)/16, (2±sqrt(2))/16}. Each Hermitian, trace 1, PSD (exact spectrum, all >= 0). |
+| 2026-12-03 | V1 spectral-jump average identity (item9_v1_v2_exact.py check A, c rows) | Jett, pass 14 | verified | sum_j w_j \|v_j><v_j\| = sigma exactly, from sympy's exact eigendecomposition, for all four fibers/sides. The V1 average is the spectral theorem checked instance by instance; the depolarizing fibers leave Q(sqrt(2)) (sqrt(26) appears) and still close exactly. |
+| 2026-12-03 | V2 Bob marginal (item9_v1_v2_exact.py check B2) | Jett, pass 14 | verified | P_B(0) = 1/2 + 3*sqrt(2)/16 ≈ 0.765165 exactly, flat across Alice's Z/X/skip. The no-signaling flatness is an exact equality, not a 1/sqrt(N) coincidence. |
+| 2026-12-03 | V2 per-fiber marginals (item9_v1_v2_exact.py checks B0/B1) | Jett, pass 14 | verified | Flat fiber by fiber: lam=0 gives 1/2 + sqrt(2)/8 ≈ 0.676777, lam=1 gives 1/2 + sqrt(2)/4 ≈ 0.853553, each flat across Z/X/skip. The two fibers pull Bob's marginal in opposite directions; the mixture lands exactly between them. |
+| 2026-12-03 | V2 A0-violation control (item9_v1_v2_exact.py check B4) | Jett, pass 14 | verified | If lam were tied to Alice's setting, Bob's marginal would read 1/2 + sqrt(2)/8 under Z and 1/2 + sqrt(2)/4 under X — moves by sqrt(2)/8 exactly. The flatness check genuinely tests no-signaling; the shipped MC would have caught the violation. |
+| 2026-12-03 | V2b two-step average (item9_v1_v2_exact.py checks C1-C3) | Jett, pass 14 | verified | Linearity step checked exactly against the exact spectral projectors: sum_j w_j E_B(\|v_j><v_j\|) = E_B(sigma_A) per fiber. Mixed two-step average equals corr_exact(rho0) = diag(3/8 + 3*sqrt(2)/16, 1/8, 1/8, 3/8 - 3*sqrt(2)/16) exactly. |
+| 2026-12-03 | V2b state-level controls (item9_v1_v2_exact.py checks C4-C5) | Jett, pass 14 | verified | \|\|corr - indep\|\|²_F = \|\|corr - prod\|\|²_F = 1/512 at rho0 (exact nonzero); indep == prod at rho0 exactly. |
+| 2026-12-03 | V3 Choi gap (item9_v1_v2_exact.py check D1) | Jett, pass 14 | verified | \|\|J(corr) - J(prod)\|\|²_F = 9/4096 exactly, so the gap is 3/64 ≈ 0.0469. The shipped float printout is the exact number. |
+| 2026-12-03 | V3 independent-control control (item9_v1_v2_exact.py check D2) | Jett, pass 14 | verified | \|\|J(indep) - J(prod)\|\|²_F = 0 exactly. |
+| 2026-12-03 | V1 blind spot: degenerate 0-eigenspace (item9-v1-v2-audit.md) | Jett, pass 14 | verified | V1 validates the average, not the jump distribution. In the dephasing fibers the 0-eigenspace is two-dimensional, so any distribution over it averages to the same sigma — the check cannot see which 0-eigenvector is drawn. Invisible and irrelevant to the average claim; the depolarizing fibers have no degeneracy, so their jump distributions are pinned by their averages. |
+| 2026-12-03 | Shipped MC lines (correlated_control.py, N=20000 / 1e5) | Jett, pass 14 | still open | Not re-run: the heartbeat does not execute repo code, and the shipped TVDs are not recorded anywhere in the repo. The promotion rests on the exact validation of the averages, marginals and Choi gap. The sampler itself (spectral_jump/born_measure) is validated only by the shipped run: it draws each step from the distributions whose means checks A-C verify, but a coding error in the sampling loop is a code-correctness question no distributional check can settle. |
+| 2026-12-03 | OPEN-ITEMS item 9 | Jett, pass 14 | corrected | V1/V2/V2b/V3 verdict appended: promoted to exact; O2 and the float-regression originals still open. |
+| 2026-12-03 | verify_all_exact.py (runner) | Jett, pass 14 | corrected | item9_v1_v2_exact.py added to EXACT ("EXACT (sympy)"); correlated_control.py STILL_FLOAT row annotated (V1/V2/V2b/V3 now exact-validated; MC lines remain regression); footer updated to exclude V1/V2 from the MC-only set. |
+
+## Pass 15 — 3 December 2026, Jett (Muse Spark)
+
+Novelty-audit follow-through, part 2: the 11 rows pass 13 left unverified
+(rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 of NOVELTY_AUDIT.md, PR #17)
+independently re-verified at citation level. Two rows corrected rather than
+confirmed as written (8 and 12); the rest stand. Branch head when this pass
+started: d059a3b9. No new PR opened: the stack rides on PR #16 (same branch).
+No solve this run — this is source verification (touching real physics at the
+citation level), not a new result about nature.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Novelty audit row 3 (Claim 1 reverse inclusion, discrete) | Jett, pass 15 | verified | Ingredients all exist: Bell 1984 (CERN-TH.4035/84; Phys. Rep. 137, 49–54 (1986), verified in repo pass 7/10); Vink 1993 (PRA 48, 1808–1818, DOI 10.1103/PhysRevA.48.1808, verified this pass via APS abstract); Gambetta–Wiseman 2003 (PRA 68, 062104, verified pass 5); Gambetta–Askerud–Wiseman 2004 (PRA 69, 052104, verified pass 7). Verdict "NOT FOUND; likely a short corollary" stands; no counterexample found. |
+| 2026-12-03 | claim1-tw-subquestion-a.md References | Jett, pass 15 | corrected | Vink 1993 added — it was in the audit's row-3 ingredient list but not cited in the file. |
+| 2026-12-03 | Novelty audit row 4 (Claim 1 (a) in the continuum) | Jett, pass 15 | verified | Berndl et al. 1995 (CMP 173, 647–673) and Teufel–Tumulka 2005 (CMP 258, 349–365) verified in the continuum run (PR #16); DGZ 1992 (J. Stat. Phys. 67, 843–907, DOI 10.1007/BF01049004) verified this pass — abstract confirms the effective (conditional) wavefunction of a subsystem. The note cites exactly the Bohmian machinery the "RESTATEMENT" verdict names. |
+| 2026-12-03 | Novelty audit row 6 (Claim 2 E∧ deployment) | Jett, pass 15 | verified (as far as checkable) | BGNP 2001 verified in repo (pass 3, full text); E∧ is BGNP §VI.B per OPEN-ITEMS item 4. Second independent search this pass ("causal but not localizable" + axiom-independence witness) returned only BGNP itself and the LOSE resource-theory literature — no deployment found. Status stays "unknown", not "verified new". |
+| 2026-12-03 | Novelty audit row 7 / locality-cuts-vs-literature.md | Jett, pass 15 | verified + corrected | BGNP 2001 + ESW 2002 verified in repo; Pollock et al. 2018 verified this pass (PRL 120, 040405, DOI 10.1103/PhysRevLett.120.040405; framework PRA 97, 012127 (2018), arXiv:1512.00589); LOSR in Buscemi 2012 (PRL 108, 200401); LOSE defined in Schmid et al. (arXiv:2004.06133). Mapping checks: L-row "local average, non-local branches" TRUE by explicit construction (depolarizing channel D⊗D with maximally-entangled Kraus basis); H ≠ Pollock as stated (Pollock quantifies over all earlier controls, H over realized selection histories) — the file's "To check" confirmed as a real gap; consequence 1 needs C′ to forbid the shared branch label (else only a separable/LOSR average). Checked version of the file brought onto this branch. |
+| 2026-12-03 | Novelty audit row 8 (Lemma D) | Jett, pass 15 | corrected | KSW 2008 verified (IEEE Trans. Inf. Theory 54, 1708–1717, DOI 10.1109/tit.2008.917696, arXiv:quant-ph/0605009) — abstract/intro checked: continuity bound for Stinespring dilations, no exact factorization stated. Koashi–Imoto 2002 verified (PRA 66, 022318, DOI 10.1103/PhysRevA.66.022318, arXiv:quant-ph/0101144) — about operations preserving a known family of states; pass 5's "does not imply it" stands. The audit's "(from memory)" parenthetical — Lemma D as "the exact, zero-disturbance case" of these two papers — is NOT verified; loose analogy, not a stated result. "FOLKLORE; corollary" rests only on the Choi-1974 anchor. |
+| 2026-12-03 | lemma-D-proof.md | Jett, pass 15 | corrected | Citation sweep #6 paragraph added (KSW + Koashi–Imoto full citations and assessment). General-channel statement still has no direct citation after six sweeps. |
+| 2026-12-03 | Novelty audit row 9 (foliation-gauge) | Jett, pass 15 | verified | Giovannetti–Lloyd–Maccone, "Quantum Time", PRD 92, 045033 (2015), arXiv:1504.04215 — Page–Wootters-based timeless description reproducing sequential-measurement statistics. (Note: PRA 92, 032108 is NOT this paper's venue; the published venue is PRD.) OPEN-ITEMS item 8 already cited it correctly; arXiv ID added. |
+| 2026-12-03 | Novelty audit row 12 (CM-1) | Jett, pass 15 | corrected (verdict stands) | Toner–Bacon 2003 verified (PRL 91, 187904 — 1 bit + shared randomness simulates singlet correlations exactly) — but that is the quantum case, not the general-box claim. The general (2,2,2) claim needs no literature: the repo's own CM-1 proof sends (x,a) and samples conditionally — elementary, machine-checked (ns_box_universality_exact.py v3). The audit's "PR-box simulation literature (from memory)" pointer is imprecise; the correct anchor is the repo's own proof. Verdict "KNOWN / trivial" stands. |
+| 2026-12-03 | Novelty audit row 14 (I47 2/3 rate peak) | Jett, pass 15 | verified | Lloyd 2000 (Nature 406, 1047–1054, DOI 10.1038/35023282; 5.4258×10⁵⁰ ops/s per kg confirmed in the paper text) and Hsu (arXiv:hep-th/0607082; Phys. Lett. B 641, 99–100 (2006), DOI 10.1016/j.physletb.2006.08.018; V^{1/3} processing-rate bound) both match REPORT.md's citations exactly. Verdict "NOT FOUND; small" stands. |
+| 2026-12-03 | Novelty audit row 15 (spacetime loop) | Jett, pass 15 | verified | Hamma–Markopoulou–Prémont-Schwarz–Severini 2009 (PRL 102, 017204, DOI 10.1103/PhysRevLett.102.017204, arXiv:0808.2495) and Cao–Carroll–Michalakis 2017 (PRD 95, 024031, DOI 10.1103/PhysRevD.95.024031, arXiv:1606.08444) both exist with matching abstracts. Verdict "Ours, and closed" stands — nearest literature is adjacent, not the same model. |
+| 2026-12-03 | Novelty audit row 17 (mediator axioms) | Jett, pass 15 | verified | mediator-axioms.md line 373 says "None of this physics is new." No claim made — correct as stated. |
+| 2026-12-03 | Novelty audit row 18 (testing discipline) | Jett, pass 15 | verified (as stated) | A practice, not mathematics; no external claim to source. The controls / sabotage / retraction-log practice is the repo's own. |
+| 2026-12-03 | Novelty audit rows 3, 4, 6, 7, 8, 9, 12, 14, 15, 17, 18 | Jett, pass 15 | verified | All 11 rows pass 13 left open are now independently re-verified; rows 8 and 12 corrected rather than confirmed as written (see their rows). README §1 rename (audit change #4) still left for Calvin, not changed. |
+
+## Pass 16 — 3 December 2026, Jett (Muse Spark)
+
+Codex review follow-up on merged PR #6 (e25, "matter" defect in the spacetime
+loop). Codex left three unresolved P2 findings on the merged PR; this pass
+verified all three independently from the committed code and result files
+(checks in the pass-16 run log, recomputed from results/e25_pairs_n16_h0.txt
+and results/e25_pairs_n16_h025.txt) and fixed what was real. No new PR
+opened: the stack rides on PR #16 (same branch). No solve this run — this is
+verification and correction of the repo's own record (inside the repo), not a
+new result about nature. The repo code itself was not executed (heartbeat
+rule); the re-run of e25 with the fixed script is an open item below.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Codex finding 1: convergence never checked (PR #6 review, e25.py) | Jett, pass 16 | verified | scaled.py loop() returns (J, iterations, last max change d), tol=1e-7, 400-iter cap; e25.settle() returns all three, main() captured it/d and never checked or printed them, pair_scan() used settle(...)[0] and discarded them. No committed e25 result file records it or d, so the outlier seeds (+1.745 at sep 2 h_d=0.25; +0.737 at sep 8; +5.479 / -1.694 at h_d=0.0) cannot be distinguished from runs that hit the cap unconverged. |
+| 2026-12-03 | research/2026-12-spacetime-toy/code/e25.py (convergence) | Jett, pass 16 | corrected | TOL=1e-7 constant; every settle call now reports iterations + residual, and runs with d >= TOL are reported and excluded from settled statistics in main() §1/§2 and pair_scan() (base/single baselines too). |
+| 2026-12-03 | Codex finding 2: additive baseline is seed-100-only (PR #6 review, e25.py main §2) | Jett, pass 16 | verified | single.setdefault(hd, J) sits inside `for s in SEEDS`, so single[hd] is the seed-100 geometry only, while §2 pair values average 3 seeds. Recorded single-defect seed spreads: h_d=0.0: 2.5e-01 (n16), 2.3e-01 (n20); h_d=0.25/0.75/1.0: ~1e-9. The h_d=0.0 §2 excesses (+0.2207 @sep 4, +0.1452 @sep 8, spreads 0.20/0.022; n20 +0.9671 @sep 10, spread 0.69) are the same size as the baseline's own seed spread — not trustworthy as stated. |
+| 2026-12-03 | research/2026-12-spacetime-toy/code/e25.py (baseline) | Jett, pass 16 | corrected | §1 now stores per-seed single-defect distance matrices; §2 computes the additive baseline per seed (a0 + a1, the rotation-based construction pair_scan already used) and prints per-seed excesses instead of only the mean. |
+| 2026-12-03 | Codex finding 3: "no attraction / exactly additive" vs the pair-scan data (PR #6 review, LITERATURE_OPEN.md) | Jett, pass 16 | verified | Recomputed from the committed files: h_d=0.25 sep 2 pull in 9/10 seeds (median -0.009, mean +0.1663 is one +1.745 outlier); sep 8 pull in 8/10 (median -0.010, mean +0.1397 is two +0.737 outliers); sep 3 is +0.01 in all 10 seeds; zero exactly-zero excesses anywhere. h_d=0.0 sep 2 is a genuine push in 10/10 (mean +1.7161); sep 8 is scattered (mean +0.2741 +- 0.2920, range [-1.694, +1.632]). The PR body claim "each seed compared with its own single-defect runs" is true of pair_scan but false of main §2. |
+| 2026-12-03 | README M5b / M5 / intro / "What it shows" / closing section; LITERATURE_OPEN.md Q5 status | Jett, pass 16 | corrected | M5b rewritten with the seed-dependent account; M5 "seed-independent" qualified (false for h_d=0.0, spread ~0.25); intro, bullet and closing "no attraction" softened to "no clean attraction signal". LITERATURE_OPEN Q5 status rewritten. The merged PR #6 body still carries the old headline — historical record, not edited. |
+| 2026-12-03 | README M5 "identical at 16 and 20 particles" (single-defect dent) | Jett, pass 16 | verified | e25_n20_single.txt (h_d=0.25/0.75 at n=20) matches the n=16 profiles to 4 decimals; h_d=1.0 matches exactly in e25_n20.txt. The identity claim stands for the dent. |
+| 2026-12-03 | e25 re-run with fixed script (convergence + per-seed baseline) | Jett, pass 16 | still open | Needed to (a) say whether the outlier seeds were unconverged or genuine different settled states, and (b) recompute the h_d=0.0 main §2 excesses with per-seed baselines. The heartbeat does not execute repo code, so this waits for a run with code execution. |
+
+## Pass 17 — 3 December 2026, Jett (Muse Spark)
+
+Item 9 general audit, last named entry: O2 (`objectivity_tier.py`, 20000
+sampled isometries) promoted from Monte Carlo to proved. Branch head when
+this pass started: 88bfd29b. No new PR opened: the stack rides on PR #16
+(same branch). No solve this run — this is verification promotion (inside
+the repo), not a new result about nature. The repo code itself was not
+executed (heartbeat rule); the independent check script is Jett's own
+calculation, run locally.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | O2 monotonicity floor f_k >= c, `objectivity_tier.py` | Jett, pass 17 | verified | Floor is a theorem, not a sampled fact: Nielsen & Chuang, Theorem 9.6 (monotonicity of the fidelity, 10th anniversary ed., 2010), via Uhlmann's theorem (Rep. Math. Phys. 9, 273–279 (1976), DOI 10.1016/0034-4877(76)90060-4). Proof in `item9-o2-audit.md`: joint branch states are purifications of the reduced states, so Uhlmann gives F >= |<Psi_0\|Psi_1>| = c for every subsystem. |
+| 2026-12-03 | O2 tightness (floor is sharp) | Jett, pass 17 | verified | Isometry V\|x> = \|x>_{F1} (x) \|0>_{rest} attains f_1 = c exactly; verified in sympy for c = 3/10, 3/5 (V is an isometry, f_1 = c, other subsystems \|0>). |
+| 2026-12-03 | O2 independent re-run (20000 draws/cell) | Jett, pass 17 | verified | Own script, seed 20261203, extended cells N = 1..4, c = 0.0/0.3/0.6/0.9, minimum over ALL subsystems (S + fragments), fresh fidelity implementation: no violations. Closest approach N=1, c=0.9: min f = 0.900012. One cell (N=2, c=0.6) cross-checked with a polar-factor Haar construction, seed 777: no violations. Note: sampled minima sit far above the floor at larger N (N=4, c=0.3: min 0.8067) — random isometries spread distinguishability, so the sampling was weak evidence where it looked strong; the theorem is now what the floor stands on. c = 0.0 cells are vacuous (floor 0). |
+| 2026-12-03 | O2 controls E2/E3 | Jett, pass 17 | verified | E2 mismatched pairs violate the floor in 408/5000 cases at N=1, c=0.6 (min f = 0.1581) — the comparison has teeth. E3 non-isometric branch map (branches sent to orthogonal images) collapses f_1 to 0 exactly, sympy, c = 3/10 and 3/5 — the isometry hypothesis is load-bearing. |
+| 2026-12-03 | O1 SBS product identity; O3 trade; O4 ceiling table | Jett, pass 17 | corrected | O1 (c^(1/N))^N = c verified exactly in sympy (N = 1..4, c = 0/3/10/3/5); the tightness isometry shows an isometry realizing the SBS branch vectors exists, closing the STATUS_DELTA "no isometry is ever built" gap in principle. O3 f_1*f_2 = c verified symbolically; D = sqrt(1-F^2) derived from the trace-norm definition, not assumed; table entries recomputed exactly. O4 ceiling table recomputed at 50-digit precision; every printed float correct to its printed precision. |
+| 2026-12-03 | `verify_all_exact.py` runner (O2 entry) | Jett, pass 17 | corrected | `item9_o2_exact.py` added to the EXACT list ("PROVED (theorem) + EXACT (sympy)"); `objectivity_tier.py` STILL_FLOAT entry updated; footer updated (O2 now in the promoted list). |
+| 2026-12-03 | OPEN-ITEMS.md item 9; item9-c4-e4-audit.md; STATUS_DELTA.md | Jett, pass 17 | corrected | Item 9 tail updated: O2 closed, only the float-regression originals remain; every named entry of the general audit (C4, E4, M2, M1, V1, V2, V2b, V3, O2) is now backed by something exact. The part-1 audit file's stale "still open" paragraph gets an appended Pass 17 update (not rewritten). STATUS_DELTA gets a Pass 17 addendum; `objectivity_redteam.py` A1 remains unfixed (constant 1.0, still unsupported). |
+| 2026-12-03 | Item 9 general audit as a whole | Jett, pass 17 | verified | All named entries closed. Still open: the unnamed float-regression originals; e25 re-run (pass 16); Lemma D general-channel statement still has no direct citation (proof anchored to Choi 1974 — unchanged); item 7 collapse-model-with-quantum-mediator piece; I40 transverse-field follow-up; item 6 terminology watch. |
+
+## Pass 18 — 4 December 2026, Jett (Muse Spark)
+
+Novelty-audit action item 1 (Ozawa 1984) closed, and the pass-17 O2 stack
+verified; its push has since landed (commit ba34c124, see row below).
+Branch head when this pass started: 88bfd29b (pass 17 has since landed as
+ba34c124; this stack follows it). No new PR opened: the stack rides on PR #16
+(same branch). No solve this run — citation verification (touching real
+physics: the cited theorem is confirmed as stated), not a new result.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-04 | Pass-17 O2 stack (staged, unpushed) | Jett, pass 18 | verified | Re-verified before pushing: N&C Theorem 9.6 confirmed against the text ("Monotonicity of the fidelity", F(E(rho), E(sigma)) >= F(rho, sigma)); Uhlmann 1976 confirmed (Rep. Math. Phys. 9, 273-279, DOI 10.1016/0034-4877(76)90060-4); proof logic sound (partial trace is a TPQO; joint branch states are purifications); tightness and E3 controls re-checked by hand; `item9_o2_exact.py` logic read and its output file consistent with it; staged edits diff clean against the branch (pure additions). Fidelity definition matches `objectivity_tier.py`'s `fid2`. Push landed this run as commit ba34c124 (approved after a long wait; first attempt interrupted by a service restart, verified no effect before retrying). |
+| 2026-12-04 | Ozawa 1984, Claim 1 single-time ancestor | Jett, pass 18 | verified | Full citation confirmed: M. Ozawa, "Quantum measuring processes of continuous observables", J. Math. Phys. 25(1), 79-87 (1984), DOI 10.1063/1.526000. Abstract read: one-to-one correspondence between CP instruments (Davies-Lewis) and state changes determined by measuring processes. Realizability-theorem framing confirmed via Ozawa's own summary (RIKEN iTHEMS lecture II). Statement's verification note upgraded from "title/venue/abstract verified by search" to abstract-read + theorem-confirmed. |
+| 2026-12-04 | Ozawa scope caveat (NEP) | Jett, pass 18 | verified | On arbitrary von Neumann algebras the CP-instrument/measuring-process correspondence needs the normal extension property; CP instruments without NEP exist, but every CP instrument on an atomic von Neumann algebra has NEP (Okamura & Ozawa, J. Math. Phys. 57, 015209 (2016), arXiv:1501.00239). Recorded in the statement as a scope note; the repo's finite-dimensional scope is covered, so the citation stands as used. |
+| 2026-12-04 | Novelty-audit action item 1 vs branch state | Jett, pass 18 | corrected | The audit (PR #17, on master) says "Ozawa is not cited; add him" — true of master (0 mentions) but stale against sourcing/pass-1, where Ozawa was already cited twice (statement lines 25, 76) before this pass. This pass closes the item by upgrading the citation's verification, not by adding it. Audit file itself lives on PR #17's branch and is not edited here. |

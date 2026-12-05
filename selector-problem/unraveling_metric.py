@@ -16,6 +16,23 @@ NOVELTY POSITION (searched before building, per standing rules):
     signaling).
   No metric on the quotient was found. This file constructs one.
 
+NEIGHBORS READ AFTER THE NOVELTY AUDIT (3 December 2026, pass 13;
+  abstracts verified, papers not read in full):
+  - Piñol et al., Phys. Rev. Research 6, L032057 (2024),
+    arXiv:2312.03452: nonlinear trajectory averages distinguish
+    Poisson vs Wiener unravelings of the same master equation --
+    binary distinguishability, not a graded metric.
+  - Keys & Wehr, arXiv:2402.05352: nonlinear functionals (variance,
+    entropy) of unravelings; same point -- unravelings differ in
+    nonlinear averages, no distance on the fiber.
+  - Benoist, Fraas, Pautrat & Pellegrini, arXiv:1703.10773
+    (Probab. Theory Relat. Fields, 2018): classification of invariant
+    measures of quantum trajectories -- a neighboring use of measures
+    on trajectory space, but not a distance between unravelings.
+  None of the three constructs a metric on the unraveling fiber, so
+  the novelty position above stands, with these as the nearest
+  literature.
+
 WHY THE BASSI NO-GO IS A DOORWAY AND NOT A WALL. Their no-go assumes no
 access to the measurement record. In the selector framework records are
 axiomatically readable (R1/R2), so the record-resolved trajectory law is

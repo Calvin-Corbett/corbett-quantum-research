@@ -92,8 +92,16 @@ make the record a linear functional of the hidden variables?
   (halved rate fails the master equation). The stochastic jump process,
   not a deterministic guidance equation, is inside the TW class exactly
   as TW §6.5 frame the discrete case. The continuum analog of (a) — a
-  continuous ancilla, a general non-position measurement — is open and
-  lives in item 1's territory.
+  continuous ancilla, a general non-position measurement — is closed in
+  the regular scope (continuum run,
+  *claim1-tw-subquestion-a-continuum.md*): the beable is the bath
+  (+pointer) configuration, the dynamics is the current-derived guidance
+  law, the record is a functional of the beable trajectory, and the
+  conditional state is the conditional wavefunction (the SSE solution).
+  Machine-checked exactly (19 checks). Open outside the regular scope
+  at two named points: flow existence for general interacting fields,
+  and convergence of the discrete Bell-jump processes as the step goes
+  to zero.
 - **(b) linearity.** In TW's construction the noise is a linear
   functional of the hidden variables (§5.5). A generic conditioned
   dilation's record is an arbitrary function of the hidden outcome.
@@ -163,8 +171,10 @@ claim1-tw-subquestion-a.md) and sub-question (b) settled in the same
 scope in pass 7 (one-hot lemma, claim1-tw-linearity.md) — with Kent
 (2017) settled as not a selector (pass 6). So within the repo's proved
 scope, Claim 1 is the iff v2 asserted: a selector is a conditioned
-dilation is a Tilloy–Wiseman-class theory. What remains is the continuum
-analog of (a) plus (b) in the continuum — both in item 1's territory.
+dilation is a Tilloy–Wiseman-class theory. What remains is (b) in the
+continuum — a genuine obstruction (pass 7) — plus (a)'s two named gaps
+outside the regular scope. The reverse inclusion as a whole still fails
+in the continuum, now for exactly one reason, (b), instead of two.
 The statement file's §1 "What is not proved", §4 named gap, and §6
 question 3 are updated to record the scope split. Do not read the iff
 outside the discrete scope.

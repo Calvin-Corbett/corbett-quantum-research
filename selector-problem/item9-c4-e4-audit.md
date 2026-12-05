@@ -119,3 +119,15 @@ float-regression originals. Note on naming: item 9's "V2" is
 `correlated_control.py`'s V2 (MC vs exact); `pr_event_witness.py`'s V2
 is already an exact computation per STATUS_DELTA.md and was never in
 the sampled-only set.
+
+## Pass 17 update — 3 December 2026 (O2 promoted; this file's "still open" paragraph is superseded)
+
+The verdict paragraph above lists M2, V1/V2 and O2 as still open. All three
+have since closed: M2/M1 in part 3 ([item9-m2-audit.md](item9-m2-audit.md)),
+V1/V2/V2b/V3 in part 4 ([item9-v1-v2-audit.md](item9-v1-v2-audit.md)), and
+O2 in part 5 ([item9-o2-audit.md](item9-o2-audit.md)) — the monotonicity
+floor is a theorem (Nielsen & Chuang, Theorem 9.6), tight, independently
+re-verified. Item 9's general audit now has no named entries left open;
+only the unnamed float-regression originals remain. This section is
+appended, not edited in place: the verdict above records the state of
+knowledge on 3 December 2026 (part 1).

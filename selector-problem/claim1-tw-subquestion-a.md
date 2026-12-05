@@ -202,6 +202,12 @@ and §6 question 3 are updated to record the scope split.
   (1984); *Phys. Rep.* 137, 49–54 (1986). The jump-rate formula.
   (Verified pass 7 against TW 2021's bibliography; journal version
   confirmed this pass via IOP.)
+- J. C. Vink, "Quantum mechanics in terms of discrete beables",
+  *Phys. Rev. A* 48, 1808–1818 (1993), DOI 10.1103/PhysRevA.48.1808.
+  Discrete-beable trajectories for all quantities, reducing to Bohm in the
+  continuum limit — the discrete-beables precedent for the Bell-rate
+  construction. (Added 3 December 2026, pass 15: the novelty audit's row-3
+  ingredient list; verified against the APS abstract.)
 - D. Dürr, S. Goldstein, R. Tumulka & N. Zanghì, "Quantum Hamiltonians
   and Stochastic Jumps", *Commun. Math. Phys.* 254, 129–166 (2005),
   arXiv:quant-ph/0303056. General theory of the jump rates; minimal
@@ -226,3 +232,4 @@ and §6 question 3 are updated to record the scope split.
   discrete jump dynamics (verified pass 7).
 - H. M. Wiseman & J. M. Gambetta, *Phys. Rev. A* 68, 062104 (2003) —
   TW ref. [14], the precursor mapping (verified pass 5).
+

@@ -60,20 +60,37 @@ EXACT = [
      "Item 9: C4/E4 exact validation",
      "PROVED (symbolic) + EXACT (rational)",
      "closed form proved symbolically vs direct Kraus path; branch enumerator == closed form on exact grids incl. q=0,1; S3 blind-spot sabotage exhibited"),
+    ("item9_m2_exact.py",
+     "Item 9: M2/M1 exact validation",
+     "EXACT (Q(sqrt2))",
+     "closed form proved vs direct Kraus path on all 128 cells; enumerator == closed form; float copy agrees to 3e-17; Choi exact (diagonal, {0,1/8}); S3 blind spot exhibited"),
     ("mediator_axioms_exact.py",
      "Mediator G with selection events (mediator-axioms.md)",
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
      "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
+    ("item9_v1_v2_exact.py",
+     "Item 9: V1/V2/V2b/V3 exact validation",
+     "EXACT (sympy)",
+     "per-fiber jump averages == channels (spectral identity, exact); "
+     "Bob marginal 1/2+3sqrt2/16 flat across Z/X/skip; two-step average "
+     "== mixture channel; Choi gap 3/64 exactly, control 0"),
+    ("item9_o2_exact.py",
+     "Item 9: O2 exact validation",
+     "PROVED (theorem) + EXACT (sympy)",
+     "monotonicity floor f_k >= c is Nielsen & Chuang Thm 9.6 (Uhlmann), "
+     "tight exactly; O1/O3/O4 asserted exactly; independent 20000-draw "
+     "re-run over extended cells and all subsystems, no violations; "
+     "E2/E3 controls fire"),
 ]
 
 STILL_FLOAT = [
     ("pr_event_witness.py", "PR-event witness (V1 MC, V3 CHSH MC)"),
-    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo)"),
-    ("correlated_control.py", "A6 correlated control (V1, V2, V2b MC)"),
+    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo; enumerator now exact-validated by item9_m2_exact.py)"),
+    ("correlated_control.py", "A6 correlated control (V1/V2/V2b/V3 now exact-validated by item9_v1_v2_exact.py; MC lines remain regression)"),
     ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
-    ("objectivity_tier.py", "OB-1 / OBJ (O2 samples 20000 isometries)"),
+    ("objectivity_tier.py", "OB-1 / OBJ (O2 now exact-validated by item9_o2_exact.py; MC lines remain regression)"),
     ("objectivity_redteam.py", "OBJ red team"),
     ("gauge_empirical_split.py", "GP gauge/empirical split"),
     ("access_boundary.py", "GP-3 access relativity"),
@@ -111,11 +128,13 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (M2, V1, V2, O2) are validations of an")
+    print("Monte Carlo checks are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
-    print("correctly recorded as regression evidence. C4 and E4 have been")
-    print("promoted: the enumerator they validated is now validated exactly")
-    print("(item9_c4_e4_exact.py); their MC lines remain regression evidence.")
+    print("correctly recorded as regression evidence. C4, E4, M2, M1, V1,")
+    print("V2, V2b, V3 and O2 have been promoted: the enumerators, averages")
+    print("and floor they validated are now validated exactly")
+    print("(item9_c4_e4_exact.py, item9_m2_exact.py, item9_v1_v2_exact.py,")
+    print("item9_o2_exact.py); their MC lines remain regression evidence.")
     return 0 if allok else 1
 
 

@@ -173,3 +173,26 @@ that too, and show it separating.
 - `pr_event_witness.py` V1 is near-tautological (spectral sampling
   reproduces the matrix it sampled from) but would still catch a bug in
   `jump()`. Weak, not vacuous.
+
+## Pass 17 addendum — 3 December 2026 (O2 promoted; O1/O3/O4 now asserted)
+
+The "Cannot fail" rows for `objectivity_tier.py` above are superseded as
+follows (original rows retained as history):
+
+- O2 is no longer Monte Carlo evidence: the monotonicity floor f_k >= c is
+  a theorem (Nielsen & Chuang, Theorem 9.6, via Uhlmann 1976), proved in
+  [item9-o2-audit.md](item9-o2-audit.md) and checked in
+  [item9_o2_exact.py](item9_o2_exact.py) — tightness attained exactly,
+  independent 20000-draw re-run over extended cells and all subsystems
+  with no violations, mismatched-pair and broken-isometry controls fire.
+  Theorem OBJ's load-bearing lemma is now proved, not sampled.
+- O1's product identity is verified exactly in sympy (N = 1..4), and the
+  tightness isometry shows an isometry realizing the SBS branch vectors
+  exists — the "no isometry is ever built" gap is closed in principle.
+- O3/O4 are now asserted, not just printed: the pure-state trace-distance
+  formula D = sqrt(1 - F^2) is derived from the trace-norm definition,
+  the O3 trade is verified symbolically, and the O4 ceiling table is
+  recomputed at 50-digit precision.
+- `objectivity_redteam.py` A1 ("perfect redundancy at every N", constant
+  1.0) is NOT fixed by this pass — it remains unsupported by the code
+  offered for it, as stated above.

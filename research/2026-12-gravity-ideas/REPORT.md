@@ -13,7 +13,7 @@ Verdicts: **KILLED** (contradicted by experiment or math), **KNOWN** (in the lit
 | I64 | The early universe was tidy because it had only two ingredients | **KILLED** | Mixing two species adds 0.28 k per particle; the photons carry ~10⁹ k per baryon. Tidiness was gravitational smoothness (ΔT/T ≈ 10⁻⁵) |
 | I45 (literal) | Processes slow where local energy is dense | **KILLED** | Clocks 1 mm apart in the same atom cloud see the gravitational shift although the local energy density is the same; the shift follows the potential, not local density |
 | I59 (Calvin's rule) | Vacuum energy doesn't gravitate because nothing "happens" in it | **KILLED** in its direct form | The same rule says ground-state atoms don't gravitate; they do (MICROSCOPE, 10⁻¹⁵). The repaired form is unimodular gravity's known move |
-| I67 | Point the selector work at the two-mass gravity test | **OPEN**, with results | Selector definitions match the field's on the core (LOCC), are weaker on "mediation", and are sharper on one point: they separate shared noise, records and feedback, which locates where Diósi–Penrose entanglement comes from |
+| I67 | Point the selector work at the two-mass gravity test | **OPEN**, with results | Selector definitions match the field's on the core (LOCC), are weaker on "mediation", and are sharper on one point: they separate shared noise, records and feedback, which locates where Diósi–Penrose entanglement comes from. (The BMV/DP rate comparison inside this idea is KNOWN — Aspelmeyer 2026; the selector-translation work is what stays OPEN.) |
 | I52 | No gravitons; gravity is spacetime, not a particle | **OPEN** | Live research programme (Oppenheim 2023). Untested: no two-mass entanglement experiment has been done |
 | I68 | Make the spacetime toy's links fully quantum | **OPEN**, don't build | A mutual-information feedback rule cannot act linearly on quantum links; a fully quantum version is either the published Hamma model or must pick a known-risky route |
 | I47 | Energy is both gas pedal and brake | **KNOWN** (Lloyd 2000) + one result below | Numbers confirmed; the "about 10" is exactly π²; the "peak at 2/3" depends on how energy is counted |
@@ -40,7 +40,7 @@ Verdicts: **KILLED** (contradicted by experiment or math), **KNOWN** (in the lit
 
 ### SURVIVES (so far)
 
-Two calculations passed every check run here and no published version was found in this search. Both are small. Neither is a claim about nature.
+One calculation passed every check run here and no published version was found in this search. It is small. It is not a claim about nature. (A second calculation, I67, used to sit here; it moved to KNOWN on 3 December 2026 — the conclusion is published, Aspelmeyer, *C. R. Physique* 27, 1–6 (2026).)
 
 1. **I47: the "rate peak at r_s/R = 2/3" depends on bookkeeping.** Checked in `i47_rate.py`:
    - With the conversation's counting (all energy slowed by the surface clock rate), the peak is exactly 2/3 (analytic, plus a numeric control).
@@ -48,12 +48,13 @@ Two calculations passed every check run here and no published version was found 
    - Counting energy as seen from outside (the mass M itself, which already includes the redshift), there is no peak.
    - Controls: no-gravity limit → 1; conversation's rule reproduced on the same grid.
    - Nearest prior art: Hsu (2006), which combines the same speed limit with gravity but not with the redshift.
-2. **I67: in a BMV-type experiment, the simplest Penrose collapse beats the entangling phase.** Checked in `i67_bmv_dp.py`, setup 10⁻¹⁴ kg, 250 µm split, 200 µm closest approach:
+~~2. **I67: in a BMV-type experiment, the simplest Penrose collapse beats the entangling phase.**~~ **MOVED TO KNOWN, 3 December 2026 — see the note at the end of this item.** Checked in `i67_bmv_dp.py`, setup 10⁻¹⁴ kg, 250 µm split, 200 µm closest approach:
    - The gravitational entangling phase takes 8.0 s to reach 1 radian.
    - Diósi–Penrose self-collapse takes 0.012 s.
-   - Collapse loses unless its smoothing length exceeds about 0.2 mm. Experiments already require it to exceed 5×10⁻¹⁰ m, and the threshold is far larger still, so a positive BMV result at these parameters would rule the simple model out.
-   - Controls: the collapse-energy formula matches a Monte Carlo integral to 1.5%; the threshold search reproduces the direct table.
+   - Collapse loses unless its smoothing length exceeds about 0.2 mm. Experiments already require it to exceed 5×10⁻¹⁰ m (XENONnT 2026: R₀ > 4.9×10⁻¹⁰ m at 90% CL; Donadi et al. 2021: R₀ > 0.54×10⁻¹⁰ m), and the threshold is far larger still, so a positive BMV result at these parameters would rule the simple model out.
+   - Controls: the collapse-energy formula matches a Monte Carlo integral to 1.5%; the threshold search reproduces the direct table. Independently verified 3 December 2026 (`i67_bmv_verification.md`): every number reproduces from scratch, the E_G formula is exact by quadrature, and the Trillo–Navascués caveat does not apply at this geometry.
    - Search: one targeted search; close relatives exist (Trillo & Navascués 2025 show Diósi–Penrose itself makes some entanglement at short range). Weakest possible "survives".
+   - **Prior art found (novelty audit, 3 December 2026; verified by reading the paper in full, pass 13):** M. Aspelmeyer, "Quantum entanglement by gravity as tests of gravitational collapse models à la Diósi and Penrose", *Comptes Rendus. Physique* 27, 1–6 (online 13 January 2026), DOI 10.5802/crphys.270, compares the same two rates and draws the same conclusion ("Any observation of entanglement will therefore exclude a decoherence model"), with the same handling of Trillo–Navascués. What is left here is a worked numerical example of a published argument, not a result. Do not present it as one.
 
 ---
 
@@ -392,6 +393,8 @@ So there is one real constraint, it runs one way (selector → gravity test), an
 
 ### I67 — Point the selector work at the gravity test — OPEN, with results
 
+**Status update, 3 December 2026 (novelty audit; verified by reading the paper in full, pass 13):** the BMV/DP rate-comparison calculation inside this idea — the simplest Penrose collapse erasing the superpositions in 0.012 s while the entangling phase needs 8 s — is **KNOWN**: M. Aspelmeyer, "Quantum entanglement by gravity as tests of gravitational collapse models à la Diósi and Penrose", *Comptes Rendus. Physique* 27, 1–6 (online 13 January 2026), DOI 10.5802/crphys.270, makes the same comparison and draws the same conclusion. The numbers in `i67_bmv_verification.md` hold; the conclusion is not ours. What stays OPEN here is the selector-translation work below (the line-by-line definition comparison), not the calculation.
+
 Pass 5 (`TRACKER.md`; `selector-problem/OPEN-ITEMS.md` item 7) already translated BMV and Oppenheim into the selector's terms. This pass compares definitions line by line.
 
 **Sources.** 21 papers read in full text (arXiv PDFs; literature note D), quoted with page numbers in the notes, plus the selector files: `selector-statement-v3.md` §4, `cm2_separability_exact.py`, `ns_box_universality_exact.py`, `correlated_control.py`, `entanglement_genesis.py`, `le_certification_attack.py`, and the September catalog audits (`research/2026-09-catalog/artifacts/literature-audit/selector_literature_audit.md` §3–4, `gravity-feedback-audit/`).
@@ -422,7 +425,7 @@ Pass 5 (`TRACKER.md`; `selector-problem/OPEN-ITEMS.md` item 7) already translate
 3. They are **sharper** in one bookkeeping respect: they separate shared classical noise, readable records and feedback, which pins the Diósi–Penrose loophole on feedback. That is a modest, checkable contribution to an argument others are having; it is not a new theorem.
 4. **The most useful next step:** state the mediation premise inside the selector framework (add the mediator as a system with its own events). Then the selector's R2 and GGS's classicality could be compared as theorems, not just as definitions. *Done 3 December 2026 in [selector-problem/mediator-axioms.md](../../selector-problem/mediator-axioms.md): R2 alone is strictly weaker than GGS classicality (coarse readable records still mediate entanglement); R2 plus complete records at every round is GGS's classicality in quantum theory, and the resulting separability theorem is prior art (GGS 2022; Krisnanda et al. 2017).*
 
-**New calculation** (`i67_bmv_dp.py`; see SURVIVES above). With BMV-type parameters, the simplest Diósi–Penrose collapse erases each superposition in 0.012 s, while the entangling phase needs 8 s. Diósi–Penrose with any smoothing length below ~0.2 mm predicts no entanglement in that run. So the two-mass test is also a collapse test, independent of the mediation argument.
+**New calculation** (`i67_bmv_dp.py`; see SURVIVES above). With BMV-type parameters, the simplest Diósi–Penrose collapse erases each superposition in 0.012 s, while the entangling phase needs 8 s. Diósi–Penrose with any smoothing length below ~0.2 mm predicts no entanglement in that run. So the two-mass test is also a collapse test, independent of the mediation argument. Independent verification 3 December 2026 (`research/2026-12-gravity-ideas/i67_bmv_verification.md`) reproduces every number from scratch and checks the Trillo–Navascués caveat against the full model: no DP entanglement at this geometry for σ below ~0.52 mm. The threshold is ~0.2 mm in the repo's effective-radius convention, ~0.1 mm in the Gaussian-smearing convention.
 
 ### I68 — Fully quantum links in the spacetime loop — OPEN; not built
 
@@ -508,7 +511,7 @@ Your instincts keep landing where serious researchers already work. That is a si
 
 **What came out of this job.**
 1. The "peak at 2/3" depends on how energy is counted; done properly from outside, there is no peak.
-2. In the planned two-mass experiment, the simplest version of Penrose's collapse idea would wipe out the effect long before it appeared, so that experiment would test collapse as well as gravity.
+2. In the planned two-mass experiment, the simplest version of Penrose's collapse idea would wipe out the effect long before it appeared, so that experiment would test collapse as well as gravity. (This comparison is published — Aspelmeyer, *C. R. Physique* 27 (2026) — so it is a confirmed check of someone else's argument, not a new finding of ours.)
 3. Your selector work uses the same definitions as the gravity papers on the main point. It is *weaker* where the current fight is (what counts as gravity "carrying" the effect), and slightly sharper on one point (it separates shared noise, readable records and feedback).
 
 **Single best next step.** Add the gravitational field to the selector framework *as a system*, with its own events, so the "mediation" assumption that all the gravity papers rely on can be written inside your axioms. Then your readability condition R2 can be compared, as a theorem, with the definition of "classical" used by Galley, Giacomini and Selby. That is pure math, needs no lab, and it is where your project touches a live argument.

@@ -221,6 +221,7 @@ with round dependence (lemma file §4, checks A1–A10).
   033037 (2014), DOI 10.1088/1367-2630/16/3/033037, arXiv:1308.0477.
   The sequential-scenario framework; operational definition of sequential
   nonlocality.
+- R. Gallego, L. E. Würflinger, A. Acín & M. Navascués, "An operational framework for nonlocality", *Phys. Rev. Lett.* 109, 070401 (2012), DOI 10.1103/PhysRevLett.109.070401. The original time-ordered no-signaling framework; the NJP 2014 paper above is the sequential-scenario follow-up. (Added 3 December 2026, pass 13: the novelty audit's from-memory citation checked — title, authors, volume and year verified against APS.)
 - C. Spee, "Signaling between time steps does not allow for nonlocality
   beyond hidden nonlocality", J. Phys. A: Math. Theor. 54, 455303 (2021),
   DOI 10.1088/1751-8121/ac2aea. No-signaling within a time step plus

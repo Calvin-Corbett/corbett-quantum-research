@@ -141,6 +141,35 @@ ingredient is known, so do not claim novelty. Item 2 now reduces to item 1
 (continuum), plus two caveats: unrecorded hidden parts leave the system state
 mixed, and TW's linearity sub-question (b) has no discrete analog.
 
+*Continuum run, 3 December 2026 — sub-question (a) closed in the continuum
+in the regular scope; full analysis in
+[claim1-tw-subquestion-a-continuum.md](claim1-tw-subquestion-a-continuum.md):*
+every regular continuous conditioned dilation — bath with a configuration
+representation, joint Hamiltonian generating a well-defined
+probability-current flow — admits a Tilloy–Wiseman-class formulation: the
+beable is the bath (+pointer) configuration, the dynamics is the
+current-derived guidance law (flow plus Bell jumps where the Hamiltonian
+has a jump part), the record is a functional of the beable trajectory, and
+the conditional state is the conditional wavefunction, i.e. the SSE solution
+(Gambetta–Wiseman 2003). Machine-checked exactly (19 checks: continuity /
+equivariance for the free Gaussian and for pass 7's oscillator, Gaussian-Bayes
+record matching, sabotage controls, diffusive scaling of the repeated weak
+measurement). The flow's existence is a theorem for Schrödinger operators
+(Berndl et al. 1995; Teufel & Tumulka 2005) and for the Bell-type QFT models
+Dürr et al. exhibit (2004, 2005). Two gaps remain, named not foggy: (1) flow
+existence for general interacting fields is open, so (a) is open outside the
+regular scope; (2) convergence of the discrete Bell-jump beable processes as
+the step goes to zero is open (Attal–Pautrat prove the unitary dynamics
+converges, not the beable processes) — check E verifies the scaling mechanism,
+not the theorem. Readability note: the TW record is a beable functional; for
+non-Markovian baths it is not a measurement record (Wiseman–Gambetta 2008;
+Diósi's reply salvages true single-system trajectories only of a retarded
+functional, with delay and retrodiction, generically mixed-state) — so (a)'s
+closure does not restore readability, and (b) still obstructs the iff in the
+continuum. Item 2's continuum remainder is now (b) alone, plus (a)'s two gaps.
+
+*3 December 2026 (Jett, pass 13):* Ozawa 1984 (*J. Math. Phys.* 25, 79–87, DOI 10.1063/1.526000) is now cited in the statement as the single-time ancestor of Claim 1's dilation step (title, venue and abstract verified by search; paper not read).
+
 ## 3. R2 is an assumption about nature and is not defended
 
 R2 says a record can be read without disturbing the multi-time statistics.
@@ -158,6 +187,13 @@ nothing about it. The claim is the *use*: importing a known causal-but-
 not-localizable channel as an axiom-independence witness in a trajectory
 axiomatization. Nobody with the relevant literature knowledge has looked.
 This is the single cheapest thing a physicist could settle. *Reality-check pass, 2 December 2026:* a targeted literature search found no prior deployment of BGNP's E_wedge — or any causal-but-not-localizable channel — as an axiom-independence witness in a trajectory axiomatization. Status remains "unknown", not "verified new"; the search narrows the question but does not settle it.
+
+*Reality-check pass, 3 December 2026 (Jett, pass 15):* a second independent
+search ("causal but not localizable" + axiom-independence-witness
+deployments) returned only BGNP itself and the LOSE resource-theory
+literature — no deployment of any causal-but-not-localizable channel as an
+axiom-independence witness found. Status still "unknown", not "verified
+new".
 
 ## 5. Lemma D — proved in-file; unitary case sourced, general-channel citation still open
 
@@ -195,6 +231,14 @@ imply it. Choi–Johnston–Kribs 2009 (*J. Phys. A* 42, 245303,
 DOI 10.1088/1751-8113/42/24/245303) is the multiplicative-domain-in-QEC
 reference, adjacent. Status: the *statement* still has no direct
 citation; the *proof* is now grounded in a published theorem.
+
+*Citation sweep #6, 3 December 2026 (Jett, pass 15):* the novelty audit's
+KSW / Koashi–Imoto parenthetical checked — Kretschmann–Schlingemann–Werner,
+*IEEE Trans. Inf. Theory* 54, 1708–1717 (2008), is a continuity bound for
+Stinespring dilations, not an exact factorization; Koashi–Imoto, *Phys.
+Rev. A* 66, 022318 (2002), is about operations preserving a known family of
+states. Neither states Lemma D. Full assessment in `lemma-D-proof.md`. Six
+sweeps, still no direct citation for the general-channel statement.
 
 ## 6. Interactive completeness — quarantined conjecture
 
@@ -314,6 +358,8 @@ general.
 
 *Definitions pass, 2 December 2026 (I67):* the selector's versions of a classical go-between (C′ classical control, CM-1, CM-2, R1/R2, A6-L) are compared line by line with Bose et al., Marletto–Vedral, Galley–Giacomini–Selby, Kent–Pitalúa-García, Trillo–Navascués and the 2025 replies in [research/2026-12-gravity-ideas/REPORT.md](../research/2026-12-gravity-ideas/REPORT.md#i67--point-the-selector-work-at-the-gravity-test--open-with-results). Summary: same on the LOCC core; weaker on mediation (the framework has no mediator-as-system); sharper only in separating shared noise, records and feedback. Name clash recorded: the framework's "event locality" (A6-L) is Martín-Martínez–Perche's *system* locality.
 
+*3 December 2026 (Jett, pass 13):* the BMV/DP rate-comparison calculation inside I67 is KNOWN — Aspelmeyer, *C. R. Physique* 27, 1–6 (2026), DOI 10.5802/crphys.270 (verified by reading the paper in full). REPORT.md moved it out of SURVIVES. This does not close item 7: the remaining piece is still a collapse model with a quantum mediator and continuous records.
+
 *Mediator pass, 3 December 2026:* the mediation premise is now stated inside the framework in [mediator-axioms.md](mediator-axioms.md). G is a third system with its own selection events. Mediation (M) is a circuit of AG and BG steps, which is GGS Condition 2 and circuit locality. Results:
 - **REFUTED:** R1 + R2 on G's events plus M do *not* keep a product input separable. Records that are readable and non-disturbing but coarse leave a quantum block that still mediates entanglement (witness M5, det −1/16).
 - **PROVED, prior art:** with complete (rank-one) records after every interaction step and a product start, A and B stay separable, record-conditioned states included. This is the quantum case of GGS 2022 Thm 1. Krisnanda et al., PRL 119, 120402 (2017), proved it in a stronger discord form.
@@ -336,7 +382,9 @@ Further refinement (W6–W7, exact): correlated records are necessary but not su
   order-independence of local instruments at different sites is the standard
   commutation of local operations, and it is reproduced in a timeless
   (Page–Wootters) setting by Giovannetti, Lloyd & Maccone, PRD 92, 045033
-  (2015). Cite these before presenting the result as the repo's own. Check
+  (2015), arXiv:1504.04215 (verified 3 December 2026, pass 15: title,
+  authors, venue — the Page–Wootters-based "Quantum Time"). Cite these
+  before presenting the result as the repo's own. Check
   in [copy-and-freeze.md](copy-and-freeze.md), side check.
 - **Adversarial test of the witness**: shows the checks detect broken
   physics. It does not re-derive the theorem and cannot tell you the
@@ -403,8 +451,66 @@ are no longer what the enumerator stands on. Still open: M2
 originals. Naming note: item 9's "V2" is `correlated_control.py`'s V2;
 `pr_event_witness.py`'s V2 is already exact per STATUS_DELTA.md.
 
+*Reality-check pass, 3 December 2026 — M2 and M1 promoted to exact,
+the general audit's third entry closed; full analysis in
+[item9-m2-audit.md](item9-m2-audit.md), checks in
+[item9_m2_exact.py](item9_m2_exact.py):* the two-PR-event comb now
+has a closed form — P(a1,b1,m1,a2,b2,m2,m3) =
+p1(a1,b1)·q1(m1|a1)·p2(a2,b2|b1,m1)·[m2=b2]·(1/2), with
+p1 = (6+√2)/16 or (2−√2)/16 by parity, q1 = (2+√2)/4 or (2−√2)/4,
+and p2 = 1/2 on a2⊕b2 = 0 when b1 = 0 — proved against the direct
+Kraus/Lüders computation (no factorization, no normalization) on all
+128 cells, and an exact reimplementation of the tree enumerator
+equals it on all 128 cells (48 nonzero); the shipped float
+enumerator agrees to 2.8·10⁻¹⁷. M1 is exact too: the Choi matrices
+are diagonal with entries {0, 1/8}, Tr_out J = I/4, components PSD,
+Kraus completeness exact. Sabotage controls: the OR-table swap fires
+(TVD 35/64 + 5√2/128 ≈ 0.602), the Z-basis m1 fires ((9−4√2)/16 ≈
+0.209), A X-dephased before event 2 fires (√2/8 ≈ 0.177), dropped
+small branches fire ((2−√2)/8 ≈ 0.073), the flipped B input fires
+(1/2) — and the blind spot exhibited, not hypothesized: replacing C's
+post-event-1 conditional state by the maximally mixed state, by the
+swapped weights, or by |0⟩⟨0| all have TVD *exactly zero*, because m3
+is uniform for every Z-diagonal C state; only a coherence error in C
+(|+⟩⟨+|) fires (1/2). M2 cannot see C's conditional Z-populations at
+any parameter point. M2 and M1 are promoted; the Monte Carlo line in
+the original script stays as float regression evidence, but is no
+longer what the enumerator stands on.
+
+*Reality-check pass, 3 December 2026 — V1, V2, V2b and V3 promoted to exact,
+the general audit's fourth and fifth entries closed; full analysis in
+[item9-v1-v2-audit.md](item9-v1-v2-audit.md), checks in
+[item9_v1_v2_exact.py](item9_v1_v2_exact.py):* the four per-fiber
+channel outputs are computed exactly — dephasing fibers diag(c², 0, 0, s²)
+with spectrum {(2±√2)/4, 0, 0}, depolarizing fibers with spectrum
+{3/8 ± √26/16, (2±√2)/16} — and the spectral-jump average identity
+Σ_j w_j |v_j⟩⟨v_j| = σ is verified exactly for all four, so the V1
+average is the spectral theorem checked instance by instance. Bob's
+Z-marginal is 1/2 + 3√2/16 exactly, flat across Alice's Z/X/skip —
+and flat fiber by fiber (λ=0: 1/2 + √2/8; λ=1: 1/2 + √2/4). The
+two-step jump average equals the exact mixture channel
+diag(3/8 + 3√2/16, 1/8, 1/8, 3/8 − 3√2/16), with the linearity step
+itself checked exactly against the spectral projectors. The Choi gap
+is ||J(corr) − J(prod)||²_F = 9/4096 exactly (gap 3/64); the
+independent-control control is 0 exactly. Sabotage controls: the
+wrong-channel swap fires (||Δ||²_F = 5/32), the A0 violation fires
+(Bob's marginal would move by √2/8), the joint average differs from
+the indep/prod maps by 1/512 at ρ₀ — and the blind spot exhibited,
+not hypothesized: V1 validates the average, not the jump distribution,
+so in the dephasing fibers' two-dimensional 0-eigenspace the check
+cannot see which 0-eigenvector is drawn (irrelevant to the average
+claim; the depolarizing fibers have no degeneracy, so their jump
+distributions are pinned by their averages). V1, V2, V2b and V3 are
+promoted; the Monte Carlo lines in the original script stay as float
+regression evidence, but are no longer what the enumerator stands on.
+Still open: O2 (`objectivity_tier.py`, 20000 sampled isometries),
+and the remaining float-regression originals.
+
+*Reality-check pass, 3 December 2026 — O2 promoted to proved, the general audit's last named entry closed; full analysis in [item9-o2-audit.md](item9-o2-audit.md), checks in [item9_o2_exact.py](item9_o2_exact.py):* the monotonicity floor f_k >= c is a theorem, not a sampled fact — fidelity is non-decreasing under trace-preserving quantum operations (Nielsen & Chuang, Theorem 9.6, via Uhlmann's theorem), and partial trace is one, so the floor holds for every isometry, every N, every c, every subsystem; the tightness isometry attains f_1 = c exactly, so the bound is sharp. Independently re-verified by sampling (different seed, 20000 draws/cell, extended cells N = 1..4, c = 0.0/0.3/0.6/0.9, all subsystems, no violations; one cell cross-checked with a second Haar construction). Controls fire: mismatched pairs violate the floor in 408/5000 cases, and a non-isometric branch map collapses f_1 to 0 exactly. O1/O3/O4 are now asserted exactly (product identity in sympy; trace-distance formula derived from the definition; ceiling table recomputed at 50 digits). The Monte Carlo lines in the original script stay as float regression evidence, but are no longer what the floor stands on. **Still open: only the remaining float-regression originals** — every named entry of the general audit (C4, E4, M2, M1, V1, V2, V2b, V3, O2) is now backed by something exact.
+
 ---
 
 **Nothing above is a plan.** Work stopped here by decision, not because
 these closed.
+
 
