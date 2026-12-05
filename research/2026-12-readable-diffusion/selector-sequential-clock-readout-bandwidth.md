@@ -70,7 +70,7 @@ $$
  \begin{cases}\beta_\ell-\beta_j,&\ell>j,\\0,&\ell\le j.\end{cases}
                                                                \tag{4}
 $$
-The second term is the later-position contribution of the earlier measurement kicks. For a chosen displacement $a=\beta^Tk$, the largest Gaussian transfer is $\exp[-a^2/(2S)]$, where $S=\beta^TC^{-1}\beta$. This is obtained by minimizing $k^TCk$ at fixed $\beta^Tk$. The full witness also includes the input state's Weyl matrix element. Sequential Gaussian position models and their continuous limits are established. [Caves and Milburn](https://doi.org/10.1103/PhysRevA.36.5543).
+The second term is the later-position contribution of the earlier measurement kicks. For a chosen displacement $a=\beta^Tk$, the largest Gaussian transfer is $\exp[-a^2/(2S)]$, where $S=\beta^TC^{-1}\beta$. This is obtained by minimizing $k^TCk$ at fixed $\beta^Tk$. The full witness also includes the input state's Weyl matrix element. The [continuum optimization](selector-continuum-gaussian-record-optimization.md) solves the corresponding covariance and gives the same separation exponent for the best harmonic and for a bound on all decisions from the record. Sequential Gaussian position models and their continuous limits are established. [Caves and Milburn](https://doi.org/10.1103/PhysRevA.36.5543).
 
 For spacing $\delta t=T/n$, let $\sigma_j^2=s_0^2/\delta t$ with $s_0>0$. Probe the integrated record by $k_j=f(t_j)\delta t$ for each continuous real test function $f$. Put $\beta(t)=t/\mu$. In the limit the characteristic function is
 $$
