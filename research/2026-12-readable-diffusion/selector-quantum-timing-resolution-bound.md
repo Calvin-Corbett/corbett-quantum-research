@@ -1,6 +1,6 @@
 # A quantum lower bound on reading a crossing time
 
-The timing-resolution threshold survives an optimal quantum receiver that can measure the pointer and release slot together. Its bin error is at least of order $\min\{1,1/(\Delta V)\}$, where $\Delta$ is the target bin width and $V$ is the speed at which the encoding changes with latent time. For this smooth-aperture and Gaussian-pointer detector, that is the same order as the direct clock readout.
+The timing-resolution threshold survives an optimal quantum receiver that can measure the pointer and release slot together. The [unobserved-shift bound](selector-jittered-pointer-clock-resolution.md) adds a separate jitter-width requirement. Its bin error is at least of order $\min\{1,1/(\Delta V)\}$, where $\Delta$ is the target bin width and $V$ is the speed at which the encoding changes with latent time. For this smooth-aperture and Gaussian-pointer detector, that is the same order as the direct clock readout.
 
 This sharpens the [fixed-plane crossing-bin result](selector-fixed-plane-crossing-bins.md) for [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11). The argument pairs times on either side of each bin boundary and includes the information already carried by the detector's release slot. It uses standard binary quantum discrimination and projective-state speed. [Helstrom](https://ntrs.nasa.gov/api/citations/19690016211/downloads/19690016211.pdf?attachment=true), [Anandan and Aharonov](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.65.1697).
 
