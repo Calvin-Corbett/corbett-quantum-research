@@ -176,6 +176,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [When a finite detector can see disturbance of a clock record](selector-delayed-clock-finite-resolution.md) identifies an exact interval of passivity for a single band-limited position report and gives a Gaussian-noise bound with a finite momentum budget.
 
+[When several coarse clock reads reveal a disturbance](selector-sequential-clock-readout-bandwidth.md) bounds the whole history of coarse position probes and gives a joint disturbance witness invisible in each marginal. It identifies the role of phase back-action and computes the continuous weak Gaussian record.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
