@@ -184,6 +184,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite kick budgets for phase-shaped clock probes](selector-gaussian-clock-finite-kick-budget.md) gives the total-kick limit for a momentum harmonic. It constructs a three-probe schedule that beats all two-probe schedules at finite budgets and identifies a small-phase regime where endpoints remain optimal.
 
+[The exact threshold for an intermediate clock probe](selector-gaussian-clock-intermediate-probe-threshold.md) gives the exact budget separating globally optimal endpoint schedules from schedules improved by an interior probe. Its proof includes signed clock responses with overshoots.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

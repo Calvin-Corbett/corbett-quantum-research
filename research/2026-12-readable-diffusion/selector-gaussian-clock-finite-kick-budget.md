@@ -73,7 +73,7 @@ $$
  \eta=\frac{1}{L\sqrt{Mb}}-1,\qquad
  \lambda=\frac{1}{L^2(B-b)^2}.
 $$
-If $\eta\ge4\lambda$, (4) is optimal over all schedules satisfying both resource budgets. This condition holds for sufficiently small $M$ at fixed $B,L$.
+If $\eta\ge4\lambda$, (4) is optimal over all schedules satisfying both resource budgets. This condition holds for sufficiently small $M$ at fixed $B,L$. The [exact activation threshold](selector-gaussian-clock-intermediate-probe-threshold.md) gives the full endpoint-optimal range, including budgets beyond this sufficient condition.
 
 For the certificate, augment normalized variance by $\lambda B+\eta M$. Minimizing each chirp locally reduces the quadratic in the normalized weight $k$ to $k^2\eta/[b(\eta+m^2)]$. Adding $b(\lambda+m^2/4)$ then bounds the augmented variance below by $2\int w(m)|dk|$, with
 $$
