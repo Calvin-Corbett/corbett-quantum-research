@@ -66,7 +66,7 @@ The real-amplitude assumption matters independently of the timing. To expose it,
 $$
  \frac{\sigma^2}{2}(k-c\omega)^2+\frac{\omega^2}{8\sigma^2}.
 $$
-For $q=0$ with the endpoint weights, $\omega=a$ at the start and $k=-a/L$. Choosing $c=-1/L$ eliminates the first imprecision term for this harmonic. Its variance coefficient becomes $a^2/(b_TL^2)+a^2 b_0/4$, approaching $a^2/(BL^2)$ as $b_0\downarrow0$. The same probe then adds unconditional momentum variance $b_0/4+c^2/b_0$, obtained by integrating the squared derivative of its normalized amplitude. That variance diverges in this limit. Thus fixing only the total inverse position-noise variance does not fix the back-action resource once such phases are allowed. The role of measurement and kick correlations is established in variational measurement. [Khalili](https://arxiv.org/abs/gr-qc/0607028).
+For $q=0$ with the endpoint weights, $\omega=a$ at the start and $k=-a/L$. Choosing $c=-1/L$ eliminates the first imprecision term for this harmonic. Its variance coefficient becomes $a^2/(b_TL^2)+a^2 b_0/4$, approaching $a^2/(BL^2)$ as $b_0\downarrow0$. The same probe then adds unconditional momentum variance $b_0/4+c^2/b_0$, obtained by integrating the squared derivative of its normalized amplitude. That variance diverges in this limit. Thus fixing only the total inverse position-noise variance does not fix the back-action resource once such phases are allowed. The [two-budget comparison](selector-gaussian-clock-finite-kick-budget.md) bounds the improvement at finite kick variance and shows when an intermediate probe can help. The role of measurement and kick correlations is established in variational measurement. [Khalili](https://arxiv.org/abs/gr-qc/0607028).
 
 ## 4. Independent checks
 

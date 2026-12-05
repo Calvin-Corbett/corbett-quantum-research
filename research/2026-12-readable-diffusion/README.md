@@ -182,6 +182,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.
 
+[Finite kick budgets for phase-shaped clock probes](selector-gaussian-clock-finite-kick-budget.md) gives the total-kick limit for a momentum harmonic. It constructs a three-probe schedule that beats all two-probe schedules at finite budgets and identifies a small-phase regime where endpoints remain optimal.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
