@@ -59,7 +59,7 @@ $$
    \begin{pmatrix}s_0/\sqrt\mu&-1/2\\-1/2&\sqrt\mu/(2s_0)\end{pmatrix}.
                                                                \tag{3}
 $$
-The limit has determinant $1/4$, the minimum allowed for this Gaussian joint observable. At finite $T$ the determinant is larger. For the best harmonic with specified spatial shift $a=\langle h_1,f\rangle$ (the momentum coefficient of the Weyl operator), minimize $\langle f,C f\rangle$ subject to $\langle h_1,f\rangle=a$. The optimizer is $a C^{-1}h_1/G_{11}$, with transfer $\exp[-a^2/(2G_{11})]$. Its position coefficient is $aG_{01}/G_{11}$. For short times $G_{11}\sim T^3/(3s_0^2\mu^2)$. It approaches $4s_0/\sqrt\mu$ at long times, so the maximal transfer approaches $\exp[-a^2\sqrt\mu/(8s_0)]$. The approach of the covariance and the information is $O(e^{-2z})$ at fixed parameters.
+The limit has determinant $1/4$, the minimum allowed for this Gaussian joint observable. At finite $T$ the determinant is larger. For the best harmonic with specified spatial shift $a=\langle h_1,f\rangle$ (the momentum coefficient of the Weyl operator), minimize $\langle f,C f\rangle$ subject to $\langle h_1,f\rangle=a$. The optimizer is $a C^{-1}h_1/G_{11}$, with transfer $\exp[-a^2/(2G_{11})]$. Its position coefficient is $aG_{01}/G_{11}$. For short times $G_{11}\sim T^3/(3s_0^2\mu^2)$. It approaches $4s_0/\sqrt\mu$ at long times, so the maximal transfer approaches $\exp[-a^2\sqrt\mu/(8s_0)]$. The approach of the covariance and the information is $O(e^{-2z})$ at fixed parameters. The [schedule optimization](selector-gaussian-clock-optimal-probe-schedule.md) treats timing and probe strengths as controls under a fixed total budget.
 
 ## 3. The optimal separation exponent for the whole record
 
