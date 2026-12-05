@@ -18,7 +18,7 @@ $$
  V(x)=\sum_k f_k(x)A_k,\qquad b(0)=0,\quad b(T)=\pi/2 ,
                                                                \tag{1}
 $$
-where $b$ increases. Disjoint supports give $\|V\|\le1$ and integrated interaction norm at most $\pi/2$, independently of bin count. With the pointer fixed during the pulse, (1) sends the ready state at each $x$ to $\cos(\pi f_k(x)/2)|0\rangle+\sin(\pi f_k(x)/2)|k\rangle$ if $x\in I_k$. This follows by exponentiating each $A_k$. Ignoring the meter outcome preserves every bounded function of $X$ at this read because the selective Kraus operators are multiplication operators satisfying completeness.
+where $b$ increases. Disjoint supports give $\|V\|\le1$ and integrated interaction norm at most $\pi/2$, independently of bin count. With the pointer fixed during the pulse, (1) sends the ready state at each $x$ to $\cos(\pi f_k(x)/2)|0\rangle+\sin(\pi f_k(x)/2)|k\rangle$ if $x\in I_k$. This follows by exponentiating each $A_k$. Ignoring the meter outcome preserves every bounded function of $X$ at this read because the selective Kraus operators are multiplication operators satisfying completeness. The [delayed position calculation](selector-differential-clock-delayed-read-disturbance.md) gives the disturbance once free evolution mixes position and momentum.
 
 Uniform time modulo $\Delta$ remains uniform after adding independent $E$. Assigning $X$ to its bin disagrees with the latent bin with probability $\mathbb E\min(1,|E|/\Delta)$. The extra error from the guard regions has probability at most $2\eta/\Delta$. Thus the frozen pulse has total bin error, counting the ready state as an error, bounded by
 $$

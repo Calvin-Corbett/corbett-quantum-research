@@ -172,6 +172,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Reading the differential clock before capture](selector-differential-clock-before-capture.md) constructs a finite relative-coordinate meter insensitive to common translation. It bounds motion during the pulse and the gain of a reader confined to a moving common-position window.
 
+[A position record can change a later clock read](selector-differential-clock-delayed-read-disturbance.md) gives a free-drift tester for passivity of the differential-clock read. It derives the sharp momentum cost at a boundary and constructs a direct meter rotation that reduces that cost.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
