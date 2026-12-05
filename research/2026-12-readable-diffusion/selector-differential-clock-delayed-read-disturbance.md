@@ -24,7 +24,7 @@ $$
     \le \min\{2, L_u^2 K_0^2 t^2/(2\mu^2)\}.
                                                                \tag{2}
 $$
-For a guard width $\eta$, $L_u=O(1/\eta)$. A reader with fixed future spatial bandwidth therefore has small back-action on these observables if $K_0 t/(\mu\eta)\to0$.
+For a guard width $\eta$, $L_u=O(1/\eta)$. A reader with fixed future spatial bandwidth therefore has small back-action on these observables if $K_0 t/(\mu\eta)\to0$. The [finite-resolution comparison](selector-delayed-clock-finite-resolution.md) gives exact equality for core-supported states and a strictly band-limited report, along with a momentum-dependent bound for Gaussian detector noise.
 
 ## 2. A binary future test with no coherent echo gate
 

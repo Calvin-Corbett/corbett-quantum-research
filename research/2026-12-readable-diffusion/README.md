@@ -174,6 +174,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A position record can change a later clock read](selector-differential-clock-delayed-read-disturbance.md) gives a free-drift tester for passivity of the differential-clock read. It derives the sharp momentum cost at a boundary and constructs a direct meter rotation that reduces that cost.
 
+[When a finite detector can see disturbance of a clock record](selector-delayed-clock-finite-resolution.md) identifies an exact interval of passivity for a single band-limited position report and gives a Gaussian-noise bound with a finite momentum budget.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
