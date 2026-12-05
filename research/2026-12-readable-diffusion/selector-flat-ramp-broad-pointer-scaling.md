@@ -100,7 +100,7 @@ $$
  f_{\rm coh}-f_{\rm cl}\ \sim\
       \frac{2\lambda (2\gamma)^{1/\nu}\log2}{\nu L^{1+1/\nu}}.
 $$
-Setting $\gamma=\nu=1$ gives (1). The leading scale depends on the flatness of the aperture. For each fixed flat ramp in this family, the relative coherence gain above the slot-only improvement tends to zero.
+Setting $\gamma=\nu=1$ gives (1). The leading scale depends on the flatness of the aperture. For each fixed flat ramp in this family, the relative coherence gain above the slot-only improvement tends to zero. The [slope criterion and counterexample](selector-flat-ramp-slope-condition.md) show how the finer coefficient depends on variation of the log slope near the optimized offsets.
 
 ## 5. Independent checks
 

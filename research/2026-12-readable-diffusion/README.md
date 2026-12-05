@@ -158,7 +158,9 @@ This is the local realizability range with an abstract shared classical resource
 
 [Broad pointers and the coherence gain of a release slot](selector-broad-pointer-slot-scaling.md) derives matching broad-pointer coefficients for coherent and dephased slots. The aperture onset controls the fractional timing exponent and the size of the coherence correction.
 
-[Broad-pointer timing with an infinitely flat release ramp](selector-flat-ramp-broad-pointer-scaling.md) solves the smooth-endpoint case by matching private receiver bounds to a scalar maximization. It gives the logarithmic scale and the first nonzero coherence gain.
+[Broad-pointer timing with an infinitely flat release ramp](selector-flat-ramp-broad-pointer-scaling.md) matches private receiver bounds for a smooth exponential taper. It gives the logarithmic scale and the first nonzero coherence gain for that family.
+
+[The onset slope and the coherence gain of a flat ramp](selector-flat-ramp-slope-condition.md) extends the receiver comparison to smooth flat tapers with controlled logarithmic slope. It gives a slope integral and an explicit ramp with two subsequential coherence coefficients.
 
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
