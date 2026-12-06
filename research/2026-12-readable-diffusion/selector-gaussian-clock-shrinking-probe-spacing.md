@@ -22,7 +22,7 @@ $$
  M V_4(B,M,\Delta) = 1+4\Delta+o(\Delta).
                                                                \tag{2}
 $$
-Thus a spacing floor smaller than the preferred $d_*s$ preserves the unrestricted correction. These are bounds for at most four probes. Additional probes are a separate question at the order of the correction when the spacing itself shrinks.
+Thus a spacing floor smaller than the preferred $d_*s$ preserves the unrestricted correction. These are bounds for at most four probes. The [five-probe crossover](selector-gaussian-clock-five-probe-crossover.md) shows how a fifth probe improves the order of the correction.
 
 ## 2. The scales forced by a nearly optimal record
 

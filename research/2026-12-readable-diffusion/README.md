@@ -194,6 +194,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [How fast four clock probes must move closer](selector-gaussian-clock-shrinking-probe-spacing.md) derives the first noise correction for four probes and its crossover as the minimum spacing shrinks with the kick budget.
 
+[Five clock probes and the shrinking-spacing crossover](selector-gaussian-clock-five-probe-crossover.md) proves that a fifth probe improves the first correction from $M^{-1/6}$ to $M^{-2/9}$ and gives the exact minimum-spacing crossover at the new scale.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
