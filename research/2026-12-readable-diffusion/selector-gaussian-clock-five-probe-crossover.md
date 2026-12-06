@@ -22,7 +22,7 @@ $$
  =6d+\frac{A_B}{d^2},\qquad d=\max\{\rho,d_*\}.
  \tag{1}
 $$
-The unconstrained coefficient is $9d_*$. An attaining schedule has its last three gaps asymptotic to $ds$. Each of its last four strengths tends to $B/4$, and the initial strength tends to zero. Thus the minimum timing resolution affects the first correction only once its scaled value exceeds $d_*$. To achieve an excess of order $M^{-2/9}$ with at most five probes, the proof also forces $\Delta=O(M^{-2/9})$. At finite $B,M$, the vector bound below gives $V\ge 1/(M+B/4)$, so the momentum harmonic retains noise at every finite phase budget. The crossover quantifies the timing and phase resources needed to approach this noiseless harmonic in the specified Gaussian measurement model.
+The unconstrained coefficient is $9d_*$. An attaining schedule has its last three gaps asymptotic to $ds$. Each of its last four strengths tends to $B/4$, and the initial strength tends to zero. Thus the minimum timing resolution affects the first correction only once its scaled value exceeds $d_*$. To achieve an excess of order $M^{-2/9}$ with at most five probes, the proof also forces $\Delta=O(M^{-2/9})$. At finite $B,M$, the vector bound below gives $V\ge 1/(M+B/4)$, so the momentum harmonic retains noise at every finite phase budget. The crossover quantifies the timing and phase resources needed to approach this noiseless harmonic in the specified Gaussian measurement model. The [continuum large-kick bound](selector-gaussian-clock-continuum-large-kick.md) extends the exponent to any fixed count and resolves the order when the count can grow.
 
 ## Scales forced by low variance
 
