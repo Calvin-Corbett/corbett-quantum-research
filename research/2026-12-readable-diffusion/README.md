@@ -188,6 +188,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [How an intermediate clock probe turns on](selector-gaussian-clock-probe-window-onset.md) solves the optimal continuous schedule just above the threshold. It gives the linear growth of its short interior window and the quadratic reduction in variance.
 
+[Four clock probes attain the large-kick limit](selector-gaussian-clock-large-kick-four-probes.md) identifies the sharp large-budget coefficient at fixed readout strength. It constructs four probes that attain it and proves a strictly higher limit for three.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
