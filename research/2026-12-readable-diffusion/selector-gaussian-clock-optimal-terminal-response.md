@@ -61,7 +61,7 @@ $$
  \left[p^2+\frac R4 e^{-2\lambda} A(p)^2{\cal J}_*\right].
  \tag{4}
 $$
-The restricted class requires a positive nonincreasing response and zero residual before $D$, entry with $m'(D)=-q m(D)$, and $b=R$ on $[D,D+\alpha]$ for a fixed $0<\alpha<1-D$. After $D$, signed harmonic weights and both phase signs are allowed. The unrestricted leading constant would also require optimizing the entry state and the placement of the mandatory strength.
+The restricted class requires a positive nonincreasing response and zero residual before $D$, entry with $m'(D)=-q m(D)$, and $b=R$ on $[D,D+\alpha]$ for a fixed $0<\alpha<1-D$. After $D$, signed harmonic weights and both phase signs are allowed. The [optimized entry law](selector-gaussian-clock-optimized-full-rate-entry.md) varies the entry slope for positive monotone approaches and improves the upper bound. The unrestricted leading constant still includes nonmonotone approaches and arbitrary placement of the mandatory strength.
 
 ### Upper construction
 

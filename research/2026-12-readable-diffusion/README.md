@@ -208,6 +208,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The optimal full-rate terminal response in the balance window](selector-gaussian-clock-optimal-terminal-response.md) solves the terminal phase switching problem and the restricted leading coefficient for decaying entry at full rate. It gives a sharper upper bound for unrestricted schedules.
 
+[Optimizing entry into full-rate readout](selector-gaussian-clock-optimized-full-rate-entry.md) removes the fixed entry-slope assumption for positive monotone approaches and determines the improved leading coefficient. It constructs the attaining precursor under both phase caps.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
