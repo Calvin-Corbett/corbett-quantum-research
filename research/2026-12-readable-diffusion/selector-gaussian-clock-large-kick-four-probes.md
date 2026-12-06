@@ -23,7 +23,7 @@ $$
        >1 .
  \end{split}                                                   \tag{1}
 $$
-In particular, at finite $B$ four is the smallest probe count that attains the leading universal bound. This concerns the large-$M$ coefficient. The finite-budget optimum at general parameters is a separate optimization.
+In particular, at finite $B$ four is the smallest probe count that attains the leading universal bound. A [fixed minimum spacing](selector-gaussian-clock-minimum-probe-spacing.md) changes the coefficient and gives a separate threshold for whether three or four probes win. This concerns the large-$M$ coefficient. The finite-budget optimum at general parameters is a separate optimization.
 
 ## 2. Four probes suffice
 

@@ -190,6 +190,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Four clock probes attain the large-kick limit](selector-gaussian-clock-large-kick-four-probes.md) identifies the sharp large-budget coefficient at fixed readout strength. It constructs four probes that attain it and proves a strictly higher limit for three.
 
+[The large-kick clock limit with a minimum probe spacing](selector-gaussian-clock-minimum-probe-spacing.md) proves the sharp spacing penalty and the strength threshold between the optimal three- and four-probe schedules.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
