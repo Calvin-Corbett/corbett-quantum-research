@@ -210,6 +210,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Optimizing entry into full-rate readout](selector-gaussian-clock-optimized-full-rate-entry.md) removes the fixed entry-slope assumption for positive monotone approaches and determines the improved leading coefficient. It constructs the attaining precursor under both phase caps.
 
+[Placing mandatory readout strength in the balance window](selector-gaussian-clock-readout-placement.md) proves the sharp coefficient for amplitude-ordered responses with arbitrary readout placement and residual. It also derives the finite-budget strength allocation and gives a split-readout example for an overshooting response.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

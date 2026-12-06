@@ -63,7 +63,7 @@ $$
      \left[p^2+\frac{R}{4} e^{-2\lambda} A(p)^2 J_{\rm ent}\right].
  \tag{3}
 $$
-The same construction gives an upper bound over unrestricted schedules. Those can also alter the strength placement and use nonmonotone approaches before $D$.
+The same construction gives an upper bound over unrestricted schedules. The [readout placement result](selector-gaussian-clock-readout-placement.md) removes the placement and zero-residual assumptions when all terminal excursions stay within the entry amplitude. The general optimum with arbitrary response amplitudes and signs remains open.
 
 ### Construction
 
