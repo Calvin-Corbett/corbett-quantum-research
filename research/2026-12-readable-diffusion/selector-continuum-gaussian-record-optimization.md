@@ -25,7 +25,7 @@ $$
       =e^{-\xi^TV\xi/2}\operatorname{tr}\rho\,W(\xi).
                                                                \tag{1}
 $$
-For any other $f$, write $f=\sum_i(H^*f)_i f_i+f_\perp$ with $H^*f_\perp=0$. Moreover $\langle f_i,Cf_\perp\rangle=0$. The joint characteristic function of $Z$ and any finite family of the residuals $Y(f_\perp)$ factors into (1) times a centered classical Gaussian independent of $\rho$. Thus $Z$ is obtainable from the full record and the full record on its integrated-test sigma algebra can be generated from $Z$ with independent residual noise. In particular, the two records give exactly the same total variation distance between any two preparations. The functions $f_i$ are continuous by the inverse calculation below.
+For any other $f$, write $f=\sum_i(H^*f)_i f_i+f_\perp$ with $H^*f_\perp=0$. Moreover $\langle f_i,Cf_\perp\rangle=0$. The joint characteristic function of $Z$ and any finite family of the residuals $Y(f_\perp)$ factors into (1) times a centered classical Gaussian independent of $\rho$. Thus $Z$ is obtainable from the full record and the full record on its integrated-test sigma algebra can be generated from $Z$ with independent residual noise. In particular, the two records give exactly the same total variation distance between any two preparations. The functions $f_i$ are continuous by the inverse calculation below. The [joint terminal extension](selector-gaussian-clock-whole-record-terminal.md) includes phase-shaped probes and identifies the additional statistics needed when the terminal system is retained.
 
 ## 2. The measurement strength at every drift time
 
