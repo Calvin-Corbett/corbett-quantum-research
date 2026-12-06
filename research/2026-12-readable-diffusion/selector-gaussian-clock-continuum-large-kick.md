@@ -50,7 +50,7 @@ $$
 $$
 The crossing probe satisfies $|k_j|\le C_B\sqrt M\,\ell U\sqrt{|k_j|+s}+C_B\sqrt{s/M}$, which by absorption gives $|k_j|=o(s)$, a contradiction. Along small-excess sequences the difference between $E$ and $MV-1$ is $O_B(1/M)$. This proves the lower bound in (1).
 
-For a family attaining the order in (1), let $s=K M^{-1/3}(\log M)^{4/3}$ bound its $E$ and again use $\ell=4s$. If the strength in $[1-\ell,1]$ falls below a sufficiently small positive constant depending on $B,K$, the bound on $A$ gains the square root of that strength. Then the exponent in (4) is again at most $(\log M)/6$, giving the same contradiction. This proves the necessary terminal concentration and excludes a uniformly bounded readout-strength density from attaining that variance order.
+For a family attaining the order in (1), let $s=K M^{-1/3}(\log M)^{4/3}$ bound its $E$ and again use $\ell=4s$. If the strength in $[1-\ell,1]$ falls below a sufficiently small positive constant depending on $B,K$, the bound on $A$ gains the square root of that strength. Then the exponent in (4) is again at most $(\log M)/6$, giving the same contradiction. This proves the necessary terminal concentration and excludes a uniformly bounded readout-strength density from attaining that variance order. The [hard rate-cap bound](selector-gaussian-clock-capped-readout-rate.md) gives the sharp capped order and distinguishes upper and mandatory strength budgets.
 
 ## A feasible schedule at the continuum rate
 

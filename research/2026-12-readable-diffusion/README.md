@@ -198,6 +198,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The continuum clock limit at large kick budget](selector-gaussian-clock-continuum-large-kick.md) proves matching $M^{-1/3}(\log M)^{4/3}$ excess-noise bounds with arbitrary probe counts and continuous strength densities. It also identifies the required terminal concentration and the sharp exponents for each fixed probe count.
 
+[A hard readout-rate cap for the continuum clock](selector-gaussian-clock-capped-readout-rate.md) finds the capped excess-noise order with an upper strength budget and the exact leading noise coefficient when fixed total strength must be used.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
