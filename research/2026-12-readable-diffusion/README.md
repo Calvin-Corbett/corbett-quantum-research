@@ -202,6 +202,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Peak phase control in the continuum clock](selector-gaussian-clock-peak-phase-cap.md) proves the necessary and sufficient growth of the peak phase density for the large-kick limit, the matching joint noise order, and the sharp noise floor when the peak is fixed.
 
+[The critical phase-control limit of the continuum clock](selector-gaussian-clock-critical-phase-control.md) gives the exact leading variance when the peak phase control grows on the squared-log scale. It proves how the phase and mandatory-strength time costs add, and computes the noise at the nominal threshold.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

@@ -19,7 +19,7 @@ $$
       \log M\,\max\{(MR)^{-1/4},\,C^{-1/2}\}\right).
  \tag{1}
 $$
-This result concerns the momentum harmonic of the record in the stated Gaussian model.
+This result concerns the momentum harmonic of the record in the stated Gaussian model. The [critical phase-control law](selector-gaussian-clock-critical-phase-control.md) gives the leading coefficient and the variance exponent when $C$ is proportional to $(\log M)^2$.
 
 ### Lower bound
 
