@@ -186,6 +186,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The exact threshold for an intermediate clock probe](selector-gaussian-clock-intermediate-probe-threshold.md) gives the exact budget separating globally optimal endpoint schedules from schedules improved by an interior probe. Its proof includes signed clock responses with overshoots.
 
+[How an intermediate clock probe turns on](selector-gaussian-clock-probe-window-onset.md) solves the optimal continuous schedule just above the threshold. It gives the linear growth of its short interior window and the quadratic reduction in variance.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

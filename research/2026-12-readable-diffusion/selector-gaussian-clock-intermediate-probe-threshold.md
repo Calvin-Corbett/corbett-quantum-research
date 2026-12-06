@@ -24,7 +24,7 @@ The endpoint schedule is globally optimal if and only if either $d\ge1$ or
 $$
              8\eta(1+d)\ \ge\ (1-d)^2 .                       \tag{1}
 $$
-The unchirped case $M=0$ is the earlier [real-probe endpoint theorem](selector-gaussian-clock-optimal-probe-schedule.md). For each fixed $B$ the equality in (1), with $d<1$, defines exactly one critical budget $M_{\rm c}(B)$. At equality the endpoints are still optimal. At $M>M_{\rm c}(B)$ a sufficiently weak third probe at a suitable interior time strictly reduces the variance.
+The unchirped case $M=0$ is the earlier [real-probe endpoint theorem](selector-gaussian-clock-optimal-probe-schedule.md). For each fixed $B$ the equality in (1), with $d<1$, defines exactly one critical budget $M_{\rm c}(B)$. At equality the endpoints are still optimal. At $M>M_{\rm c}(B)$ a sufficiently weak third probe at a suitable interior time strictly reduces the variance. The [near-threshold optimum](selector-gaussian-clock-probe-window-onset.md) derives the short interior window and quantifies the resulting variance saving.
 
 ## 2. The first variation and the critical time
 
