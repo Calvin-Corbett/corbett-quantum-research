@@ -29,7 +29,7 @@ $$
    C_3(B,\Delta), &1/3<\Delta\le1/2 .
  \end{cases}                                                  \tag{1}
 $$
-In the first case the two branches use three and four probes, respectively. At any fixed positive $B$ the four-probe branch wins for sufficiently small $\Delta$ and recovers coefficient one as $\Delta\downarrow0$. For $1/2<\Delta\le1$, at most two probes fit and the variance itself tends to $1/B$. The final imprecision supplies that lower bound and two endpoint probes with an increasingly weak initial strength attain it by canceling the initial imprecision.
+In the first case the two branches use three and four probes, respectively. At any fixed positive $B$ the four-probe branch wins for sufficiently small $\Delta$ and recovers coefficient one as $\Delta\downarrow0$. The [shrinking-spacing calculation](selector-gaussian-clock-shrinking-probe-spacing.md) resolves the first correction for four probes when both limits are taken together. For $1/2<\Delta\le1$, at most two probes fit and the variance itself tends to $1/B$. The final imprecision supplies that lower bound and two endpoint probes with an increasingly weak initial strength attain it by canceling the initial imprecision.
 
 ## 2. Lower bound for all schedules
 
