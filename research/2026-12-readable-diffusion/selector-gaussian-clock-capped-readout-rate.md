@@ -20,7 +20,7 @@ $$
  \end{aligned}
  \tag{1}
 $$
-The mandatory budget is feasible only for $B\le R$. The variance here is for a single momentum harmonic of the readout in this Gaussian model.
+The mandatory budget is feasible only for $B\le R$. The variance here is for a single momentum harmonic of the readout in this Gaussian model. The [peak phase-cap result](selector-gaussian-clock-peak-phase-cap.md) adds a bound on the instantaneous phase density for the upper strength budget.
 
 ## Lower bound with a rate cap
 

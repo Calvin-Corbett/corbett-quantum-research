@@ -200,6 +200,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A hard readout-rate cap for the continuum clock](selector-gaussian-clock-capped-readout-rate.md) finds the capped excess-noise order with an upper strength budget and the exact leading noise coefficient when fixed total strength must be used.
 
+[Peak phase control in the continuum clock](selector-gaussian-clock-peak-phase-cap.md) proves the necessary and sufficient growth of the peak phase density for the large-kick limit, the matching joint noise order, and the sharp noise floor when the peak is fixed.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.
