@@ -182,6 +182,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The whole Gaussian record and the retained clock](selector-gaussian-clock-whole-record-terminal.md) identifies the extra record coordinates needed for an unchanged terminal clock, gives a two-coordinate reduction after displacement, and proves the sharp large-phase-budget harmonic variance for the whole record.
 
+[Updating the Gaussian clock record as it arrives](selector-gaussian-clock-online-record.md) gives exact four-coordinate online recursions for the retained instrument at every cut. It also quantifies the lost ability to recover an actual earlier decision from the summary.
+
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.
 
 [Finite kick budgets for phase-shaped clock probes](selector-gaussian-clock-finite-kick-budget.md) gives the total-kick limit for a momentum harmonic. It constructs a three-probe schedule that beats all two-probe schedules at finite budgets and identifies a small-phase regime where endpoints remain optimal.
