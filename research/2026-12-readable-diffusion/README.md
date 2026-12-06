@@ -206,6 +206,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The exact balance point with mandatory readout strength](selector-gaussian-clock-mandatory-balance.md) resolves the logarithmic noise law when peak control and mandatory readout exhaust the leading drift time. It gives the exact coefficient on the nominal curve and locates the adjacent boundary window.
 
+[The optimal full-rate terminal response in the balance window](selector-gaussian-clock-optimal-terminal-response.md) solves the terminal phase switching problem and the restricted leading coefficient for decaying entry at full rate. It gives a sharper upper bound for unrestricted schedules.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

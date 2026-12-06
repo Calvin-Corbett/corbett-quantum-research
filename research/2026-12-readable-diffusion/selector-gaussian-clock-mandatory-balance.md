@@ -23,7 +23,7 @@ $$
  \end{aligned}
  \tag{1}
 $$
-The order constants in the second line can depend on $B,R$ and the bound on $L$. At bounded offsets on both sides, $MV_{\rm opt}$ is of order $q^2$. This determines the order in that window. The exact leading constant there remains open. On the nominal curve $L=\tfrac32\log q$, the first line gives the coefficient $4/9$ above.
+The order constants in the second line can depend on $B,R$ and the bound on $L$. At bounded offsets on both sides, $MV_{\rm opt}$ is of order $q^2$. This determines the order in that window. The [full-rate terminal optimization](selector-gaussian-clock-optimal-terminal-response.md) gives the exact coefficient for decaying entry and a sharper upper bound for the unrestricted problem. The unrestricted leading constant remains open. On the nominal curve $L=\tfrac32\log q$, the first line gives the coefficient $4/9$ above.
 
 ## Bounding the times with small response
 
