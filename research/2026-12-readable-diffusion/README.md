@@ -204,6 +204,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The critical phase-control limit of the continuum clock](selector-gaussian-clock-critical-phase-control.md) gives the exact leading variance when the peak phase control grows on the squared-log scale. It proves how the phase and mandatory-strength time costs add, and computes the noise at the nominal threshold.
 
+[The exact balance point with mandatory readout strength](selector-gaussian-clock-mandatory-balance.md) resolves the logarithmic noise law when peak control and mandatory readout exhaust the leading drift time. It gives the exact coefficient on the nominal curve and locates the adjacent boundary window.
+
 [A Hamiltonian regularity criterion](selector-hamiltonian-regularity.md) characterizes exact bounded and integrable-norm dilations by a two-time bound on intervention histories. Markov dephasing separates this bound from continuity of the reduced channels.
 
 [A strong continuity criterion](strongly-continuous-selector-dilation.md) gives an exact unitary propagator when system actions are continuous on accumulated histories. It keeps the original record even across jumps in reachable memory, and includes the square-root regime of Brownian dephasing.

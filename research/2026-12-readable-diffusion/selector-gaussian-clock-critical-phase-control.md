@@ -64,7 +64,7 @@ The initial and exponential segments spend $P/2$ and $P(1-e^{-q\ell})/2$ in phas
 
 The [peak-only construction](selector-gaussian-clock-peak-phase-cap.md#sharp-noise-floor-at-fixed-peak-control) can be run on any fixed active interval of length $d\le D$. In scaled time it starts with a rotation of length $\pi/4$ at $c=-q^2$, proceeds with $c=q^2$ along the decaying solution, and uses its minimum-energy terminal forcing in a final window of scaled length $\log(qd)$. The resulting imprecision is asymptotic to $(4e^{\pi/2}/R)q^3e^{-2qd}$. Use $b=e^{-2qd}$ before the terminal window and $b=R$ in that window. The earlier kick is $O(e^{-2qd}/q)$, since the squared response has integral $O(1/q)$. The final kick is negligible by the backwards state bound in the peak-only proof. The phase cost is $O(q^4e^{2qd})$, which is $o(M)$ for $2\gamma d<1$. The active strength tends to zero. In the mandatory case, remaining strength fits after $d$ because $d\le D$.
 
-For $2\gamma D<1$, use $d=D$ to attain the exponent in (2). At $2\gamma D=1$, take any fixed $d<D$ and then send $d$ up to $D$, which still gives exponent $-1$. Equation (1) shows why the exponent alone does not determine the leading noise at that boundary.
+For $2\gamma D<1$, use $d=D$ to attain the exponent in (2). At $2\gamma D=1$, take any fixed $d<D$ and then send $d$ up to $D$, which still gives exponent $-1$. Equation (1) shows why the exponent alone does not determine the leading noise at that boundary. The [mandatory readout balance law](selector-gaussian-clock-mandatory-balance.md) gives the nominal-threshold asymptotic and the adjacent offset regimes when the full strength must be spent.
 
 ### Exact noise at the nominal threshold with an upper strength budget
 
