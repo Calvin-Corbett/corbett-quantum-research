@@ -8,6 +8,8 @@ $$
 $$
 The lower bound covers arbitrary clock spectra and receivers. A sequence of ten-level clocks attains the slope. This improves the previous ten-level construction with slope $38.19534218\ldots$ and quantifies the distinction from the [filled-interval slope](selector-gaussian-clock-exact-readout-variance-slope.md) $46.50941502\ldots$. The exact coefficient is specified by three certified double contacts of a sine inequality below. The problem belongs to the shift-only hidden kick in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
+[The ten-level dimension bound](selector-gaussian-clock-five-point-minimal-levels.md) proves that an exact grid reader with at most nine levels requires variance at least $4\pi^2/a^2$.
+
 ## A lower bound that permits arbitrary spectral phases
 
 For exact readout the conditional states have orthogonal supports, or equivalently the generator characteristic function vanishes at every cross-label difference. The grid requires zeros at $1+a k/2$ for integers $-4\le k\le4$. Symmetrize the centered generator law by averaging it with its reflection. This keeps the variance and all zeros. Let $\nu$ be the law of its magnitude $p\ge0$, so $\chi(t)=\int\cos(tp)\,d\nu(p)$. [Helstrom, quantum detection theory and orthogonal signals](https://ntrs.nasa.gov/citations/19710027625).

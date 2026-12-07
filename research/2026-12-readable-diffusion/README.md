@@ -214,6 +214,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp quartic error law for the five-point kick grid](selector-gaussian-clock-five-point-quartic-law.md) matches the unrestricted critical-variance lower bound with a ten-level receiver, and gives the full error law for variance shifts of order $a$.
 
+[Ten generator levels are necessary at the sharp five-point bounds](selector-gaussian-clock-five-point-minimal-levels.md) proves the minimum count for the exact-readout and critical-error results, and an inverse-square variance penalty for exact readers limited to nine levels.
+
 [The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) constructs exact readers and proves the sharp linear increase in variance required as the kick intervals widen.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.

@@ -13,6 +13,8 @@ $$
 $$
 The positive part is $x_+=\max(x,0)$. At the critical variance $\lambda=0$ the optimal coefficient is $1.509706797650595\ldots$, attained by a ten-level clock. The unrestricted filled-interval coefficient with the same second and fourth moments is $1.547294219443866\ldots$. The variable $\lambda$ increases the variance budget to first order in width, and (1) vanishes at $\lambda\ge V_*r^3$, the threshold from the exact-grid calculation. The proof concerns the shift-only model of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
+[Ten generator levels are necessary at the sharp bounds](selector-gaussian-clock-five-point-minimal-levels.md) proves the minimal level count for the critical coefficient, including asymmetric probes.
+
 ## The high label modes force a cubic on nine differences
 
 As in the [filled-interval lower bound](selector-gaussian-clock-unrestricted-quartic-bracket.md), use a symmetric centered generator law $\mu_a$ and the pure cyclic orbit $\phi_j(p)=e^{-ijp}$. Symmetrizing is allowed by the coherent direct sum with the reflected experiment, and purification covers mixed probes. In a sequence with $e=O(a^4)$, the filtered witness gives a uniform $O(a)$ bound on the second moment of the tail $|p|>R$ for fixed sufficiently large $R$. The proof only uses the moment filters of the offset law and their boundedness and quadratic Taylor estimates. It applies to this grid as well. On compact momentum sets the witness concentrates the probe at the same four-level law $\mu_*$ of weights $(1,3,3,1)/8$ at $-3r,-r,r,3r$.
