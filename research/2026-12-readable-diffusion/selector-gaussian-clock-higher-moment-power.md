@@ -87,6 +87,6 @@ $$
  \le\frac{1152\gamma_*^3}{D}.
  \end{aligned}
 $$
-These brackets are approximately $[540.78142,721.04190]$ and $[0.07924839,0.10566452]$. Equation (1) determines the power; these brackets leave its exact prefactor open at order four.
+These brackets are approximately $[540.78142,721.04190]$ and $[0.07924839,0.10566452]$. The [nonuniform equality spectrum](selector-gaussian-clock-sharp-fourth-moment.md) attains the lower prefactors at order four and gives the exact fourth-moment budget curves.
 
 Independent direct sums at $q=7/2,4,5,6$ gave bounded, nonzero products of the scaled moment and $d^{q-3}$ under the smooth positive tail. For example with $N=8$ smoothing factors at the critical strength, the fourth-moment product stayed at $8.38646$ as $\epsilon$ halved. The triangular-kernel sum separately agreed with $12\gamma/\epsilon$ to the expected truncation error and gave $dW_2$ approaching $48\gamma^2$.

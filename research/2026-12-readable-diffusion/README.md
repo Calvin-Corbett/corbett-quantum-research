@@ -226,6 +226,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Higher generator moments have a sharp power cost](selector-gaussian-clock-higher-moment-power.md) proves matching power laws for every moment order above three and bounds the leading fourth-moment constants.
 
+[The sharp fourth-moment budget for continuum readout](selector-gaussian-clock-sharp-fourth-moment.md) constructs a nonuniform spectrum that attains the fourth-moment lower bound, giving the exact resource curve for both variance and error excess.
+
 [The bandwidth needed for a finite clock to approach the continuum limit](selector-gaussian-clock-log-bandwidth.md) derives logarithmic bandwidth and level-count barriers and constructs finite clocks attaining the unrestricted coefficient at any superlogarithmic scaled radius.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
