@@ -228,6 +228,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp fourth-moment budget for continuum readout](selector-gaussian-clock-sharp-fourth-moment.md) constructs a nonuniform spectrum that attains the fourth-moment lower bound, giving the exact resource curve for both variance and error excess.
 
+[The optimal fourth-moment clock has a unique limiting spectral tail](selector-gaussian-clock-fourth-moment-rigidity.md) proves the necessity of the nonuniform equality spectrum and derives the small-budget edge of the critical error curve.
+
 [The bandwidth needed for a finite clock to approach the continuum limit](selector-gaussian-clock-log-bandwidth.md) derives logarithmic bandwidth and level-count barriers and constructs finite clocks attaining the unrestricted coefficient at any superlogarithmic scaled radius.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.

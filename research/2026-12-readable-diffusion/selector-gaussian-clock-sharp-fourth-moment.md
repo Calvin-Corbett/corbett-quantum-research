@@ -6,7 +6,7 @@ $$
  \quad(\Delta>0).}
  \tag{1}
 $$
-The earlier [fourth-moment bounds](selector-gaussian-clock-higher-moment-power.md#explicit-bounds-on-the-fourth-moment-constant) gave matching power laws with constants $36r^6$ and $48r^6$. The lower constant is attained as an infimum using an explicit nonuniform spectrum.
+The earlier [fourth-moment bounds](selector-gaussian-clock-higher-moment-power.md#explicit-bounds-on-the-fourth-moment-constant) gave matching power laws with constants $36r^6$ and $48r^6$. The lower constant is attained as an infimum using an explicit nonuniform spectrum. [The fourth-moment rigidity proof](selector-gaussian-clock-fourth-moment-rigidity.md) shows that an optimal sequence must use this tail in the scaled limit, including when the original probe is asymmetric.
 
 There is also an exact fourth-moment budget curve for critical variance $3r^2$. Write $A_4=\pi^4/60$, $D=3\pi^2+36$, $C=4/(15r^2)$, and let $F_*$ be the [unrestricted sharp quartic coefficient](selector-gaussian-clock-sharp-quartic-law.md). For $0<\Delta<A_4-F_*$,
 $$
