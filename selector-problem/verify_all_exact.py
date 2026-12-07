@@ -69,6 +69,12 @@ EXACT = [
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
      "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
+    ("w6_circle_exact.py",
+     "W6 circle eps^2+g^2=1 (mediator-axioms.md sec. 4b)",
+     "PROVED (symbolic)",
+     "det = (1024/3)(1-eps^2) t^6 + O(t^7) > 0 for small t on the circle "
+     "(Leibniz-formula re-derivation; c4 reproduces W6, c0-c3 vanish); "
+     "negativity scan to t=1 is numeric evidence, not in the runner"),
     ("item9_v1_v2_exact.py",
      "Item 9: V1/V2/V2b/V3 exact validation",
      "EXACT (sympy)",

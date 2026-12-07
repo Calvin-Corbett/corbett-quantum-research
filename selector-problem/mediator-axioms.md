@@ -405,14 +405,35 @@ by the records acts on every mass. Section 4a's placement refines accordingly. T
 ingredient is a correlated record **and** its feedback to both sides. Neither alone is enough
 (N3: correlated records without feedback; W7: correlated records each fed back to one side).
 
-**Related, read at abstract level only.** Ganardi, Panwar, Pandit, Wołoncewicz & Paterek,
-PRX Quantum 5, 010318 (2024), derive inequalities whose violation certifies *non-decomposability*
-of interactions through a mediator, which they describe as an "open system generalisation of
-non-commuting unitaries". They also give a lower bound on its degree, including from A–B
-correlations alone. That is the quantitative form of the property TN describe as dynamics that
-"might not factor into a sequence of pair-wise interactions", and of what M here asks for as a
-circuit. The full text was blocked (APS 403) and no arXiv version was found, so whether their
-measure separates the joint and cross-talk models above is **not checked**.
+**The W6 circle, settled at leading order (pass of 4 December 2026).**
+W6 leaves one point open: on the circle ε² + g² = 1 the t⁴ coefficient
+vanishes, and "nothing here settles" what happens there. It is now
+settled at leading exact order, by an independent re-derivation of the
+determinant series (Leibniz formula over the 24 permutations; check
+`w6_circle_exact.py`, new W8 checks, registered in
+`verify_all_exact.py`): on the circle,
+det ρ_AB^{T_B} = (1024/3)(1 − ε²) t⁶ − (16384/3)(1 − ε²) t⁷
++ (131072/45)(1 − ε²)(ε² + 15) t⁸ + O(t⁹),
+so for small t > 0 the determinant is strictly positive whenever
+ε² < 1, and identically zero only at ε = ±1 (g = 0, the no-feedback
+control, where det ≡ 0 exactly). The t⁴ zero on the circle is not the
+onset of entanglement — the next order is positive, not negative.
+Controls: the same computation reproduces c₀ = c₁ = c₂ = c₃ = 0 and c₄
+equal to the W6 formula exactly, and the partial sum to t¹² at
+(ε, g) = (1/√2, 1/√2), t = 0.05 agrees with the direct full-exponential
+determinant to < 1e-9. Numerically (not exact): the negativity is zero
+at every sampled circle point (θ = 0°–90° in 15° steps, t = 0.05–1.0)
+and in a fine scan at t = 0.1, 0.3, so no entanglement is seen on the
+circle out to t = 1. What is still not proved is separability on the
+circle for all t: the exact statement is the leading order only, and
+the numeric scan is regression evidence. The circle does not entangle
+at leading order, and nothing here suggests it does later.
+
+**Ganardi et al. — full text read, measure checked (pass of 4 December 2026).** Ray Ganardi, Ekta Panwar, Mahasweta Pandit, Bianka Wołoncewicz & Tomasz Paterek, "Quantitative Nonclassicality of Mediated Interactions", PRX Quantum 5, 010318 (2024), DOI 10.1103/PRXQuantum.5.010318 (full text read — IAEA-hosted PDF of the published article; the APS page was blocked earlier). Classical mediated interaction means [H_AM, H_BM] = 0; a unitary is decomposable if U = U_BM U_AM, a map if λ = λ_BM ∘ λ_AM (their Eq. 2); the degree of non-decomposability d^DEC(λ) is the distance to the set DEC (Eq. 5), lower-bounded by violation of the correlation bound Q_{A:MB} ≤ sup Q_{A:M} + I_{AM:B}(ρ₀) (Eqs. 4, 7). For an inaccessible mediator, DEC(m) is the set of AB maps with a decomposable dilation using a mediator of dimension ≤ m, and the A–B-only bound is Q_{A:B}(ρ_t) ≤ sup Q_{X:M} + I_{A:B}(ρ₀) for λ ∈ DEC(m) (Eq. 14), with the violation lower-bounding D^DEC(m)(Λ_AB) (Eq. 18). In the gravity application (Sec. IV.D, Eq. 19) with Q the relative entropy of entanglement, classical (zero-discord) states plus decomposable maps cannot grow E_{A:B} — and entanglement must exceed sup E_{X:M}, a dimension-dependent threshold, to prove nonclassical *interactions* rather than nonclassical states. **Verdict on the question this section left open: the measure does not separate the joint and cross-talk models beyond what W1–W7 already prove.** It fires on the joint model (W1/W3) exactly where det-PT fires: entanglement gain from a product start violates Eq. (19) (the sup is 0 for a classical mediator), so the joint map has no decomposable dilation with a classical mediator — the quantitative form of the exclusion M5/GGS already give. It stays silent on the cross-talk family (W6/W7): no entanglement gain, so Eq. (19) is never violated, and with Q the mutual information the bound is loose (the sup is the 2-bit maximum for a qubit mediator). And it does not exclude a *quantum*-mediator decomposable dilation of the joint map at small t: Eq. (14) allows E_{A:B} up to sup E_{X:M} = log d_M = 1 ebit for a qubit mediator, while the joint model's entanglement at t = 0.1 is negativity 0.065 (≈0.18 ebits of log-negativity, from the W3 closed form) — far below capacity. Two adjacent results worth recording: SWAP has no decomposable m-dilation for any m (their App. C.1), and d^DEC_∞ is bounded by the commutator norm ||[H_AM, H_BM]||_∞ (Eq. 12), the Trotter-step form of the non-decomposability the continuum limit (OPEN-ITEMS item 1) is about. Scope note: Ganardi's framework posits a mediator system M with its own Hilbert space; the W-models' "mediator" is a measurement apparatus plus a classical feedback loop, and the joint measurement in W1 is itself nonlocal — the check above is about what the paper's bounds say given the W-models' A–B correlations, not a claim that the W-models sit inside the paper's setting.
+
+**Miki et al. — the DP ↔ feedback-squeezing link, now searched properly (pass of 4 December 2026).** Daisuke Miki, Alfred Li, Yiqiu Ma, Yubao Liu & Yanbei Chen, "Linear monitoring-feedback Model for Linearized gravity", arXiv:2611.17642 (13 November 2026); abstract, introduction, §II and §V–VI read in full text. One linear input–output framework containing KTM, DP and linearized quantum gravity: auxiliary systems monitor positions, records feed back through a chosen gravitational response kernel. Three regimes by ancilla correlations: (I) independent ancillas → single-mass classical-gravity noise floor S_F^min = 2ℏMω_SN²; (II) arbitrary local sensing–back-action correlations, ancillas independent across objects → single-mass floor removable by local squeezing, but the joint force-noise matrix obeys S_AA S_BB − |S_AB|² ≥ 4ℏ²K_AB² (their Eq. 92), the local-classical-channel/no-entanglement bound of Kafri–Taylor and Fabiano et al., derived in their Appendix A — "correlated force noise alone is not evidence for a quantum mediator"; (III) cross-object correlations plus a common nonlocal mediator → the commuting force noises can be jointly squeezed, the masses can entangle, and with a retarded response and suitable input state the scheme reproduces the noise and commutators of linearized quantum gravity. DP is the same structure with ω_DP = ω_SN(x_zp/σ_DP)^{3/2} (their Eq. 91). Reading for this framework: Regime II's determinant bound is the field version of W2/W6 (local records plus cross feedback cannot entangle); Regime III is the W1 joint-record structure lifted to fields — one joint record steering both masses; and the framework locates the "quantumness" precisely — in Regime III it sits in the correlated ancilla input state, not necessarily in the mediator ("this dilation does not, by itself, turn the gravitational channel into a quantum mediator", §II). The earlier "not searched properly" flag on this link is closed.
+
+**Feng–Vedral–Marletto, cross-reference.** Feng, Vedral & Marletto, "Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality", PRD 113, 104055 (2026), arXiv:2503.19774 — already cited in REPORT.md I67 — vindicate the entanglement witness against the DP claim: the entanglement in collapse-based models comes from quantum-like hidden detectors, not the gravitational field, and the models violate locality. That is the §4a placement (N1) in the literature's own words. (Abstract and introduction read, arXiv HTML.)
 
 **Limits.** This is a two-qubit model with commuting diagonal operators and ideal detection
 efficiency. TN's continuum kernel and Gaussian wave packets are not modelled. The g² = k point is

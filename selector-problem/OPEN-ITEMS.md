@@ -372,6 +372,27 @@ Each premise has a control that fires: `mediator_axioms_exact.py`, 10 exact chec
 *Second follow-up, same day:* the placement survives continuous time in a two-qubit Wiseman–Milburn feedback model ([mediator-axioms.md §4b](mediator-axioms.md#4b-the-same-split-in-continuous-time-pass-of-3-december-2026-second-follow-up), checks W1–W5, exact). With a joint record of Z_A+Z_B plus feedback, A and B entangle for every nonzero feedback strength (the t⁴ coefficient is negative, symbolically). With local records plus cross feedback, the Kafri–Taylor–Milburn structure, they never entangle (closed form at the boundary point; Trotter argument plus KTM in general). Known physics: Thomsen–Mancini–Wiseman 2002 feedback spin squeezing; KTM 2014. The general continuum limit stays open.
 Further refinement (W6–W7, exact): correlated records are necessary but not sufficient. When both records read the summed mass but each steers only one side, the model never entangles (closed form, all t). Entanglement needs a joint record fed back to *both* masses, which is the DP structure. Related: Ganardi et al., PRX Quantum 5, 010318 (2024), quantify "non-decomposability" of mediated interactions; read at abstract level only.
 
+*Pass of 4 December 2026 (Jett, pass 20):* three follow-ups to §4b land,
+full analysis in [mediator-axioms.md](mediator-axioms.md). (1) Ganardi et
+al. read in full text (not abstract-only any more); their
+non-decomposability measure does not separate the joint and cross-talk
+models beyond W1–W7 — it fires on the joint model only via entanglement
+gain against a classical mediator, and does not exclude a
+quantum-mediator decomposable dilation of the joint map at small t
+(0.18 ebits vs the 1-ebit capacity of a qubit mediator). (2) The DP ↔
+feedback-squeezing link is now properly searched: Miki et al.,
+arXiv:2611.17642 (Nov 2026), unify KTM, DP and linearized quantum gravity
+in one monitoring-feedback framework — their Regime II determinant bound
+is the field version of W2/W6, Regime III the field version of W1, and the
+"quantumness" in Regime III sits in the correlated ancilla input state.
+(3) The W6 circle ε²+g²=1 is settled at leading exact order:
+det = (1024/3)(1−ε²)t⁶ + O(t⁷) > 0 for small t (`w6_circle_exact.py`,
+W8); no entanglement seen numerically on the circle to t = 1. Full all-t
+separability on the circle still unproved. The remaining unbuilt piece is
+unchanged: a collapse model with a quantum mediator and continuous
+records — and the continuum (simultaneous-coupling) form of mediation,
+for which Miki et al. are the literature's version, not the repo's.
+
 ## 8. Scope limits on what was verified this revision
 
 - **Foliation result**: two regions, one event, probes one per site. The
