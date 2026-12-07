@@ -19,6 +19,8 @@ $$
 $$
 Here $x_+=\max(x,0)$. The [exact-readout threshold](selector-gaussian-clock-exact-readout-variance-slope.md) reaches zero error at the same first-order variance increase for which the right side of (2) first vanishes. The model is the shift-only hidden kick in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
+[The quartic readout law for nonuniform kick intervals](selector-gaussian-clock-nonuniform-interval-law.md) extends (2) to even laws with interval support, unequal widths, and unequal priors. The leading coefficient uses the second and fourth moments.
+
 ## Tuning the central generator values
 
 Take a symmetric generator law. Use the [positive cubic tail](selector-gaussian-clock-unrestricted-quartic-bracket.md#the-least-expensive-cubic-tail) $R_n$ at locations $y_n$ in the variable $y=ap$, and replace $y_n$ by the nearest point of $a(r+2\pi\mathbb Z)$. Denote the resulting generator values by $p_n$. At each $p_n$ and its reflection put half the weight $\gamma a^3 R_n$. For fixed $\gamma$, the total mass is $\epsilon=16\gamma a^3$ and the variance contribution is $\gamma a V_a$ with $V_a=12+O(a)$. The two reflected phase classes have $e^{ip}=i,-i$ at their tail values. Use distinct orthogonal mode copies at any coinciding generator values.

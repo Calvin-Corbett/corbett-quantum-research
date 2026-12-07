@@ -206,6 +206,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp quartic readout law across the critical variance](selector-gaussian-clock-sharp-quartic-law.md) closes the unrestricted coefficient at $1.5472942194\ldots$ and gives the error law for variance changes of order $a$.
 
+[The quartic readout law for nonuniform kick intervals](selector-gaussian-clock-nonuniform-interval-law.md) derives the coefficient for even profiles with unequal widths and priors, including singular laws whose supports fill the intervals.
+
 [The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) constructs exact readers and proves the sharp linear increase in variance required as the kick intervals widen.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
