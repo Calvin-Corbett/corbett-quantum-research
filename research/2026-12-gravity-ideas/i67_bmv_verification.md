@@ -103,7 +103,7 @@ geometry (branch separation L = 250 µm, inner gap d = 200 µm):
 
 Supporting 2026 literature (preprints, cited as supporting, not decisive):
 
-- Sperzel (arXiv:2611.00327, Nov 2026) gives an exact criterion and the rate
+- Sperzel (working paper, Dec 2026; https://www.marcsperzel.com/papers/dp-entanglement-criterion.pdf) gives an exact criterion and the rate
   bound Γ_ent/Γ_sat ≤ 0.12 σ_eff/d. At this geometry with σ at the XENONnT
   bound that is ≤ 5×10⁻⁴ of the dephasing rate; his conclusion is the same as
   ours: "entanglement of the size unitary gravity predicts still excludes the
@@ -121,7 +121,7 @@ no DP entanglement occurs at this geometry for σ below ~0.52 mm). It does not
 rule out DP with R₀ above that, nor non-Markovian variants. The surviving
 window (R₀ ≳ 0.2 mm) is a macroscopic smearing length with no physical
 motivation as a fundamental cutoff — which is why "rules the simple model out"
-is a fair summary.
+is a fair summary. Qualification (pass 22, Sperzel §4): this is a statement about the two-branch states the design uses; many-branch states have no critical distance, so the exclusion is of an expected-size signal at this geometry, not of any entanglement at any separation — see REPORT.md I67 update, 5 December 2026.
 
 ## Checks
 
@@ -146,6 +146,6 @@ corrections are the convention note and the bound citation above.
 - Trillo & Navascués, Phys. Rev. D 111, L121101 (2025), DOI 10.1103/PhysRevD.111.L121101, arXiv:2411.02287v2.
 - Aspelmeyer, *C. R. Physique* 27, 1–6 (2026), DOI 10.5802/crphys.270 — the published version of the rate comparison (prior art; see verdict above). Full text read 3 December 2026 (pass 13).
 - Lee et al., *Phys. Rev. Lett.* 124, 101101 (2020), DOI 10.1103/PhysRevLett.124.101101 — percent-level tests of Newton's law down to 52 µm; σ ≲ 50 µm.
-- Sperzel 2026, arXiv:2611.00327 (preprint; supporting only).
+- Sperzel, M., "Entanglement from the Diósi–Penrose Model: An Exact Criterion, and Why It Stays Small at Any Distance", working paper, Dec 2026, https://www.marcsperzel.com/papers/dp-entanglement-criterion.pdf (preprint; supporting only). **Correction 5 December 2026 (pass 22): the arXiv ID previously cited here, 2611.00327, is wrong — it resolves to Arias et al., "Quantum superposition of Cosmic String spacetimes" (gr-qc, submitted 30 Oct 2026). No arXiv ID for the Sperzel paper was found; cite the author's site.**
 - "Collapse-based models for gravity do not violate the entanglement-based witness of non-classicality", arXiv:2503.19774 (2026 preprint; supporting only).
 - Repo: `research/2026-12-gravity-ideas/code/i67_bmv_dp.py`, `code/i58_penrose.py`, `results/i67_bmv_dp.txt`, REPORT.md §§ SURVIVES #2, I67, I58; `research/2026-09-catalog/artifacts/literature-audit/selector_literature_audit.md` §3.
