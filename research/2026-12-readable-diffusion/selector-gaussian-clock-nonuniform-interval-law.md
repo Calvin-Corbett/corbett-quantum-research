@@ -24,6 +24,8 @@ $$
 $$
 This generalizes the [uniform-interval law](selector-gaussian-clock-sharp-quartic-law.md) in the shift-only clock from [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11). At $\lambda=0$ the minimum is $Cr^6(6L)^2/[(6L)^2+CD]$. It first vanishes as a function of $\lambda$ at $6Lr^3$. This is also the linear variance increase for exact readout, since the cross-label differences fill $[1-La,1+La]$ and the [exact threshold proof](selector-gaussian-clock-exact-readout-variance-slope.md) applies with half-width $La/2$. The exact threshold is insensitive to the two priors and probability profiles.
 
+[A finite kick grid with the same second and fourth moments](selector-gaussian-clock-finite-grid-readability.md) has a smaller quartic upper coefficient. Its cross-label differences are discrete, so the interval-support hypothesis matters.
+
 ## Concentration and the signed spectral tail
 
 Use the cyclic orbit $\phi_z(p)=e^{-izp}$. It is enough to prove the lower bound for symmetric centered generator laws $\mu_a$: reflection complex-conjugates the experiment, and a coherent direct sum of the original and reflected probes can use their receivers on the two summands. This preserves the variance and yields a symmetric law with at most the same error. Purification allows arbitrary mixed probes as in the uniform case.
