@@ -13,6 +13,8 @@ $$
 $$
 The leading coefficients are $14.80440660\ldots$ and $0.69477524\ldots$. This sharpens the [earlier order bounds](selector-gaussian-clock-third-moment-cost.md), which proved the same logarithmic growth but used different constants for the lower and upper bounds. The setting is the continuum hidden kick of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
+[Higher generator moments have a sharp power cost](selector-gaussian-clock-higher-moment-power.md) extends this result to all $q>3$ and locates the required high-momentum population.
+
 ## The endpoint difference controls the first absolute moment
 
 As in the earlier third-moment proof, take a symmetric centered law without increasing either its variance or its moment budget. For any family with finite limiting third-moment budget, its scaled tail energy measures have tight limits. Let $\Omega$ be such a limit on $(y,\zeta)=(ap,e^{ip})$ after sending the fixed momentum cutoff out, with total mass $E$. Write $\tau(dy)=\int\zeta\,d\Omega(y,\zeta)$. The [high-label constraints](selector-gaussian-clock-unrestricted-quartic-bracket.md#the-signed-tail-is-affine-on-the-interval-of-label-differences) give the real affine transform $\widehat\tau(x)=A-6\gamma x$ on $[-2,2]$. The part of the third-moment budget carried by this limit is $W=\int|y|\,d\Omega$. It is bounded by the corresponding limiting physical $M_3(a)$.
