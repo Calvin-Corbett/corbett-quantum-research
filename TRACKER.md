@@ -562,3 +562,19 @@ leading-order computation, not a new result about nature.
 | 2026-12-04 | Feng–Vedral–Marletto, PRD 113, 104055 (2026) | Jett, pass 20 | verified | Already cited in REPORT.md I67; abstract + introduction read (arXiv HTML). Vindicates the entanglement witness; DP entanglement comes from quantum-like hidden detectors, not the field; models violate locality — the §4a N1 diagnosis in the literature's own words. No new citation needed. |
 | 2026-12-04 | Angeli–Carlesso, arXiv:2501.16253 | Jett, pass 20 | verified | Already cited in research/2026-12-gravity-ideas/literature/E_partial_record_tradeoff.md (DP entangles only for d ≲ 0.85 R₀). No new citation needed. |
 | 2026-12-04 | Lemma D general-channel citation (7th sweep considered) | Jett, pass 20 | still-open | No seventh sweep run this pass: six sweeps found nothing and no new angle was identified; the Choi-1974 anchor for the proof stands. |
+
+## Pass 21 — 4 December 2026, Jett (Muse Spark)
+
+W6 circle separability proved for ALL t (closed form + elementary
+inequality). Branch head when this pass started: e33f478f (pass 18). The
+pass-20 stack (Ganardi/Miki/W6 leading order) was re-verified against
+that head this pass and its push retried (pending user confirmation at
+end of run); this stack follows it and must not be pushed before it
+lands. No new PR opened: the stack rides on PR #16 (same branch).
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-04 | Pass-20 push (Ganardi/Miki/W6 stack, 5 files) | Jett, pass 21 | verified | Landed as 478625e7 (retry 27, approval granted; readback verified byte-identical, sync record written). Staged bases were diff-clean vs e33f478f (TRACKER staged = branch + Pass 20 section only, +21 lines; mediator-axioms exactly the old Ganardi paragraph replaced; OPEN-ITEMS +21 lines; verify_all_exact.py +6 lines). |
+| 2026-12-04 | W6 circle ε²+g²=1, all-t separability | Jett, pass 21 | corrected | Was "all-t separability on the circle still unproved". Now proved: the determinant has the closed form 256 det = (1−e^{−8t})⁴ − 16e^{−16t}[sinh²(4εt) + sin²(4gt)]² (grouped exponential sum, verified symbolically; t⁶ coefficient reproduces W8d; matches the direct determinant to <1e-12 on 35 points), strictly positive for every t > 0 (ε² < 1) by sinh²(4εt) + sin²(4gt) < sinh²(4t), so ρ(t) is separable on the circle for all t. New `w6_circle_allt_exact.py` (W9a–W9e, ALL PASS), registered in `verify_all_exact.py`. |
+| 2026-12-04 | Sanpera, Tarrach & Vidal, PRA 58, 826 (1998) | Jett, pass 21 | verified | The partial transpose of a two-qubit state has at most one negative eigenvalue — confirmed via Rana, arXiv:1304.6775 ("this result by Sanpera et al. [Phys. Rev. A 58, 826 (1998)]"). Already in the repo's separability-criteria list; used here as the step from det > 0 to PT ≥ 0. |
+| 2026-12-04 | Peres–Horodecki criterion (PPT sufficiency, 2×2) | Jett, pass 21 | verified | Peres, PRL 77, 1413 (1996); Horodecki, Horodecki & Horodecki, Phys. Lett. A 223, 1–8 (1996). Already in the repo's criteria list; used here as the step from PT ≥ 0 to separable. |

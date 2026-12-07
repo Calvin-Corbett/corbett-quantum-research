@@ -387,8 +387,14 @@ is the field version of W2/W6, Regime III the field version of W1, and the
 "quantumness" in Regime III sits in the correlated ancilla input state.
 (3) The W6 circle ε²+g²=1 is settled at leading exact order:
 det = (1024/3)(1−ε²)t⁶ + O(t⁷) > 0 for small t (`w6_circle_exact.py`,
-W8); no entanglement seen numerically on the circle to t = 1. Full all-t
-separability on the circle still unproved. The remaining unbuilt piece is
+W8); no entanglement seen numerically on the circle to t = 1.
+*Pass of 4 December 2026 (Jett, pass 21):* the circle is now settled
+for all t, not just leading order: the determinant has the closed form
+256 det = (1-e^{-8t})^4 - 16e^{-16t}[sinh^2(4 eps t) + sin^2(4 g t)]^2,
+which is strictly positive for every t > 0 (eps^2 < 1) by the elementary
+bound sinh^2(4 eps t) + sin^2(4 g t) < sinh^2(4 t), so rho(t) is separable
+on the circle for all t (`w6_circle_allt_exact.py`, W9; Sanpera et al. 1998
+plus Peres-Horodecki). The W6 cross-talk analysis is complete. The remaining unbuilt piece is
 unchanged: a collapse model with a quantum mediator and continuous
 records — and the continuum (simultaneous-coupling) form of mediation,
 for which Miki et al. are the literature's version, not the repo's.
