@@ -64,6 +64,8 @@ uniformly over that support. A symmetric cutoff leaves the mean unchanged and ca
 
 The jump at $\eta=0$ concerns exactness. For the two interval supports in the first section, the equal two-level probe at $K\Delta=\pi/2$ can measure in the orthogonal basis of the shifts $0$ and $\Delta$. A kick at distance $d\le w/2$ from its reference shift has wrong-decision probability $\sin^2(\pi d/(2\Delta))\le(\pi\eta/4)^2$. Thus at the isolated-pair variance, a two-level detector can already make the error tend to zero as the supports shrink.
 
+[Error rates on either side of the continuum readout threshold](selector-gaussian-clock-kick-interval-error-rates.md) proves matching quadratic and quartic error rates for uniform kick intervals below and at the continuum threshold, respectively.
+
 To reproduce the pointwise check, run the verifier in this directory with Python and mpmath installed.
 
 ~~~sh
