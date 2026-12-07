@@ -224,6 +224,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp logarithmic cost of a third-moment budget](selector-gaussian-clock-sharp-third-moment-log.md) gives matching leading constants for the third moment needed to approach exact-readout variance and critical-error optima.
 
+[The bandwidth needed for a finite clock to approach the continuum limit](selector-gaussian-clock-log-bandwidth.md) derives logarithmic bandwidth and level-count barriers and constructs finite clocks attaining the unrestricted coefficient at any superlogarithmic scaled radius.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.
