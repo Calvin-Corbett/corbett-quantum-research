@@ -192,6 +192,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Energy-matched probes for the sign of a hidden kick](selector-gaussian-clock-energy-matched-sign-probe.md) reduces arbitrary probe optimization to a compact problem over generator laws and constructs a non-Gaussian probe that improves on the Gaussian optimum at the same variance.
 
+[What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
+
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.
 
 [Finite kick budgets for phase-shaped clock probes](selector-gaussian-clock-finite-kick-budget.md) gives the total-kick limit for a momentum harmonic. It constructs a three-probe schedule that beats all two-probe schedules at finite budgets and identifies a small-phase regime where endpoints remain optimal.
