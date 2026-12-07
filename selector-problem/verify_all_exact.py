@@ -94,6 +94,14 @@ EXACT = [
      "tight exactly; O1/O3/O4 asserted exactly; independent 20000-draw "
      "re-run over extended cells and all subsystems, no violations; "
      "E2/E3 controls fire"),
+    ("r1r2_continuum_exact.py",
+     "Item 1: R1/R2 in continuous time (r1r2-continuum.md)",
+     "PROVED (symbolic)",
+     "pointer reader leaves joint record law unchanged (closed form "
+     "1/4[1+(r1+r2) m u + r1 r2 u^2]); sigma_x intervention changes "
+     "P(r2=+) by (1/2) m sin 2th; Z-basis reader learns nothing; "
+     "binned-record moments + continuum limit give the granularity "
+     "threshold Dt >~ 1/(4 g^2 m^2)"),
 ]
 
 STILL_FLOAT = [
