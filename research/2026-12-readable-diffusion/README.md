@@ -194,6 +194,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [How accurately a clock can read the sign of a hidden kick](selector-gaussian-clock-sign-probe-dual-bound.md) proves that exact binary readout through a regular unitary shift requires separated label supports. The all-probe lower bound and the explicit non-Gaussian receiver bracket the inverse-width coefficient within $1.76\times10^{-6}$.
 
+[The variance cost of exact readout across a kick interval](selector-gaussian-clock-kick-gap-variance.md) shows that the required generator variance jumps by a factor of three when one kick difference becomes a shrinking interval. It constructs exact countable-spectrum probes approaching the limit and bounds the errors of finite truncations.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.

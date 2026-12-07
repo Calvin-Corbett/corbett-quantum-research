@@ -18,6 +18,8 @@ Continuity of the integrand and the definition of support make this equivalent t
 
 Conversely, if the supports have distance $\Delta>0$, take a canonical position wavefunction confined to an interval of width $\Delta$. For instance the normalized first Dirichlet sine on that interval, extended by zero, has momentum variance $(\pi/\Delta)^2$ in units $\hbar=1$. Translations whose labels differ by at least $\Delta$ have zero overlap. The criterion then gives exact readout. Thus a positive label gap is necessary and sufficient for the existence of some regular, finite-variance clock that reads the binary label exactly. For a Gaussian sign, exact recovery requires leaving this encoding model, for example by giving the receiver access to a separate readable record of the sign.
 
+[The variance cost of exact readout across a kick interval](selector-gaussian-clock-kick-gap-variance.md) gives the sharp variance limits for one kick difference, a shrinking interval of differences, and a half-line of differences.
+
 ## A bound uniform over probes and receivers
 
 Measure generator values in units of $K$ and kick values in reciprocal units. Then $\int p^2\,d\mu(p)\le1$ after centering the generator. For $L>0$ put
