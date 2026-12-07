@@ -202,6 +202,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A growing spectrum beats the four-level quartic constant](selector-gaussian-clock-growing-spectrum-quartic.md) constructs a clock at the same critical variance whose quartic error coefficient is at most $80/81$ of the fixed-level optimum.
 
+[A tighter bracket for the unrestricted quartic readout constant](selector-gaussian-clock-unrestricted-quartic-bracket.md) bounds the unrestricted coefficient between $1.54729\ldots$ and $1.58819\ldots$. It proves a variance cost for the spectral tail and gives a sparser detector attaining the new upper bound.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.

@@ -6,7 +6,7 @@ $$
  \le \frac{80}{81}\frac{\pi^4}{60}
  =1.6034418277\ldots .
 $$
-Here $a$ is the interval half-width divided by the center separation and $\kappa_c^2=3\pi^2/4$ in the corresponding units. The bound is strictly below the [sharp fixed-level coefficient](selector-gaussian-clock-quartic-constant.md) $\pi^4/60=1.6234848506\ldots$. The construction puts probability of order $a^3$ at generator values of order $1/a$ and keeps the variance exactly at $\kappa_c^2$. The unrestricted optimum remains open. This concerns the shift-only continuum clock in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
+Here $a$ is the interval half-width divided by the center separation and $\kappa_c^2=3\pi^2/4$ in the corresponding units. The bound is strictly below the [sharp fixed-level coefficient](selector-gaussian-clock-quartic-constant.md) $\pi^4/60=1.6234848506\ldots$. The construction puts probability of order $a^3$ at generator values of order $1/a$ and keeps the variance exactly at $\kappa_c^2$. A [sharper unrestricted bracket](selector-gaussian-clock-unrestricted-quartic-bracket.md) improves both sides to $1.54729\ldots$ and $1.58819\ldots$. The unrestricted optimum remains open. This concerns the shift-only continuum clock in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
 ## A nonnegative spectral tail with a cubic sine transform
 
