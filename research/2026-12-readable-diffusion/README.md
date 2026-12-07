@@ -222,6 +222,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The third absolute moment required by sharp continuum readout](selector-gaussian-clock-third-moment-cost.md) identifies the necessary high-momentum spectrum and proves a logarithmic third-moment cost to approach the sharp constants.
 
+[The sharp logarithmic cost of a third-moment budget](selector-gaussian-clock-sharp-third-moment-log.md) gives matching leading constants for the third moment needed to approach exact-readout variance and critical-error optima.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.

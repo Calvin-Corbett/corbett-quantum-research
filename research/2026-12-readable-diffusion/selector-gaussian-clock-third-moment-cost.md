@@ -2,7 +2,7 @@
 
 For the shift-only clock with two uniformly filled kick intervals, a variance budget alone allows a small population at very large generator values. The two sharp continuum limits already proved require that population to have a particular limiting spectrum. As a result, **the centered third absolute generator moment diverges** along any sequence attaining either the [critical quartic error coefficient](selector-gaussian-clock-sharp-quartic-law.md) or the [sharp first-order variance for exact readout](selector-gaussian-clock-exact-readout-variance-slope.md). A uniform bound on any centered moment of order $q$ with $2<q<3$ can still allow both limits.
 
-A strict third-moment budget increases both optimum costs. Approaching either sharp constant to within a small excess requires a third absolute moment growing at least logarithmically in the inverse excess. A smoothed spectral construction attains that order. This gives a resource distinction inside the shift-only continuum model of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
+A strict third-moment budget increases both optimum costs. Approaching either sharp constant to within a small excess requires a third absolute moment growing at least logarithmically in the inverse excess. A smoothed spectral construction attains that order. The [sharp logarithmic cost](selector-gaussian-clock-sharp-third-moment-log.md) later matched the leading coefficient in both directions using the Fourier representation of the first absolute moment. This gives a resource distinction inside the shift-only continuum model of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
 ## Equality fixes the complete high-momentum spectrum
 
