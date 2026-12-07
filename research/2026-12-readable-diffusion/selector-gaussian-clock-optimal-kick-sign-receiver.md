@@ -102,7 +102,7 @@ $$
                               \big[1-\sin(2Kz)\big]\,dz.
  \tag{5}
 $$
-In particular the asymptotic lower coefficient in $K s_z P_{\rm err}^{\rm opt}$ is at least $(\pi/4-1/2)/\sqrt{2\pi}\simeq0.1138574$. For the canonical translation generator, a minimum-uncertainty Gaussian probe with position noise $1/(2K)$ and the receiver above gives upper coefficient $\mathcal C/2$ in those units. Thus the generator-variance requirement gives the correct inverse-resource order even allowing non-Gaussian probe states and entangled reference systems. This bound uses the projective speed identity of [Anandan and Aharonov](https://doi.org/10.1103/PhysRevLett.65.1697).
+In particular the asymptotic lower coefficient in $K s_z P_{\rm err}^{\rm opt}$ is at least $(\pi/4-1/2)/\sqrt{2\pi}\simeq0.1138574$. For the canonical translation generator, a minimum-uncertainty Gaussian probe with position noise $1/(2K)$ and the receiver above gives upper coefficient $\mathcal C/2$ in those units. Thus the generator-variance requirement gives the correct inverse-resource order even allowing non-Gaussian probe states and entangled reference systems. The [energy-matched probe comparison](selector-gaussian-clock-energy-matched-sign-probe.md) shows that a non-Gaussian input with a suitable receiver improves the Gaussian coefficient itself. This bound uses the projective speed identity of [Anandan and Aharonov](https://doi.org/10.1103/PhysRevLett.65.1697).
 
 ## Numerical bracket
 
