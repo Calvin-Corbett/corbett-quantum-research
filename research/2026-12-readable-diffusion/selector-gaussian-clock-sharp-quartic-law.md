@@ -19,6 +19,8 @@ $$
 $$
 Here $x_+=\max(x,0)$. The [exact-readout threshold](selector-gaussian-clock-exact-readout-variance-slope.md) reaches zero error at the same first-order variance increase for which the right side of (2) first vanishes. The model is the shift-only hidden kick in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
+[The third absolute moment required by sharp continuum readout](selector-gaussian-clock-third-moment-cost.md) proves that the critical coefficient forces a specific spectral tail and a divergent third absolute generator moment.
+
 [The quartic readout law for nonuniform kick intervals](selector-gaussian-clock-nonuniform-interval-law.md) extends (2) to even laws with interval support, unequal widths, and unequal priors. The leading coefficient uses the second and fourth moments.
 
 ## Tuning the central generator values

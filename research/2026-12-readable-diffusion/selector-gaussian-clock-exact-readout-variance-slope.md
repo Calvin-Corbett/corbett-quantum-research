@@ -8,6 +8,8 @@ $$
 $$
 By the [support criterion](selector-gaussian-clock-sign-probe-dual-bound.md#exact-readability-requires-separated-supports), exact readout depends on the support interval and requires the generator characteristic function to vanish on $[1-2a,1+2a]$. The coefficient of $a$ in (1) is the extra variance needed to turn the limiting triple zero into an interval of zeros. In the earlier gap normalization with difference interval $[1,1+\eta]$, the center separation is $1+\eta/2$ and $a=\eta/[4(1+\eta/2)]$. Thus the [minimum $V(\eta)$ over gap-normalized laws](selector-gaussian-clock-kick-gap-variance.md#the-interval-problem) obeys $V(\eta)=3r^2+3r^2(r-1)\eta+o(\eta)$.
 
+[The third-moment bound](selector-gaussian-clock-third-moment-cost.md) proves that the sharp variance slope requires a divergent third absolute generator moment and quantifies the approach under a finite third-moment budget.
+
 [A finite kick grid](selector-gaussian-clock-finite-grid-readability.md) with the same hull and moments admits exact readout at a smaller first-order variance cost.
 
 ## Necessary linear variance increase
