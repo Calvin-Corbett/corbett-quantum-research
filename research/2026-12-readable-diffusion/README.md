@@ -198,6 +198,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Error rates on either side of the continuum readout threshold](selector-gaussian-clock-kick-interval-error-rates.md) proves that the optimal error for two narrow uniform kick intervals drops from quadratic to quartic at the continuum variance threshold. Its lower bounds hold for arbitrary width-dependent receivers and its upper bounds use two- and four-level clocks.
 
+[The sharp quartic constant for finite-level clocks](selector-gaussian-clock-quartic-constant.md) proves that four levels are necessary for a rate better than quadratic, and attain the optimal quartic coefficient under a fixed level count or bounded scaled spectral radius.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.
