@@ -210,6 +210,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A finite kick grid costs less to read than a filled interval](selector-gaussian-clock-finite-grid-readability.md) constructs exact ten-level readers and a lower quartic upper coefficient for five-point profiles matching the uniform interval's hull and first four moments.
 
+[The sharp variance slope for exact readout of the five-point kick grid](selector-gaussian-clock-sharp-five-point-variance.md) proves the unrestricted slope $37.5943229351\ldots$ using a spectral phase inequality and a ten-level exact clock attaining it.
+
 [The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) constructs exact readers and proves the sharp linear increase in variance required as the kick intervals widen.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
