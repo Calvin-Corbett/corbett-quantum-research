@@ -208,6 +208,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The quartic readout law for nonuniform kick intervals](selector-gaussian-clock-nonuniform-interval-law.md) derives the coefficient for even profiles with unequal widths and priors, including singular laws whose supports fill the intervals.
 
+[The continuum readout law for skewed kick profiles](selector-gaussian-clock-skewed-interval-law.md) gives the sharp coefficient with arbitrary centered interval profiles and shows how relative skew changes the readout error.
+
 [A finite kick grid costs less to read than a filled interval](selector-gaussian-clock-finite-grid-readability.md) constructs exact ten-level readers and a lower quartic upper coefficient for five-point profiles matching the uniform interval's hull and first four moments.
 
 [The sharp variance slope for exact readout of the five-point kick grid](selector-gaussian-clock-sharp-five-point-variance.md) proves the unrestricted slope $37.5943229351\ldots$ using a spectral phase inequality and a ten-level exact clock attaining it.

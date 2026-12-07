@@ -24,6 +24,8 @@ $$
 $$
 This generalizes the [uniform-interval law](selector-gaussian-clock-sharp-quartic-law.md) in the shift-only clock from [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11). At $\lambda=0$ the minimum is $Cr^6(6L)^2/[(6L)^2+CD]$. It first vanishes as a function of $\lambda$ at $6Lr^3$. This is also the linear variance increase for exact readout, since the cross-label differences fill $[1-La,1+La]$ and the [exact threshold proof](selector-gaussian-clock-exact-readout-variance-slope.md) applies with half-width $La/2$. The exact threshold is insensitive to the two priors and probability profiles.
 
+[The continuum readout law for skewed kick profiles](selector-gaussian-clock-skewed-interval-law.md) extends this result to centered laws without reflection symmetry and to support intervals with unequal midpoint and mean separations.
+
 [A finite kick grid with the same second and fourth moments](selector-gaussian-clock-finite-grid-readability.md) has a smaller quartic upper coefficient. Its cross-label differences are discrete, so the interval-support hypothesis matters.
 
 ## Concentration and the signed spectral tail
