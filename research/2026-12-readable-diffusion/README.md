@@ -212,6 +212,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The sharp variance slope for exact readout of the five-point kick grid](selector-gaussian-clock-sharp-five-point-variance.md) proves the unrestricted slope $37.5943229351\ldots$ using a spectral phase inequality and a ten-level exact clock attaining it.
 
+[The sharp quartic error law for the five-point kick grid](selector-gaussian-clock-five-point-quartic-law.md) matches the unrestricted critical-variance lower bound with a ten-level receiver, and gives the full error law for variance shifts of order $a$.
+
 [The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) constructs exact readers and proves the sharp linear increase in variance required as the kick intervals widen.
 
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
