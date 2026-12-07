@@ -10,7 +10,7 @@ $$
  =1.5881917016\ldots .
  \tag{1}
 $$
-The normalized half-width $a$ is measured in units of the distance between the two centers. The lower bound uses only the variance budget. The upper bound uses a positive spectral tail with the least possible second moment for its prescribed cubic sine transform. It improves the [previous growing-spectrum upper bound](selector-gaussian-clock-growing-spectrum-quartic.md) and needs only $O(a^{-1/3}\log(1/a))$ levels after truncation. The exact optimum and the existence of the unrestricted limit remain open. This is the shift-only continuum clock of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
+The normalized half-width $a$ is measured in units of the distance between the two centers. The lower bound uses only the variance budget. The upper bound uses a positive spectral tail with the least possible second moment for its prescribed cubic sine transform. It improves the [previous growing-spectrum upper bound](selector-gaussian-clock-growing-spectrum-quartic.md) and needs only $O(a^{-1/3}\log(1/a))$ levels after truncation. The [detuned four-level core with the cubic tail](selector-gaussian-clock-sharp-quartic-law.md) attains the lower endpoint of (1), giving the exact unrestricted limit. This is the shift-only continuum clock of [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11).
 
 ## The signed tail is affine on the interval of label differences
 

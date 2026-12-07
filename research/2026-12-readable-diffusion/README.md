@@ -204,6 +204,10 @@ This is the local realizability range with an abstract shared classical resource
 
 [A tighter bracket for the unrestricted quartic readout constant](selector-gaussian-clock-unrestricted-quartic-bracket.md) bounds the unrestricted coefficient between $1.54729\ldots$ and $1.58819\ldots$. It proves a variance cost for the spectral tail and gives a sparser detector attaining the new upper bound.
 
+[The sharp quartic readout law across the critical variance](selector-gaussian-clock-sharp-quartic-law.md) closes the unrestricted coefficient at $1.5472942194\ldots$ and gives the error law for variance changes of order $a$.
+
+[The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) constructs exact readers and proves the sharp linear increase in variance required as the kick intervals widen.
+
 [What spectral continuity buys a hidden-kick reader](selector-gaussian-clock-generator-spectrum-readability.md) proves the broad-kick limits for discrete and absolutely continuous generator laws, constructs singular continuous counterexamples, and identifies the density required for inverse-width error.
 
 [Optimal measurement times for a freely drifting clock](selector-gaussian-clock-optimal-probe-schedule.md) gives the best placement and strength split for a specified Weyl harmonic at a fixed probe budget. It proves endpoint optimality for momentum-only reads and identifies the role of measurement phase.

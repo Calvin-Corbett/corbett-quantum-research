@@ -2,6 +2,8 @@
 
 A clock that records a hidden real displacement through a unitary shift needs a positive gap between the two conditional kick supports for exact binary readout. The variance cost depends on the whole set of cross-label differences. Let $\Delta$ be the smallest positive difference between the two supports and let $K$ be the generator standard deviation. One fixed difference costs $K\Delta=\pi/2$. If the differences fill $[\Delta,\Delta+w]$ for any $w>0$, exact readout requires $K\Delta>\sqrt{3}\pi/2$. The latter constant is approached as $w/\Delta\downarrow0$. When the differences fill $[\Delta,\infty)$, the sharp threshold is $K\Delta=\pi$.
 
+[The first-order variance cost of exact continuum readout](selector-gaussian-clock-exact-readout-variance-slope.md) gives the sharp correction to this shrinking-interval threshold.
+
 This extends the [support-gap criterion](selector-gaussian-clock-sign-probe-dual-bound.md#exact-readability-requires-separated-supports) for the shift-only clock in [PR #11](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/11). The isolated-difference quantum speed bound and the half-line Fourier bound are established results. The finite-interval result below gives the intermediate threshold as the interval shrinks.
 
 ## The interval problem
