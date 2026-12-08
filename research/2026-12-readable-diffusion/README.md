@@ -202,6 +202,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The strong-signal error with both missed flips and false clicks](selector-driven-pointer-mixed-count-error.md) derives the joint leading error from a linear contribution at registered times and a logarithmic contribution from missed flips. A sequential readout meets the information bound across their crossover.
 
+[How finely a bath counter must resolve click times](selector-driven-pointer-binned-click-timing.md) derives the finite-bin readout coefficient and the sharp logarithmic error for wider bins. Correct totals preserve the linear strong-signal law only when bins stay on the homodyne information timescale.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
