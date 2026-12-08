@@ -210,6 +210,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [How fast readout approaches chance when many flips fall in one bin](selector-driven-pointer-dense-bin-advantage.md) derives the dense-bin readout advantage with homodyne noise and proves that the sign of the first average attains the leading constant for the full record.
 
+[How rare background clicks must be to preserve parity readout](selector-driven-pointer-rare-background-parity.md) proves the dense-bin threshold $jd\delta^2\to0$ for rare background clicks and derives the full-record telegraph limit and error at the critical product.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
