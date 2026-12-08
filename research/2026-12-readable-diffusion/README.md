@@ -192,6 +192,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Bounded detuning feedback and the continuum readout limit](selector-driven-pointer-bounded-detuning-feedback.md) extends the all-history error to arbitrarily fast record-dependent longitudinal control. It proves a sharp integrated flip-rate bound and shows that constant detuning at the control limit attains the best limiting error.
 
+[Continuous readout with relaxation and thermal excitation](selector-driven-pointer-thermal-transition-limit.md) obtains the full-record asymmetric telegraph limit with independent bath jumps and computes the all-history initial-label error. It identifies how direct bath transitions add to the information threshold and checks the stationary filtering density against its forward equation.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
