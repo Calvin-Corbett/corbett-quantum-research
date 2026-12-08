@@ -186,6 +186,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Adaptive Gaussian clock records](selector-gaussian-clock-adaptive-record.md) extends the online description to causal control choices and stopped monitoring blocks. A purity identity reduces its storage, and a six-shot control shows that the four fixed-schedule coordinates can lose the selected setting.
 
+[The integration window of a continuously measured driven pointer](selector-driven-pointer-readout-window.md) quantifies stability under transverse drive. It gives a finite-time bound for the full homodyne record with the terminal pointer, identifies the longer Zeno integration scale, and bounds the extra coherence visible when the terminal qubit is retained.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
