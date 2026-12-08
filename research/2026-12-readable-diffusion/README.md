@@ -190,6 +190,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The detector-efficiency threshold for reading a driven pointer](selector-driven-pointer-efficiency-threshold.md) proves a noisy-telegraph limit for the full output record and terminal pointer when detection loss competes with Zeno stabilization. It computes the optimal all-history initial-label error at finite signal per Zeno lifetime and gives the threshold for vanishing error.
 
+[Bounded detuning feedback and the continuum readout limit](selector-driven-pointer-bounded-detuning-feedback.md) extends the all-history error to arbitrarily fast record-dependent longitudinal control. It proves a sharp integrated flip-rate bound and shows that constant detuning at the control limit attains the best limiting error.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
