@@ -218,6 +218,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [A running delay buffer leaves an initial-state readout error](selector-driven-pointer-running-delay-buffer.md) proves the error caused by unobserved pending reports at preparation and reduces the full-history decision to an exact finite-prefix likelihood after the initial sign times pending parity is identified.
 
+[Causal preparation with a running click-delay buffer](selector-driven-pointer-delay-buffer-causal-calibration.md) constructs a passive preparation trigger and proves that noisy homodyne calibration has exponential waiting cost in the inverse squared parity-error tolerance.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
