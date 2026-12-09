@@ -242,6 +242,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [When mean lag predicts the calibration penalty](selector-driven-pointer-delay-buffer-mean-lag-and-echo.md) proves the additive first penalty of several fast stages, the concentration condition needed for a general lag response, and a passive optical echo with a smaller penalty at the same mean.
 
+[Quantum measurements reduce the parity calibration wait to a power law](selector-driven-pointer-delay-buffer-quantum-receiver.md) bounds every causal measurement on the emitted quantum field, constructs an attaining photon-count receiver for the waiting power, and identifies why exact conclusive reading fails with the always-on hidden clock.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
