@@ -218,7 +218,9 @@ This is the local realizability range with an abstract shared classical resource
 
 [A running delay buffer leaves an initial-state readout error](selector-driven-pointer-running-delay-buffer.md) proves the error caused by unobserved pending reports at preparation and reduces the full-history decision to an exact finite-prefix likelihood after the initial sign times pending parity is identified.
 
-[Causal preparation with a running click-delay buffer](selector-driven-pointer-delay-buffer-causal-calibration.md) constructs a passive preparation trigger and proves that noisy homodyne calibration has exponential waiting cost in the inverse squared parity-error tolerance.
+[Causal preparation with a running click-delay buffer](selector-driven-pointer-delay-buffer-causal-calibration.md) constructs a passive preparation trigger and proves that calibration from one noisy homodyne average per bin has exponential waiting cost in the inverse squared parity-error tolerance.
+
+[Edge-resolved homodyne calibration of a running delay buffer](selector-driven-pointer-delay-buffer-edge-homodyne.md) gives a two-integral trigger with waiting cost exponential in inverse parity error and proves that even the full waveform cannot improve that exponent.
 
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
