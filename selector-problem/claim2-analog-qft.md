@@ -127,6 +127,103 @@ FV-realizability and LOSE-localizability coincide once translated, or
 that the box channels' post-quantum character disqualifies them as
 analogs at all — either would be a result, and is left open.
 
+## Adjacent results on the realizability axis (pass 37, 9 December 2026)
+
+The channel analog is found; the deployment question is still open.
+Six adjacent results sharpen what "realizable" and "deployable" could
+mean. None of them closes deployment novelty (tenth search angle,
+9 December 2026).
+
+- **Mandrysch & Navascués 2025 — the positive counterweight.**
+  J. Mandrysch & M. Navascués, "Quantum field measurements in the
+  Fewster–Verch framework", *Lett. Math. Phys.* 115, 115 (2025),
+  arXiv:2411.13605, doi:10.1007/s11005-025-02001-3.
+  Gaussian-modulated measurements of a locally smeared field ARE
+  FV-realizable, and the probe measurement that induces one can itself
+  be chosen Gaussian-modulated — so Gaussian field measurements have a
+  movable "FV-Heisenberg cut" (the probe regress closes for this
+  class); projective field measurements are also FV-modelable. Same
+  authors as MSN; precursor paper (arXiv Nov 2024, journal Oct 2025).
+  It sharpens the picture: the FV-realizable class is non-trivial
+  (Gaussian + projective field measurements in), but box channels are
+  out — the boundary runs between them, not around all of QFT
+  measurement.
+- **Oeckl 2025 — causal continuous-outcome measurements via
+  regularized POVMs.** R. Oeckl, "Spectral decomposition of field
+  operators and causal measurement in quantum field theory",
+  *J. Math. Phys.* 66, 042302 (2025), DOI 10.1063/5.0245368,
+  arXiv:2409.08748v2. A one-parameter family of Gaussian-regularized
+  POVMs for a field observable with continuous outcomes: inherits the
+  field's locality, causally transparent (no superluminal signalling,
+  a possible measurement in Sorkin's sense), converges weakly to the
+  spectral measure of the field operator (explicit form Theorem 3.18,
+  free bosonic QFT). A detector-model route to causal
+  continuous-outcome measurements — adjacent on the realizability
+  axis.
+  - *Caveat — the ε→0 limit.* The follow-up, R. Oeckl, "Causal
+    measurement in quantum field theory: spacetime", *Phys. Rev. D*
+    113, 085002 (2026), DOI 10.1103/5gl8-3j6p, arXiv:2511.06566v2
+    (2 Apr 2026), completes the covariant spacetime extension
+    (regularized joint measurement of spacetime-localized observables;
+    probes causally transparent, Theorem 4.3) — and states the price:
+    the ε→0 limit does exist for the operators Π_A^ε[f] but NOT for
+    the quantum operations A^ε(q) or A^ε[f]; the limit exists only
+    "under the trace", i.e. for outcome probabilities / expectation
+    values (Eq. (21), via Lemma 4.8 of Oeckl 2025). So the Oeckl route
+    gives causal measurements only as regularized families, with the
+    ideal limit living at the level of probabilities, not operations.
+- **Simmons et al. 2026 — the sharpness bound.** R. Simmons,
+  M. Papageorgiou, M. Christodoulou & Č. Brukner, "Factorisation
+  conditions and causality for local measurements in QFT",
+  *Phys. Rev. D* 114, 085013 (2026), arXiv:2511.21644v3 (25 Sep 2026).
+  From an explicit pointer model based on local S-matrices: the
+  sharpness of any physical measurement of a smeared field φ(f) is
+  bounded below by Δ_R(f,f)^{1/2}, the square root of the retarded
+  propagator smeared against f — a constraint absent from the
+  abstractly constructed measurement maps, which their channels
+  otherwise reproduce. A concrete realizability constraint on what a
+  deployed local measurement can be, complementary to MSN's
+  FV-realizability criterion. (Hierarchy of factorisation conditions
+  excluding superluminal signalling and retrocausality; continuous
+  additivity of the local S-matrix sufficient.)
+- **Vilasini & Renner 2024 — the deployment no-go.** V. Vilasini &
+  R. Renner, "Embedding cyclic causal structures in acyclic
+  spacetimes: no-go results for process matrices",
+  arXiv:2203.11245v4 (Oct 2024). Impossible to physically implement
+  indefinite causal order processes with spacetime-localized systems;
+  any physical implementation fine-grains to a fixed acyclic
+  information-theoretic causal order compatible with the spacetime
+  order. Directly constrains what "deployment" of a
+  causal-but-not-localizable channel could mean physically — the
+  strongest adjacent no-go for the deployment question so far. Does
+  not close deployment novelty (it constrains indefinite-order
+  processes, not the MSN box-channel analog directly), but the note
+  cites it as the boundary.
+- **Steffinlongo & Dourdent 2026 — SHIFT via switch.** A.
+  Steffinlongo & H. Dourdent, "Simulating Noncausality with Quantum
+  Control of Causal Orders", arXiv:2502.15579v3 (24 Aug 2026);
+  *Phys. Rev. Research*, doi:10.1103/9jss-yf1c. The SHIFT measurement
+  (nonlocality without entanglement; via Kunjwal–Baumeler, *Phys. Rev.
+  Lett.* 131, 120201 (2023), corresponds to the Lugano process) can be
+  implemented using a quantum switch of classical communications with
+  quantum inputs; successful SHIFT discrimination witnesses causal
+  nonseparability rather than noncausality. Closest yet to a physical
+  realization of an indefinite-order structure — the quantum switch
+  itself is experimentally realized (Procopio et al., *Nat. Commun.*
+  6, 7913 (2015); Rubino et al., *Sci. Adv.* 3, e1602589 (2017)) —
+  but it simulates the Lugano structure via a switch; it does not
+  deploy a causal-but-not-FV-realizable box channel in QFT. Does not
+  close deployment novelty.
+- **Pauwels et al. 2025 — localization cost.** J. Pauwels,
+  A. Pozas-Kerstjens, F. Del Santo & N. Gisin, "Classification of
+  joint quantum measurements based on entanglement cost of
+  localization", *Phys. Rev. X* 15, 021013 (2025),
+  doi:10.1103/PhysRevX.15.021013, arXiv:2408.00831. Adjacent on the
+  localization axis: which joint measurements can be localized with a
+  finite amount of entanglement (finite-resource teleportation-based
+  schemes; all two-qubit measurements classified at the first levels
+  of the hierarchy). Not a QFT deployment.
+
 ## References (all verified this pass)
 
 - R. D. Sorkin, "Impossible measurements on quantum fields",
@@ -152,3 +249,37 @@ analogs at all — either would be a result, and is left open.
 - D. Beckman, D. Gottesman, M. A. Nielsen & J. Preskill, "Causal and
   localizable quantum operations", *Phys. Rev. A* 64, 052309 (2001),
   arXiv:quant-ph/0102043. E_wedge, §VI.B. Already cited in the repo.
+
+Pass 37 additions (all verified 9 December 2026):
+
+- J. Mandrysch & M. Navascués, "Quantum field measurements in the
+  Fewster–Verch framework", *Lett. Math. Phys.* 115, 115 (2025),
+  arXiv:2411.13605, doi:10.1007/s11005-025-02001-3. Abstract + §1
+  read (Springer page + arXiv record).
+- R. Oeckl, "Spectral decomposition of field operators and causal
+  measurement in quantum field theory", *J. Math. Phys.* 66, 042302
+  (2025), DOI 10.1063/5.0245368, arXiv:2409.08748v2. arXiv record
+  read; Gaussian-kernel details confirmed from the ar5iv HTML text
+  (Π_ξ^ε(q); A_ξ^ε(q)(σ) = √(2π) ε Π_ξ^ε(q) σ Π_ξ^ε(q)).
+- R. Oeckl, "Causal measurement in quantum field theory: spacetime",
+  *Phys. Rev. D* 113, 085002 (2026), DOI 10.1103/5gl8-3j6p,
+  arXiv:2511.06566v2 (2 Apr 2026). Abstract + §3.2 read in full text:
+  the ε→0 limit does not exist for the quantum operations A^ε(q) or
+  A^ε[f]; it exists under the trace (Eq. (21), Lemma 4.8 of Oeckl
+  2025); probes causally transparent (Theorem 4.3).
+- R. Simmons, M. Papageorgiou, M. Christodoulou & Č. Brukner,
+  "Factorisation conditions and causality for local measurements in
+  QFT", *Phys. Rev. D* 114, 085013 (2026), arXiv:2511.21644v3
+  (25 Sep 2026). Abstract read (arXiv record + APS page).
+- V. Vilasini & R. Renner, "Embedding cyclic causal structures in
+  acyclic spacetimes: no-go results for process matrices",
+  arXiv:2203.11245v4 (Oct 2024). Abstract read.
+- A. Steffinlongo & H. Dourdent, "Simulating Noncausality with
+  Quantum Control of Causal Orders", arXiv:2502.15579v3 (24 Aug 2026);
+  *Phys. Rev. Research*, doi:10.1103/9jss-yf1c. Abstract read (arXiv
+  record + APS page).
+- J. Pauwels, A. Pozas-Kerstjens, F. Del Santo & N. Gisin,
+  "Classification of joint quantum measurements based on entanglement
+  cost of localization", *Phys. Rev. X* 15, 021013 (2025),
+  doi:10.1103/PhysRevX.15.021013, arXiv:2408.00831. Abstract read
+  (APS page + arXiv record).

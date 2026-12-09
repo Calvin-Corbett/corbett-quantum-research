@@ -9,6 +9,11 @@ about nature: gap 2 splits in half (one half closes on prior art),
 gap 1 stays open with its barrier named, and (b) is sharpened from an
 example into an exact if-and-only-if criterion.
 
+Update — pass 37, 9 December 2026: literature-watch additions below
+(gap 1: the Yang–Mills existence assessment; gap 2: the nearest
+existing results, stated against the missing theorem). No verdict
+changes: gap 1 stays open, gap 2's beable half stays open.
+
 ## Gap 1 — flow existence for general interacting fields: still open
 
 The (a)-closure in the continuum run assumes the probability-current
@@ -40,6 +45,95 @@ Two facts pin the barrier down:
    beyond the usual triviality arguments?", arXiv:2610.12672 (Oct
    2026): "The interacting finite-N family remains open." There is no
    Hamiltonian to define a flow on.
+
+## Gap 1, update — December 2026: the existence side moves for pure Yang–Mills (pass 37, 9 December 2026)
+
+Gap 1's barrier has two parts: (i) no Bohmian-flow theorem even for
+rigorously constructed interacting models, (ii) in 4D, whether an
+interacting theory exists at all. Part (ii) has moved for pure
+Yang–Mills. OpenAI submitted a Lean formalization of a pure
+Yang–Mills existence construction on 28 October 2026, and the
+Yang–Mills group (chaired by David Gross; assessment prepared by
+Michael R. Douglas, Arthur Jaffe, Ron Nissim, Fred Rajasekaran,
+approved by the entire group) issued "Validation of the OpenAI
+Yang–Mills construction" on 10 November 2026 (assessment-1.pdf,
+repo yang-mills-group/YM; Lean sources in
+yang-mills-group/OpenAI-YM-20261028). The judgment, quoted: "In our
+judgment the submission proves that a relativistic quantum field
+theory satisfying the Wightman axioms can be constructed as a scaling
+limit of four-dimensional Wilson lattice gauge theory for any simple
+compact gauge group. It does not prove that the infinite-volume limit
+is unique or that there is a mass gap." The construction builds
+continuum correlation functions as a scaling limit at fixed physical
+volume; the infinite-volume step goes along a convergent subsequence.
+
+Caveats, all load-bearing: it is a preliminary group assessment, not
+peer review; the assessment says of itself "We do not claim to fully
+understand the proof yet"; uniqueness, universality and the mass gap
+remain open; a second OpenAI submission dated 4 November 2026 is
+unassessed — do not conflate it with the 10 November assessment of
+the 28 October submission. On 25 November 2026 the committee
+released the remaining OpenAI materials for public examination and
+withheld endorsement pending review: the original test was too weak
+to identify Yang–Mills theory, the construction passed the group's
+stronger tests, and earlier work underlying the construction had
+received insufficient credit (ai.qft.org Wilson-limit page: first
+published 20 Nov 2026, scientific update 26 Nov 2026). The OpenAI
+science-blog Standard-Model extension claim (Craig, 15 Nov 2026 —
+the YM existence proof supplying the missing piece for a continuum
+limit of a candidate lattice Standard Model) is OpenAI's claim only;
+the committee statement covers pure Yang–Mills, and no independent
+expert statement on the extension was found.
+
+What it means for gap 1: part (ii) has moved for pure YM — there is
+now a candidate rigorous interacting 4D QFT object, if the
+assessment holds up. Part (i) is completely untouched: no flow
+theorem for this construction, and the construction is a
+correlation-function / Wightman object, not a Hamiltonian with a
+current flow. Gap 1 stays open; for pure YM the flow question is now
+the whole of gap 1.
+
+Adjacent routes, none gap-moving (literature watch):
+
+- Yannick Meurice, "Roadmap for proving the Yang–Mills gap with the
+  Tensor Renormalization Group", arXiv:2612.06189 (3 Dec 2026): a
+  roadmap, not a proof. TRG gives an exact coarse-graining /
+  transfer-matrix reformulation; the gap would be established by
+  showing partition-function (Fisher) zeros do not pinch the real
+  axis at infinite volume. First practical step proposed: numerical
+  TRG tests for the 2D O(3) model, then SU(2). The paper is explicit
+  that maintaining the gap at arbitrarily small coupling and infinite
+  volume, and reaching a continuum limit, is "a more difficult task".
+  Cites the 10 Nov assessment.
+- Hexagon 2610.00341, v7 (4 Nov 2026): v7 adds §XIII (labels of the
+  blocks, islands of bad blocks, obstructions to the remaining routes,
+  effective action across one scale) and §§X F–X S, and proves by hand
+  every constant v6 took from computer certificates. The abstract
+  still states: "The estimate along the whole tuning remains open."
+  The paper states it does not prove the cube estimate along the whole
+  continuum tuning or the existence of a nontrivial continuum limit,
+  so it does not solve the Clay Millennium problem. Citation
+  correction: 2610.00341 is Hexagon's own preprint number, NOT an
+  arXiv ID — arXiv:2610.00341 is an unrelated CS paper — cite
+  hexagonmath.org/2610.00341. Formalization now at
+  github.com/anaxia-research/4Y-M (was creelie/4Y-M; the hexagon
+  landing page's formalization link is stale), release v4.37.0
+  (Zenodo doi:10.5281/zenodo.23992883). Still conditional, still
+  unvetted.
+- Bhattacharjee et al., "Proof of the Yang–Mills Mass Gap from a
+  Finite-Volume Bound", preprints.org 202611.1282, v4 (8 Dec 2026):
+  the mass gap follows from one inequality (bound (P)) on partition
+  functions of two finite tori at one physical scale; the inequality
+  is proved only at strong coupling (β_W ≤ 0.3626) and remains open
+  above it. The continuum mass gap is not proved.
+- The Stapleton cluster (Dec 1–5, 2026, Zenodo): a one-person
+  Lean-formalized YM-bounds program producing several items a week,
+  e.g. doi:10.5281/zenodo.24879615 — exact infinite-volume brackets
+  P_3(β) at β ∈ {0.5, …, 6.0}, 31/31 Lean theorems, 0 sorry, with the
+  honest boundary stated in the abstract itself: "fixed lattice
+  spacing a > 0; proving a strictly positive continuum mass gap
+  (a → 0) remains open." None of it is vetted, none of it takes the
+  continuum limit, and every item states that boundary itself.
 
 What would close gap 1: a global-existence theorem for the current
 flow of an interacting QFT Hamiltonian (not a regularized
@@ -94,6 +188,101 @@ the state process does not imply convergence of the beable process
 driven by it; (iii) the limit object itself — the continuous flow —
 is exactly gap 1's missing theorem. Gaps 1 and 2 interlock: gap 2's
 beable limit needs gap 1's flow to exist as the limit object.
+
+**The nearest existing results — and why none of them is the missing
+theorem (pass 37, 9 December 2026).** The missing theorem is about
+the *joint* (conditional state, beable configuration) process in the
+repeated-interaction limit. Six adjacent results were checked; each
+misses it on a different axis, and the note records them so the
+"missing theorem" is stated against the nearest existing work:
+
+- *Colin 2008 — the closest beable-convergence theorem.* S. Colin,
+  "The continuum limit of the Bell model", arXiv:quant-ph/0301119
+  (1 Feb 2008). Bell's lattice model — a stochastic jump process on
+  fermion-number-density configurations — becomes *deterministic* in
+  the continuum limit (lattice spacing a → 0), under the assumption
+  the universe's state is obtained from the positronic sea (all
+  positron states occupied) by creating a finite number of negative
+  charges. Worked in 1+1 with staggered fermions; the author claims
+  the 3D extension is straightforward and that the continuum model can
+  also be established directly. It shows the *pattern* is provable in
+  at least one QFT setting, which supports the plausibility of gap 2's
+  missing theorem in the regular scope. Why it is not the missing
+  theorem: different limit (a → 0 at fixed time-continuous dynamics,
+  not h → 0 of a discrete-time repeated-interaction process);
+  different beable (fermion number density, not the configuration
+  guided by the conditional wavefunction); free-fermion sector only,
+  fixed fermion number, under a state assumption about the universe.
+- *The two-continuum nuance.* Colin's limit is not *the* continuum
+  generalization of Bell's model — it is one of two (W. Struyve,
+  "Pilot-wave approaches to quantum field theory", *J. Phys.: Conf.
+  Ser.* 306, 012047 (2011)): (1) Dürr et al. (2002–2005): stochastic,
+  particle creation/annihilation; (2) Colin (2003, 2004), Colin &
+  Struyve (2007): deterministic, Dirac-sea picture, fixed particle
+  number. The two differ exactly on the point gap 2 cares about
+  (stochastic jumps vs deterministic flow). The TW beable limit would
+  be a *third* distinct limit (h → 0 of a discrete-time
+  repeated-interaction process, conditional wavefunction as guide), not
+  an instance of either.
+- *Colin & Struyve 2007 — deterministic continuum model with a
+  cut-off.* S. Colin & W. Struyve, "A Dirac sea pilot-wave model for
+  quantum field theory", arXiv:quant-ph/0701085v2 (3 Jul 2007),
+  *J. Phys. A* 40, 7309 (2007). Deterministic pilot-wave model taking
+  the Dirac sea seriously; particle trajectories for all fermions
+  including the sea; applies in the fermion-number superselected
+  regime; cut-off regularization studied; "a possible continuum
+  generalization of a lattice model by Bell." A continuum-side
+  construction with a cut-off — not a convergence theorem for the Bell
+  jump processes as h → 0, and no bridge to the repeated-interaction
+  (Belavkin) limit.
+- *Struyve 2007 — the beable set is a choice.* W. Struyve, "A
+  minimalist pilot-wave model for quantum electrodynamics",
+  arXiv:0707.3487v2 (21 Dec 2007). Beables introduced only for the
+  bosonic degrees of freedom (field beables for the EM field, as in
+  Bohm's free-EM model); no beables for the fermionic degrees of
+  freedom — sufficient to reproduce the quantum predictions. The
+  beable *set* itself is a choice: a model can be complete while
+  leaving whole degrees of freedom unbeabled. The TW beable (bath +
+  pointer configuration) is likewise a partial-beable choice, and
+  gap 2's question is about convergence of *that* beable process, not
+  about whether a beable ontology exists at all.
+- *Georgii & Tumulka 2004 — the lattice-side existence anchor.*
+  H.-O. Georgii & R. Tumulka, "Global existence of Bell's
+  time-inhomogeneous jump process for lattice quantum field theory",
+  arXiv:math/0312294; *Markov Processes Relat. Fields* 11, 1–18
+  (2005). Existence of a unique jump process for all times, under
+  suitable assumptions on the Hamiltonian or the initial state vector
+  Ψ₀; the proof of non-explosion takes advantage of the special role
+  of the |Ψ_t|² distribution (unbounded jump rates favour global
+  existence rather than preventing it). The process whose convergence
+  is at issue exists on the lattice — but existence on the lattice is
+  not convergence as h → 0.
+- *Vink 2017 — the bosonic lattice side, worked out.* J. C. Vink,
+  "Particle Trajectories for Quantum Field Theory",
+  arXiv:1711.09240 (28 Nov 2017). Elaborates Bell's formulation with
+  full technical detail for a bosonic lattice QFT; explicit
+  (stochastic) trajectories for massive and massless particles,
+  creation/annihilation included. Lattice trajectories only — says
+  nothing about continuum-limit convergence of the beable processes.
+  The bosonic counterpart to Colin's fermionic continuum analysis;
+  confirms the lattice side is worked out while the limit is not.
+- *Gluza & Kosek 2026 — discrete time first, not a limit.* M. Gluza
+  & J. Kosek, "Pilot-wave quantum theory in discrete space and time
+  and the principle of least action", arXiv:1606.02883 (revised
+  24 Aug 2026). A pilot-wave model on a lattice configuration space
+  in discrete time: the configuration follows a |Ψ|²-distributed
+  Markov chain whose stochastic matrices are chosen by a discrete
+  least-action principle (framed as optimal transport);
+  stochasticity minimized; double-slit example for a single massive
+  particle. The paper itself notes that a genuine analog of Bell's
+  process does not exist in discrete time, and builds a replacement
+  rather than a limit. A discrete-time-first construction — the
+  opposite direction from the missing theorem.
+
+No theorem bridges the two limits: no paper found connects Bell's
+lattice jump process to the repeated-interaction / Attal–Pautrat
+limit, and no beable-process convergence theorem for interacting
+fields was found (tenth search angle, 9 December 2026).
 
 What would close gap 2: a weak-convergence theorem for the *joint*
 process (conditional state, beable configuration) in the
@@ -191,3 +380,54 @@ wavefunctions whose velocity field respects its fibers.
 - A. Ragin, "Could four-dimensional φ⁴ theory exist beyond the usual
   triviality arguments?", arXiv:2610.12672 (Oct 2026). Abstract read
   ("The interacting finite-N family remains open").
+
+Pass 37 additions (all verified 9 December 2026):
+
+- S. Colin, "The continuum limit of the Bell model",
+  arXiv:quant-ph/0301119 (1 Feb 2008). Abstract + introduction read
+  (full text via archive.org copy); the closest beable-convergence
+  theorem; different limit (a → 0, not h → 0) and different beable.
+- S. Colin & W. Struyve, "A Dirac sea pilot-wave model for quantum
+  field theory", arXiv:quant-ph/0701085v2 (3 Jul 2007), *J. Phys. A*
+  40, 7309 (2007), DOI 10.1088/1751-8113/40/26/015. Abstract read.
+- W. Struyve, "Pilot-wave approaches to quantum field theory",
+  *J. Phys.: Conf. Ser.* 306, 012047 (2011),
+  doi:10.1088/1742-6596/306/1/012047. Abstract read; frames the two
+  continuum generalizations of Bell's lattice model.
+- W. Struyve, "A minimalist pilot-wave model for quantum
+  electrodynamics", arXiv:0707.3487v2 (21 Dec 2007). Abstract +
+  introduction read.
+- H.-O. Georgii & R. Tumulka, "Global existence of Bell's
+  time-inhomogeneous jump process for lattice quantum field theory",
+  arXiv:math/0312294; *Markov Processes Relat. Fields* 11, 1–18
+  (2005). Abstract + introduction read (arXiv record + full text).
+- J. C. Vink, "Particle Trajectories for Quantum Field Theory",
+  arXiv:1711.09240 (28 Nov 2017). Abstract read.
+- M. Gluza & J. Kosek, "Pilot-wave quantum theory in discrete space
+  and time and the principle of least action", arXiv:1606.02883
+  (revised 24 Aug 2026). Abstract + §§I–III read.
+- Yang–Mills group, "Validation of the OpenAI Yang–Mills
+  construction", 10 Nov 2026 (assessment-1.pdf, repo
+  yang-mills-group/YM). Assessment text read; ai.qft.org Wilson-limit
+  page (https://ai.qft.org/research/wilson-limit-yang-mills/)
+  re-read 9 Dec 2026 (first published 20 Nov 2026, scientific update
+  26 Nov 2026). Existence judged proved; uniqueness and mass gap
+  open; second (4 Nov) submission unassessed.
+- Y. Meurice, "Roadmap for proving the Yang–Mills gap with the
+  Tensor Renormalization Group", arXiv:2612.06189 (3 Dec 2026).
+  Abstract + introduction read.
+- Hexagon, 2610.00341, v7 (4 Nov 2026),
+  https://hexagonmath.org/2610.00341 (NOT an arXiv ID).
+  Landing page + abstract read; formalization
+  github.com/anaxia-research/4Y-M, release v4.37.0 (Zenodo
+  doi:10.5281/zenodo.23992883).
+- D. Stapleton, "Direct Infinite-Volume (L = ∞) 4D SU(3) Yang-Mills
+  Bounds Inside the Crossover Canyon (β in [0.5, 6.0]) via Exact
+  Finite-N=3 Makeenko-Migdal Loop Equations, Osterwalder-Schrader
+  Reflection Positivity, and Rational Cholesky SOS Dual Certificates
+  in Pure Seeded Omega and Lean 4", Zenodo, 5 Dec 2026,
+  doi:10.5281/zenodo.24879615. Abstract read via OpenAlex search
+  result (the Zenodo record page returned HTTP 403 on fetch).
+- Bhattacharjee et al., "Proof of the Yang–Mills Mass Gap from a
+  Finite-Volume Bound", preprints.org 202611.1282, v4 (8 Dec 2026).
+  Abstract read.
