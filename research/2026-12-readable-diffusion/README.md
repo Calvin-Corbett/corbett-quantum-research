@@ -254,6 +254,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Finite optical capture changes the parity calibration power](selector-driven-pointer-delay-buffer-finite-quantum-capture.md) gives matching waiting bounds for a capped passive receiver, an exact latency error floor, and the optimal weak-capture amplitude for a single transient-removing mode.
 
+[Stored squeezing can compensate for finite capture coupling](selector-driven-pointer-delay-buffer-squeezed-capture-energy.md) proves matching waiting orders under an instantaneous photon budget and constructs a two-mode squeezed memory that recovers the unrestricted waiting power at the required energy scale.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
