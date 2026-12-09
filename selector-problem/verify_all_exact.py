@@ -110,6 +110,13 @@ EXACT = [
      "conditional mean obeys the Belavkin filter dm = 2g(1-m^2) dW "
      "(Jacobs & Steck Eq. 32, k = g^2/2); sum over records = average "
      "evolution; sigma_x intervention makes the cascade spurious"),
+    ("claim1_tw_b_exact.py",
+     "Item 1/2: (b) fiber-constancy criterion (continuum-gaps-a-b.md)",
+     "PROVED (symbolic)",
+     "current formula j = -E^2 sin(t) q'(x) for generic q; symmetric psi "
+     "D(t)==0 and rdot = 2-2sqrt(2) at t=pi/4; pass-7 psi recomputed exactly "
+     "(1-sqrt(2) vs 1+sqrt(2), D=2sqrt(2)); t=0 control; x^3 fibers singleton; "
+     "eps-perturbation sabotage D(1,pi/4)=(12+2sqrt(2))/17"),
 ]
 
 STILL_FLOAT = [
