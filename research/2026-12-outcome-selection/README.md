@@ -12,6 +12,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [Which position outcome can a spontaneous hit choose?](spontaneous-localization-heat-bound.md) tests an explicit spontaneous localization law. It proves a sharp heating cost for exact position selection and compares the same physical averages with a momentum-kick process that leaves the branch weights unchanged.
 
+[Pointer motion removes exact position declarations](moving-pointer-localization-tails.md) shows why ordinary motion prevents compact spontaneous hits from killing either branch at finite time and computes the resulting small error in a formerly exclusive mark window.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
