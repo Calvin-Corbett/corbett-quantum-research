@@ -222,6 +222,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Edge-resolved homodyne calibration of a running delay buffer](selector-driven-pointer-delay-buffer-edge-homodyne.md) gives a two-integral trigger with waiting cost exponential in inverse parity error and proves that even the full waveform cannot improve that exponent.
 
+[The sharp waiting constant for delayed-report calibration](selector-driven-pointer-delay-buffer-sharp-calibration.md) proves the optimal constant in the inverse-error exponent and attains it with a trained sign reference and one weighted terminal measurement.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
