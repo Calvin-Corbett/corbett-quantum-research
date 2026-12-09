@@ -14,6 +14,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [Pointer motion removes exact position declarations](moving-pointer-localization-tails.md) shows why ordinary motion prevents compact spontaneous hits from killing either branch at finite time and computes the resulting small error in a formerly exclusive mark window.
 
+[A first position hit can permanently hide the initial outcome](first-hit-outcome-information-loss.md) proves a positive label-error floor for the entire future record of the moving pointer, and computes its post-hit far-field distinguishability.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
