@@ -246,6 +246,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Mixed Gaussian output restores exponential calibration waiting](selector-driven-pointer-delay-buffer-gaussian-output-mixedness.md) proves that any fixed mixed white Gaussian noise restores exponential waiting for arbitrary quantum receivers, and gives a pure squeezed output with the same homodyne data and polynomial waiting.
 
+[Several-photon readout tolerates more Gaussian mixedness](selector-driven-pointer-delay-buffer-multiphoton-mixedness.md) extends polynomial waiting to every noise power above the critical one and constructs a widening-window receiver with subexponential waiting at the critical power.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
