@@ -232,6 +232,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [The waiting penalty per surplus homodyne sample](selector-driven-pointer-delay-buffer-surplus-sample-penalty.md) proves the sharp inverse-square correction from a finite surplus of samples and constructs a nonuniform placement that attains it.
 
+[Detector response lag changes the preparation waiting exponent](selector-driven-pointer-delay-buffer-response-lag.md) proves the inverse-error waiting powers for a detector with finite signal response before output noise, and realizes the one-stage case with a longitudinally driven damped cavity.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
