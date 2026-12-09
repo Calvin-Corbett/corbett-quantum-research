@@ -102,6 +102,14 @@ EXACT = [
      "P(r2=+) by (1/2) m sin 2th; Z-basis reader learns nothing; "
      "binned-record moments + continuum limit give the granularity "
      "threshold Dt >~ 1/(4 g^2 m^2)"),
+    ("cascade_continuum_exact.py",
+     "Item 1: reconstruction cascade in continuous time (cascade-continuum.md)",
+     "PROVED (symbolic)",
+     "cascade closed form (Kraus product, n=1,2,3); Bayes update + "
+     "log-odds random walk; diffusive limit to the Zakai moments; "
+     "conditional mean obeys the Belavkin filter dm = 2g(1-m^2) dW "
+     "(Jacobs & Steck Eq. 32, k = g^2/2); sum over records = average "
+     "evolution; sigma_x intervention makes the cascade spurious"),
 ]
 
 STILL_FLOAT = [
