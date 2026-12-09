@@ -238,6 +238,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Sharp calibration with a cascade of detector response stages](selector-driven-pointer-delay-buffer-cascade-sharp-coefficients.md) determines the sharp waiting coefficients for multiple response stages and mixed rates, with a quantum realization through cascaded cavity transmission.
 
+[When a fast response stage drops out of the calibration cost](selector-driven-pointer-delay-buffer-fast-stage-limit.md) proves the joint high-bandwidth limit, including the necessity of fast response in every stage and the leading correction of one finite fast stage.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
