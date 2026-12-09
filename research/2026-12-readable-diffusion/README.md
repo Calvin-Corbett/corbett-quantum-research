@@ -226,6 +226,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [Time sampling needed for fast delayed-buffer calibration](selector-driven-pointer-delay-buffer-sampling-resolution.md) proves the sharp waiting constant for a fixed sample grid and gives the time resolution and crossover cost for the digital weighted trigger.
 
+[The optimal sampled-homodyne calibration crossover](selector-driven-pointer-delay-buffer-optimal-sampled-crossover.md) gives the sharp waiting constant at finite scaled sample width for every causal rule and constructs digital weights that attain it.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
