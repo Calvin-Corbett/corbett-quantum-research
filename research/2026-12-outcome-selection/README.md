@@ -8,6 +8,8 @@ The [selector working statement](../../selector-problem/selector-statement-v3.md
 
 The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-step/measurement_step.md) establishes no exact finite-time extinction for a specified regular Gaussian monitoring family. Here the starting point is a conditional drift law rather than a Gaussian signal model or a stochastic Schrödinger equation. The ordinary fixed-basis continuous measurement that attains the binary bound and its first-passage formula are established, cited below. The new step for this project is a trajectory-level constraint, its finite-sector extension, and a control showing why a one-time channel does not supply the constraint.
 
+[Optimizing irreversible outcome times](causal-outcome-deadlines.md) shows that two outcomes admit a single receiver optimal at every deadline, while three outcomes can give incompatible optimal deadlines under the same dephasing law.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
