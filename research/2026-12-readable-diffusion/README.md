@@ -214,7 +214,9 @@ This is the local realizability range with an abstract shared classical resource
 
 [Background-click tolerance at weak homodyne strength](selector-driven-pointer-weak-homodyne-parity.md) extends the threshold to every positive homodyne strength. The extra factor $1+j/b^2$ accounts for the longer record needed when homodyne noise dominates.
 
-[When missed flips and false clicks add to the readout error](selector-driven-pointer-binned-missed-and-delayed-clicks.md) derives the dense-bin threshold for independent missed flips and false reports. It also gives an exact-readout example with delayed reports and the same marginal error rates.
+[When missed flips and false clicks add to the readout error](selector-driven-pointer-binned-missed-and-delayed-clicks.md) derives the dense-bin threshold for independent missed flips and false reports. It also gives an exact-readout example with delayed reports, an initially empty buffer, and the same marginal error rates.
+
+[A running delay buffer leaves an initial-state readout error](selector-driven-pointer-running-delay-buffer.md) proves the error caused by unobserved pending reports at preparation and reduces the full-history decision to an exact finite-prefix likelihood after the initial sign times pending parity is identified.
 
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
