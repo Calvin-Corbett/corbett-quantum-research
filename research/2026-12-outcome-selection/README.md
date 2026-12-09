@@ -10,6 +10,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [Optimizing irreversible outcome times](causal-outcome-deadlines.md) shows that two outcomes admit a single receiver optimal at every deadline, while three outcomes can give incompatible optimal deadlines under the same dephasing law.
 
+[Which position outcome can a spontaneous hit choose?](spontaneous-localization-heat-bound.md) tests an explicit spontaneous localization law. It proves a sharp heating cost for exact position selection and compares the same physical averages with a momentum-kick process that leaves the branch weights unchanged.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
