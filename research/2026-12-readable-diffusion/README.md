@@ -250,6 +250,8 @@ This is the local realizability range with an abstract shared classical resource
 
 [An optical noise reference can restore fast parity calibration](selector-driven-pointer-delay-buffer-optical-noise-reference.md) proves a pure-mode criterion for several Gaussian outputs, locates the loss boundary for a squeezed optical reference, and constructs a photon-number tag that restores polynomial waiting when Gaussian tags leave exponential waiting.
 
+[Rare quiet bins can restore polynomial parity calibration](selector-driven-pointer-delay-buffer-quiet-bin-calibration.md) gives a necessary and sufficient variance-tail condition for polynomial waiting, and a finite photon-counting pilot that attains the same power bounds without a noise tag.
+
 [Hidden detector kicks and exact record recovery](selector-gaussian-clock-hidden-kick-readability.md) derives the conditional purity loss from unobserved Gaussian noise and bounds the error when a reader tries to recover the sign of a hidden impulse from the visible record and the retained clock.
 
 [A sharper sign receiver for a hidden Gaussian kick](selector-gaussian-clock-optimal-kick-sign-receiver.md) determines the high-signal error coefficient by converging receiver bounds and shows a strict non-Gaussian advantage over homodyne. It also gives a generator-variance bound for arbitrary probes.
