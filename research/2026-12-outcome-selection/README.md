@@ -16,6 +16,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [A first position hit can permanently hide the initial outcome](first-hit-outcome-information-loss.md) proves a positive label-error floor for the entire future record of the moving pointer, and computes its post-hit far-field distinguishability.
 
+[How many moving position pointers make an outcome readable?](redundant-moving-pointer-outcomes.md) derives the combined hit-rate threshold, the fixed-heating error floor, and the limiting first-hit error for Gaussian pointers.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
