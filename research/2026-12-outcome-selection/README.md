@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[What must happen before the first detector outcome?](no-event-filter-and-relativity.md) finds an exact spacelike signaling failure if an outcome-dependent first-click collapse leaves the no-event state unchanged. It derives the required null backaction, checks spacelike composition, and compares it with published phase-qubit data.
+
 [Does the first detector click physically collapse the measured system?](finite-detector-collapse-echo.md) gives a finite, reversible stopped-clock detector and a first-click collapse variant with identical forward records and detector energy spectra. The unread echo separates the two laws.
 
 [Can a detector write its timestamp at the same instant as its outcome?](autonomous-click-timestamp.md) builds the clock into the first jump of a positive-Hamiltonian detector. It preserves the click law, freezes the timestamp in the same event, and derives its precision and energy cost.
