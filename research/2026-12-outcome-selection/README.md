@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can detector amplification make a pointer-field choice fast?](collective-pointer-amplification.md) compares two arrays with matched local records but different field amplification, derives a causal time bound, and calculates the exact edge-count rate.
+
 [Does a spacetime pointer field excite ordinary matter?](pointer-matter-excitation.md) ties the pointer write rate to spontaneous matter excitation in a matched probe and derives the sharp noise cost of suppressing that excitation with a finite causal kernel.
 
 [Can an extra pointer field make an exact causal record?](spacetime-pointer-positive-energy.md) constructs a one-quantum auxiliary count and calculates the loss of exact labels if its spacetime modes are projected onto the forward energy-momentum cone.
