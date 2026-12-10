@@ -244,6 +244,8 @@
 
 [How many exact records can one quantum detector setting support?](changing-basis-schedule.md) gives the maximum completion probability for changing spin measurements programmed by two nonorthogonal settings. An online receiver attains the block optimum, and a rejected-state coherence test bounds any advantage over reading the setting first.
 
+[What does the first escaped photon actually select?](emitted-photon-selection.md) derives an exact recovery law after a recorded loss from a four-rail code. A delayed phase setting changes whether the same photon count reads a logical outcome or permits recovery of the original entanglement.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).
