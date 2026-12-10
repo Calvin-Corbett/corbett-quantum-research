@@ -22,6 +22,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [An energy bound on when a detector record becomes readable](autonomous-record-timing.md) tests autonomous timing with a fixed readout, deriving a finite-window error floor and an integrated bound that a controlled two-level pointer attains.
 
+[How sharply can the apparatus state select a spin basis?](basis-programming-by-detector-state.md) derives the optimal readout error for overlapping setting states and compares how joint and sequential readouts preserve the physical setting.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
