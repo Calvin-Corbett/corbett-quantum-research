@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
+
 [Can a public click time survive erasure of a four-outcome record?](four-label-photon-eraser.md) gives the sharp photon-only recovery limits with a retained click time and an experimental test of early selection.
 
 [How much does a physical reader delay the first detector click?](passive-click-reader.md) separates the internal event from a passive public report and gives the early timing and optimal gain schedule.
