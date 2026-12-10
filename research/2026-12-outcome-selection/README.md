@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can detector thermodynamics fix the first click?](entropy-first-trigger.md) derives the exact entropy constraint on returned attempts, a condition for Born first marks and a protected-reference test.
+
 [Can an infinite environment make an outcome final at a finite time?](finite-bath-outcome.md) bounds finite-region reversal for local detectors and derives a gravitational clock echo for algebraically correlated noise.
 
 [Which lost amplifier output prevents an exact detector label?](amplifier-loss-receiver.md) builds a noise-canceling receiver, solves the optimal joint exact readout with intact idlers and proves a support obstruction when both outputs are lossy.
