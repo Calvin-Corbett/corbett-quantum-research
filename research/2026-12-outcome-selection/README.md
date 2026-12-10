@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the pump make a microwave detector outcome final?](quantized-pump-detector-record.md) quantizes the conversion drive, compares identical click rates with different residual pump coherence, and derives a two-output eraser using one pump photon in each counter.
+
 [Does the first conversion in a microwave counter pick the detector outcome?](microwave-waste-record-eraser.md) uses published outgoing-photon tomography to constrain a sharp radiation time, then derives a two-counter test for actual selection at conversion. It gives the optimum recovered coherence with a time-resolved waste eraser.
 
 [When does absorption make a photon's arrival time final?](time-record-storage-interference.md) derives the maximum compatible sharp time-record fraction for a coherent detector effect and bounds it using raw coincidences from a quantum memory.
