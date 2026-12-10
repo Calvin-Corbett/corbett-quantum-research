@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a local field count be exactly conclusive?](local-field-dark-port.md) applies vacuum locality to a finite coherent-field receiver. It derives a boost-invariant energy and error bound for free radiation, including helicity two, and gives a chiral thermal control.
+
 [Can a field count finish an exact detector record?](field-counting-phase-reference.md) builds a two-count process that attains the leading additive selection bound, proves the phase-reference requirement, and proposes a protected-reference test for selection at the first count.
 
 [Can one gravitational event finish several detector records?](additive-gravity-detector-records.md) finds the maximum early probability of complete exact records for additive mass densities. It gives different jump histories with the same dephasing and bounds the joint mass response required for a simultaneous first jump.
