@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does the bright state of a bistable detector choose its phase?](bistable-phase-latch.md) uses published two-photon interference and derives a brightness-bit test with exact coherence recovery and loss controls.
+
 [Does the amplifier choose a path before it switches?](bifurcation-switch-selection.md) tests fixed mean-field response with two switching pulses and bounds prior path declarations with a phase scan.
 
 [Can a reference turn thermal gravity noise into a path record?](thermal-reference-record.md) constructs exact path counts from a partly purified bath and contrasts them with phase erasure of the same coupling.
