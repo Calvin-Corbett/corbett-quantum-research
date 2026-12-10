@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does an amplified detector bit choose a finer quantum outcome?](coarse-record-selection.md) uses repeated mid-circuit checks to bound extra logical selection and derives a weighted witness and a phase-correction control.
+
 [Do measured excitation swaps already rule out a first-exchange outcome?](exchange-selection-empirical-bound.md) uses native exchange process tomography to bound irreversible input-path selection and test compulsory labeling of every completed swap.
 
 [Can the first thermal exchange identify the input path?](thermal-first-exchange.md) constructs a signed first-exchange instrument, bounds lost-record recovery and derives a coherent reversal test for intrinsic selection.
