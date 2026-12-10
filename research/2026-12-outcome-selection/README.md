@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.
+
 [Can the relay have chosen the phase outcome before the detector is read?](flying-relay-early-selection.md) proves a sharp two-correlation upper bound on an early exact phase selection during heralded transfer.
 
 [Can one traveling excitation make a repeatable joint detector click?](flying-relay-repeatable-outcome.md) constructs a causal exact joint readout, with an optimal acceptance law for forward loss and a calibrated return flag.
