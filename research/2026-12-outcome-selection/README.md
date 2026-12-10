@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Has an outcome already been chosen when the detector goes quiet?](shelving-silence-selection-test.md) uses drive-off superconducting shelving data to bound a sharp choice during a silent interval. It gives a protected-reference echo and a matched-acceptance timing test.
+
 [Can a mass-dependent flash choose which detector fires?](nanoparticle-compact-flash-bound.md) derives a compact-support overlap bound, fits the published sodium-cluster scans, and tests exact and near-certain selection during electronic amplification. It separates the carrier seed from an outcome-dependent displacement of matter.
 
 [Can photon emission have already selected its source?](emission-selection-empirical-bound.md) uses published single-photon entanglement data to constrain an early emitter-selecting projection. It gives matched optical count predictions and conditional bounds on the fraction and rate of irreversible selection.
