@@ -6,6 +6,8 @@
 
 [Can a photon click happen before a sharp spin outcome?](positive-photon-click.md) uses positive-count spin tomography to constrain a sharp pre-recovery projection. It derives an analyzer sweep with fixed count rates and an independently calibrated timing control.
 
+[Does a detector choose at a collision or during the buildup of charge?](avalanche-selection-timing.md) matches two proposed selection mechanisms on click and mean echo statistics, then separates them using the timing-resolved echo and a controlled pause.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
