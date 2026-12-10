@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the energy record from a silent trial be erased?](silent-energy-record-eraser.md) derives the exact conserving erasure rates with access to the apparatus and an independently calibrated resonant phase reference.
+
 [Can energy exchange during silence preserve a quantum outcome?](silent-energy-exchange-recovery.md) uses the rest-energy record to bound recoverable entanglement and prove an inverse-square resource cost even for energy-changing silent trials.
 
 [How much fresh energy does a clean continuous click require?](sharp-reference-energy-flux.md) gives the sharp high-supply dephasing scale, the threshold coherent-reference flux, and an exact finite-ladder convex program.

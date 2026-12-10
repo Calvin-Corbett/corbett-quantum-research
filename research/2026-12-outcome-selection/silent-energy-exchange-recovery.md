@@ -66,4 +66,6 @@ For a weak continuum with constant hazard \(\gamma\) and fixed mean excitation f
 
 The experiment can calibrate the visible click rate and its energy distribution, then check the isolated-reference entanglement of the silent branch even while allowing arbitrary calibrated energy exchanges and source-only corrections. This identifies an unavoidable physical record of a modeled detector's silence. It does not by itself make that record a universal physical process for selecting an outcome.
 
+The [coherent apparatus eraser](silent-energy-record-eraser.md) gives exact recovery limits when the rest of the apparatus is retained and an additional energy reference is supplied.
+
 Run [the numerical check](silent_energy_exchange_check.py) with Python and NumPy. It verifies 508 cases for energy-tail ordering, arbitrary energy-conserving rotations in the silent branch, and concurrence reduction.
