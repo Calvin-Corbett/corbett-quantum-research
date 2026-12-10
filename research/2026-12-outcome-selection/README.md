@@ -18,6 +18,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [How many moving position pointers make an outcome readable?](redundant-moving-pointer-outcomes.md) derives the combined hit-rate threshold, the fixed-heating error floor, and the limiting first-hit error for Gaussian pointers.
 
+[When does a position hit have to use the squared-norm probabilities?](when-hit-probabilities-are-fixed.md) proves conditional uniqueness for Gaussian hits and constructs two detector readouts with different outcome frequencies under the same unread channel and normalized updates.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
