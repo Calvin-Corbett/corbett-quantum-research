@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the original quantum state survive several readable copies of the result?](copied-record-recovery-test.md) applies a recovery bound to six-photon record data and calculates how the identity of an inaccessible number bit changes reversible detector recovery while preserving the public click.
+
 [Does a bright signal or a threshold click make an outcome final?](optical-gain-and-threshold-choice.md) uses optical reversal data and compares two physical detector operations with identical threshold probabilities. It calculates how much original entanglement can be recovered after a real threshold record in the ideal model.
 
 [Has an outcome already been chosen when the detector goes quiet?](shelving-silence-selection-test.md) uses drive-off superconducting shelving data to bound a sharp choice during a silent interval. It gives a protected-reference echo and a matched-acceptance timing test.
