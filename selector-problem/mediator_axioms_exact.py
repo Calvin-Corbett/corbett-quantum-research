@@ -71,6 +71,13 @@ the AB marginal is still 2x2, so the same certificate applies.
       one side only -> never entangles (t^4 coefficient >= 0 symbolically;
       closed form > 0 for all t at eps=g=k=1). Correlated records are
       necessary, not sufficient.
+  W8  circle point eps=3/5, g=4/5 (W6 leading coefficient zero): separable
+      for all t, computer-assisted (series + tail bound + interval arithmetic
+      + large-t bound). Control: certifier refuses the joint model.
+  W9-W10 short-time order counting under finite monitoring: qubit Z-record
+      model det = -t^8 + ..., entangled at short times for every gamma; qutrit
+      disjoint-transition model det = (4 gamma/135) t^9 + ..., no early
+      transient for gamma > 0 (gamma = 0 control entangling at t^10).
 """
 import sys
 import sympy as sp
@@ -485,6 +492,152 @@ check("W7", sp.simplify(sp.together(dX - formX)) == 0 and coef_ok
       "eps = g = k = 1, all t: det = e^{-24t}[2cosh12t-2cosh8t+2cos8t-2]"
       "[2cosh12t+2cosh8t-2cos8t-2]/256 > 0: both records read the sum, "
       "never entangles (control: differs from the joint closed form W3)")
+
+# W8  The W6 circle eps^2 + g^2 = 1 (leading coefficient zero), at the
+#     interior point eps = 3/5, g = 4/5, k = 1: separable for ALL t,
+#     by a computer-assisted proof (interval arithmetic, mpmath.iv).
+#     All four 4x4 states here share one pattern: rho = 1/4 [[1,u,u,w],
+#     [u*,1,c,u*],[u*,c,1,u*],[w,u,u,1]] with u = r e^{-i phi}. Its exact
+#     determinant (symbolic, checked below) is det rho^{T_B} = -B/256 with
+#       B = -(1-c)(1-w)[(1+c)(1+w) - 4r^2] + 8 r^2 sin^2 phi [(c+w) - 2r^2 cos^2 phi].
+from mpmath import iv, mpf
+import mpmath
+
+rr, ph_, cc, ww = sp.symbols("r phi c w", positive=True)
+uu = rr * sp.exp(-sp.I * ph_)
+tmpl = sp.Rational(1, 4) * sp.Matrix([[1, uu, uu, ww], [sp.conjugate(uu), 1, cc, sp.conjugate(uu)],
+                                      [sp.conjugate(uu), cc, 1, sp.conjugate(uu)], [ww, uu, uu, 1]])
+Bsym = -(1 - cc) * (1 - ww) * ((1 + cc) * (1 + ww) - 4 * rr ** 2) \
+    + 8 * rr ** 2 * sp.sin(ph_) ** 2 * ((cc + ww) - 2 * rr ** 2 * sp.cos(ph_) ** 2)
+tmpl_ok = sp.simplify(sp.expand((ptranspose_B(tmpl, 2, 2).det() + Bsym / 256).rewrite(sp.exp))) == 0
+# the circle-point rate matrix, in units tau = 4t/5 (rates x 25/20):
+Lc = sp.Matrix(4, 4, lambda i, j: sp.expand(sp.Rational(25, 20)
+                                            * lam_xtalk(bas[i], bas[j], 1, sp.Rational(4, 5), sp.Rational(3, 5))))
+pattern_ok = (Lc[0, 1] == -5 - 4 * sp.I and Lc[1, 2] == -4 and Lc[0, 3] == -16
+              and Lc[1, 0] == -5 + 4 * sp.I and Lc[1, 3] == -5 + 4 * sp.I and Lc[3, 1] == -5 - 4 * sp.I)
+tau_ = sp.symbols("tau", positive=True)
+
+
+def certify_negative(r2, phi, c, w, N=40, delta=mpf("0.02"), T=mpf("0.5")):
+    """Return True only if B(tau) < 0 is certified on (0, oo)."""
+    Bt = sp.expand(sp.powsimp(sp.expand(Bsym.subs({rr ** 2: r2}).subs(
+        {rr: sp.sqrt(r2), ph_: phi, cc: c, ww: w}).rewrite(sp.exp))))
+    coll = {}
+    for tm in sp.Add.make_args(Bt):
+        co, rest = tm.as_independent(tau_)
+        z = 0 if rest == 1 else sp.simplify(sp.diff(rest, tau_) / rest)
+        coll[z] = coll.get(z, 0) + co
+    A_ = sum(abs(a) for a in coll.values())
+    Z_ = max(abs(z) for z in coll)
+    b = [sp.nsimplify(sp.simplify(sum(a * z ** n for z, a in coll.items()) / sp.factorial(n)))
+         for n in range(N + 1)]
+    n0 = next(n for n, bn in enumerate(b) if bn != 0)
+    if not b[n0] < 0:
+        return False, b[n0]
+    iv.dps = 50
+    Af, Zf = mpf(str(sp.N(A_, 30))), mpf(str(sp.N(Z_, 30)))
+    tail = Af * Zf ** (N + 1) * delta ** (N + 1 - n0) * mpmath.e ** (Zf * delta) / mpmath.factorial(N + 1)
+    bf = [iv.mpf(str(sp.N(bn, 60))) for bn in b]
+    for i in range(200):                          # (0, delta]: B / tau^n0 < 0
+        x = iv.mpf([delta * i / 200, delta * (i + 1) / 200])
+        s = iv.mpf(0)
+        for n in range(N, n0 - 1, -1):
+            s = s * x + bf[n]
+        if not (s + tail).b < 0:
+            return False, "small"
+    Breal = Bsym.subs({rr: sp.sqrt(r2), ph_: phi, cc: c, ww: w})   # real exp/sin/cos form
+    fB = sp.lambdify(tau_, Breal, modules=[{"exp": iv.exp, "sin": iv.sin, "cos": iv.cos, "sqrt": iv.sqrt}])
+    stack = [(delta, T)]
+    while stack:                                  # [delta, T]: direct interval eval
+        a, bb = stack.pop()
+        if iv.mpf(fB(iv.mpf([a, bb]))).b < 0:
+            continue
+        if bb - a < mpf("1e-9"):
+            return False, "middle"
+        m = (a + bb) / 2
+        stack += [(a, m), (m, bb)]
+    return True, b[n0]
+
+
+# large tau: B <= -(1-c)(1-w)[(1+c)(1+w)-4r^2] + 8 r^2 (c+w); at tau >= 1/2
+Tq = mpf("0.5")
+large_ok = ((1 - mpmath.e ** (-4 * Tq)) * (1 - mpmath.e ** (-16 * Tq)) * (1 - 4 * mpmath.e ** (-10 * Tq))
+            > 16 * mpmath.e ** (-14 * Tq))
+okC, b6 = certify_negative(sp.exp(-10 * tau_), 4 * tau_, sp.exp(-4 * tau_), sp.exp(-16 * tau_))
+# control: the joint-record model W3 (k=g=1): r^2 = e^{-8t}, phi = 4t, c = 1,
+# w = e^{-16t}. There B > 0 (entangled), so the certifier must refuse.
+okJ, _ = certify_negative(sp.exp(-8 * tau_), 4 * tau_, sp.Integer(1), sp.exp(-16 * tau_))
+check("W8", tmpl_ok and pattern_ok and okC and large_ok and b6 == sp.Rational(-640000, 3) and not okJ,
+      "circle point eps=3/5, g=4/5: B = %s tau^6 + ..., certified B < 0 on (0, oo) "
+      "(series + tail bound, interval boxes, tau >= 1/2 bound): separable for all t. "
+      "Control: certifier refuses the joint model W3" % b6)
+
+# W9-W10  Short-time order counting for simultaneous coupling with G monitored at rate gam
+#     (mediator-axioms.md 4c). rho(t) = sum_n t^n L^n rho0 / n!, exact through t^10.
+gam_ = sp.symbols("gamma", positive=True)
+tS = sp.symbols("tS", positive=True)
+
+
+def kpn(*ms):
+    out = ms[0]
+    for m in ms[1:]:
+        out = sp.kronecker_product(out, m)
+    return out
+
+
+def L_app(Hm, Ls, r):
+    out = -sp.I * (Hm * r - r * Hm)
+    for C in Ls:
+        out += C * r * C.H - (C.H * C * r + r * C.H * C) / 2
+    return out.expand()
+
+
+def det_series(Hm, Ls, r0, dA, dG, dB, N=10):
+    terms, r = [r0], r0
+    for n in range(1, N + 1):
+        r = L_app(Hm, Ls, r) / n
+        terms.append(r)
+    rho = sum((tS ** n * terms[n] for n in range(N + 1)), sp.zeros(*r0.shape))
+    d = dA * dB
+    R = sp.zeros(d, d)
+    for a in range(dA):
+        for b in range(dB):
+            for a2 in range(dA):
+                for b2 in range(dB):
+                    R[a * dB + b, a2 * dB + b2] = sum(rho[(a * dG + g) * dB + b, (a2 * dG + g) * dB + b2]
+                                                      for g in range(dG))
+    PT = sp.Matrix(d, d, lambda i, j: R[(i // dB) * dB + (j % dB), (j // dB) * dB + (i % dB)])
+    dt = sp.expand(PT.det(method="berkowitz"))
+    return [sp.factor(dt.coeff(tS, n)) for n in range(N + 1)]
+
+
+Ys = sp.Matrix([[0, -sp.I], [sp.I, 0]])
+pl2 = sp.Matrix([1, 1]) / sp.sqrt(2)
+psiQ = kpn(pl2, pl2, pl2)
+cQ = det_series(kpn(Z, Z, I2) + kpn(I2, Ys, Z), [sp.sqrt(gam_ / 2) * kpn(I2, Z, I2)],
+                psiQ * psiQ.H, 2, 2, 2)
+check("W9", cQ[:8] == [0] * 8 and cQ[8] == -1 and sp.simplify(cQ[9] - sp.Rational(7, 5) * gam_) == 0,
+      "qubit, Z records: det = %s t^8 + %s t^9 + ... : entangled at short times for EVERY gamma "
+      "(entangling order t^8 precedes the first monitoring term) -> no threshold" % (cQ[8], cQ[9]))
+
+
+def trq(i, j, ph):
+    m = sp.zeros(3, 3)
+    m[i, j] = ph
+    m[j, i] = sp.conjugate(ph)
+    return m
+
+
+uq = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
+psiT = kpn(pl2, uq, pl2)
+cT = det_series(kpn(Z, trq(0, 1, 1), I2) + kpn(I2, trq(1, 2, sp.I), Z),
+                [sp.sqrt(gam_) * kpn(I2, sp.diag(*v), I2) for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])],
+                psiT * psiT.H, 2, 3, 2)
+check("W10", cT[:9] == [0] * 9 and sp.simplify(cT[9] - sp.Rational(4, 135) * gam_) == 0
+      and sp.simplify(cT[10].subs(gam_, 0) + sp.Rational(120, 9720)) == 0,
+      "qutrit, disjoint transitions: det = %s t^9 + (%s) t^10 + ... : for every gamma > 0 the "
+      "monitoring term (t^9, > 0) precedes the entangling term, so no early transient; control "
+      "gamma = 0: t^10 coefficient -120/9720 < 0 (entangling)" % (cT[9], cT[10]))
 
 print()
 allok = all(ok for _, ok in results)

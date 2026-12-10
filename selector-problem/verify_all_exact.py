@@ -65,6 +65,19 @@ EXACT = [
      "PROVED (symbolic) + WITNESS (controls fire)",
      "rank-1 records interleaved -> separable; block records, late records, "
      "correlated input, direct A-B each entangle; TN step placed (N1-N5); continuum W1-W7"),
+    ("mediator_threshold_cert.py",
+     "Monitoring threshold lower bound (mediator-axioms.md 4c)",
+     "PROVED (exact rational + rigorous tail)",
+     "qutrit model entangled at gamma=0.379653 => gamma_c > 0.379653; controls at 0.4 and 0.379654 not certified"),
+    ("mediator_threshold_upper.py",
+     "Monitoring threshold upper side (mediator-axioms.md 4c)",
+     "PROVED (computer-assisted)",
+     "qutrit model separable for ALL t at gamma=1; control gamma=3/10 fails near t~0.753"),
+    ("mediator_threshold_range.py",
+     "Monitoring threshold, whole gamma-range (mediator-axioms.md 4c)",
+     "PROVED (computer-assisted)",
+     "separable for ALL t and ALL gamma in [9/10,1] (recorded runs: [0.3797,0.381], [0.381,0.4], [2/5,1]); "
+     "controls: range containing gamma_c fails, series truncated at K=45 fails"),
 ]
 
 STILL_FLOAT = [

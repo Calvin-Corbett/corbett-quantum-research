@@ -1,0 +1,8 @@
+stage 1: det PT > 0 on (0,1] x [381/1000,2/5]: 90765 boxes, K=80, 2880.5s
+closed forms 2893.4s
+  stage 2: 10 pieces, last [0.38278,0.38308], 3993s
+  stage 2: 20 pieces, last [0.38753,0.38812], 4676s
+  stage 2: 30 pieces, last [0.39763,0.40000], 5188s
+stage 2: [1,20] x [381/1000,2/5]: 30 gamma pieces, 231406 t-steps, 5188.2s
+stage 3: t >= 20 for gamma in [381/1000,2/5], 5194.2s
+CERTIFIED: separable for all t > 0 and all gamma in [381/1000, 2/5]

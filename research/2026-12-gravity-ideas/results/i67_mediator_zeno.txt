@@ -1,0 +1,19 @@
+A0  [Z_A Z_G, Y_G Z_B] = -2i Z_A X_G Z_B: True
+C1  gamma=0 max negativity: 0.500000
+    Zeno-limit (effective generator) max negativity: 0.1036
+C2  X records gamma=64: max neg 0.1036 ; C5 gamma*coherence 1.014
+C2  X records gamma=256: max neg 0.1036 ; C5 gamma*coherence 1.011
+C3  Y records gamma=256: max neg 0.00e+00
+C3  Z records gamma=256: max neg 0.00e+00
+C4  commuting couplings, X records, gamma=0: max neg 2.49e-16
+C4  commuting couplings, X records, gamma=4: max neg 2.22e-16
+C4  commuting couplings, X records, gamma=64: max neg 2.78e-16
+C6  X records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.9e-16
+C6  Y records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 4.4e-16
+C6  Z records: Zeno generator = P L1 P + 2 sum D[K_g'g], relative residual 2.0e-16
+C7  disjoint transitions, ||[H_AG,H_BG]|| = 2.83: max neg gamma=0 0.0953, 64 0.0e+00, 256 0.0e+00
+C8  qutrit disjoint: min PT eigenvalue gamma=0.30: -1.45e-02 ; gamma=0.40: -1.27e-16  (threshold ~0.380)
+C9  qubit Z records gamma=64: min PT eigenvalue -1.65e-07 (< 0: transient entanglement)
+C10 gamma scan [0.38, 8] (18 values): worst min PT eigenvalue -1.09e-16 ; control gamma=0.36: -3.19e-03
+C11 bisection: gamma_c in [0.37965, 0.37965]
+i67_mediator_zeno: ALL PASS

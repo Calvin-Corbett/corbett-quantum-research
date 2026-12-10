@@ -50,6 +50,7 @@ No raw idea backlog lives in this project. The idea catalog (I01–I28, continui
 
 - [selector-statement-v3.md](selector-statement-v3.md) — the working statement itself, including what has already been retracted (§2) and full derivations
 - [OPEN-ITEMS.md](OPEN-ITEMS.md) — everything unproved, unverified, or unattempted, ordered by how much damage each gap could do
+- [mediator-axioms.md](mediator-axioms.md) (December 2026): adds the mediator G of the two-mass gravity test as a system with its own selection events, and states "A and B interact only through G" in the framework's terms. The result is mostly prior art translated (GGS 2022; Krisnanda et al. 2017; Kafri, Taylor & Milburn 2014; Trillo & Navascués 2025). Checks: `mediator_axioms_exact.py`, 23 exact checks
 - [STATUS_DELTA.md](STATUS_DELTA.md) — the exact-arithmetic verification pass: which results moved from float regression to symbolic/exact proof, and the defects that pass found in the original scripts
 
 ## Running the verification suite

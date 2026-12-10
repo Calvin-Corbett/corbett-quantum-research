@@ -1,0 +1,5 @@
+T1  gamma=0.3796 t*=1.17: det(partial sum) = -2.450946e-07, bound 9.91e-12, certified entangled: True
+T2  control gamma=0.4  t*=1.17: det(partial sum) = 9.393163e-05, certified: False (must be False)
+T3  gamma=0.379653 t*=1.1686: det(partial sum) = -3.164953e-11, bound 9.39e-12, certified entangled: True
+T4  control gamma=0.379654 t*=1.1686: det(partial sum) = 4.676020e-09, certified: False (must be False)
+mediator_threshold_cert: ALL PASS
