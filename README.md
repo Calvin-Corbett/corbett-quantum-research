@@ -29,11 +29,11 @@ Every known result the repo builds on or references, with its real source. Exist
 
 ## 3. JUST IDEAS I HAVE — raw idea backlog, untested
 
-Calvin’s idea catalog, numbering I01–I71 so far, continuing in the latest CALVIN_IDEAS.md:
+Calvin’s idea catalog, numbering I01–I81 so far, continuing in the latest CALVIN_IDEAS.md:
 
 - I01–I28: [research/2026-09-catalog/CALVIN_IDEAS.md](research/2026-09-catalog/CALVIN_IDEAS.md)
 - I29–I43: [research/2026-12-spacetime-toy/CALVIN_IDEAS.md](research/2026-12-spacetime-toy/CALVIN_IDEAS.md)
-- I44–I71: [research/2026-12-gravity-ideas/CALVIN_IDEAS.md](research/2026-12-gravity-ideas/CALVIN_IDEAS.md)
+- I44–I81: [research/2026-12-gravity-ideas/CALVIN_IDEAS.md](research/2026-12-gravity-ideas/CALVIN_IDEAS.md)
 
 Ideas live here until they become projects; when one is developed, it moves to §1 with its results, and anything it turns out someone already did moves to §2 with a source. Ideas already developed: I10 (noise → toy N1/N2), I21/I22 (memory → toy M1/M2), I35 (light speed → toy speed-limit thread), I40 (dilution mechanism → DILUTION_DERIVATION.md, h = 0 limit, checked against simulation: exact without triangles, ~6% off on the 3×4 torus; see code/check_dilution_h0.py).
 
@@ -54,7 +54,7 @@ selector-problem/         August 2026 working statement, scripts, Lean drafts
 research/
   2026-09-catalog/        September archive, audits, idea catalog I01–I28
   2026-12-spacetime-toy/  December toy: code/, results/, ideas I29–I43, DILUTION_DERIVATION.md
-  2026-12-gravity-ideas/  gravity ideas I44–I71: REPORT.md, code/, results/, literature/
+  2026-12-gravity-ideas/  gravity ideas I44–I81: REPORT.md, code/, results/, literature/
 ```
 
 New work goes in `research/YYYY-MM-<topic>/` with its own README covering what was tried, what failed, and prior work. Check the literature before starting: don't redo published work unless there is a reason to think it is wrong (see [CLAUDE.md](CLAUDE.md) for the full working rules). Ideas continue the numbering in the latest `CALVIN_IDEAS.md`.
