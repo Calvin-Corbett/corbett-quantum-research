@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a gravity record select a joint result without exposing its parts?](mechanical-parity-mass-record.md) derives a sharp limit on additive gravity records given the preserved coherence, and constructs a center-of-mass-balanced mechanical parity response.
+
 [How fast must a detector move before mass noise erases its phase?](bounded-phase-to-mass-conversion.md) proves the optimal finite-speed conversion under an unread mass monitor and compares the local limit with collective conversion under correlated noise.
 
 [Can finite-resolution mass flashes finish a quantum outcome?](finite-resolution-mass-flash.md) proves finite-time equivalence for Gaussian jumps and diffusion, and gives the exact early-coherence and late-readout error law.
