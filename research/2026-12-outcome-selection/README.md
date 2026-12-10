@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a public click time survive erasure of a four-outcome record?](four-label-photon-eraser.md) gives the sharp photon-only recovery limits with a retained click time and an experimental test of early selection.
+
 [How much does a physical reader delay the first detector click?](passive-click-reader.md) separates the internal event from a passive public report and gives the early timing and optimal gain schedule.
 
 [Can a finite-band detector write its own click time?](finite-band-click-timestamp.md) builds an autonomous outcome and time register from all-positive link currents and gives its timing resolution limit.
