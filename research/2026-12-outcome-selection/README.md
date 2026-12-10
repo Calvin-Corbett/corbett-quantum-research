@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How much gravitational radiation records a closed mass cycle?](closed-quadrupole-radiation-budget.md) computes the outgoing gravitational readout of the balanced spring, proves the minimum radiation for a fixed nearby impulse, and gives a finite-energy control pulse.
+
 [Can a moving mass pointer record only the joint result?](balanced-spring-parity-dynamics.md) exposes single-spring transient leakage and constructs a balanced register that supports a closed mechanical cycle and a late optical count or erasure test.
 
 [Can a gravity record select a joint result without exposing its parts?](mechanical-parity-mass-record.md) derives a sharp limit on additive gravity records given the preserved coherence, and constructs a center-of-mass-balanced mechanical parity response.
