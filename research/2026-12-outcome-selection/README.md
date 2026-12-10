@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can local detector clicks choose a result stored in correlations?](correlation-detector-selection.md) constructs a timed detector whose local readouts reveal the source outcome only in their full parity, with a last-readout Bell recovery and a diagonal mass-coupling control.
+
 [Can a detector record an outcome while the basis stays quantum?](controlled-basis-record.md) derives a controlled click with a retained label and a timing-calibrated test for premature basis selection.
 
 [What must a detector keep quantum until a late basis choice?](late-basis-release.md) proves a classical-record bound and constructs a causal one-photon release that preserves the unknown qubit.
