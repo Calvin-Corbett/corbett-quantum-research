@@ -70,6 +70,8 @@ This is an admissible pure reference with mean excitation flux \(\gamma/2+2f\). 
 \]
 The first-click waiting law remains exponential, but the silent source loses energy coherence at rate \(\kappa\). On an initial \(X=+1\) eigenstate with no other evolution, its eventual exact click gives the original label with probability \(\frac12(1+\gamma/(\gamma+\kappa))\). Each accepted operation still measures the state at the time of the click. At \(f=\gamma/2\), the earlier silence changes the eventual original-label probability to \(90\%\). This separates a Born law at the event from the stronger requirement of a Born law for the original preparation.
 
+The [sharp reference-flux calculation](sharp-reference-energy-flux.md) strengthens (5)–(6) to inverse-square scaling and supplies an attaining high-flux family.
+
 ## 4. A reused clock is constrained by the whole experiment
 
 If a detector reuses only one finite \(d\)-level reference, collect all its time-resolved exact repeatable outputs up to a deadline into two final accepted flags. Any sequence of invariant operations and stationary fresh apparatus is still an energy-conserving flagged instrument with the same initial coherent reference. Its total success cannot exceed \(1-1/d_0\) by the finite-reference bound. Thus reproducing exact labels with the entire distribution \(1-e^{-\gamma T}\) under such a resource cap would require \(T\le\log(d_0)/\gamma\). This argument permits arbitrary coherent recovery using the original reference between trials but no extra coherence resource from outside the model. A fresh clock, or an external drive hidden in the reset, changes the resource. [Lostaglio and Müller on limits to broadcasting reference-frame coherence](https://doi.org/10.1103/PhysRevLett.123.020403).
