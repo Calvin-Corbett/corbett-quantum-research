@@ -327,6 +327,17 @@ Full table in [NOVELTY_AUDIT.md](NOVELTY_AUDIT.md). Search-level only.
 | 2026-12-03 | Graded recovery (Lin / Voiculescu / Bott) | Claude, audit | verified (as known) | Lin applies almost-commuting results to measurement himself: arXiv:2401.04018 (abstract verified). Hastings arXiv:0808.2474; Hastings–Loring arXiv:0910.5490. |
 | 2026-12-03 | Unraveling Wasserstein metric | Claude, audit | could-not-source | Neighbors found, unread: arXiv:2312.03452, 2402.05352, 1703.10773. |
 
+## Pass 12 (Claude track) — 3 December 2026, Claude (session with Calvin)
+
+All open PRs merged at Calvin's request (#8, #9, #11, #12, #13; #13's verdict
+corrected first). Then a first step on item 1.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | Item 1: frozen records vs bath memory (`selector-problem/continuum-markov-bridge.md`) | Claude, pass 12 | still-open | Memory coupling ε re-touching a record: R2 violation ~ ε^0.99, uncopied Bell mismatch ~ ε^0.98; both 0 at ε = 0 (control; integration error halves with dt); copy-and-freeze removes the mismatch at every ε. Reading: R2 = memoryless record sector; Markovian carry-over argued via Attal–Pautrat, not proved. Wiseman–Gambetta 2008 (arXiv:0806.3101) and Diósi (arXiv:0710.5489) cited from abstracts. One model only. |
+| 2026-12-03 | Item 1: step -> 0 limit for a memoryless bath (`markov_limit_check.py`) | Claude, pass 12 | verified (one model) | Collision model, fresh ancilla per step. Bell pointer process matches Born per window to 5e-14 (identity; halved-rate control fails by 0.024/0.052). Click-count law converges to exact continuum counting statistics at first order (TV 0.0100 → 0.0007 as dt 0.2 → 0.0125; γ×1.1 control stays at 0.029). Diffusive mean and variance converge at first order. First draft of the diffusive reference used the wrong quadrature; fixed. Known ingredients (Attal–Pautrat, Brun 2002); not a theorem. |
+| 2026-12-03 | Item 1: Diósi retarded-observable test of "R2 fails with memory" | Claude, pass 12 | corrected | Diósi's erratum (arXiv:0710.5489, merged version) concedes pure-state trajectories do not exist; Wiseman–Gambetta (arXiv:0806.3101) stands. Not a counterexample. But the claim is sharpened: a record is readable without disturbance after the memory time T, so R2 needs a delay, R2(T). Check: delayed read gives R2 violation ~1e-14 and Bell mismatch at integration error for ε = 0, 0.2, 0.8, with no copy step; write-time read fails (control). Continuum definitions proposed in the note; mixed-state claim cited, not checked. Sources read as fetched summaries. |
+
 ## How to add rows
 
 One row per check. Date it, name the file and the claim, name the checker,

@@ -7,3 +7,5 @@ mkdir -p results
 python3 copy_and_freeze_check.py    > results/copy_and_freeze_check.txt
 python3 copy_and_freeze_controls.py > results/copy_and_freeze_controls.txt
 python3 page_wootters_clocks_check.py > results/page_wootters_clocks_check.txt
+python3 markov_bridge_check.py       > results/markov_bridge_check.txt
+python3 markov_limit_check.py        > results/markov_limit_check.txt
