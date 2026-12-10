@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
+
 [Can the original quantum state survive several readable copies of the result?](copied-record-recovery-test.md) applies a recovery bound to six-photon record data and calculates how the identity of an inaccessible number bit changes reversible detector recovery while preserving the public click.
 
 [Does a bright signal or a threshold click make an outcome final?](optical-gain-and-threshold-choice.md) uses optical reversal data and compares two physical detector operations with identical threshold probabilities. It calculates how much original entanglement can be recovered after a real threshold record in the ideal model.
