@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does the amplifier choose a path before it switches?](bifurcation-switch-selection.md) tests fixed mean-field response with two switching pulses and bounds prior path declarations with a phase scan.
+
 [Can a reference turn thermal gravity noise into a path record?](thermal-reference-record.md) constructs exact path counts from a partly purified bath and contrasts them with phase erasure of the same coupling.
 
 [Can nearby warm matter make gravity choose an outcome?](thermal-mass-noise.md) derives sustained gravitational phase noise from damped matter, with a heat-based bound on readable path information.
