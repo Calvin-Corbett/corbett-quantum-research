@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a gravitational clock record trigger an outcome?](gravitational-clock-echo.md) applies Calvin’s internal-clock and noise-reversal ideas to a matched-energy echo. It bounds a trigger tied to clock distinguishability and an exact phase-noise ambiguity for the tested controls.
+
 [A record-erasure test for a candidate gravitational outcome law](gravity-record-erasure-test.md) specifies matched ordinary records with different late recovery predictions. It gives a gravitational probe benchmark and identifies the independent leakage control needed to interpret the experiment.
 
 [How much of an outcome can a gravity signal record?](gravity-field-record-resolution.md) calculates the best time to decide from a classical long-wavelength gravity record, and tests whether a finite-confidence latch reproduces the Born probabilities.
