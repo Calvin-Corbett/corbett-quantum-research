@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does a superconducting phase slip make the detector outcome actual?](phase-slip-selection-and-heating.md) connects quantized photon-detector voltage pulses to a winding-localization test. Published circuit parameters constrain symmetric excitation and define a timed winding echo.
+
 [Do many readable copies make the choice, and can a phase scan time it?](many-records-selection-and-phase-timing.md) bounds a sharp selection using raw trapped-ion shots, independently checks a 60-transmon echo, and gives a counterexample and full-phase control for interpreting the timing scan.
 
 [Can a detector avalanche make the outcome irreversible at a finite time?](finite-region-detector-echo.md) derives a finite-time Bell-recovery bound when detector amplification is local. A correction restricted to the region reached by the seed can test whether an avalanche threshold sharply selected a branch.
