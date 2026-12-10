@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a gravity probe supply a conclusive first trigger?](gravity-probe-first-conclusive-trigger.md) tests a physical dark-port source trigger. It derives the first-click law, the rate limit for rapidly reset coherent probes, and how proposed physical probe marks can create timed clicks that fail to select the source.
+
 [Calibrating ordinary leakage in a protected-reference gravity test](gravity-erasure-leakage-controls.md) gives a sharp compatibility test for the erasure experiment with correlated ordinary leakage. It also specifies which protected-reference terms distinguish a probe mark from a sharp source-path event.
 
 [Can spontaneous emission choose which detector clicks?](spontaneous-emission-source-selection.md) tests spontaneous emission as the microscopic trigger. Collective dark-state decay bounds independent source-selecting events, and a separate pre-emission localization model predicts dark-state leakage.
