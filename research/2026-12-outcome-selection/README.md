@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How much does a reciprocal classical force reveal about an outcome?](reciprocal-classical-force-readout.md) gives the exact correlated-noise boundary and feedback implementation, and bounds force readout even with an ideal noise reference.
+
 [How well can a nearby gravity probe read a source outcome?](near-field-force-noise-limit.md) bounds nearby force readout for a matched Newtonian and Diósi–Penrose kernel, including correlated probe arrays and a source-only visibility calibration.
 
 [How much gravitational radiation records a closed mass cycle?](closed-quadrupole-radiation-budget.md) computes the outgoing gravitational readout of the balanced spring, proves the minimum radiation for a fixed nearby impulse, and gives a finite-energy control pulse.
