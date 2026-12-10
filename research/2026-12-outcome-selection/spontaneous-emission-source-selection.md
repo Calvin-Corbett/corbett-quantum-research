@@ -76,6 +76,8 @@ Dephasing can already cause such leakage in ordinary electrodynamics. On the sin
 
 ## 5. Verification and consequence for the detector law
 
+[Existing single-photon entanglement data](emission-selection-empirical-bound.md) independently constrain an irreversible emitter choice before the optical paths meet.
+
 A numerical positive-effect optimization reproduced the zero-error deadline bound in 36 seeded bright/dark models, within $2.7\times10^{-12}$. A separate full three-level master-equation integration and bright-output count integration matched the proposed localization model within $4.7\times10^{-13}$. The finite-error inequality was checked on 100 generated positive-effect decompositions.
 
 This checks a possible microscopic input to the trigger race. An emitted quantum can carry a local outcome when the interaction couples the alternatives to independent physical record channels. A shared emitter field limits even the rate at which source-selecting emissions can physically occur without changing the radiative data. The remaining step is to identify a physical law that produces one actual local mark.
