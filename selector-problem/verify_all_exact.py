@@ -60,6 +60,10 @@ EXACT = [
      "Item 9: C4/E4 exact validation",
      "PROVED (symbolic) + EXACT (rational)",
      "closed form proved symbolically vs direct Kraus path; branch enumerator == closed form on exact grids incl. q=0,1; S3 blind-spot sabotage exhibited"),
+    ("item9_m2_exact.py",
+     "Item 9: M2/M1 exact validation",
+     "EXACT (Q(sqrt2))",
+     "closed form proved vs direct Kraus path on all 128 cells; enumerator == closed form; float copy agrees to 3e-17; Choi exact (diagonal, {0,1/8}); S3 blind spot exhibited"),
     ("mediator_axioms_exact.py",
      "Mediator G with selection events (mediator-axioms.md)",
      "PROVED (symbolic) + WITNESS (controls fire)",
@@ -78,15 +82,64 @@ EXACT = [
      "PROVED (computer-assisted)",
      "separable for ALL t and ALL gamma in [9/10,1] (recorded runs: [0.3797,0.381], [0.381,0.4], [2/5,1]); "
      "controls: range containing gamma_c fails, series truncated at K=45 fails"),
+
+    ("w6_circle_exact.py",
+     "W6 circle eps^2+g^2=1 (mediator-axioms.md sec. 4b)",
+     "PROVED (symbolic)",
+     "det = (1024/3)(1-eps^2) t^6 + O(t^7) > 0 for small t on the circle "
+     "(Leibniz-formula re-derivation; c4 reproduces W6, c0-c3 vanish); "
+     "negativity scan to t=1 is numeric evidence, not in the runner"),
+    ("w6_circle_allt_exact.py",
+     "W6 circle eps^2+g^2=1, all t (mediator-axioms.md sec. 4b)",
+     "PROVED (symbolic)",
+     "closed form 256 det = (1-e^{-8t})^4 - 16e^{-16t}[sinh^2(4eps t) "
+     "+ sin^2(4g t)]^2, proved == grouped exponential sum; t^6 coeff "
+     "reproduces W8d; positivity inequality + det > 0 checked numerically"),
+    ("item9_v1_v2_exact.py",
+     "Item 9: V1/V2/V2b/V3 exact validation",
+     "EXACT (sympy)",
+     "per-fiber jump averages == channels (spectral identity, exact); "
+     "Bob marginal 1/2+3sqrt2/16 flat across Z/X/skip; two-step average "
+     "== mixture channel; Choi gap 3/64 exactly, control 0"),
+    ("item9_o2_exact.py",
+     "Item 9: O2 exact validation",
+     "PROVED (theorem) + EXACT (sympy)",
+     "monotonicity floor f_k >= c is Nielsen & Chuang Thm 9.6 (Uhlmann), "
+     "tight exactly; O1/O3/O4 asserted exactly; independent 20000-draw "
+     "re-run over extended cells and all subsystems, no violations; "
+     "E2/E3 controls fire"),
+    ("r1r2_continuum_exact.py",
+     "Item 1: R1/R2 in continuous time (r1r2-continuum.md)",
+     "PROVED (symbolic)",
+     "pointer reader leaves joint record law unchanged (closed form "
+     "1/4[1+(r1+r2) m u + r1 r2 u^2]); sigma_x intervention changes "
+     "P(r2=+) by (1/2) m sin 2th; Z-basis reader learns nothing; "
+     "binned-record moments + continuum limit give the granularity "
+     "threshold Dt >~ 1/(4 g^2 m^2)"),
+    ("cascade_continuum_exact.py",
+     "Item 1: reconstruction cascade in continuous time (cascade-continuum.md)",
+     "PROVED (symbolic)",
+     "cascade closed form (Kraus product, n=1,2,3); Bayes update + "
+     "log-odds random walk; diffusive limit to the Zakai moments; "
+     "conditional mean obeys the Belavkin filter dm = 2g(1-m^2) dW "
+     "(Jacobs & Steck Eq. 32, k = g^2/2); sum over records = average "
+     "evolution; sigma_x intervention makes the cascade spurious"),
+    ("claim1_tw_b_exact.py",
+     "Item 1/2: (b) fiber-constancy criterion (continuum-gaps-a-b.md)",
+     "PROVED (symbolic)",
+     "current formula j = -E^2 sin(t) q'(x) for generic q; symmetric psi "
+     "D(t)==0 and rdot = 2-2sqrt(2) at t=pi/4; pass-7 psi recomputed exactly "
+     "(1-sqrt(2) vs 1+sqrt(2), D=2sqrt(2)); t=0 control; x^3 fibers singleton; "
+     "eps-perturbation sabotage D(1,pi/4)=(12+2sqrt(2))/17"),
 ]
 
 STILL_FLOAT = [
     ("pr_event_witness.py", "PR-event witness (V1 MC, V3 CHSH MC)"),
-    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo)"),
-    ("correlated_control.py", "A6 correlated control (V1, V2, V2b MC)"),
+    ("core_note_checks.py", "M1 CPTP / M2 comb (M2 is Monte Carlo; enumerator now exact-validated by item9_m2_exact.py)"),
+    ("correlated_control.py", "A6 correlated control (V1/V2/V2b/V3 now exact-validated by item9_v1_v2_exact.py; MC lines remain regression)"),
     ("adaptive_reduction.py", "AD-1 (C1-C3 exact tree, C4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
     ("randomized_adaptive.py", "AD-1' (E1-E3 exact tree, E4 MC; enumerator now exact-validated by item9_c4_e4_exact.py)"),
-    ("objectivity_tier.py", "OB-1 / OBJ (O2 samples 20000 isometries)"),
+    ("objectivity_tier.py", "OB-1 / OBJ (O2 now exact-validated by item9_o2_exact.py; MC lines remain regression)"),
     ("objectivity_redteam.py", "OBJ red team"),
     ("gauge_empirical_split.py", "GP gauge/empirical split"),
     ("access_boundary.py", "GP-3 access relativity"),
@@ -124,11 +177,13 @@ def main():
     for path, desc in STILL_FLOAT:
         print("  %-30s %s" % (path, desc))
     print()
-    print("Monte Carlo checks (M2, V1, V2, O2) are validations of an")
+    print("Monte Carlo checks are validations of an")
     print("enumerator against sampling, not claims of exactness, and are")
-    print("correctly recorded as regression evidence. C4 and E4 have been")
-    print("promoted: the enumerator they validated is now validated exactly")
-    print("(item9_c4_e4_exact.py); their MC lines remain regression evidence.")
+    print("correctly recorded as regression evidence. C4, E4, M2, M1, V1,")
+    print("V2, V2b, V3 and O2 have been promoted: the enumerators, averages")
+    print("and floor they validated are now validated exactly")
+    print("(item9_c4_e4_exact.py, item9_m2_exact.py, item9_v1_v2_exact.py,")
+    print("item9_o2_exact.py); their MC lines remain regression evidence.")
     return 0 if allok else 1
 
 

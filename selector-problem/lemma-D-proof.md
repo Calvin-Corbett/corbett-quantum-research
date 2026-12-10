@@ -149,3 +149,25 @@ correction", *J. Phys. A* 42, 245303 (2009),
 DOI 10.1088/1751-8113/42/24/245303, is the multiplicative-domain-in-QEC
 reference, adjacent. Status: the *statement* still has no direct
 citation; the *proof* is now grounded in a published theorem.
+
+**Citation sweep #6 (3 December 2026, Jett, pass 15) — the novelty audit's
+KSW / Koashi–Imoto parenthetical checked, and it does not hold as stated.**
+Kretschmann–Schlingemann–Werner, "The information-disturbance tradeoff
+and the continuity of Stinespring's representation", *IEEE Trans. Inf.
+Theory* 54, 1708–1717 (2008), DOI 10.1109/tit.2008.917696,
+arXiv:quant-ph/0605009, exists as cited: its theorem is a continuity bound
+(channels close in cb-norm ⟹ dilating unitaries close), from which an
+information–disturbance tradeoff for channels is derived as a continuity
+estimate. Abstract and introduction checked; no exact factorization of the
+Lemma D form is stated — a continuity bound is not a zero-disturbance
+factorization. Koashi–Imoto, "Operations that do not disturb partially
+known quantum states", *Phys. Rev. A* 66, 022318 (2002),
+DOI 10.1103/PhysRevA.66.022318, arXiv:quant-ph/0101144, exists as cited;
+it classifies operations preserving a known family of states (abstract
+checked), which is about states, not channels fixing a tensor factor —
+pass 5's verdict stands. So the audit's row-8 parenthetical (Lemma D as
+"the exact, zero-disturbance case" of these two papers) is a loose analogy,
+not a stated result; the "FOLKLORE; corollary" verdict still rests only on
+the Choi-1974 anchor above. The general-channel statement still has no
+direct citation after six sweeps.
+
