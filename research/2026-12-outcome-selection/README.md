@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a force probe tell when a mass outcome becomes definite?](gravitational-force-clock.md) derives two-window timing, a four-probe partial-record test, and a protected-reference consistency bound for gravitational sourcing by a classical record.
+
 [Does the gravity pulse from a chosen outcome have negative averaged energy?](collapse-shell-averaged-null.md) tests Fedida and Kent's collapse shell on a complete ray missing both source masses, derives an outcome-conditioned optical expansion signal, and checks finite-width smoothing.
 
 [Can a detector undo a field record after it escapes?](causal-pointer-echo.md) gives the optimal bounded causal reversal of a finite-memory write, proves the equivalence of hidden counts and field loss for detector-only experiments, and derives a capture requirement for a recovery test.
