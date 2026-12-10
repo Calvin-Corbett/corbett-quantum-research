@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does a spacetime pointer field excite ordinary matter?](pointer-matter-excitation.md) ties the pointer write rate to spontaneous matter excitation in a matched probe and derives the sharp noise cost of suppressing that excitation with a finite causal kernel.
+
 [Can an extra pointer field make an exact causal record?](spacetime-pointer-positive-energy.md) constructs a one-quantum auxiliary count and calculates the loss of exact labels if its spacetime modes are projected onto the forward energy-momentum cone.
 
 [Can a vacuum-dark absorption trigger stay inside the light cone?](positive-frequency-trigger-causality.md) finds a general spacelike response for passive absorption, derives the largest response at a fixed source energy, and calculates its tidal gravity angular dependence.
