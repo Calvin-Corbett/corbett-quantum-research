@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a field or detector record decide the outcome before the settings are chosen?](bell-preselection-record-test.md) uses the archived superconducting Bell trial to bound how often a proposed selector can use local response rules. It also gives a quantitative test of a readable record claimed to predict a finished outcome before both settings.
+
 [Can independent detector clocks decide a single outcome across space?](spacelike-click-race-test.md) checks an independent race against published spacelike antibunching and gives an ordering-independent remote-gate test. It derives the unique conditional clock dependence given exclusive clicks and no-signaling marginals.
 
 [What does a detector need to make exact records under energy conservation?](finite-phase-reference-outcomes.md) gives the optimum exact-label probability for several qubits using one finite phase reference, including a mean-energy bound and a separate requirement for preserving the reported states.
