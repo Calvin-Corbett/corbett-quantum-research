@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a mass-dependent flash choose which detector fires?](nanoparticle-compact-flash-bound.md) derives a compact-support overlap bound, fits the published sodium-cluster scans, and tests exact and near-certain selection during electronic amplification. It separates the carrier seed from an outcome-dependent displacement of matter.
+
 [Can photon emission have already selected its source?](emission-selection-empirical-bound.md) uses published single-photon entanglement data to constrain an early emitter-selecting projection. It gives matched optical count predictions and conditional bounds on the fraction and rate of irreversible selection.
 
 [Does the outcome become actual before the detector reports a click?](failed-avalanche-selection-test.md) constructs seed-selection and threshold-selection laws with identical amplifier and public click statistics. A protected-reference test on failed or unreported runs distinguishes their coherence predictions.
