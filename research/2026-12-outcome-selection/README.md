@@ -4,6 +4,8 @@
 
 [Did a recorded photon result irreversibly select the diamond nuclear spin?](recorded-diamond-measurement.md) reanalyzes a real-time photon-feedback experiment to constrain a sharp early choice of the nuclear spin.
 
+[Can a photon click happen before a sharp spin outcome?](positive-photon-click.md) uses positive-count spin tomography to constrain a sharp pre-recovery projection. It derives an analyzer sweep with fixed count rates and an independently calibrated timing control.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
