@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a finite-band detector write its own click time?](finite-band-click-timestamp.md) builds an autonomous outcome and time register from all-positive link currents and gives its timing resolution limit.
+
 [Can a detector click permanently with a finite energy bandwidth?](finite-band-first-click.md) constructs a one-way trigger with a bounded energy band and certifies a finite-chain approximation of the first-event law.
 
 [Do released photons already have one definite energy split?](empirical-emission-energy-selection.md) checks existing optical and trapped-ion experiments for a frequency label selected at emission.
