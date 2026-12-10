@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can one first event supply the same force law for every preparation?](force-calibration-first-event.md) derives a universal classical force noise bound and the causal pulse needed for a first-event force to reproduce its calibrated mean.
+
 [Does the force change in a single outcome event?](force-increment-selection.md) gives a paired-pulse bound for continuous force records and an exact null control for stationary quantum coupling.
 
 [Can a force probe tell when a mass outcome becomes definite?](gravitational-force-clock.md) derives two-window timing, a four-probe partial-record test, and a protected-reference consistency bound for gravitational sourcing by a classical record.
