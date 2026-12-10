@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Which force jumps can actually select the source outcome?](force-jump-selection-tomography.md) reconstructs the visible jump instrument and gives the exact range of sharp source selections consistent with it.
+
 [Can matched force pulses reveal a hidden outcome record?](matched-impulse-record-test.md) extracts a hidden measurement strength while matching the mean force impulse, and tests for finite jumps by scanning the gain.
 
 [Can a force delay reveal when an outcome was recorded?](retarded-force-record-ambiguity.md) derives the same complete system histories for two differently timed hidden records under a pure delay, and gives empty-line and finite-bandwidth tests.
