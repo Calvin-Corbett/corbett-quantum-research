@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can ordinary gravitational waves supply the proposed outcome noise?](gravity-wave-noise.md) derives a finite-energy bound and separates the radiative signal from Newtonian white noise by their angle and hold-time dependence.
+
 [Can two balanced masses isolate a gravitational contribution to interference loss?](balanced-mass-noise.md) derives a conserved quadrupole contrast, its calibrated Newtonian phase ratio, and an electric charge reversal control.
 
 [Can separation of a mass make a quantum outcome permanent?](ion-motion-selection.md) bounds permanent choice from published trapped-ion interference and tests position-dependent rates with equal-overlap motional states.
