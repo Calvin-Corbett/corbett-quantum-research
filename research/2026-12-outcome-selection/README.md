@@ -248,6 +248,8 @@
 
 [How much detector record can one absorbed heat quantum create?](absorption-record-capacity.md) calculates the exact record capacity of a thermally prepared absorber. The heated memory can carry a definite label while an equal-heating control preserves the logical coherence.
 
+[Do the same detector events survive the continuum limit?](counted-detector-continuum.md) proves joint time-continuum convergence of the conditional wave, minimal Bell configuration, and full count record for a fixed graph with diagonal probes. The proof controls nodes and covers first-click times and labels.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).

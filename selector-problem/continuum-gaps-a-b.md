@@ -296,6 +296,10 @@ a separate beable-side argument. Check E in the continuum run
 verified the scaling mechanism (diffusive drift, Wiener variance,
 Poisson rate), not the theorem; that stands.
 
+### Restricted counted-detector result, 10 December 2026
+
+For a fixed finite configuration graph, diagonal count probes give a proved [joint continuum limit of the conditional wave, Bell configuration and detector record](../research/2026-12-outcome-selection/counted-detector-continuum.md). The proof controls near-node intensity by Born weighting and includes first-click times and labels. The derivation addresses the time-step limit for this counted model. General conditional guidance in an interacting field, simultaneous spatial cutoff removal, and the choice of the underlying configuration law remain open.
+
 ## (b) — the fiber-constancy criterion
 
 Pass 7's obstruction was an example: for the record r = x² on one
