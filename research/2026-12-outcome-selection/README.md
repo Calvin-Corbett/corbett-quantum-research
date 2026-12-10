@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Do measured excitation swaps already rule out a first-exchange outcome?](exchange-selection-empirical-bound.md) uses native exchange process tomography to bound irreversible input-path selection and test compulsory labeling of every completed swap.
+
 [Can the first thermal exchange identify the input path?](thermal-first-exchange.md) constructs a signed first-exchange instrument, bounds lost-record recovery and derives a coherent reversal test for intrinsic selection.
 
 [Can a conserved mass redistribution make the outcome pulse?](quadrupole-outcome-pulse.md) constructs a conserved quadrupole source, bounds its achievable response and derives a three-radius measurement of the source waveform.
