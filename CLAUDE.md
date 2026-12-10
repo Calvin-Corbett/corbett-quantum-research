@@ -36,4 +36,6 @@ first would have pointed the work at what that paper leaves open.
 
 ## Git
 
-- Work on a new branch, never on `master`. Open a pull request; Calvin reviews and merges.
+- Work on a new branch, never directly on `master`, and open a pull request.
+- **Decided by Calvin, 9 December 2026:** the AI merges pull requests itself. Calvin no longer
+  reviews and merges each one. This replaces the old "Calvin reviews and merges" rule.
