@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can amplified photon pairs make a detector outcome definite?](amplifier-pair-record.md) derives the full idler history law, the loss cost of an exact joint record and a published pair-amplifier reversal bound.
+
 [Does an amplified detector bit choose a finer quantum outcome?](coarse-record-selection.md) uses repeated mid-circuit checks to bound extra logical selection and derives a weighted witness and a phase-correction control.
 
 [Do measured excitation swaps already rule out a first-exchange outcome?](exchange-selection-empirical-bound.md) uses native exchange process tomography to bound irreversible input-path selection and test compulsory labeling of every completed swap.
