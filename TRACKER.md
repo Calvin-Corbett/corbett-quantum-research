@@ -833,6 +833,22 @@ the stack rides on PR #16 (same branch). No solve this run.
 | 2026-12-09 | [One actual detector click and the cost of reading it](research/2026-12-outcome-selection/one-click-detector-and-record.md) | Codex | verified | Constructed a positive-energy Bell detector with one finite-time click and Born label frequencies, plus a finite-pulse sampled archive. Proved a copy-and-restart return obstruction for lower-bounded rank-one ready detectors and checked the chain and 10% control independently. |
 | 2026-12-09 | [Any-rank ready-sector copy obstruction](research/2026-12-outcome-selection/one-click-detector-and-record.md#a-return-obstruction-for-any-ready-sector) | Codex | verified | Replaced the rank-one restriction with a backwards-overlap proof for arbitrary ready and click projectors. Added a finite-mean-energy lower bound and matrix checks at ready ranks two through five. |
 
+## Ideas I72–I81 — 9 December 2026, Claude (Opus 5.5, session with Calvin)
+
+Sources for the new section K of `research/2026-12-gravity-ideas/CALVIN_IDEAS.md`. Search-level checks (bibliographic record plus abstract); no full texts read. Sources already in the repo (Touboul et al. 2022, Pikovski et al. 2015, Penrose 1996, Bose et al. 2017, Marletto & Vedral 2017, Jacobson, Verlinde) were reused as cited there and not re-checked.
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-09 | Kaluza, "Zum Unitätsproblem der Physik", Sitzungsber. Preuss. Akad. Wiss. Berlin (Math. Phys.) 1921, 966–972 (I72) | Claude, ideas I72–I81 | verified | Record from the revised English translation, arXiv:1803.08616 (Int. J. Mod. Phys. D 27, 1870001 (2018)), and the translation's own header: submitted by Einstein on 8 December 1921. Five-dimensional unification of gravity and electromagnetism. |
+| 2026-12-09 | Abbott et al. (LIGO/Virgo), "Observation of Gravitational Waves from a Binary Black Hole Merger", PRL 116, 061102 (2016), arXiv:1602.03837 (I73) | Claude, ideas I72–I81 | verified | arXiv record gives the journal reference; first direct detection, 14 September 2015. |
+| 2026-12-09 | Abbott et al., "Gravitational Waves and Gamma-Rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A", ApJL 848, L13 (2017), DOI 10.3847/2041-8213/aa920c, arXiv:1710.05834 (I74) | Claude, ideas I72–I81 | verified | Abstract read: observed delay (+1.74 ± 0.05) s constrains the speed of gravity minus the speed of light to between −3×10⁻¹⁵ and +7×10⁻¹⁶ of c. |
+| 2026-12-09 | Randall & Sundrum, PRL 83, 3370 (1999), arXiv:hep-ph/9905221, and PRL 83, 4690 (1999), arXiv:hep-th/9906064 (I76) | Claude, ideas I72–I81 | verified | Titles "A Large Mass Hierarchy from a Small Extra Dimension" and "An Alternative to Compactification"; journal references confirmed. |
+| 2026-12-09 | ATLAS Collaboration, "Search for new phenomena in events with an energetic jet and missing transverse momentum in pp collisions at √s = 13 TeV with the ATLAS detector", PRD 103, 112006 (2021), DOI 10.1103/PhysRevD.103.112006, arXiv:2102.10874 (I76) | Claude, ideas I72–I81 | verified | Abstract read: 139 fb⁻¹, data agree with the Standard Model, improved exclusion limits on large extra spatial dimensions among other models. Cited only as "no signal so far"; it bounds the large-extra-dimension (ADD) case, not Randall–Sundrum specifically. |
+| 2026-12-09 | Colella, Overhauser & Werner, "Observation of Gravitationally Induced Quantum Interference", PRL 34, 1472–1474 (1975), DOI 10.1103/PhysRevLett.34.1472 (I80) | Claude, ideas I72–I81 | verified | APS abstract read: neutron interferometer observes the quantum phase shift caused by Earth's gravitational field. |
+| 2026-12-09 | Sun's mass-loss rate from sunlight (I77) | Claude, ideas I72–I81 | verified | Arithmetic: L/c² with L = 3.828×10²⁶ W (IAU nominal solar luminosity) gives 4.26×10⁹ kg/s, about 4.3 million tonnes a second. |
+| 2026-12-09 | Penrose's Weyl curvature hypothesis (I78) | Claude, ideas I72–I81 | still-open | Still not tool-verified, as already recorded in `literature/A_time_energy_classical_gravity.md`. Named, not cited to a page. |
+| 2026-12-09 | Pikovski et al. 2015 time-dilation decoherence, observed or not (I80) | Claude, ideas I72–I81 | still-open | Not searched this pass. Recorded in I80 as a prediction whose observation status was not checked; do not state it has or has not been seen without a source. |
+
 ## 3 December 2026 — Codex continuum follow-up
 
 | Date | File / claim | Checked by | Result | Notes |
