@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can quantum field fluctuations supply the missing detector correlations?](coherent-field-detector-correlations.md) derives a two-pulse transfer of Bell correlations, an intermediate-projection test, and a quantitative limit on the same mechanism using weak gravitational radiation.
+
 [Can the detector commit before a late setting choice?](bell-deadline-and-click-law.md) applies fixed local deadlines to six archived NIST Bell runs. It constructs an order-independent continuous trigger law and derives a late-setting Bell test after reversal of an early detector coupling.
 
 [What must a prepared memory supply for an energy-conserving click?](energy-shell-detector-records.md) gives the optimum probabilities for reliable and exact record flags inside stationary energy sectors. It constructs a first-label process and an echo control with matched energy and source dephasing.
