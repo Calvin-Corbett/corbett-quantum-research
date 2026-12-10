@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How much does a physical reader delay the first detector click?](passive-click-reader.md) separates the internal event from a passive public report and gives the early timing and optimal gain schedule.
+
 [Can a finite-band detector write its own click time?](finite-band-click-timestamp.md) builds an autonomous outcome and time register from all-positive link currents and gives its timing resolution limit.
 
 [Can a detector click permanently with a finite energy bandwidth?](finite-band-first-click.md) constructs a one-way trigger with a bounded energy band and certifies a finite-chain approximation of the first-event law.
