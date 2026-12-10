@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can separation of a mass make a quantum outcome permanent?](ion-motion-selection.md) bounds permanent choice from published trapped-ion interference and tests position-dependent rates with equal-overlap motional states.
+
 [Can gravity read a photon's linear polarization?](gravity-polarization-readout.md) proves a free-field gravity readout limit and calculates how matter can convert the same-energy tag into a gravity signal.
 
 [Can a definite heat pulse leave the quantum outcome open?](heat-marker-eraser.md) constructs identical heat histories with different path records and a test that preserves the heat bit while erasing its tag.
