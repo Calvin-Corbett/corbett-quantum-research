@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can nearby warm matter make gravity choose an outcome?](thermal-mass-noise.md) derives sustained gravitational phase noise from damped matter, with a heat-based bound on readable path information.
+
 [Can ordinary gravitational waves supply the proposed outcome noise?](gravity-wave-noise.md) derives a finite-energy bound and separates the radiative signal from Newtonian white noise by their angle and hold-time dependence.
 
 [Can two balanced masses isolate a gravitational contribution to interference loss?](balanced-mass-noise.md) derives a conserved quadrupole contrast, its calibrated Newtonian phase ratio, and an electric charge reversal control.
