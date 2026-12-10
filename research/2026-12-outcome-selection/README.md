@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a conserved mass redistribution make the outcome pulse?](quadrupole-outcome-pulse.md) constructs a conserved quadrupole source, bounds its achievable response and derives a three-radius measurement of the source waveform.
+
 [Can one first event supply the same force law for every preparation?](force-calibration-first-event.md) derives a universal classical force noise bound and the causal pulse needed for a first-event force to reproduce its calibrated mean.
 
 [Does the force change in a single outcome event?](force-increment-selection.md) gives a paired-pulse bound for continuous force records and an exact null control for stationary quantum coupling.
