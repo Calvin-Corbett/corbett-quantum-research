@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does the gravity pulse from a chosen outcome have negative averaged energy?](collapse-shell-averaged-null.md) tests Fedida and Kent's collapse shell on a complete ray missing both source masses, derives an outcome-conditioned optical expansion signal, and checks finite-width smoothing.
+
 [Can a detector undo a field record after it escapes?](causal-pointer-echo.md) gives the optimal bounded causal reversal of a finite-memory write, proves the equivalence of hidden counts and field loss for detector-only experiments, and derives a capture requirement for a recovery test.
 
 [Can detector amplification make a pointer-field choice fast?](collective-pointer-amplification.md) compares two arrays with matched local records but different field amplification, derives a causal time bound, and calculates the exact edge-count rate.
