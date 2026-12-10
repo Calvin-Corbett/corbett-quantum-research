@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can two balanced masses isolate a gravitational contribution to interference loss?](balanced-mass-noise.md) derives a conserved quadrupole contrast, its calibrated Newtonian phase ratio, and an electric charge reversal control.
+
 [Can separation of a mass make a quantum outcome permanent?](ion-motion-selection.md) bounds permanent choice from published trapped-ion interference and tests position-dependent rates with equal-overlap motional states.
 
 [Can gravity read a photon's linear polarization?](gravity-polarization-readout.md) proves a free-field gravity readout limit and calculates how matter can convert the same-energy tag into a gravity signal.
