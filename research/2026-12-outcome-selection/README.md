@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector avalanche make the outcome irreversible at a finite time?](finite-region-detector-echo.md) derives a finite-time Bell-recovery bound when detector amplification is local. A correction restricted to the region reached by the seed can test whether an avalanche threshold sharply selected a branch.
+
 [Can a field or detector record decide the outcome before the settings are chosen?](bell-preselection-record-test.md) uses the archived superconducting Bell trial to bound how often a proposed selector can use local response rules. It also gives a quantitative test of a readable record claimed to predict a finished outcome before both settings.
 
 [Can independent detector clocks decide a single outcome across space?](spacelike-click-race-test.md) checks an independent race against published spacelike antibunching and gives an ordering-independent remote-gate test. It derives the unique conditional clock dependence given exclusive clicks and no-signaling marginals.
