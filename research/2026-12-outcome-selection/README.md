@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[A record-erasure test for a candidate gravitational outcome law](gravity-record-erasure-test.md) specifies matched ordinary records with different late recovery predictions. It gives a gravitational probe benchmark and identifies the independent leakage control needed to interpret the experiment.
+
 [How much of an outcome can a gravity signal record?](gravity-field-record-resolution.md) calculates the best time to decide from a classical long-wavelength gravity record, and tests whether a finite-confidence latch reproduces the Born probabilities.
 
 [Can gravitational noise produce one permanent outcome?](gravity-noise-and-one-outcome.md) connects the original gravity-noise work to the trigger model. A geometric rate bound separates gravitational dephasing, an independent sharp click, and delayed evidence in an available record.
