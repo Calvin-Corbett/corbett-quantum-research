@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Which lost amplifier output prevents an exact detector label?](amplifier-loss-receiver.md) builds a noise-canceling receiver, solves the optimal joint exact readout with intact idlers and proves a support obstruction when both outputs are lossy.
+
 [Can amplified photon pairs make a detector outcome definite?](amplifier-pair-record.md) derives the full idler history law, the loss cost of an exact joint record and a published pair-amplifier reversal bound.
 
 [Does an amplified detector bit choose a finer quantum outcome?](coarse-record-selection.md) uses repeated mid-circuit checks to bound extra logical selection and derives a weighted witness and a phase-correction control.
