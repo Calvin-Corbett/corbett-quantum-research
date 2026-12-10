@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Do many readable copies make the choice, and can a phase scan time it?](many-records-selection-and-phase-timing.md) bounds a sharp selection using raw trapped-ion shots, independently checks a 60-transmon echo, and gives a counterexample and full-phase control for interpreting the timing scan.
+
 [Can a detector avalanche make the outcome irreversible at a finite time?](finite-region-detector-echo.md) derives a finite-time Bell-recovery bound when detector amplification is local. A correction restricted to the region reached by the seed can test whether an avalanche threshold sharply selected a branch.
 
 [Can a field or detector record decide the outcome before the settings are chosen?](bell-preselection-record-test.md) uses the archived superconducting Bell trial to bound how often a proposed selector can use local response rules. It also gives a quantitative test of a readable record claimed to predict a finished outcome before both settings.
