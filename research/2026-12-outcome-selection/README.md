@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can detector times alone carry Bell correlations?](bell-timing-channel.md) derives a sharp clock-rate threshold and tests for irreversible selection after a recorded timestamp.
+
 [How often would a local detector have to wait for the distant setting?](bell-setting-dependent-deadline.md) bounds setting-dependent late outcomes and revisions from the archived superconducting Bell data.
 
 [Can the first phase-sensitive click select an outcome?](phase-click-stopping.md) derives dark-count evidence and timing bounds and tests coherence conditioned on actual reports.
