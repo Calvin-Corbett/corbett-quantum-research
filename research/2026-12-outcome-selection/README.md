@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can energy exchange during silence preserve a quantum outcome?](silent-energy-exchange-recovery.md) uses the rest-energy record to bound recoverable entanglement and prove an inverse-square resource cost even for energy-changing silent trials.
+
 [How much fresh energy does a clean continuous click require?](sharp-reference-energy-flux.md) gives the sharp high-supply dephasing scale, the threshold coherent-reference flux, and an exact finite-ladder convex program.
 
 [Can a finite energy reference support a continuous first click?](continuous-click-reference-budget.md) constructs a conserving weak-click continuum, gives the exact silent-interference tradeoff, and bounds the persistent cost at finite reference supply.

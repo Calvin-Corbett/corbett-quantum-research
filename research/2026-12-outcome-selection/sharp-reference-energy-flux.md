@@ -58,6 +58,8 @@ This is exactly the leading failure overlap loss with the optimal energy-preserv
 
 The minimum feasible flux is \(3\gamma/2\), because \(\sum n r_n\ge\sum n w_n=\sum (n+1/2)t_n\ge3\gamma/2\). At equality all rest weight lies at energy one, \(w_1=w_2=\gamma/2\) and \(r_1=r_2=\gamma/2\), with other entries zero. Equation (6) gives \(\kappa=\gamma/4\). This is the exact lower-flux endpoint for any width supporting three levels.
 
+[The energy-exchange extension](silent-energy-exchange-recovery.md) removes the requirement of population preservation for the inverse-square scaling and uses recoverable source–reference entanglement as the witness. Its general bound has a separate coefficient.
+
 ## 3. A construction matches the upper-supply constant
 
 Use even \(L\) at least two, retain equal rest rates on odd sites \(1,3,\ldots,L-1\), and obtain a flat success profile \(w_n=\gamma/L\) for \(n=1,\ldots,L\). Choose \(r_n=\gamma/L\) on \(1,\ldots,L-1\) and spend the remaining flux on
