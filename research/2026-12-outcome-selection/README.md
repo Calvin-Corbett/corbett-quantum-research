@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can independent detector clocks decide a single outcome across space?](spacelike-click-race-test.md) checks an independent race against published spacelike antibunching and gives an ordering-independent remote-gate test. It derives the unique conditional clock dependence given exclusive clicks and no-signaling marginals.
+
 [What does a detector need to make exact records under energy conservation?](finite-phase-reference-outcomes.md) gives the optimum exact-label probability for several qubits using one finite phase reference, including a mean-energy bound and a separate requirement for preserving the reported states.
 
 [Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
