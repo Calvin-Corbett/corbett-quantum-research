@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can gravitational noise produce one permanent outcome?](gravity-noise-and-one-outcome.md) connects the original gravity-noise work to the trigger model. A geometric rate bound separates gravitational dephasing, an independent sharp click, and delayed evidence in an available record.
+
 [An event law from competing local triggers](independent-trigger-law.md) tests a physical first-trigger proposal. Independence together with equal waiting under equivalent splits fixes the channel hazards. A timed-label counterexample and a reversible detector test show which physical assumptions remain.
 
 [Does the quantum current decide which outcome happens?](what-fixes-the-first-outcome.md) tests the winning label directly. The same Hamiltonian and one-time occupations admit different first winners unless one imposes extra event conditions. A returning detector can have a bare first-label law no fixed ordinary readout can reproduce.
