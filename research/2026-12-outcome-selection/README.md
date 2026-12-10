@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector record an outcome while the basis stays quantum?](controlled-basis-record.md) derives a controlled click with a retained label and a timing-calibrated test for premature basis selection.
+
 [What must a detector keep quantum until a late basis choice?](late-basis-release.md) proves a classical-record bound and constructs a causal one-photon release that preserves the unknown qubit.
 
 [Which exact continuum records require more than a bounded memory?](exact-causal-record.md) proves an adapted continuum record law and derives a rank-growth limit on physical receivers that keep all unresolved information in memory.
