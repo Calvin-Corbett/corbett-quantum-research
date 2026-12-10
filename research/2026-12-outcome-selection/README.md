@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does a bright signal or a threshold click make an outcome final?](optical-gain-and-threshold-choice.md) uses optical reversal data and compares two physical detector operations with identical threshold probabilities. It calculates how much original entanglement can be recovered after a real threshold record in the ideal model.
+
 [Has an outcome already been chosen when the detector goes quiet?](shelving-silence-selection-test.md) uses drive-off superconducting shelving data to bound a sharp choice during a silent interval. It gives a protected-reference echo and a matched-acceptance timing test.
 
 [Can a mass-dependent flash choose which detector fires?](nanoparticle-compact-flash-bound.md) derives a compact-support overlap bound, fits the published sodium-cluster scans, and tests exact and near-certain selection during electronic amplification. It separates the carrier seed from an outcome-dependent displacement of matter.
