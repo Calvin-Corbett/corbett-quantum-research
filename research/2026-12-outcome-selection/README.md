@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a gravitational flash carry its own energy and momentum?](gravity-flash-conserved-source.md) tests whether a compact conserved stress-energy transient can supply the long-range impulse used in the first-flash model. It derives a gauge-invariant tidal constraint and constructs an allowed quadrupole pulse.
+
 [Can a probe read the flash that selected a mass path?](gravity-flash-probe-self-localization.md) includes the probe's own mass-dependent flashes. It derives the two-body coherence law and a sharp detection limit for disjoint probe paths, with a constructive overlapping-path control.
 
 [Can the event that selects a path also make the gravitational force?](gravity-flash-first-choice-test.md) tests a compact-support version of published Poissonian gravitational localization. It derives the exact first selection and a probe visibility bound linking the source-selection rate to the gravitational phase, with a matched Gaussian control.
