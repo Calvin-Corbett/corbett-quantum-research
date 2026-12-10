@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a field count finish an exact detector record?](field-counting-phase-reference.md) builds a two-count process that attains the leading additive selection bound, proves the phase-reference requirement, and proposes a protected-reference test for selection at the first count.
+
 [Can one gravitational event finish several detector records?](additive-gravity-detector-records.md) finds the maximum early probability of complete exact records for additive mass densities. It gives different jump histories with the same dephasing and bounds the joint mass response required for a simultaneous first jump.
 
 [Can the pump make a microwave detector outcome final?](quantized-pump-detector-record.md) quantizes the conversion drive, compares identical click rates with different residual pump coherence, and derives a two-output eraser using one pump photon in each counter.
