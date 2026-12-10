@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector undo a field record after it escapes?](causal-pointer-echo.md) gives the optimal bounded causal reversal of a finite-memory write, proves the equivalence of hidden counts and field loss for detector-only experiments, and derives a capture requirement for a recovery test.
+
 [Can detector amplification make a pointer-field choice fast?](collective-pointer-amplification.md) compares two arrays with matched local records but different field amplification, derives a causal time bound, and calculates the exact edge-count rate.
 
 [Does a spacetime pointer field excite ordinary matter?](pointer-matter-excitation.md) ties the pointer write rate to spontaneous matter excitation in a matched probe and derives the sharp noise cost of suppressing that excitation with a finite causal kernel.
