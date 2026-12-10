@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[An event law from competing local triggers](independent-trigger-law.md) tests a physical first-trigger proposal. Independence together with equal waiting under equivalent splits fixes the channel hazards. A timed-label counterexample and a reversible detector test show which physical assumptions remain.
+
 [Does the quantum current decide which outcome happens?](what-fixes-the-first-outcome.md) tests the winning label directly. The same Hamiltonian and one-time occupations admit different first winners unless one imposes extra event conditions. A returning detector can have a bare first-label law no fixed ordinary readout can reproduce.
 
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
