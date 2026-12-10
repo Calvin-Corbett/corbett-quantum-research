@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a definite heat pulse leave the quantum outcome open?](heat-marker-eraser.md) constructs identical heat histories with different path records and a test that preserves the heat bit while erasing its tag.
+
 [Can detector thermodynamics fix the first click?](entropy-first-trigger.md) derives the exact entropy constraint on returned attempts, a condition for Born first marks and a protected-reference test.
 
 [Can an infinite environment make an outcome final at a finite time?](finite-bath-outcome.md) bounds finite-region reversal for local detectors and derives a gravitational clock echo for algebraically correlated noise.
