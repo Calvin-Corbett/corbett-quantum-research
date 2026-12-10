@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the first phase-sensitive click select an outcome?](phase-click-stopping.md) derives dark-count evidence and timing bounds and tests coherence conditioned on actual reports.
+
 [Does the bright state of a bistable detector choose its phase?](bistable-phase-latch.md) uses published two-photon interference and derives a brightness-bit test with exact coherence recovery and loss controls.
 
 [Does the amplifier choose a path before it switches?](bifurcation-switch-selection.md) tests fixed mean-field response with two switching pulses and bounds prior path declarations with a phase scan.
