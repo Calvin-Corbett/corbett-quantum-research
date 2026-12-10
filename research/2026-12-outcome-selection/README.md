@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does the outcome become actual before the detector reports a click?](failed-avalanche-selection-test.md) constructs seed-selection and threshold-selection laws with identical amplifier and public click statistics. A protected-reference test on failed or unreported runs distinguishes their coherence predictions.
+
 [Can an energy-conserving click leave a lasting record?](resonant-first-click-record-retention.md) constructs a resonant stochastic transfer with the Born first-label law. It derives a sharp high-retention bound under detailed balance and a protected-reference test for a detector that has already clicked and returned to ready.
 
 [Can a gravitational flash carry its own energy and momentum?](gravity-flash-conserved-source.md) tests whether a compact conserved stress-energy transient can supply the long-range impulse used in the first-flash model. It derives a gauge-invariant tidal constraint and constructs an allowed quadrupole pulse.
