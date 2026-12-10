@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[What must a prepared memory supply for an energy-conserving click?](energy-shell-detector-records.md) gives the optimum probabilities for reliable and exact record flags inside stationary energy sectors. It constructs a first-label process and an echo control with matched energy and source dephasing.
+
 [Does an emitter have a finished local state before its radiation is read?](radiative-count-and-phase-steering.md) quantifies the constraint from a single-photon steering experiment and derives an exact, loss-tolerant test that combines a photon count with phase readout.
 
 [Does a superconducting phase slip make the detector outcome actual?](phase-slip-selection-and-heating.md) connects quantized photon-detector voltage pulses to a winding-localization test. Published circuit parameters constrain symmetric excitation and define a timed winding echo.
