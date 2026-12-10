@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can an infinite environment make an outcome final at a finite time?](finite-bath-outcome.md) bounds finite-region reversal for local detectors and derives a gravitational clock echo for algebraically correlated noise.
+
 [Which lost amplifier output prevents an exact detector label?](amplifier-loss-receiver.md) builds a noise-canceling receiver, solves the optimal joint exact readout with intact idlers and proves a support obstruction when both outputs are lossy.
 
 [Can amplified photon pairs make a detector outcome definite?](amplifier-pair-record.md) derives the full idler history law, the loss cost of an exact joint record and a published pair-amplifier reversal bound.
