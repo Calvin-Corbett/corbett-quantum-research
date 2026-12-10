@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector write its timestamp at the same instant as its outcome?](autonomous-click-timestamp.md) builds the clock into the first jump of a positive-Hamiltonian detector. It preserves the click law, freezes the timestamp in the same event, and derives its precision and energy cost.
+
 [Can quantum field fluctuations supply the missing detector correlations?](coherent-field-detector-correlations.md) derives a two-pulse transfer of Bell correlations, an intermediate-projection test, and a quantitative limit on the same mechanism using weak gravitational radiation.
 
 [Can the detector commit before a late setting choice?](bell-deadline-and-click-law.md) applies fixed local deadlines to six archived NIST Bell runs. It constructs an order-independent continuous trigger law and derives a late-setting Bell test after reversal of an early detector coupling.
