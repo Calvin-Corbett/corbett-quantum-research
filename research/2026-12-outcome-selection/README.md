@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can finite-resolution mass flashes finish a quantum outcome?](finite-resolution-mass-flash.md) proves finite-time equivalence for Gaussian jumps and diffusion, and gives the exact early-coherence and late-readout error law.
+
 [Can tunnelling make a gravitational mass flash read quantum phase?](tunnelling-mass-flash-readout.md) derives the full timed flash information, a bounded drive with exact phase selection, and a matched random-phase control.
 
 [Can local detector clicks choose a result stored in correlations?](correlation-detector-selection.md) constructs a timed detector whose local readouts reveal the source outcome only in their full parity, with a last-readout Bell recovery and a diagonal mass-coupling control.
