@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can one traveling excitation make a repeatable joint detector click?](flying-relay-repeatable-outcome.md) constructs a causal exact joint readout, with an optimal acceptance law for forward loss and a calibrated return flag.
+
 [Can two silent detectors erase their energy records together?](paired-silent-energy-eraser.md) constructs full logical erasure for two matched silent detectors using a common total-energy sector and no added phase reference.
 
 [Can the energy record from a silent trial be erased?](silent-energy-record-eraser.md) derives the exact conserving erasure rates with access to the apparatus and an independently calibrated resonant phase reference.
