@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a reference turn thermal gravity noise into a path record?](thermal-reference-record.md) constructs exact path counts from a partly purified bath and contrasts them with phase erasure of the same coupling.
+
 [Can nearby warm matter make gravity choose an outcome?](thermal-mass-noise.md) derives sustained gravitational phase noise from damped matter, with a heat-based bound on readable path information.
 
 [Can ordinary gravitational waves supply the proposed outcome noise?](gravity-wave-noise.md) derives a finite-energy bound and separates the radiative signal from Newtonian white noise by their angle and hold-time dependence.
