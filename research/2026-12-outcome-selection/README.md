@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
+
 [Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
 
 [Can the original quantum state survive several readable copies of the result?](copied-record-recovery-test.md) applies a recovery bound to six-photon record data and calculates how the identity of an inaccessible number bit changes reversible detector recovery while preserving the public click.
