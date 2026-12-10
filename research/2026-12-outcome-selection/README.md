@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the relay have chosen the phase outcome before the detector is read?](flying-relay-early-selection.md) proves a sharp two-correlation upper bound on an early exact phase selection during heralded transfer.
+
 [Can one traveling excitation make a repeatable joint detector click?](flying-relay-repeatable-outcome.md) constructs a causal exact joint readout, with an optimal acceptance law for forward loss and a calibrated return flag.
 
 [Can two silent detectors erase their energy records together?](paired-silent-energy-eraser.md) constructs full logical erasure for two matched silent detectors using a common total-energy sector and no added phase reference.
