@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Do released photons already have one definite energy split?](empirical-emission-energy-selection.md) checks existing optical and trapped-ion experiments for a frequency label selected at emission.
+
 [Does a trapped excitation choose an outcome when it gives energy to a bath?](bath-assisted-radiation-selection.md) derives the cold-bath energy coincidence, the symmetric-jump rate bound, and a test for early selection of the energy split.
 
 [Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.
