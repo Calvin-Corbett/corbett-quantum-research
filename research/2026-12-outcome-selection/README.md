@@ -242,6 +242,8 @@
 
 [What real detector counts say about a premature choice of path](detector-parity-empirical.md) checks coherence after recorded transmon parity and reconstructs the published dual-rail controlled-phase witness from detector counts. It bounds how many accepted trials could have made either rail definite early.
 
+[How many exact records can one quantum detector setting support?](changing-basis-schedule.md) gives the maximum completion probability for changing spin measurements programmed by two nonorthogonal settings. An online receiver attains the block optimum, and a rejected-state coherence test bounds any advantage over reading the setting first.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).
