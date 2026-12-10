@@ -230,6 +230,8 @@
 
 [Can a sequence of silent detectors rotate a qubit without selecting it?](silent-filter-rotation.md) gives matched-acceptance opposite rotations with a protected-reference test, and derives the optimal finite and continuous planar sequences.
 
+[Can a positive click certify interference between two measurement orders?](order-interference-click.md) derives a heralded gate, a sharp acceptance-versus-fidelity curve with order leakage, and a timing-record control.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).
