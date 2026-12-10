@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can gravitational self-attraction select an outcome before a collapse?](gravity-mean-field-first-event.md) shows why finite-rate sharp clicks cannot repair a pure-state-sourced Newtonian mean field. The difference between equivalent local preparations survives regular correlated phase noise. An explicit Gaussian feedback control restores preparation equivalence.
+
 [Can a detector choose a path without changing its energy?](path-latch-energy-test.md) derives the energy signal of a first path-localizing event in a tunnelling pointer. Record accuracy and preservation of the two localized inputs bound the minimum excitation, with a separate thermal rate calibration.
 
 [Can a gravity probe supply a conclusive first trigger?](gravity-probe-first-conclusive-trigger.md) tests a physical dark-port source trigger. It derives the first-click law, the rate limit for rapidly reset coherent probes, and how proposed physical probe marks can create timed clicks that fail to select the source.
