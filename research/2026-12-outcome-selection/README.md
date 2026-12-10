@@ -24,6 +24,8 @@ The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-s
 
 [How sharply can the apparatus state select a spin basis?](basis-programming-by-detector-state.md) derives the optimal readout error for overlapping setting states and compares how joint and sequential readouts preserve the physical setting.
 
+[What branch calibration and redundant records certify](branch-calibration-and-upstream-records.md) bounds coherent readout errors from a calibration table and distinguishes independent earlier records from agreeing copies of shared information.
+
 ### Conditional dephasing and continuous pure trajectories
 
 Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
