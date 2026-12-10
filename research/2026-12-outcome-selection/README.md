@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a force delay reveal when an outcome was recorded?](retarded-force-record-ambiguity.md) derives the same complete system histories for two differently timed hidden records under a pure delay, and gives empty-line and finite-bandwidth tests.
+
 [How much does a reciprocal classical force reveal about an outcome?](reciprocal-classical-force-readout.md) gives the exact correlated-noise boundary and feedback implementation, and bounds force readout even with an ideal noise reference.
 
 [How well can a nearby gravity probe read a source outcome?](near-field-force-noise-limit.md) bounds nearby force readout for a matched Newtonian and Diósi–Penrose kernel, including correlated probe arrays and a source-only visibility calibration.
