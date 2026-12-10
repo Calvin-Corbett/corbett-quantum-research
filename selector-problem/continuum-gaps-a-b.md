@@ -300,6 +300,8 @@ Poisson rate), not the theorem; that stands.
 
 For a fixed finite configuration graph, diagonal count probes give a proved [joint continuum limit of the conditional wave, Bell configuration and detector record](../research/2026-12-outcome-selection/counted-detector-continuum.md). The proof controls near-node intensity by Born weighting and includes first-click times and labels. The derivation addresses the time-step limit for this counted model. General conditional guidance in an interacting field, simultaneous spatial cutoff removal, and the choice of the underlying configuration law remain open.
 
+The [one-dimensional spatial extension](../research/2026-12-outcome-selection/spatial-counted-detector.md) removes the position mesh after the time-cell limit for a Dirichlet box with smooth diagonal sensors. It gives joint conditional-wave, position and marked-clock convergence, with uniform position recovery under a full-support condition. It also exhibits a different equivariant spatial limit with identical first-count statistics. This is an iterated limit in one spatial dimension.
+
 ## (b) — the fiber-constancy criterion
 
 Pass 7's obstruction was an example: for the record r = x² on one

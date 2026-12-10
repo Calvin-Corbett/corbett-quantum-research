@@ -250,6 +250,8 @@
 
 [Do the same detector events survive the continuum limit?](counted-detector-continuum.md) proves joint time-continuum convergence of the conditional wave, minimal Bell configuration, and full count record for a fixed graph with diagonal probes. The proof controls nodes and covers first-click times and labels.
 
+[Does a counted detector have a spatial continuum limit?](spatial-counted-detector.md) removes the spatial mesh in one dimension after the count-cell limit. Born-weighted rank estimates give convergence through nodes and recover first-click times, labels and positions. A second equivariant law keeps the public clock while changing the hidden position correlation.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).
