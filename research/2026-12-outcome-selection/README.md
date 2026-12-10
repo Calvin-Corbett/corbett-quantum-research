@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
+
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
 
 [Can a public click time survive erasure of a four-outcome record?](four-label-photon-eraser.md) gives the sharp photon-only recovery limits with a retained click time and an experimental test of early selection.
