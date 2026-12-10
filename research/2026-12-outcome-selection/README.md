@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a vacuum-dark absorption trigger stay inside the light cone?](positive-frequency-trigger-causality.md) finds a general spacelike response for passive absorption, derives the largest response at a fixed source energy, and calculates its tidal gravity angular dependence.
+
 [Does subtracting vacuum flashes give valid detector histories?](dvs-flash-history-positivity.md) tests dynamical vacuum subtraction on full histories. It finds a silence bound and exact negative probabilities in repeated-qubit and coherent oscillator controls, even with positive flash intensities.
 
 [How much must a local outcome law disturb the vacuum?](vacuum-collapse-stability.md) bounds vacuum excitation from observed return fidelity, derives the least heat for a sharp number record in a two-mode vacuum, and gives a phase-only control at the same energy.
