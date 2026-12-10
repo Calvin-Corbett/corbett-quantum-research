@@ -1,6 +1,6 @@
 # One actual detector click and the cost of reading it
 
-**Detector problem.** What makes one specific outcome happen in an individual run? This note constructs an explicit detector in which every run has one actual click, the clicked label has the Born frequencies, and a later interaction can store the label in a stable record. The construction takes one actual detector configuration and the Bell jump law as physical premises. The click is a transition of that configuration. The wavefunction keeps evolving unitarily. A second result locates a limitation of the mechanism: when a rank-one ready detector is copied at a fixed time and then resumes its original lower-bounded Hamiltonian, a successful archived click cannot guarantee that the live detector stays out of its ready sector.
+**Detector problem.** What makes one specific outcome happen in an individual run? This note constructs an explicit detector in which every run has one actual click, the clicked label has the Born frequencies, and a later interaction can store the label in a stable record. The construction takes one actual detector configuration and the Bell jump law as physical premises. The click is a transition of that configuration. The wavefunction keeps evolving unitarily. A second result locates a limitation of the mechanism: when a detector is copied at a fixed time and then resumes its original lower-bounded Hamiltonian, a successful archived click cannot guarantee that the live detector stays out of its ready sector.
 
 ## 1. What the earlier work supplies
 
@@ -88,12 +88,27 @@ $$
 $$
 This follows by writing the clicked component as $e^{-iH_jt_*/\hbar}|r\rangle-F(t_*)|r\rangle$. There is no postulated wavefunction collapse in this derivation. Orthogonal frozen archive blocks decouple under the resumed Hamiltonian. In each such block the Bell rates are computed from its own wavefunction because the Hamiltonian connects no different archive labels. The conditional ready probability is the squared modulus of (6), by equivariance within the archived block.
 
-There is a general obstruction here. Let $F(t)=\langle r|e^{-iHt/\hbar}|r\rangle$ for any self-adjoint chain Hamiltonian with a finite lower bound and a rank-one ready sector. Suppose $1-|F(t_*)|^2>0$. The numerator of (6) cannot vanish throughout any open interval of $s>0$. To prove this, shift the lower bound to zero and let $\mu$ be the ready state's spectral measure. The numerator is the boundary value of
+### A return obstruction for any ready sector
+
+The conclusion does not require the ready sector to have rank one. Let $P$ be any ready projector, $\psi_0$ a normalized vector in its range, and $U(t)$ the evolution of a self-adjoint lower-bounded Hamiltonian. For an archived click label let $Q$ be its detector projector with $QP=0$. Suppose the ideal copy stores the corresponding projected component, with $q=\|QU(t_*)\psi_0\|^2>0$ and $\chi=QU(t_*)\psi_0/\sqrt q$. The amplitude
 $$
- \int_0^\infty e^{-iEz/\hbar}
-       [e^{-iEt_*/\hbar}-F(t_*)]\,\mu(dE).
+ b(s)=\langle\psi_0,U(s)\chi\rangle
 $$
-It is analytic and bounded on the lower half-plane and continuous up to the real axis. If its boundary value vanished on a real interval, reflection across that interval and the identity theorem would make it vanish identically. Fourier uniqueness for finite complex measures would then give $e^{-iEt_*/\hbar}=F(t_*)$ for $\mu$-almost all $E$. This requires $|F(t_*)|=1$, contrary to the positive click probability. Thus the archived-click subgroup has a nonzero chance of a live ready reading at some time in every open interval after restart, provided the readout and restart satisfy these assumptions.
+tests return toward one particular vector in the entire ready sector. At the negative time $-t_*$ it satisfies
+$$
+ b(-t_*)=\langle U(t_*)\psi_0,\chi\rangle=\sqrt q.
+$$
+This identity is only a backwards evolution used in the proof. After shifting the spectral lower bound to zero, $b$ is bounded analytic in the lower half-plane and continuous up to the real axis. If the post-copy ready probability $R(s)=\|PU(s)\chi\|^2$ vanished on any open interval, then $b(s)$ would vanish there because $\psi_0$ is a ready vector. Reflection across that interval and the identity theorem would contradict $b(-t_*)\ne0$. Thus the archived-click subgroup has a nonzero chance of a live ready reading somewhere in every open interval after restart. This proof works for any rank of $P$ or $Q$. The relevant assumptions are the state-preserving write within each detector sector, a frozen archive, and subsequent evolution by the original lower-bounded Hamiltonian.
+
+The return has a quantitative lower bound if $\chi$ has finite mean energy $E_\chi$ above the lower edge. At height $y=\hbar q/(4E_\chi)$,
+$$
+ |b(-t_*-iy)|\ge \sqrt q-\|(I-e^{-yH/\hbar})\chi\|\ge\sqrt q/2 .
+$$
+This uses $(1-e^{-x})^2\le x$ for $x\ge0$. For a post-restart interval $[a,b_1]$ of positive length, let
+$$
+ \omega_y=\frac1\pi\int_a^{b_1}\frac{y}{(s+t_*)^2+y^2}\,ds .
+$$
+The Poisson mean-value bound applied to the scalar amplitude, bounded by $\sqrt{\max_{[a,b_1]}R}$ on that interval and one elsewhere, gives $\max_{[a,b_1]}R\ge(q/4)^{1/\omega_y}$. A zero-energy post-copy state would be stationary and in the orthogonal clicked sector, inconsistent with the backwards overlap, so the positive-energy denominator is legitimate. The lower bound can be small. It expresses the same distinction as the [autonomous timing result](autonomous-record-timing.md) in a calibration conditioned on a stored record.
 
 For $\alpha=1$ put $v=t_*/\tau$ and $w=s/\tau$. The return probability simplifies to
 $$
@@ -104,6 +119,6 @@ For $v=w=1$ the probability is exactly $10\%$. The archive still gives the irrev
 
 ## 5. Checks and status
 
-Independent diagonalization of 300-site Jacobi truncations checked the full amplitudes and bond currents for $\alpha=1$ and $2.4$ at five times from $0.1\tau$ to $3\tau$. The maximum absolute discrepancies were $1.4\times10^{-14}$ in amplitude for the first 90 sites and $2.9\times10^{-14}$ in current in units of $1/\tau$. Evolving the projected click component of the finite chain after the copy gave $0.100000000000$ for the displayed example. Numerically integrating the waiting-time densities gave total probability one. A separate 100,000-run direct sample of (5), seed 20261209, used weights $(0.17,0.31,0.52)$. At $t=\tau$ the ready fraction was $0.50107$ and the three unconditional clicked fractions were $(0.08580,0.15517,0.25796)$, against predictions $(0.5,0.085,0.155,0.26)$ for the full four-outcome record.
+Independent diagonalization of 300-site Jacobi truncations checked the full amplitudes and bond currents for $\alpha=1$ and $2.4$ at five times from $0.1\tau$ to $3\tau$. The maximum absolute discrepancies were $1.4\times10^{-14}$ in amplitude for the first 90 sites and $2.9\times10^{-14}$ in current in units of $1/\tau$. Evolving the projected click component of the finite chain after the copy gave $0.100000000000$ for the displayed example. Four seed-20261209 positive finite matrix models with ready ranks 2, 3, 4 and 5 independently reproduced the backwards-overlap identity and had nonzero forward return probabilities on the tested interval. Numerically integrating the waiting-time densities gave total probability one. A separate 100,000-run direct sample of (5), seed 20261209, used weights $(0.17,0.31,0.52)$. At $t=\tau$ the ready fraction was $0.50107$ and the three unconditional clicked fractions were $(0.08580,0.15517,0.25796)$, against predictions $(0.5,0.085,0.155,0.26)$ for the full four-outcome record.
 
 This is an explicit one-click detector under a known added law for an actual configuration, with a proof of outcome frequencies and a finite-duration stable readout at a chosen time. Ordinary unitary theory with a measurement of the same output register gives the same accessible statistics in this protocol. The present calculations supply no experimental discriminator for the extra law. The remaining physical questions are whether such a law describes actual detectors and whether an autonomous timestamp interaction can yield a persistent public record without the passive-copy obstruction.
