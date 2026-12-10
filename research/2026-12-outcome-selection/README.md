@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How much must a local outcome law disturb the vacuum?](vacuum-collapse-stability.md) bounds vacuum excitation from observed return fidelity, derives the least heat for a sharp number record in a two-mode vacuum, and gives a phase-only control at the same energy.
+
 [Can a local field count be exactly conclusive?](local-field-dark-port.md) applies vacuum locality to a finite coherent-field receiver. It derives a boost-invariant energy and error bound for free radiation, including helicity two, and gives a chiral thermal control.
 
 [Can a field count finish an exact detector record?](field-counting-phase-reference.md) builds a two-count process that attains the leading additive selection bound, proves the phase-reference requirement, and proposes a protected-reference test for selection at the first count.
