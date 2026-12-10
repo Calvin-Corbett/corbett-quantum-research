@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a detector choose a path without changing its energy?](path-latch-energy-test.md) derives the energy signal of a first path-localizing event in a tunnelling pointer. Record accuracy and preservation of the two localized inputs bound the minimum excitation, with a separate thermal rate calibration.
+
 [Can a gravity probe supply a conclusive first trigger?](gravity-probe-first-conclusive-trigger.md) tests a physical dark-port source trigger. It derives the first-click law, the rate limit for rapidly reset coherent probes, and how proposed physical probe marks can create timed clicks that fail to select the source.
 
 [Calibrating ordinary leakage in a protected-reference gravity test](gravity-erasure-leakage-controls.md) gives a sharp compatibility test for the erasure experiment with correlated ordinary leakage. It also specifies which protected-reference terms distinguish a probe mark from a sharp source-path event.
