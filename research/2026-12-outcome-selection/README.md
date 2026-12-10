@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the event that selects a path also make the gravitational force?](gravity-flash-first-choice-test.md) tests a compact-support version of published Poissonian gravitational localization. It derives the exact first selection and a probe visibility bound linking the source-selection rate to the gravitational phase, with a matched Gaussian control.
+
 [Can gravitational self-attraction select an outcome before a collapse?](gravity-mean-field-first-event.md) shows why finite-rate sharp clicks cannot repair a pure-state-sourced Newtonian mean field. The difference between equivalent local preparations survives regular correlated phase noise. An explicit Gaussian feedback control restores preparation equivalence.
 
 [Can a detector choose a path without changing its energy?](path-latch-energy-test.md) derives the energy signal of a first path-localizing event in a tunnelling pointer. Record accuracy and preservation of the two localized inputs bound the minimum excitation, with a separate thermal rate calibration.
