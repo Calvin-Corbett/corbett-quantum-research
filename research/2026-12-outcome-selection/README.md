@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the detector commit before a late setting choice?](bell-deadline-and-click-law.md) applies fixed local deadlines to six archived NIST Bell runs. It constructs an order-independent continuous trigger law and derives a late-setting Bell test after reversal of an early detector coupling.
+
 [What must a prepared memory supply for an energy-conserving click?](energy-shell-detector-records.md) gives the optimum probabilities for reliable and exact record flags inside stationary energy sectors. It constructs a first-label process and an echo control with matched energy and source dephasing.
 
 [Does an emitter have a finished local state before its radiation is read?](radiative-count-and-phase-steering.md) quantifies the constraint from a single-photon steering experiment and derives an exact, loss-tolerant test that combines a photon count with phase readout.
