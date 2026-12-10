@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can an extra pointer field make an exact causal record?](spacetime-pointer-positive-energy.md) constructs a one-quantum auxiliary count and calculates the loss of exact labels if its spacetime modes are projected onto the forward energy-momentum cone.
+
 [Can a vacuum-dark absorption trigger stay inside the light cone?](positive-frequency-trigger-causality.md) finds a general spacelike response for passive absorption, derives the largest response at a fixed source energy, and calculates its tidal gravity angular dependence.
 
 [Does subtracting vacuum flashes give valid detector histories?](dvs-flash-history-positivity.md) tests dynamical vacuum subtraction on full histories. It finds a silence bound and exact negative probabilities in repeated-qubit and coherent oscillator controls, even with positive flash intensities.
