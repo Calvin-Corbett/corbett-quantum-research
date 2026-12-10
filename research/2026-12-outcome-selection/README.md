@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How fast must a detector move before mass noise erases its phase?](bounded-phase-to-mass-conversion.md) proves the optimal finite-speed conversion under an unread mass monitor and compares the local limit with collective conversion under correlated noise.
+
 [Can finite-resolution mass flashes finish a quantum outcome?](finite-resolution-mass-flash.md) proves finite-time equivalence for Gaussian jumps and diffusion, and gives the exact early-coherence and late-readout error law.
 
 [Can tunnelling make a gravitational mass flash read quantum phase?](tunnelling-mass-flash-readout.md) derives the full timed flash information, a bounded drive with exact phase selection, and a matched random-phase control.
