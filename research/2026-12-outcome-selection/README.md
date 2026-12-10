@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[What does a detector need to make exact records under energy conservation?](finite-phase-reference-outcomes.md) gives the optimum exact-label probability for several qubits using one finite phase reference, including a mean-energy bound and a separate requirement for preserving the reported states.
+
 [Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
 
 [Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
