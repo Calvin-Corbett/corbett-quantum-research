@@ -4,6 +4,8 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Nothing here is peer reviewed.** No physicist has checked any of it. Treat every claim as unverified until someone with the relevant background looks at it. Most of the machinery comes from published work, and each project credits its sources.
 
+**Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
+
 ## 1. NOVEL WORK AND IDEAS — Calvin’s original contributions only
 
 Nothing in this section is someone else’s result. Results and work actually done here by Calvin directing AI, plus the novel ideas developed into projects. Anything that turns out to be prior art moves to §2 with a source.
