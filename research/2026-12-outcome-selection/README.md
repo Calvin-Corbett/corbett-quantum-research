@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can one gravitational event finish several detector records?](additive-gravity-detector-records.md) finds the maximum early probability of complete exact records for additive mass densities. It gives different jump histories with the same dephasing and bounds the joint mass response required for a simultaneous first jump.
+
 [Can the pump make a microwave detector outcome final?](quantized-pump-detector-record.md) quantizes the conversion drive, compares identical click rates with different residual pump coherence, and derives a two-output eraser using one pump photon in each counter.
 
 [Does the first conversion in a microwave counter pick the detector outcome?](microwave-waste-record-eraser.md) uses published outgoing-photon tomography to constrain a sharp radiation time, then derives a two-counter test for actual selection at conversion. It gives the optimum recovered coherence with a time-resolved waste eraser.
