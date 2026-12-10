@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Which exact continuum records require more than a bounded memory?](exact-causal-record.md) proves an adapted continuum record law and derives a rank-growth limit on physical receivers that keep all unresolved information in memory.
+
 [Can one physical receiver follow a continuous outcome schedule?](continuous-record-receiver.md) constructs continuous coherent routing for constant-rank schedules and bounds a memory-only receiver's startup.
 
 [Can detector times alone carry Bell correlations?](bell-timing-channel.md) derives a sharp clock-rate threshold and tests for irreversible selection after a recorded timestamp.

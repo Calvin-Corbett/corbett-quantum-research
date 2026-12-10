@@ -30,7 +30,7 @@ There is a converse on any finite list of deadlines. If vectors $f(t_j)$ obey (1
 $$
  X(s)\circ C(t-s)=\rho(t)-\operatorname{diag}f(s).
 $$
-Here $\circ$ denotes entrywise multiplication. Its difference from $X(t)$ is exactly the nonnegative diagonal increment of $f$ between $s$ and $t$. Use the same isometry on the unresolved memory and the new field to declare just those increments and keep the residual. By induction this realizes the whole finite schedule. This construction applies on a finite list of deadlines. The [continuous receiver](continuous-record-receiver.md) gives a bounded input–output realization on smooth constant-rank intervals and a uniform cumulative approximation across rank changes. Exact bounded control for arbitrary measurable schedules remains open.
+Here $\circ$ denotes entrywise multiplication. Its difference from $X(t)$ is exactly the nonnegative diagonal increment of $f$ between $s$ and $t$. Use the same isometry on the unresolved memory and the new field to declare just those increments and keep the residual. By induction this realizes the whole finite schedule. This construction applies on a finite list of deadlines. The [continuous receiver](continuous-record-receiver.md) gives a bounded input–output realization on smooth constant-rank intervals and a uniform cumulative approximation across rank changes. An [adapted continuous measurement law](exact-causal-record.md) also exists for arbitrary right-continuous feasible schedules. Exact bounded control with all unresolved information in memory has a separate rank-growth obstruction.
 
 ## Binary case: one causal receiver is optimal at every time
 
