@@ -2,6 +2,8 @@
 
 **Later work:** the [September 2026 catalog](../research/2026-09-catalog/README.md) records audits, unsuccessful models and corrections made after this statement. The statement below is historical; later notes do not constitute a solution of measurement.
 
+**Measurement mechanism:** [Continuous outcome selection under a finite dephasing rate](../research/2026-12-outcome-selection/README.md) states a constraint on proposed dynamics and distinguishes conditional restart statistics from averaged decoherence.
+
 **Two claims, in three sentences.** Under a stated set of operational axioms plus a "readability" condition, every mechanism that could select a definite outcome from a quantum measurement turns out to be mathematically equivalent to ordinary quantum mechanics with hidden quantum parts — not something stranger (Claim 1). Those same axioms, even with readability, do not force outcome-selection events to be local: a specific channel is readable, no-signaling, and still has no local implementation (Claim 2). Both are finite-dimensional mathematical results with named open gaps, not verified physical theories — see [OPEN-ITEMS.md](OPEN-ITEMS.md).
 
 **This work is unreviewed.** No physicist has checked any of it. It was produced by one person directing an AI. Treat every claim here as unverified until someone with the relevant background looks at it.

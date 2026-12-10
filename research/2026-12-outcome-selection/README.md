@@ -1,0 +1,118 @@
+# Continuous outcome selection under a finite dephasing rate
+
+## 1. Work on the selector question
+
+[One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
+
+The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).
+
+**Result.** A finite dephasing budget, when imposed on the conditional continuation after each actual trajectory history, prevents continuous pure-state dynamics with martingale weights from killing any initially occupied outcome sector at finite time. For a binary candidate the same budget gives a sharp lower bound on the mean time to approach a definite outcome. A continuous absorbing example passes every one-time averaged dephasing test while failing the conditional continuation test. This distinguishes two ways of checking a proposed mechanism that otherwise look identical in ensemble interference data.
+
+The [earlier two-outcome calculation](../2026-09-catalog/artifacts/measurement-step/measurement_step.md) establishes no exact finite-time extinction for a specified regular Gaussian monitoring family. Here the starting point is a conditional drift law rather than a Gaussian signal model or a stochastic Schrödinger equation. The ordinary fixed-basis continuous measurement that attains the binary bound and its first-passage formula are established, cited below. The new step for this project is a trajectory-level constraint, its finite-sector extension, and a control showing why a one-time channel does not supply the constraint.
+
+[Optimizing irreversible outcome times](causal-outcome-deadlines.md) shows that two outcomes admit a single receiver optimal at every deadline, while three outcomes can give incompatible optimal deadlines under the same dephasing law.
+
+[Which position outcome can a spontaneous hit choose?](spontaneous-localization-heat-bound.md) tests an explicit spontaneous localization law. It proves a sharp heating cost for exact position selection and compares the same physical averages with a momentum-kick process that leaves the branch weights unchanged.
+
+[Pointer motion removes exact position declarations](moving-pointer-localization-tails.md) shows why ordinary motion prevents compact spontaneous hits from killing either branch at finite time and computes the resulting small error in a formerly exclusive mark window.
+
+[A first position hit can permanently hide the initial outcome](first-hit-outcome-information-loss.md) proves a positive label-error floor for the entire future record of the moving pointer, and computes its post-hit far-field distinguishability.
+
+[How many moving position pointers make an outcome readable?](redundant-moving-pointer-outcomes.md) derives the combined hit-rate threshold, the fixed-heating error floor, and the limiting first-hit error for Gaussian pointers.
+
+[When does a position hit have to use the squared-norm probabilities?](when-hit-probabilities-are-fixed.md) proves conditional uniqueness for Gaussian hits and constructs two detector readouts with different outcome frequencies under the same unread channel and normalized updates.
+
+[An energy bound on when a detector record becomes readable](autonomous-record-timing.md) tests autonomous timing with a fixed readout, deriving a finite-window error floor and an integrated bound that a controlled two-level pointer attains.
+
+[How sharply can the apparatus state select a spin basis?](basis-programming-by-detector-state.md) derives the optimal readout error for overlapping setting states and compares how joint and sequential readouts preserve the physical setting.
+
+[What branch calibration and redundant records certify](branch-calibration-and-upstream-records.md) bounds coherent readout errors from a calibration table and distinguishes independent earlier records from agreeing copies of shared information.
+
+### Conditional dephasing and continuous pure trajectories
+
+Fix a finite set of orthogonal pointer alternatives. In a basis with one vector for each alternative, let a continuous pure trajectory have
+$$
+ p_i(t)=|\psi_i(t)|^2,\qquad c_{ij}(t)=\psi_i(t)\overline{\psi_j(t)}
+       =\sqrt{p_i(t)p_j(t)}e^{i\phi_{ij}(t)}.
+$$
+The pure state here is the proposed realized state, so the assumption specifies a class of candidate dynamics. The filtration denotes the actual trajectory history, which may include hidden variables. Assume the branch weights $p_i$ are martingales in this filtration. Assume the off-diagonal entries obey the conditional drift law
+$$
+ dc_{ij}=dM_{ij}+\big[-\gamma_{ij}(t)+i\omega_{ij}(t)\big]c_{ij}\,dt
+ \tag{1}
+$$
+with continuous local martingale parts $M_{ij}$ and predictable rates. The rotation $\omega_{ij}$ has no role in the result. If an autonomous candidate produces a terminal sector $J$ and assigns Born probabilities when restarted from any realized state, then the tower rule forces $p_i(t)=\Pr(J=i\mid\mathcal F_t)$, hence martingality. Conversely, a bounded branch-weight martingale gives the Born terminal weights if it reaches an endpoint. Neither implication supplies a physical collapse coupling. On finite intervals assume the dephasing rates have finite integrated maximum. These conditions hold for a fixed conditional dephasing semigroup: if the conditional average from any time $s$ satisfies $\mathbb E[c_{ij}(t)\mid\mathcal F_s]=e^{-(\Gamma_{ij}-i\omega_{ij})(t-s)}c_{ij}(s)$, (1) has $\gamma_{ij}=\Gamma_{ij}$. A measured unconditional decay curve alone gives a weaker premise.
+
+Before any initially populated sector reaches zero, put $dA_i=dp_i/p_i$ and use a local phase of $c_{ij}$. The real drift in Itô's formula for $dc_{ij}/c_{ij}$ gives the measure identity
+$$
+ \boxed{\displaystyle
+ \gamma_{ij}(t)\,dt
+    =\frac18\,d[A_i-A_j]_t+\frac12\,d[\phi_{ij}]_t .}
+ \tag{2}
+$$
+Here $[\cdot]$ denotes quadratic variation. To see the coefficients, the martingale weights give a real finite-variation part $-d[A_i-A_j]/8$ when differentiating the magnitude $\sqrt{p_i p_j}$ relative to itself. Differentiating $e^{i\phi_{ij}}$ contributes $-d[\phi_{ij}]/2$ to the real part. Their cross term is imaginary. Equation (2) allocates the conditional dephasing rate between stochastic changes in relative branch weights and phase fluctuations. It uses the purity relation $|c_{ij}|=\sqrt{p_ip_j}$.
+
+Since $\sum_jdp_j=0$, one has $dA_i=\sum_jp_j\,d(A_i-A_j)$. Convexity of the squared norm for quadratic variation and (2) give
+$$
+ [A_i]_t \le 8\int_0^t \max_{j,\ell}\gamma_{j\ell}(u)\,du .
+ \tag{3}
+$$
+Initially zero weights stay zero by nonnegative martingality. On the positively populated sectors, localize before the minimum weight falls below $1/m$. The identity $\log p_i(t)=\log p_i(0)+A_i(t)-[A_i]_t/2$ then holds on the stopped interval. On a finite horizon where the integral in (3) is bounded, a stopped $A_i$ has bounded quadratic variation. A martingale maximal inequality makes the probability that it can reach the required negative level of order $\log m$ vanish as $m\to\infty$. Localizing the integral in (3) at successively larger bounds removes the deterministic-bound requirement. Hence no initially positive weight reaches zero on a finite horizon. Both the joint phase freedom and non-Gaussian continuous martingale laws are included.
+
+A finite-time outcome in this setting would need a change to at least one premise, such as a jump, a singular dephasing budget, or a different relation between the ensemble law and its continuation conditioned on the actual history.
+
+### Sharp time to approach a binary outcome
+
+Let $p=p_1$, $p_0=1-p$, and let $T_\delta$ be the first time either weight reaches $1-\delta$, from $p(0)\in(\delta,1-\delta)$. Equation (2) reduces to
+$$
+ d[p]_t\le 8\,\gamma(t)\,p_t^2(1-p_t)^2dt .
+ \tag{4}
+$$
+Define $G(p)=(2p-1)\log[p/(1-p)]$. Direct differentiation gives $G''(p)=1/[p^2(1-p)^2]$. Applying Itô's formula to $G(p)/4$ stopped at the threshold bounds its drift by $\gamma(t)dt$. For a finite successful stop almost surely, bounded convergence for $G(p_{t\wedge T_\delta})$ and monotone convergence for the nonnegative budget give
+$$
+ \mathbb E\!\int_0^{T_\delta}\gamma(t)\,dt
+      \ \ge\ \frac{G(\delta)-G(p(0))}{4}.
+ \tag{5}
+$$
+The stopped martingale term has zero expectation on each finite interval, since the weight is a bounded martingale and the derivative of $G$ is bounded between the two thresholds. If a proposed rule has infinite mean wait, it does not improve the optimal finite-wait bound.
+
+At fixed $\gamma=\Gamma>0$, the mean waiting bound is the right side of (5) divided by $\Gamma$. Standard fully informative diagonal monitoring attains it: $dp=\sqrt{8\Gamma}\,p(1-p)\,dW$ with constant relative phase. Its stopped mean is finite by the positive diffusion rate on the closed interval between thresholds, and the Itô drift above is exactly $\Gamma dt$. The formula is the known first-passage law for this monitoring, with units fixed by decay of the off-diagonal element as $e^{-\Gamma t}$. The bound here applies to arbitrary continuous pure paths satisfying the conditional drift and martingale premises. For instance another allowed law uses $dp=\sqrt{8\Gamma a}\,p(1-p)dW_1$ and $d\phi=\sqrt{2\Gamma(1-a)}dW_2$ with independent Wiener noises and $0\le a\le1$. It spends only the fraction $a$ of the conditional dephasing on changes in weights. The mean wait is multiplied by $1/a$ for $a>0$, and is infinite for $a=0$ from an interior weight. [Wiseman and Ralph, first-passage law, Eq. (16)](https://arxiv.org/abs/quant-ph/0603062). [Jacobs and Steck, continuous diagonal measurement](https://arxiv.org/abs/quant-ph/0611067). [Wiseman and Diósi, diffusive unravelings](https://arxiv.org/abs/quant-ph/0012016).
+
+With equal initial weights, the fastest mean time to $99\%$ confidence in this class is $0.98\log(99)/(4\Gamma)=1.12580436/\Gamma$. The bound diverges logarithmically as the allowed error goes to zero. If the theory supplies an accessible continuous record that gives these conditional weights, one experiment would estimate its conditional continuation rate and compare the distribution of threshold times with (5). Measuring only the unconditional coherence decay with Ramsey data would leave a premise of that comparison untested.
+
+### A continuous control with the same one-time dephasing
+
+Let $X_u$ be standard Brownian motion started at $p(0)\in(0,1)$ and stopped on hitting $0$ or $1$. Write $g(p)=\sqrt{p(1-p)}$ and $F_p(u)=\mathbb E[g(X_u)]$. This function is continuous and strictly decreasing from $g(p)$ to zero. Strict decrease follows from strict concavity and the positive probability of an interior, nontrivial transition at every finite Brownian time. Absorption is almost surely finite in Brownian time. Define the deterministic clock $u_p(t)$ from the initial weight by
+$$
+ F_p(u_p(t))=e^{-\Gamma t}g(p).
+$$
+Put $p_t=X_{u_p(t)}$ and leave the relative phase fixed. The weight is still a continuous martingale, it reaches an endpoint at a finite physical time almost surely, and its endpoint probabilities are the initial weights. For every initial pure qubit its one-time mean density matrix has the same dephasing channel: diagonals are fixed and coherence is multiplied by $e^{-\Gamma t}$. Averaging over initial ensembles preserves this same one-time map.
+
+This is a deliberately tuned mathematical control. After a nonterminal history its local relative coherence decay is $u_p'(t)/[8p_t^2(1-p_t)^2]$, which depends on the current weight and the original clock. It fails the conditional constant-rate restart test. It supplies no prescription for arbitrary interventions or a microscopic mechanism that would calibrate this clock naturally. Thus one-time interference decay cannot establish the assumption used in (5). The old [Poisson projective control](../2026-09-catalog/artifacts/measurement-step/measurement_step.md#a-finite-time-selecting-rule-with-exactly-the-same-average) illustrates the other boundary: it satisfies the constant-rate continuation law but uses a discontinuous selection.
+
+### Independent checks
+
+Symbolic differentiation checked both functions used in (2) and (5). Solving the binary backward equation on a separate 4,001-point log-odds grid at $\Gamma=1$ gave the following mean exit times from equal weights.
+
+| Allowed error $\delta$ | Backward-equation solve | Exact formula |
+|---:|---:|---:|
+| 0.1 | 0.43944495 | 0.43944492 |
+| 0.01 | 1.12580455 | 1.12580436 |
+| 0.001 | 1.72323573 | 1.72323532 |
+
+For the absorbing control, independent numerical quadrature of the killed interval heat kernel and inversion of its mean coherence gave $u_{0.37}(1)=0.21775971$ at $\Gamma=1$, with $\mathbb E g(p_1)/g(0.37)=0.36787944$ and a surviving interior fraction of $0.39896382$. At the same time its conditional short-step relative rates at current weights $0.2$ and $0.5$ were $0.98955407$ and $0.40532135$. The first-time average matches the exponential and the restart rates separate. These checks used standalone mathematics and numerical calculation.
+
+### Repository audit at the start of this pass
+
+The snapshot included all 306 files on [master](https://github.com/Calvin-Corbett/corbett-quantum-research/tree/70942a42a5ab1bd0cef8e9b5f9c71a2f20a88e78) and the heads of draft [PR #14](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/14), the Markov bridge [PR #15](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/15), the continuum selector [PR #16](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/16), and the attribution audit [PR #17](https://github.com/Calvin-Corbett/corbett-quantum-research/pull/17). Across those five snapshots the inventory had 593 distinct file contents. The text screen fetched 588 of them in full and cataloged five binary artifacts. Detailed reading focused on the selector statements and open items, the accumulated measurement-problem notes, and the overlapping continuum marks and detector results. This is a repository-wide inventory and text screen, with an independent verification of the derivation above.
+
+- The selector classification takes the Born interface and readability as premises. Its finite-regime results, the regular continuum case, and the missing general guidance-flow and Bell-path convergence steps are recorded in the [selector statement](https://github.com/Calvin-Corbett/corbett-quantum-research/blob/86e398ab83d29fc9e8bfb4dc6bc6803d1c9041c2/selector-problem/selector-statement-v3.md) and the [continuum gap audit](https://github.com/Calvin-Corbett/corbett-quantum-research/blob/86e398ab83d29fc9e8bfb4dc6bc6803d1c9041c2/selector-problem/continuum-gaps-a-b.md).
+- The detector work isolates when a declared record can be read before a deadline. The September material already separates convergence of a conditional weight from the claim that a particular outcome is physically actual. [Detector and continuum index](https://github.com/Calvin-Corbett/corbett-quantum-research/blob/d31a2c49a579d820029af80e5856d8effb96d6be/research/2026-12-readable-diffusion/README.md). [Earlier measurement-step calculation](../2026-09-catalog/artifacts/measurement-step/measurement_step.md).
+- A source of the proposed stochastic dynamics, a physical rule for choosing the sectors, and a reason to use one realized trajectory remain needed for a single-outcome theory. The present martingale premise builds in the relation to Born weights when a terminal outcome exists. The bound constrains any such theory satisfying the premises and gives a check beyond a fit to average interference.
+
+## 2. Prior work
+
+Ozawa's instrument dilation and Belavkin filtering supply representations of specified measurements and records. Wiseman and Diósi parameterize continuous diffusive unravelings of Markovian master equations. Jacobs and Steck give the directly monitored binary trajectory used for equality, and Wiseman and Ralph compute the corresponding mean first-passage law. These are literature results. [Ozawa, quantum measuring processes](https://doi.org/10.1063/1.526000). [Bouten, van Handel and James, quantum filtering](https://arxiv.org/abs/math/0601741). [Wiseman and Diósi](https://arxiv.org/abs/quant-ph/0012016). [Jacobs and Steck](https://arxiv.org/abs/quant-ph/0611067). [Wiseman and Ralph](https://arxiv.org/abs/quant-ph/0603062).
+
+## 3. Open ideas
+
+An independently specified physical candidate can now be asked for both its one-time dephasing and its conditional continuation law. If its trajectories are continuous, the dephasing budget must permit the claimed time to approach one outcome. Candidates with jumps, singular rates, mixed realized states, or finite memory need their own conditional dynamics and intervention-level predictions. The comparison that would distinguish a genuine selection law from ordinary unobserved environmental dephasing remains open.
