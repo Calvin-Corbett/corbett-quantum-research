@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can tunnelling make a gravitational mass flash read quantum phase?](tunnelling-mass-flash-readout.md) derives the full timed flash information, a bounded drive with exact phase selection, and a matched random-phase control.
+
 [Can local detector clicks choose a result stored in correlations?](correlation-detector-selection.md) constructs a timed detector whose local readouts reveal the source outcome only in their full parity, with a last-readout Bell recovery and a diagonal mass-coupling control.
 
 [Can a detector record an outcome while the basis stays quantum?](controlled-basis-record.md) derives a controlled click with a retained label and a timing-calibrated test for premature basis selection.
@@ -251,7 +253,7 @@ Symbolic differentiation checked both functions used in (2) and (5). Solving the
 
 | Allowed error $\delta$ | Backward-equation solve | Exact formula |
 |---:|---:|---:|
-| 0.1 | 0.43944495 | 0.43944492 |
+| 0.1 | 0.43946495 | 0.43946492 |
 | 0.01 | 1.12580455 | 1.12580436 |
 | 0.001 | 1.72323573 | 1.72323532 |
 
