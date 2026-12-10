@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Does the first conversion in a microwave counter pick the detector outcome?](microwave-waste-record-eraser.md) uses published outgoing-photon tomography to constrain a sharp radiation time, then derives a two-counter test for actual selection at conversion. It gives the optimum recovered coherence with a time-resolved waste eraser.
+
 [When does absorption make a photon's arrival time final?](time-record-storage-interference.md) derives the maximum compatible sharp time-record fraction for a coherent detector effect and bounds it using raw coincidences from a quantum memory.
 
 [What must happen before the first detector outcome?](no-event-filter-and-relativity.md) finds an exact spacelike signaling failure if an outcome-dependent first-click collapse leaves the no-event state unchanged. It derives the required null backaction, checks spacelike composition, and compares it with published phase-qubit data.
