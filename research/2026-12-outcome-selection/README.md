@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How often would a local detector have to wait for the distant setting?](bell-setting-dependent-deadline.md) bounds setting-dependent late outcomes and revisions from the archived superconducting Bell data.
+
 [Can the first phase-sensitive click select an outcome?](phase-click-stopping.md) derives dark-count evidence and timing bounds and tests coherence conditioned on actual reports.
 
 [Does the bright state of a bistable detector choose its phase?](bistable-phase-latch.md) uses published two-photon interference and derives a brightness-bit test with exact coherence recovery and loss controls.
