@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can the first thermal exchange identify the input path?](thermal-first-exchange.md) constructs a signed first-exchange instrument, bounds lost-record recovery and derives a coherent reversal test for intrinsic selection.
+
 [Can a conserved mass redistribution make the outcome pulse?](quadrupole-outcome-pulse.md) constructs a conserved quadrupole source, bounds its achievable response and derives a three-radius measurement of the source waveform.
 
 [Can one first event supply the same force law for every preparation?](force-calibration-first-event.md) derives a universal classical force noise bound and the causal pulse needed for a first-event force to reproduce its calibrated mean.
