@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can one physical receiver follow a continuous outcome schedule?](continuous-record-receiver.md) constructs continuous coherent routing for constant-rank schedules and bounds a memory-only receiver's startup.
+
 [Can detector times alone carry Bell correlations?](bell-timing-channel.md) derives a sharp clock-rate threshold and tests for irreversible selection after a recorded timestamp.
 
 [How often would a local detector have to wait for the distant setting?](bell-setting-dependent-deadline.md) bounds setting-dependent late outcomes and revisions from the archived superconducting Bell data.
