@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can a finite energy reference support a continuous first click?](continuous-click-reference-budget.md) constructs a conserving weak-click continuum, gives the exact silent-interference tradeoff, and bounds the persistent cost at finite reference supply.
+
 [Can an energy-conserving detector choose an outcome and leave silence harmless?](energy-conserving-repeatable-selection.md) gives the optimum repeatable record with a finite energy reference and proves an unavoidable effect in the inconclusive branch.
 
 [Which force jumps can actually select the source outcome?](force-jump-selection-tomography.md) reconstructs the visible jump instrument and gives the exact range of sharp source selections consistent with it.
