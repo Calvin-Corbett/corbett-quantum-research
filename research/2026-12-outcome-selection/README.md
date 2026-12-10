@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[How much of an outcome can a gravity signal record?](gravity-field-record-resolution.md) calculates the best time to decide from a classical long-wavelength gravity record, and tests whether a finite-confidence latch reproduces the Born probabilities.
+
 [Can gravitational noise produce one permanent outcome?](gravity-noise-and-one-outcome.md) connects the original gravity-noise work to the trigger model. A geometric rate bound separates gravitational dephasing, an independent sharp click, and delayed evidence in an available record.
 
 [An event law from competing local triggers](independent-trigger-law.md) tests a physical first-trigger proposal. Independence together with equal waiting under equivalent splits fixes the channel hazards. A timed-label counterexample and a reversible detector test show which physical assumptions remain.
