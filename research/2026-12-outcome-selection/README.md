@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Calibrating ordinary leakage in a protected-reference gravity test](gravity-erasure-leakage-controls.md) gives a sharp compatibility test for the erasure experiment with correlated ordinary leakage. It also specifies which protected-reference terms distinguish a probe mark from a sharp source-path event.
+
 [Can spontaneous emission choose which detector clicks?](spontaneous-emission-source-selection.md) tests spontaneous emission as the microscopic trigger. Collective dark-state decay bounds independent source-selecting events, and a separate pre-emission localization model predicts dark-state leakage.
 
 [Can a gravitational clock record trigger an outcome?](gravitational-clock-echo.md) applies Calvin’s internal-clock and noise-reversal ideas to a matched-energy echo. It bounds a trigger tied to clock distinguishability and an exact phase-noise ambiguity for the tested controls.
