@@ -2,6 +2,8 @@
 
 ## 1. Work on the selector question
 
+[Can two silent detectors erase their energy records together?](paired-silent-energy-eraser.md) constructs full logical erasure for two matched silent detectors using a common total-energy sector and no added phase reference.
+
 [Can the energy record from a silent trial be erased?](silent-energy-record-eraser.md) derives the exact conserving erasure rates with access to the apparatus and an independently calibrated resonant phase reference.
 
 [Can energy exchange during silence preserve a quantum outcome?](silent-energy-exchange-recovery.md) uses the rest-energy record to bound recoverable entanglement and prove an inverse-square resource cost even for energy-changing silent trials.
