@@ -162,6 +162,8 @@
 
 [Can identical fluorescence clicks leave different quantum phase?](fluorescence-count-instrument.md) recovers a trapped-ion count-only readout error and derives a click-matched optical receiver test for phase survival.
 
+[Can the rising edge alone identify a nanowire pulse start?](nanowire-onset-identifiability.md) reads a fixed-rate circuit intervention and measures how free baseline and amplitude affect timing sensitivity in archived waveforms.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
