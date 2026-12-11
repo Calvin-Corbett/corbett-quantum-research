@@ -37,7 +37,7 @@ def lp_opt(e,bias,kind='sum'):
     eq=[]; rhs=[]; ineq=[]; irhs=[]
     for i in range(L):
         r=np.zeros(n); r[4*i:4*i+4]=1;eq.append(r);rhs.append(1)
-        r=np.zeros(n); r[4*i:4*i+4]=ab;eq.append(r);rhs.append(s[i]*(1-2*e[i]))
+        r=np.zeros(n);r[4*i:4*i+4]=ab;eq.append(r);rhs.append(s[i]*(1-2*e[i]))
     r=np.zeros(n); r[:4]=a;eq.append(r);rhs.append(bias)
     for i in range(L):
         r=np.zeros(n);r[4*i:4*i+4]=a/2;j=(i-1)%L;r[4*j:4*j+4]-=b/2
