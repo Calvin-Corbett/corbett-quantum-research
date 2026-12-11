@@ -124,6 +124,8 @@
 
 [How long after absorbing a photon can the crystal keep different frequencies open?](crystal-echo-confinement.md) analyzes seven archived crystal echoes and bounds early confinement to a resonance band using timed gates and spectral harmonics.
 
+[Can a click in a shared waveguide tell which emitter fired?](waveguide-source-readout.md) derives the fastest balanced error-free site receiver, refits two published scattering spectra and separates a tracked phase disturbance from a proposed irreversible site decision.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
