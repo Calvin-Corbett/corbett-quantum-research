@@ -110,6 +110,8 @@
 
 [Can a charge detector give a definite report while three spin states stay coherent?](spin-sector-detector-selection.md) models an exact Pauli blockade sector, derives bounds on concealed fine-grained selection, and gives a twelve-direction spin test.
 
+[Which early detector results can survive a later reversal test?](realized-event-marker-contexts.md) tests the realized-event handoff with a three-path marker, exact common-record criterion, and a finite preparation-equivalence witness.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
