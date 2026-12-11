@@ -112,6 +112,8 @@
 
 [Can the quasiparticle itself keep the detector outcome?](fermion-parity-eraser.md) derives the local-parity obstruction to a microwave eraser, checks the full three-label Kitaev-chain transition matrices, and gives a matter-phase intervention after the tunnel.
 
+[Can a definite charge direction precede the tunnel outcome?](quasiparticle-charge-direction.md) translates the published fluxonium interference coefficient into a sharp rate-weight limit on an exact route record and derives a loss-calibrated charge-meter eraser.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
