@@ -57,6 +57,8 @@ The model suggests a discriminator using two voltage thresholds on the same reco
 
 A separate detector channel can still produce a definite public click from a single absorbed photon. These results concern multiple photons illuminating one shared detector. They constrain the physical step that creates the recorded voltage crossing and leave the choice of a final quantum outcome as a separate question.
 
+The [waveform comparison](nanowire-waveform-growth.md) directly applies the proposed two-threshold measurement to an archived oscilloscope dataset. Higher illumination shortened the rise interval in every sampled period, including within a common narrow voltage-amplitude range.
+
 ## Reproduction
 
 Download histograms.npy and mpn_incident.npy from the [CC BY 4.0 timing archive](https://doi.org/10.5281/zenodo.14888685) and run the following with NumPy and SciPy. The checker validates the archived file hashes and reproduces the timing, optical-calibration and circuit calculations.
