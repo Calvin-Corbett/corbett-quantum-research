@@ -96,6 +96,8 @@
 
 [Can a shared acceleration fix the paths of two atoms in free fall?](helium-motional-gravity-test.md) replays two helium correlation measurements, bounds early sharp path projection, and derives a shared acceleration and phase recovery test.
 
+[Can a change in gravity shift the phase without changing either path's force?](gravity-shell-phase-and-selection.md) replays the measured gravity phase and derives a shell comparison with matched local forces and a mass-density dephasing bound.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
