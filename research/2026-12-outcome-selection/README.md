@@ -110,6 +110,8 @@
 
 [Does the first quasiparticle tunnel choose where a detector fired?](quasiparticle-first-tunnel.md) derives an onset test that separates an immediate tunnel mark from microwave readout buildup, with an unequal-rate control and a published transmon calibration.
 
+[Can the quasiparticle itself keep the detector outcome?](fermion-parity-eraser.md) derives the local-parity obstruction to a microwave eraser, checks the full three-label Kitaev-chain transition matrices, and gives a matter-phase intervention after the tunnel.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
