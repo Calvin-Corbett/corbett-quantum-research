@@ -1,0 +1,19 @@
+rank-2 projector eigenvalues [-1.11022302e-16  2.22044605e-16  1.00000000e+00  1.00000000e+00]
+classical ceiling and optimal eraser 0.9330127018922193 sharp dephasing boundary 0.1339745962155614
+boundary decomposition max residual 2.220446049250313e-16
+independent phase optimization 0.9330127018921961
+20000 random phase and loss cases: maxima 0.9322031012933358 0.7589439976610929
+100000-direction sphere maximum 0.933012571910501
+two-output sphere grid maximum 0.9082481413575343 edge-axis achievable 0.908248290463863
+3000 random rank-one POVMs, max 0.9231836678289642 tetrahedral POVM 0.9330127018922194
+postselection attack accepted score 1.0000000000000002 acceptance 0.5000000000000001 all-trial score 0.5000000000000002
+101 full joint channel/echo tests max error 3.3306690738754696e-16
+2000 arbitrary event-mixture and diagonal loss tests passed
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 1 0 1.0 0.061987298107780704 1747
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.98 0 0.98 0.041987298107780686 3807
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.98 0.02 0.9702 0.032187298107780656 6477
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.98 0.05 0.9555 0.017487298107780717 21943
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.95 0 0.95 0.011987298107780656 46698
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.95 0.02 0.9405 0.0024872981077807043 1084630
+q,c,expected score,gap,conservative N for 99% one-sided/90% power 0.9 0 0.9 -0.038012701892219274 None
+all assertions passed
