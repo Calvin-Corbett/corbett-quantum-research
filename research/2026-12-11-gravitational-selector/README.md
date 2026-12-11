@@ -46,3 +46,7 @@ The physical question remains: what local, conserving dynamics produces one actu
 ### Four-path follow-up (prospective experiment)
 
 [Four-path photon noise and selection witness](four-path-selector-witness.md) moves beyond the two-path calibration bottleneck: an exact classical-phase boundary for a known SIC marker geometry, measurement-only erasure ceiling under standard QM, all-trial loss-aware selector constraint and synthetic power calculation. No physical selector, experimental result or novelty claim. Prior-art context: Buscemi et al., Helm–Strunz and Kayser–Luoma–Strunz (see references in the note).
+
+### Single-photon pair follow-up
+
+[Single-photon circuit and loss-calibrated pair test](photon-pair-selector-test.md): explicit four-path analyzer; a sharp all-trial antisymmetric-weight bound for independent projection followed by common passive attenuation; matched on/off HOM overlap and delay tests. Conventional fresh phase kicks remain exactly equivalent to the proposed additional dephasing. Synthetic verification only; no experimental bound or physical selector claimed.
