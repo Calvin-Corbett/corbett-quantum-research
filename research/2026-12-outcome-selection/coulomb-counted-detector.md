@@ -85,6 +85,8 @@ Differentiation along the smooth flow gives the velocity term and the common sur
 
 The calculation takes an actual position and a current-based motion law as premises. It works at fixed finite particle number and fixed smooth detector probes, in nonrelativistic periodic space. It gives a concrete candidate for what happens during a click and a precise ambiguity in trying to infer the law from these clicks. A universal outcome law, including any proposed gravitational source of definite records, still needs a physical choice of dynamics and a distinct tested prediction.
 
+The [ground-state force test](passive-force-ground-state.md) checks one possible extra coupling in a spherical trap. A prescribed rotating actual position can excite a resonant receiver while the work from its gate tends to zero. A passive force source cannot reproduce that response without changing the force history or supplying energy.
+
 ## 5. Numerical check
 
 Run python coulomb_counted_detector_check.py with NumPy and SciPy. It uses one attractive \(1/r\) pole, two nonconstant count channels, a sequence varying both the spatial mesh and clock, a 48-point-per-axis spatial reference with continuous no-count propagation, and cell-averaged potentials. The center value comes from integrating over six regions grouped by their nearest cube face. The current error is the \(L^1\) difference of the density-weighted drifts at the final time on the common spatial refinement. The count error is the largest absolute first-label probability error by the deadline. The script checks the second-moment drift bound and normalization at every tested resolution.
