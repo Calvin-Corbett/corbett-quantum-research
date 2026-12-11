@@ -34,6 +34,8 @@
 
 [Does a two-phonon threshold erase phase after the drive stops?](mechanical-threshold-readback.md) reanalyzes archived mechanical parity grids and bounds the coherence that ordinary relaxation could rebuild after a complete occupation projection.
 
+[Does a mechanical outcome become definite while phonons are being driven?](active-mechanical-threshold-clock.md) uses seven archived drive durations and bounds how quickly the pair drive, loss and heating could restore coherence after a sharp occupation projection.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
