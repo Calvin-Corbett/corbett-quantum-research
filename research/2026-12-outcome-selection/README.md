@@ -174,6 +174,8 @@
 
 [When does a detector keep the same event law after coarse graining?](record-scale-consistency.md) gives a full-record criterion for current cancellation and old timing information, and constructs a reset with identical pooled click timing.
 
+[Can a detector's lost phase return after the original system is discarded?](quantum-memory-break.md) rechecks a measured entanglement revival and derives a midpoint replacement test with matched noise and event timestamps.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
