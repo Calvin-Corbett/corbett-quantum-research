@@ -1,0 +1,29 @@
+equal bands g=0.3 escape=1.0000000000 trapped=0.0000000000 source_at_pi_over_2g=0.4100208586 first_exit_lower=0.5899791414
+equal bands g=1 escape=1.0000000000 trapped=0.0000000000 source_at_pi_over_2g=0.0328304521 first_exit_lower=0.9671695479
+equal bands g=1.4 escape=1.0000000000 trapped=0.0000000000 source_at_pi_over_2g=0.0100623536 first_exit_lower=0.9899376464
+equal bands g=1.5 escape=0.8000000000 trapped=0.2000000000 source_at_pi_over_2g=0.0078077715 first_exit_lower=0.9921922285
+equal bands g=2 escape=0.3333333333 trapped=0.6666666667 source_at_pi_over_2g=0.0026400320 first_exit_lower=0.9973599680
+equal bands g=3 escape=0.1250000000 trapped=0.8750000000 source_at_pi_over_2g=0.0005470600 first_exit_lower=0.9994529400
+equal bands g=5 escape=0.0416666667 trapped=0.9583333333 source_at_pi_over_2g=0.0000726685 first_exit_lower=0.9999273315
+equal bands g=10 escape=0.0101010101 trapped=0.9898989899 source_at_pi_over_2g=0.0000045894 first_exit_lower=0.9999954106
+uniform bright chain Bessel amplitude maximum error 1.918428949977576e-15
+asymmetric params (1.0, 0.4, 0.6, 0.6, 0.5)
+  continuum weights [0.74611097 0.25388903] bound weights [] first by t20 [0.49822386 0.50177614] not yet first 2.178889021329236e-09
+  first-law convergence 2.2869800830882525e-08 most negative outward currents [-7.41615490e-05 -1.65301547e-01]
+  far populations t180,t260 (cut=12) [0.74605278 0.25367202] [0.746083   0.25381825] far/spectral max gap 7.077730898857881e-05
+asymmetric params (1.0, 0.5, 0.5, 1.0, 0.1)
+  continuum weights [0.74679334 0.25320666] bound weights [] first by t20 [0.18707206 0.81292794] not yet first 2.747609571393096e-22
+  first-law convergence 6.884082759395227e-08 most negative outward currents [-0.04307617 -0.47365523]
+  far populations t180,t260 (cut=12) [0.74678508 0.25315332] [0.74678979 0.25319448] far/spectral max gap 1.2179701953163313e-05
+asymmetric params (1.0, 0.5, 0.8, 0.8, 1.2)
+  continuum weights [0.42041246 0.15462905] bound weights [0.42495849] first by t20 [0.51420723 0.46317853] not yet first 0.022614240808281005
+  first-law convergence 2.0628695812652253e-07 most negative outward currents [-0.06944087 -0.29288916]
+  far populations t180,t260 (cut=12) [0.42261792 0.15456923] [0.42249388 0.15460897] far/spectral max gap 0.002081415339430681
+projective sampling dt=0.02: eventual A=0.199996000 B=0.800004000 mean_time=40.007214028
+projective sampling dt=0.1: eventual A=0.199900093 B=0.800099907 mean_time=8.036153578
+projective sampling dt=0.5: eventual A=0.197562472 B=0.802437528 mean_time=1.791636438
+projective sampling dt=1: eventual A=0.191250227 B=0.808749773 mean_time=1.263338867
+projective sampling dt=2: eventual A=0.206321255 B=0.793678745 mean_time=2.435558135
+projective sampling dt=4: eventual A=0.327028743 B=0.672971257 mean_time=4.070814885
+projective sampling dt=8: eventual A=0.580507790 B=0.419492210 mean_time=9.217961716
+all checks passed
