@@ -102,6 +102,8 @@
 
 [Can the same quantum gate expose a threshold that fixes a detector outcome?](closed-mediator-record.md) compares closed drives with the same gate and ordinary leakage, rules out a pairwise threshold, and gives a counting-channel test.
 
+[Can four paths tell phase noise from a detector making a choice?](four-path-detector-record.md) derives a sharp phase-noise limit, bounds hidden single- and two-path choices, and compares a measured detector record with a coherent inverse.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
