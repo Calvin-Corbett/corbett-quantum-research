@@ -94,6 +94,8 @@
 
 [Can more probes speed up a test of an early gravitational outcome?](gravity-probe-array-limit.md) bounds the signal from an entire confined probe array, derives a uniform-acceleration control and finds the optimal hold for the source-only dephasing model.
 
+[How much gravitational phase can an outside reference recover?](exterior-gravity-noise-recovery.md) derives the exact exterior noise correction for spherical configurations, a finite-sensor benchmark and a concentric radial control.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
