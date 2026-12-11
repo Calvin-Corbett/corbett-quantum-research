@@ -4,6 +4,8 @@
 
 The latest [calibration and drift pass](calibration-drift-and-selection-limits.md) finds a gain-independent inconsistency among central fringe curves under the shared-state model, constructs ordinary CP drift countermodels, and separates uniform independent dephasing from mode-dependent event mixtures. It includes portable source observations and reproducible fits. No new experimental confidence limit is established.
 
+**Current continuation:** [Astra 6.3 handoff](../../HANDOFF_ASTRA_6_3.md) supersedes the earlier next-step suggestions. The intended pivot is a literature-first analysis of actual events, not another arbitrary dephasing or click-rate model. It indexes all seven merged rounds, limitations and a concrete finite test.
+
 ## 1. NOVEL WORK AND IDEAS — attempts and analyses developed here
 
 The items below are this project's constructions and applications. They do not imply that the underlying mathematics is new; known ingredients are credited in section 2.
