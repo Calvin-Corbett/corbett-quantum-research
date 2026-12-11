@@ -54,3 +54,7 @@ The physical question remains: what local, conserving dynamics produces one actu
 ### Readable-noise and Bell randomness follow-up
 
 [Can the noise know the outcome?](readable-noise-bell-tradeoff.md) develops a sharp finite-cycle tradeoff between predictor success, chained Bell mismatches and record-conditioned marginal setting dependence; explicit saturation, linear programming checks and setting-leakage extension. Established Bell randomness/relaxed Bell literature credited. Includes May 2026 randomness amplification context; no raw-data fit, physical event law, priority or observed anomaly.
+
+### Born-rule race follow-up
+
+[Born probabilities from competing clocks?](born-race-refinement-and-causality.md) distinguishes a conditional proportional-hazard derivation from a physical mechanism. Finite bins with uniform ties violate refinement; simple Brownian hitting times violate Born statistics. Spacelike antibunching defeats independent local actual-click races. A conditional latent-power inequality quantifies the cost of restoring anticorrelation by preallocating power. Source count arithmetic and synthetic checks, not a new experimental fit or novelty claim.
