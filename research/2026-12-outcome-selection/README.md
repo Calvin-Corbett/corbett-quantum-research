@@ -106,6 +106,8 @@
 
 [Can a one-photon receiver test how often a detector outcome was already chosen?](single-photon-parity-acceptance.md) derives a sharp bound from calibrated acceptance and reprocesses 1,595 telecom spin-readout events. The two-output experiment is proposed.
 
+[Does creating quasiparticles decide where a superconducting detector fired?](andreev-pair-selection.md) constrains a confined pair-number projection, refits the two-link spectroscopy, and derives a site-selection test with distinct ground-to-site noise controls.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
