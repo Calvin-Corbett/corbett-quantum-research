@@ -48,6 +48,8 @@
 
 [Could at least one detector already have a fixed result in every run?](local-record-fraction.md) combines five published photon scores to bound models with either one or two early local records, allowing readout errors.
 
+[Can the early-record test keep every missed detection?](loss-aware-local-record.md) derives a witness for all trials and an asymmetric Hardy design with separate read and reversal efficiencies.
+
 [When does a magnetic detector register a spin?](magnetic-latch-history.md) calculates the first switching event, record lifetime, and phase lost to the microscopic flip history in a finite metastable magnet.
 
 [Can gravity choose the direction recorded by a magnetic latch?](current-latch-gravity.md) proves an instantaneous density-record obstruction for opposite flow, derives the ordered density response, and checks ordinary frame dragging with and without angular momentum compensation.
