@@ -254,6 +254,8 @@
 
 [A joint space and time continuum limit for a counted quantum detector](multidimensional-counted-detector.md) proves simultaneous lattice and detector-clock convergence in fixed finite dimension with smooth periodic dynamics. A logarithmic density estimate controls rare visits near nodes, and the two-dimensional benchmark includes a tagged position and a later detector count.
 
+[Coulomb forces, actual paths and indistinguishable detector clicks](coulomb-counted-detector.md) keeps the genuine Coulomb pole in the joint limit. It also proves that adding a circulation to the actual motion can change how an earlier position predicts a later click while preserving the entire public count record.
+
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
 The [selector working statement](../../selector-problem/selector-statement-v3.md) starts from realized states and a Born-rule interface. Its classification of readable selectors addresses what a mechanism with those properties can look like. The origin of a single actual result, the physical selection of the outcome basis, and the origin of the probabilities are separate questions. This note tests a proposed class of continuous outcome dynamics before choosing a physical origin for them. [Maudlin, Three measurement problems](https://doi.org/10.1007/BF00763473).

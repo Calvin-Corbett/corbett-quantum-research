@@ -302,7 +302,9 @@ For a fixed finite configuration graph, diagonal count probes give a proved [joi
 
 The [one-dimensional spatial extension](../research/2026-12-outcome-selection/spatial-counted-detector.md) removes the position mesh after the time-cell limit for a Dirichlet box with smooth diagonal sensors. It gives joint conditional-wave, position and marked-clock convergence, with uniform position recovery under a full-support condition. It also exhibits a different equivariant spatial limit with identical first-count statistics. This is an iterated limit in one spatial dimension.
 
-A [smooth periodic extension](../research/2026-12-outcome-selection/multidimensional-counted-detector.md) gives the simultaneous time-step and spatial mesh limit in every fixed finite configuration dimension. It bounds the probability of visiting low-density regions by the variation of the logarithmic density along the actual path. This adds a finite-dimensional smooth Schrödinger result. Cutoff-free interacting fields, singular potentials and empirical selection among competing trajectory laws remain open.
+A [smooth periodic extension](../research/2026-12-outcome-selection/multidimensional-counted-detector.md) gives the simultaneous time-step and spatial mesh limit in every fixed finite configuration dimension. It bounds the probability of visiting low-density regions by the variation of the logarithmic density along the actual path.
+
+The [Coulomb extension](../research/2026-12-outcome-selection/coulomb-counted-detector.md) admits fixed finite particle number, genuine inverse-distance poles and smooth count probes constant near collision sets. It proves joint convergence by controlling the Born-weighted drift in \(L^1\). Two different continuum position laws give the same full public count record in this class. Cutoff-free interacting fields and empirical selection among competing trajectory laws remain open.
 
 ## (b) — the fiber-constancy criterion
 
