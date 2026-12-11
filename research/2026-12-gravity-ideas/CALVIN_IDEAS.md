@@ -1,6 +1,6 @@
-# Calvin's ideas: 2 December 2026, evening gravity conversation (I44–I71)
+# Calvin's ideas: 2 December 2026, evening gravity conversation (I44–I71), and 8–9 December 2026 (I72–I81)
 
-These continue the numbering of [the spacetime-toy ideas](../2026-12-spacetime-toy/CALVIN_IDEAS.md), which end at I43. They are paraphrased from a long voice conversation, in Calvin's words where possible.
+These continue the numbering of [the spacetime-toy ideas](../2026-12-spacetime-toy/CALVIN_IDEAS.md), which end at I43. They are paraphrased from a long voice conversation, in Calvin's words where possible. Section K adds the ideas from two later chats; those were checked against the literature only, not run in REPORT.md.
 
 Ideas are kept because they drove the work, **not because they are established or claimed to be original.** Each was run in [REPORT.md](REPORT.md), which has the literature, the math and the full verdict. The status line here is the one-line result.
 
@@ -151,6 +151,67 @@ Calvin's birthday, asked about as admitted whimsy.
 ### I71 — Outsider plus AI
 This is a stance (see I36), not a claim, so it was not tested. The pattern is in REPORT.md: the ideas already answered cluster around "gravity as processes or information".
 
+## K. Gravity as a field, and whether it measures things (8–9 December 2026)
+
+Paraphrased from two chats with Claude: 8 December (a talk about string theory; I72–I79) and 9 December (I80–I81). The status lines are literature checks only. Each new source was checked by title, venue and abstract on 9 December 2026 (see TRACKER.md). Nothing in this section was computed except the one line of arithmetic in I77.
+
+### I72 — Gravity is a magnet with one pole
+**Calvin:** experiments use magnetism to stand in for gravity, because we can't make gravity strong enough. Picture a magnet with no north and south that pulls toward itself from every direction, tied to energy because mass is energy. "What if that's like the key to understanding quantum and time?"
+
+**Status: KNOWN for the shape; KILLED if gravity is electromagnetism underneath.** A field pointing inward from every direction is what one charge or one mass makes. Newton's law and Coulomb's law are the same formula with different constants. Getting electromagnetism out of gravity through a hidden fifth dimension is Kaluza's unification (*Sitzungsber. Preuss. Akad. Wiss. Berlin* 1921, 966–972), the root of Kaluza–Klein and string theory. If gravity were electromagnetic underneath, bodies with different mixes of charge would fall at different rates. MICROSCOPE finds titanium and platinum fall the same to about 10⁻¹⁵ (Touboul et al., PRL 129, 121102 (2022)).
+
+### I73 — A self-feeding spinning magnet is where gravity's spin and waves come from
+**Calvin:** set a magnet spinning in vacuum so its own field keeps it turning, the way gravity "feeds on itself". A strong end keeps spinning and a weak end tries to grab it, which keeps it in motion. Gravity can act on photons "because it itself is also electromagnetic… just something we can't even see".
+
+**Status: KILLED as stated.** Fields that keep regenerating each other are what a wave is, and gravitational waves exist (GW150914: Abbott et al., PRL 116, 061102 (2016)). But "spin 2" names the shape of the wave, a stretch one way and a squeeze the other, not a rotation. A spinning magnet with no energy source cannot keep itself turning, and a rotating magnet radiates energy away. Gravity acts on light because it couples to energy and momentum, not to charge (I49). The electromagnetic-underneath part falls to MICROSCOPE (I72).
+
+### I74 — Does gravity take time to arrive?
+**Calvin:** test it by making a new mass appear and timing when a distant object starts to accelerate toward it. An instant pull means gravity is instant; a delay means it isn't. "How do they know it doesn't take time to get anywhere?"
+
+**Status: KNOWN, measured.** Changes in gravity travel at the speed of light. Gravitational waves from the neutron-star merger GW170817 and gamma rays from the same event arrived 1.74 s apart, which bounds the speed difference to between −3×10⁻¹⁵ and +7×10⁻¹⁶ of c (Abbott et al., ApJL 848, L13 (2017)). Calvin's own follow-up is the standard answer: inside a steady field the field is already there, so only changes have to travel.
+
+### I75 — What sits outside the gravity field?
+**Calvin:** "We're stuck in this field, so it's hard to tell what's not in the field. What do we know that's not in the gravity field?"
+
+**Status: KNOWN.** Nothing known sits outside it, and nothing shields it. Electric fields can be blocked because charges come in two signs; no negative mass has been found. Free fall cancels gravity locally, which is the equivalence principle that MICROSCOPE tests (I72). Dark energy is the one thing known to beat its pull, and only at the largest scales.
+
+### I76 — Energy goes out in one dimension and comes in through another
+**Calvin:** gravity is connected to energy and heat. "In one dimension we expel the energy, in the other dimension it's sucking in energy… and that creates the energy or the offset that we feel."
+
+**Status: KNOWN family; untested as stated.** Gravity leaking into an extra dimension is Randall and Sundrum (PRL 83, 3370 and 4690 (1999)). Gravity derived from heat and entropy is Jacobson 1995 and Verlinde (I60). Collider searches for energy disappearing into extra dimensions have found nothing so far; for example, ATLAS's full Run 2 search for a jet plus missing momentum tightened the limits on large extra dimensions (PRD 103, 112006 (2021)). As stated, the idea has no number that could fail. It needs a prediction before it can be tested.
+
+### I77 — Work out gravity backwards from the energy coming out
+**Calvin:** compute gravity from "energy out versus the gravitational field": measure the energy something puts out and get how much gravity it has.
+
+**Status: RESTATEMENT, with one correction.** Einstein's equation does give gravity from energy (I49), but from the energy contained, not the energy given off. Shining lowers a star's gravity: the Sun loses about 4.3 million tonnes a second as sunlight (L/c² with L = 3.828×10²⁶ W gives 4.26×10⁹ kg/s).
+
+### I78 — Gravity and entropy go together more than people think
+**Calvin:** entropy is time and direction, it only goes one way, and the universe expands one way. "If that's gravity, then I think they have a lot more to do together than people think."
+
+**Status: KNOWN; live research.** With gravity, clumping is the high-entropy direction, so the smooth early universe was in a very low-entropy state. That is Penrose's Weyl curvature hypothesis (REPORT.md; the Penrose source is still not tool-verified). It ties to I46 (the past hypothesis) and I60 (Jacobson).
+
+### I79 — Gravity is the builder
+**Calvin:** gravity's job is construction. It makes stars, which give a steady supply of energy, and over a long time that makes the world richer. "If I was God and I make gravity, it's because it needs to be the builder."
+
+**Status: NOT PHYSICS for the why; RESTATEMENT for the what.** Gravitational collapse forming stars and galaxies is standard. Why it is set up that way is outside physics.
+
+### I80 — If gravity is everywhere, every quantum thing is being measured
+**Calvin (9 December):** "If gravity is a field and it's everywhere, would that mean every quantum thing is measured, and those experiments to measure it without photons don't make sense?"
+
+**Status: KILLED for an outside field like Earth's; OPEN for the field a superposed mass makes itself. The open part is the selector's gravity question.**
+- Being in a field is not being measured. A field records which path something took only when the field itself ends up different for the two paths. Earth's field is not changed by which path a neutron took. It only shifts the phase, and neutron interferometry saw that shift without the interference being destroyed (Colella, Overhauser & Werner, PRL 34, 1472 (1975)).
+- Two things can record a path. One is the difference between the fields the two branches make, which Penrose proposes collapses the superposition (Gen. Relativ. Gravit. 28, 581 (1996); the simplest Diósi–Penrose form is excluded, I58). The other is time dilation acting on an object's internal motion, which then works as a clock for which height it is at (Pikovski et al., Nat. Phys. 11, 668 (2015); a prediction, and whether it has been observed was not checked here).
+- The two-mass experiments (Bose et al., PRL 119, 240401 (2017); Marletto & Vedral, PRL 119, 240402 (2017)) block photons and gas because those record paths far faster. They do not block gravity and do not need to. Entangling and measuring are not opposite outcomes. Seeing entanglement would rule out gravity as a local classical go-between, given the locality assumptions of those papers. It would not rule out every Penrose-type measurement model. In the repo's own mediator note, records that can be read without disturbance still coexist with entanglement (witness M5, [mediator-axioms.md](../../selector-problem/mediator-axioms.md)), and Diósi–Penrose-type models with correlated monitoring can entangle, at the cost of locality (§4a there; Feng, Vedral & Marletto, PRD 113, 104055 (2026)). For the simplest Diósi–Penrose form at BMV-type settings, the collapse wins: superpositions die in about 0.01 s, while the entanglement needs about 8 s (I67). (Corrected after review on PR #20: the first wording set "entangles them" against "measures them" as the two outcomes.)
+
+### I81 — Solve the selector itself
+**Calvin (9 December):** point the AI runs at the hard problem, "the math for the selector, because we have been doing all the stuff around what it can't be".
+
+**Status: DIRECTION, not tested.** The 9 December outcome-selection audit ([research/2026-12-outcome-selection/README.md](../2026-12-outcome-selection/README.md)) lists what a selector law still owes: a source for the stochastic dynamics, a physical rule for choosing the outcome sectors, and a reason one realized trajectory is used.
+
+**Where section K touches the repo** (the assistant's reading, not Calvin's):
+- I80 is the question the mediator work ([selector-problem/mediator-axioms.md](../../selector-problem/mediator-axioms.md)) and the BMV comparison (I67) are about.
+- I76, I80 and I81 meet in the outcome-selection notes. [spontaneous-localization-heat-bound.md](../2026-12-outcome-selection/spontaneous-localization-heat-bound.md) proves a sharp heating cost for exact position selection in a GRW-type class. Diósi–Penrose is the gravity-based relative of that class, and the radiation it predicts is what the underground tests bound (I58). As of 9 December, no note in the repo connected the two. **11 December follow-up:** the [gravitational-selector audit](../2026-12-11-gravitational-selector/README.md) works through the density-localization/heat connection and its failure to specify an event law. The subsequent [photon emission and actual-data audit](../2026-12-11-gravitational-selector/photon-emission-and-data-consistency.md) tests conserving recoil and a particular path-projection channel. No physical selector or experimental collapse signal has been established. Gravity as the selector is a heavily worked area (Diósi, Penrose, Bassi and coworkers), so any work there starts from that literature.
+
 ## Attribution boundary
 
 **From Calvin:** the questions, the intuitions and the numbers thrown out.
@@ -161,3 +222,4 @@ This is a stance (see I36), not a claim, so it was not tested. The pattern is in
 - the readings of the results.
 
 Every physics ingredient is published work, cited in REPORT.md.
+

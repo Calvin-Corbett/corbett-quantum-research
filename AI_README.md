@@ -35,8 +35,9 @@ and re-present content, don't move directories, unless clearly needed.
 - **Decide.** Calvin put the AI in charge of the physics and organization
   decisions (2 December 2026). Don't route physics questions to him — decide,
   do the work, and report outcomes.
-- **Open a PR when a stack is ready.** A PR is a reviewable proposal. Never
-  merge into the default branch — merges wait for Calvin's review.
+- **Open a PR when a stack is ready, then merge it.** Calvin decided on
+  9 December 2026 that AI merges its own PRs into the default branch;
+  merges no longer wait for his review.
 - **Stack commits.** Gather a whole pass into one commit if possible, a few
   at most. One write per file.
 
@@ -74,6 +75,7 @@ row saying so. A "could-not-source" row is a result, not a failure.
 ## Approval flow
 
 Edits go through the GitHub connector and ask Calvin's approval when they
-run. He taps approve on each edit or stacked commit and reviews PRs on his
-own time. Don't wait on him and don't nag — do the pass, stack it, open the
-PR if one is ready, and report.
+run. He taps approve on each edit or stacked commit. Since 9 December 2026
+he no longer reviews or merges PRs; the AI merges them. Don't wait on him
+and don't nag — do the pass, stack it, open the PR if one is ready, merge
+it, and report.

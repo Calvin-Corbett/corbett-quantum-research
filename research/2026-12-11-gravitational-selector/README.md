@@ -1,0 +1,40 @@
+# December 11, 2026 — gravity, photons and the selector
+
+**Status: no physical selection mechanism or experimental collapse signal established.** This project records attempted mechanisms, failures, mathematical constraints and numerical/source-data audits directed by Calvin Corbett. New calculations are unreviewed outside this AI-assisted project; no priority claim is made.
+
+The latest pass uses actual published electron–photon tomography, including all six source posterior chains. It derives a sharp compatibility test for a specified additional path-projection channel, then tests the statistical and calibration assumptions that prevent treating its central value as a firm experimental bound.
+
+## 1. NOVEL WORK AND IDEAS — attempts and analyses developed here
+
+The items below are this project's constructions and applications. They do not imply that the underlying mathematics is new; known ingredients are credited in section 2.
+
+| Investigation | Result | Note |
+|---|---|---|
+| Conserving electron–photon–material emission | Opposite emission alternatives can have identical material recoil. Conservation does not force a path record or one outcome. | [Emission and data consistency](photon-emission-and-data-consistency.md) |
+| Extra electron-path projection tested against actual tomography | Central-state compatible fraction 4.23%; unequal fixed rates 4.68%. Posterior upper tails around 10% are statistically/model dependent and are not a robust exclusion. | [Derivation, full-chain audit and limitations](photon-emission-and-data-consistency.md) |
+| Scalar visibility correction | Dividing the supplied state's path coherences by 0.73 gives a nonpositive matrix. Ordinary mode-dependent conditioning supplies a counterexample to an anomalous interpretation. | [Calibration test](photon-emission-and-data-consistency.md) |
+| Ideal collective recoil selector | Exact unread classical-kick representation and an observable disturbance cost; fails as a universal fixed-frequency photon law. | [Collective recoil](collective-recoil-selector.md) |
+| Photon parity bus and readable records | Receiver choice distinguishes informative records from unread dephasing. No unique outcome law follows. | [Photon noise](photon-noise-selector.md) |
+| Transfer-event instrument | Can complete a record without the simple writing Zeno failure, but has a nonselecting unraveling and unitary dilation. | [Transfer-event note](transfer-event.md) |
+| Gravitational localization, heat, clocks, memory and vacuum tests | The DP/GRW connection is investigated; several proposed shortcuts fail. The event law remains assumed. Earlier derivations retain their stated review limitations. | [Preserved earlier rounds](earlier-rounds.md) |
+
+### Reproduction
+
+Run `bash run_all.sh` in this directory. Python dependencies are NumPy, SciPy, SymPy and mpmath. The optional full-chain analysis also uses h5py and matplotlib. [Data provenance and instructions](data/README.md) explain the external 1.68 GB source file and the distinction between posterior samples and raw experiments.
+
+The 13 archive scripts, two primary new scripts and two independent review scripts were executed; raw output and JSON are in [results](results/). Script completion does not certify every analytic/literature claim in the archive. [Independent review record](reviews/emission-review.md) states precisely what was checked and what remains open.
+
+## 2. STUFF PEOPLE ALREADY DID — prior art and actual experiments
+
+- GRW/CSL/DP localization, momentum diffusion and heating are established collapse-model frameworks. The original repo's [sharp stationary-position heat theorem](../2026-12-outcome-selection/spontaneous-localization-heat-bound.md) specifies a restricted candidate class, not a universal price of every kind of selection.
+- Translation-covariant dephasing has random-kick representations; quantum channels do not uniquely select a trajectory interpretation. The [earlier rounds](earlier-rounds.md) and [collective-recoil note](collective-recoil-selector.md) give the sources and limitations.
+- Electron–photon recoil, coherent cathodoluminescence pair-state calculations and quantum erasure are already studied. The [latest note's primary-source table](photon-emission-and-data-consistency.md) credits Preimesberger et al. (2025), Yuge et al. (2026 preprint), Henke et al. (2025) and the two December 9, 2026 experiments.
+- The positive-block contraction theorem behind the tomography test is established mathematics (Moslehian, Kian and Xu, 2019). The project applies it to a stated hypothesis and dataset; it does not claim to have invented it.
+- [Published-summary bounds](electron-photon-data-audit.md) remain an earlier, broader audit. Their original no-data-access statement has been superseded by the actual-data pass.
+- [Historical, external-code and frontier survey](research-directions.md) is a research map, not evidence that an independent GitHub proposal solves the measurement problem.
+
+## 3. JUST IDEAS I HAVE — directions still open
+
+Calvin asked whether gravity makes an unavoidable measurement (I80), asked to solve the selector itself (I81), suggested an expanding cosmic record, and clarified that his original intuition involved photons and noise. These questions motivate the attempted models; they do not establish their equations as laws of nature. See [I80–I81 and attribution](../2026-12-gravity-ideas/CALVIN_IDEAS.md).
+
+The physical question remains: what local, conserving dynamics produces one actual event, fixes its sectors and timing, and has operational consequences beyond an ordinary environment record? The present pass offers a sharper candidate test and a calibration problem to resolve, but no answer to why one outcome occurs.
