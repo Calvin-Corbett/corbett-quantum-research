@@ -116,6 +116,8 @@
 
 [Can an interrupted detector reveal when its first selection happened?](selection-schedule-interventions.md) recovers correlated clock schedules from calibrated multi-window tests and proves their unread equivalence to conditional random phase changes.
 
+[When does a late readout still need quantum memory in the detector?](delayed-memory-axes.md) gives two individually classical readout controls and derives a sharp joint test that counts missing reports.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
