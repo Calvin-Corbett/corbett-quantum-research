@@ -1,5 +1,7 @@
 # Can gravity choose the direction recorded by a magnetic latch?
 
+A [follow-up displacement calculation](mass-displacement-selection.md) bounds how much standard gravity-related dephasing a finite-energy mass movement could produce on the readout timescale.
+
 A magnetic readout can distinguish clockwise and counterclockwise current even in a model where both alternatives have exactly the same mass distribution. For that pair, a gravitational monitor that reads only instantaneous mass density has zero information about the sign. Giving each moving piece of a uniform current a separate collapse rate adds a physical assumption: the noise must respond to those labels even where the total densities cancel. There are two distinct ways gravity could still see motion. A time-resolved probe could detect changes in density correlations, or a relativistic probe could measure the mass current itself. Neither effect supplies a rule for one actual result by itself. [Flux-qubit readout experiment](https://doi.org/10.1038/ncomms13253) · [Earlier Penrose-inspired proposal for blocks of supercurrent](https://arxiv.org/abs/0706.3976)
 
 ## What an instantaneous mass record reads
