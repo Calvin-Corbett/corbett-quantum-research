@@ -178,6 +178,8 @@
 
 [Does a real photon click already say which ion emitted it?](ion-herald-source-record.md) rechecks archived Bell and storage data to bound permanent emitter records and calibrates a receiver-delay control from the measured pulse.
 
+[Can a receiver's click confidence locate an irreversible choice?](adaptive-count-phase.md) decodes 16,384 displayed measurements and derives a phase-survival test for masked photon and false clicks.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
