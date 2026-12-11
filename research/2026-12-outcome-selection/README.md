@@ -48,6 +48,8 @@
 
 [When does a magnetic detector register a spin?](magnetic-latch-history.md) calculates the first switching event, record lifetime, and phase lost to the microscopic flip history in a finite metastable magnet.
 
+[Can gravity choose the direction recorded by a magnetic latch?](current-latch-gravity.md) proves an instantaneous density-record obstruction for opposite flow, derives the ordered density response, and checks ordinary frame dragging with and without angular momentum compensation.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.

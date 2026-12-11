@@ -1,5 +1,7 @@
 # When does a magnetic detector register a spin?
 
+A [related current-latch analysis](current-latch-gravity.md) asks whether the two magnetic signs can be distinguished by gravity when their instantaneous mass distributions agree.
+
 A metastable magnet gives a concrete process for writing a macroscopic result. A tested spin biases the energy of thermal flips, the magnet leaves its ready state, and its magnetization settles into a long-lived positive or negative record. The model below gives two different timescales. The sequence of individual flips can carry substantial information before the magnet registers either result. The same calibrated switching behavior is also consistent with different amounts of quantum phase surviving, depending on what the bath stores. [Curie–Weiss measurement model](https://arxiv.org/abs/1107.2138)
 
 ## A finite magnet with a physical ready state and a sharp readout
