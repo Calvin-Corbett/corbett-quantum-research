@@ -1,0 +1,296 @@
+[
+  {
+    "name": "SI_Figure5.m",
+    "compressed": 888,
+    "bytes": 2593,
+    "offset": 0,
+    "crc": 4151292119
+  },
+  {
+    "name": "SI_Figure6.m",
+    "compressed": 1708,
+    "bytes": 7500,
+    "offset": 978,
+    "crc": 343847177
+  },
+  {
+    "name": "SI_Figure7.m",
+    "compressed": 691,
+    "bytes": 1416,
+    "offset": 2776,
+    "crc": 686492479
+  },
+  {
+    "name": "SI_Figure8.m",
+    "compressed": 1508,
+    "bytes": 6571,
+    "offset": 3557,
+    "crc": 1323628771
+  },
+  {
+    "name": "Data/",
+    "compressed": 0,
+    "bytes": 0,
+    "offset": 5155,
+    "crc": 0
+  },
+  {
+    "name": "Data/SI_Figure3_patterns_HWP=95.npy",
+    "compressed": 14321887,
+    "bytes": 33834243,
+    "offset": 5222,
+    "crc": 3476867151
+  },
+  {
+    "name": "Data/SI_Figure2_opt_spectrum_right_500-1100nm_10s_integration.dat",
+    "compressed": 63558,
+    "bytes": 164849,
+    "offset": 14327222,
+    "crc": 2173754484
+  },
+  {
+    "name": "Data/SI_Figure6_CL_maps_allAngles.mat",
+    "compressed": 1103563,
+    "bytes": 1200736,
+    "offset": 14390923,
+    "crc": 3018276602
+  },
+  {
+    "name": "Data/SI_Figure3_coincidence_HWP=95.npy",
+    "compressed": 7022,
+    "bytes": 15133,
+    "offset": 15494601,
+    "crc": 333568344
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_X12k_QWP=30_HWP=95.mat",
+    "compressed": 1713,
+    "bytes": 1708,
+    "offset": 15501739,
+    "crc": 1114484418
+  },
+  {
+    "name": "Data/SI_Figure1_grating.tif",
+    "compressed": 529385,
+    "bytes": 5062431,
+    "offset": 15503578,
+    "crc": 2615699620
+  },
+  {
+    "name": "Data/Fig3b_multiple-beams_x12k_DF.prz",
+    "compressed": 440726,
+    "bytes": 528632,
+    "offset": 16033068,
+    "crc": 3282290052
+  },
+  {
+    "name": "Data/SI_Figure2_opt_spectrum_left_500-1100nm_10s_integration.dat",
+    "compressed": 63271,
+    "bytes": 164888,
+    "offset": 16473909,
+    "crc": 2276202502
+  },
+  {
+    "name": "Data/SI_Figure1_grating_spots.prz",
+    "compressed": 7032,
+    "bytes": 12956,
+    "offset": 16537322,
+    "crc": 216675602
+  },
+  {
+    "name": "Data/Fig2b_single-beam_x12k_DF.prz",
+    "compressed": 360157,
+    "bytes": 529172,
+    "offset": 16544465,
+    "crc": 1788573143
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_X12k_QWP=30_HWP=28.mat",
+    "compressed": 1718,
+    "bytes": 1713,
+    "offset": 16904734,
+    "crc": 492681167
+  },
+  {
+    "name": "Data/SI_Figure1_interference_noMOLA_CLA4.prz",
+    "compressed": 287023,
+    "bytes": 534001,
+    "offset": 16906578,
+    "crc": 4285795266
+  },
+  {
+    "name": "Data/Figure4a_rho_avg.mat",
+    "compressed": 590,
+    "bytes": 659,
+    "offset": 17193723,
+    "crc": 1662984151
+  },
+  {
+    "name": "Data/SI_Figure7_SU_coherence_correction.mat",
+    "compressed": 180,
+    "bytes": 221,
+    "offset": 17194416,
+    "crc": 437422223
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_x12k_QWP=30_HWP=28_BF.prz",
+    "compressed": 3046,
+    "bytes": 5646,
+    "offset": 17194717,
+    "crc": 4141451546
+  },
+  {
+    "name": "Data/SI_Figure4_patterns_QWP=30_HWP=95.npy",
+    "compressed": 52140,
+    "bytes": 79235,
+    "offset": 17197892,
+    "crc": 3479329676
+  },
+  {
+    "name": "Data/SI_Figure4_patterns_QWP=74_HWP=80.npy",
+    "compressed": 45744,
+    "bytes": 72060,
+    "offset": 17250152,
+    "crc": 2220516518
+  },
+  {
+    "name": "Data/SI_Figure2_EELS_maps_CLA3_x15k.prz",
+    "compressed": 42231226,
+    "bytes": 1585182201,
+    "offset": 17296016,
+    "crc": 2821137360
+  },
+  {
+    "name": "Data/Figure3d_interference_pattern.mat",
+    "compressed": 18659,
+    "bytes": 18717,
+    "offset": 59527359,
+    "crc": 3274233550
+  },
+  {
+    "name": "Data/SI_Figure1_MOLA.tif",
+    "compressed": 1604404,
+    "bytes": 5062438,
+    "offset": 59546134,
+    "crc": 2855318259
+  },
+  {
+    "name": "Data/SI_Figure6_fitted_interference_patterns.mat",
+    "compressed": 18660,
+    "bytes": 18717,
+    "offset": 61150640,
+    "crc": 2883436529
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_X12k_QWP=30_HWP=50.mat",
+    "compressed": 1727,
+    "bytes": 1722,
+    "offset": 61169426,
+    "crc": 2666953859
+  },
+  {
+    "name": "Data/SI_Figure4_patterns_QWP=30_HWP=28.npy",
+    "compressed": 47806,
+    "bytes": 74704,
+    "offset": 61171279,
+    "crc": 3332370481
+  },
+  {
+    "name": "Data/SI_Figure1_MOLA_CL_map_x12k.mat",
+    "compressed": 6402,
+    "bytes": 6405,
+    "offset": 61219205,
+    "crc": 2925748114
+  },
+  {
+    "name": "Data/SI_Figure1_interference_MOLA_CLA4.prz",
+    "compressed": 291709,
+    "bytes": 534001,
+    "offset": 61225721,
+    "crc": 1586236752
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_x12k_QWP=30_HWP=95_BF.prz",
+    "compressed": 3036,
+    "bytes": 5646,
+    "offset": 61517550,
+    "crc": 1206834873
+  },
+  {
+    "name": "Data/Figure5_e-e_entanglement_data.mat",
+    "compressed": 1877200,
+    "bytes": 1876638,
+    "offset": 61520715,
+    "crc": 2059389460
+  },
+  {
+    "name": "Data/Figure4_Bayesian_rec_chain.mat",
+    "compressed": 302613087,
+    "bytes": 1682163380,
+    "offset": 63398031,
+    "crc": 1463864070
+  },
+  {
+    "name": "Data/SI_Figure1_MOLA_CL_map_x12k_DF.prz",
+    "compressed": 7638,
+    "bytes": 10723,
+    "offset": 366011231,
+    "crc": 1372234946
+  },
+  {
+    "name": "Data/Figure2d_CL_map_CLA3_X12k_QWP=30_HWP=73.mat",
+    "compressed": 1695,
+    "bytes": 1690,
+    "offset": 366018986,
+    "crc": 3268527706
+  },
+  {
+    "name": "Figure_2+3.ipynb",
+    "compressed": 714031,
+    "bytes": 962091,
+    "offset": 366020807,
+    "crc": 89485420
+  },
+  {
+    "name": "Figure_4+5.ipynb",
+    "compressed": 292505,
+    "bytes": 395316,
+    "offset": 366734932,
+    "crc": 1924245987
+  },
+  {
+    "name": "Figure5_simulation.m",
+    "compressed": 1102,
+    "bytes": 2903,
+    "offset": 367027531,
+    "crc": 3803653199
+  },
+  {
+    "name": "README.md",
+    "compressed": 481,
+    "bytes": 838,
+    "offset": 367028731,
+    "crc": 639608240
+  },
+  {
+    "name": "requirements.txt",
+    "compressed": 568,
+    "bytes": 1640,
+    "offset": 367029299,
+    "crc": 498621266
+  },
+  {
+    "name": "SI_Figure_1.ipynb",
+    "compressed": 625618,
+    "bytes": 838928,
+    "offset": 367029961,
+    "crc": 334047214
+  },
+  {
+    "name": "SI_Figure_2+3+4.ipynb",
+    "compressed": 427617,
+    "bytes": 575134,
+    "offset": 367655674,
+    "crc": 1432765030
+  }
+]

@@ -1,0 +1,36 @@
+max errors, 200 random trials [Helstrom, USD, wrong conclusive result, energy-bound violation]: [2.22044605e-16 2.22044605e-16 2.66267720e-17 0.00000000e+00]
+N | uniform minimum-error success | optimal minimum-error success | uniform USD | LP max USD
+0 0.5 0.5 0.0 0.0
+1 0.7499999999999999 0.75 0.49999999999999967 0.5
+2 0.8333333333333334 0.8535533905932737 0.6666666666666666 0.6666666666666666
+4 0.8999999999999999 0.9330127018922193 0.7999999999999995 0.8
+9 0.95 0.9797464868072485 0.8999999999999997 0.8999999999999999
+19 0.9749999999999999 0.994415413112564 0.9499999999999992 0.9500000000000003
+99 0.9949999999999999 0.9997581411459939 0.9900000000000007 0.9900000000000007
+mean excitation cap: 0.1 best USD: 0.1 energy bound: 0.16666666666666663
+mean excitation cap: 0.5 best USD: 0.5 energy bound: 0.5
+mean excitation cap: 1 best USD: 0.6666666666666666 energy bound: 0.6666666666666667
+mean excitation cap: 2.3 best USD: 0.82 energy bound: 0.8214285714285714
+mean excitation cap: 4.5 best USD: 0.8999999999999999 energy bound: 0.9
+mean excitation cap: 10 best USD: 0.9523809523809527 energy bound: 0.9523809523809523
+mean excitation cap: 49.5 best USD: 0.9900000000000005 energy bound: 0.99
+correlated clock phase 0 minus result prob 0.0 total energy 0.9999999999999998
+correlated clock phase 0.2 minus result prob 0.00996671107937918 total energy 0.9999999999999999
+correlated clock phase 1 minus result prob 0.22984884706593006 total energy 1.0
+correlated clock phase 1.5707963267948966 minus result prob 0.4999999999999998 total energy 0.9999999999999998
+correlated clock phase 3.141592653589793 minus result prob 0.9999999999999997 total energy 0.9999999999999998
+same density difference 1.5700924586837752e-16
+record-trigger probability 0 echo minus probabilities [np.float64(0.0), np.float64(0.0)]
+record-trigger probability 0.25 echo minus probabilities [np.float64(0.0), np.float64(0.12499999999999985)]
+record-trigger probability 0.5 echo minus probabilities [np.float64(0.0), np.float64(0.24999999999999972)]
+record-trigger probability 1 echo minus probabilities [np.float64(0.0), np.float64(0.49999999999999944)]
+redshift 1.81125860222406e-38 phase rate rad/s 4.8848178524152837e-23 pi phase years 2037968802329832.5
+minimum gap for orthogonality J 18291.342113886418 equiv kg 2.0351862828311634e-13
+t 1 single ideal guessing advantage 1.2212044631038209e-23 single ideal USD (stable formula) 2.982680681409383e-46
+minimum gap for orthogonality J 182.91342113886418 equiv kg 2.0351862828311635e-15
+t 100 single ideal guessing advantage 1.221204463103821e-21 single ideal USD (stable formula) 2.9826806814093834e-42
+minimum gap for orthogonality J 18.29134211388642 equiv kg 2.0351862828311635e-16
+t 1000 single ideal guessing advantage 1.221204463103821e-20 single ideal USD (stable formula) 2.982680681409383e-40
+target USD 0.9 minimum mean ref energy J 1.2798426772548903e-18 in gap units 4.500000000000001
+target USD 0.99 minimum mean ref energy J 1.4078269449803778e-17 in gap units 49.49999999999996
+target USD 0.999 minimum mean ref energy J 1.4206253717529265e-16 in gap units 499.4999999999995

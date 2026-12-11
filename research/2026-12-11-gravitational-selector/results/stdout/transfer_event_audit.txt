@@ -1,0 +1,14 @@
+300 random tests, maximum absolute error 2.842170943040401e-14
+kt, eta, completion, exact-labelled probability, joint visibility 0.1 0 0.0951625819640404 0.0 0.9999999999999997
+kt, eta, completion, exact-labelled probability, joint visibility 0.1 0.5 0.09516258196404044 0.04758129098202021 0.9524187090179795
+kt, eta, completion, exact-labelled probability, joint visibility 0.1 1 0.0951625819640404 0.09516258196404043 0.9048374180359593
+kt, eta, completion, exact-labelled probability, joint visibility 1 0 0.6321205588285576 0.0 0.9999999999999998
+kt, eta, completion, exact-labelled probability, joint visibility 1 0.5 0.6321205588285576 0.31606027941427883 0.683939720585721
+kt, eta, completion, exact-labelled probability, joint visibility 1 1 0.6321205588285576 0.6321205588285577 0.3678794411714423
+kt, eta, completion, exact-labelled probability, joint visibility 3 0 0.9502129316321358 0.0 0.9999999999999998
+kt, eta, completion, exact-labelled probability, joint visibility 3 0.5 0.9502129316321363 0.475106465816068 0.5248935341839319
+kt, eta, completion, exact-labelled probability, joint visibility 3 1 0.9502129316321358 0.950212931632136 0.04978706836786394
+kt, eta, completion, exact-labelled probability, joint visibility 10 0 0.9999546000702374 0.0 0.9999999999999999
+kt, eta, completion, exact-labelled probability, joint visibility 10 0.5 0.999954600070237 0.49997730003511875 0.5000226999648809
+kt, eta, completion, exact-labelled probability, joint visibility 10 1 0.9999546000702374 0.9999546000702375 4.539992976248485e-05
+100 arbitrary pure inputs: ordinary dilation reproduces channel, with reversible full state

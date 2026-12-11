@@ -1,0 +1,13 @@
+{
+  "file": "Data/Figure4_Bayesian_rec_chain.mat",
+  "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+  "zip_byte_range": [
+    63398031,
+    366013166
+  ],
+  "archive_md5": "92610782b5675ac89394f941f199ff03",
+  "crc32_verified": "0x5740cb06",
+  "bytes": 1682163380,
+  "sha256": "8445befd3f15d0d41d5250ede746245444c2ac492a2a3690c2fb87aa4a9cbb72",
+  "download_elapsed_seconds": 66.94819296699995
+}

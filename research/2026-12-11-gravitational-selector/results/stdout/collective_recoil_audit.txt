@@ -1,0 +1,25 @@
+d/s, overlap, exclusive probability, hazard, varKminus rate 0.1 0.9836828123143052 1.604519091291945e-05 1.604519091291945e-05 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 0.25 0.902112350699048 0.0014731044891315448 0.0014731044891315448 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 0.5 0.6591549430918953 0.03779340921080623 0.03779340921080623 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 1 0.16666666666666669 0.49999999999999994 0.49999999999999994 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 1.5 0.007511723574771333 0.9622065907891937 0.9622065907891937 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 2 0.0 1.0 1.0 13.159472534785808
+d/s, overlap, exclusive probability, hazard, varKminus rate 3 0.0 1.0 1.0 13.159472534785808
+Fourier moment 0 partial 0.9999999999999997 rigorous tail upper 8.646143506489208e-16 exact 1
+Fourier moment 2 partial 3.2898681319186682 rigorous tail upper 3.5555840001706687e-09 exact 3.289868133696452
+Fourier moment 4 partial 32.456537506373564 rigorous tail upper 0.026319155622395497 exact 32.469697011334134
+MC lambda*t, variance, excess kurtosis, exact var, exact excess 0.5 6.567902484506626 5.700818569948416 6.579736267392904 6.0
+MC lambda*t, variance, excess kurtosis, exact var, exact excess 2 26.35345977548249 1.6250417391390637 26.318945069571615 1.5
+MC lambda*t, variance, excess kurtosis, exact var, exact excess 8 105.05996174547404 0.3624770452715701 105.27578027828646 0.375
+10000 random product operators min(1.5-F-S) 0.16106838502076415
+classical instrument r,F,S 0 1.0 0.5
+classical instrument r,F,S 0.01 0.9949999999999999 0.5049999999999999
+classical instrument r,F,S 0.1 0.9499999999999998 0.55
+classical instrument r,F,S 0.5 0.7500000000000001 0.7500000000000002
+classical instrument r,F,S 1 0.5 1.0
+Joint parity projection F=S=1; identical unread channel to random product kicks (500 inputs).
+Cyclic covariance/character checks passed.
+s_um, probability |kick| exceeds k0 from center, interval 0.1 0.5414871519507498 0.5414871519507507
+s_um, probability |kick| exceeds k0 from center, interval 0.5 0.0006331725805306051 0.0006331725805314698
+s_um, probability |kick| exceeds k0 from center, interval 1 2.0859073050761483e-05 2.0859073051626097e-05
+s_um, probability |kick| exceeds k0 from center, interval 5 7.093042011486641e-09 7.093042876100992e-09

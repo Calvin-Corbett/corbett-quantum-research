@@ -1,0 +1,17 @@
+autonomous_record_echo_audit: PASS
+collective_recoil_audit: PASS
+electron_photon_data_audit: PASS
+emission_dephasing_data_audit: PASS
+emission_shell_audit: PASS
+gravity_clock_reference_audit: PASS
+gravity_memory_audit: PASS
+gravity_selector_adversarial: PASS
+gravity_selector_check: PASS
+gravity_selector_origin_audit: PASS
+local_selector_vacuum_audit: PASS
+multiscale_gravity_selector: PASS
+photon_noise_audit: PASS
+record_echo_audit: PASS
+transfer_event_audit: PASS
+emission_kinematics_independent: PASS (separate execution after harness run)
+emission_adversarial_independent: PASS (separate execution after harness run)

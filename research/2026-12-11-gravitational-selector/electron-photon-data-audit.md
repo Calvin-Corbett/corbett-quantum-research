@@ -1,3 +1,5 @@
+> Follow-up (11 December 2026): source files are now available and were analyzed in [photon-emission-and-data-consistency.md](photon-emission-and-data-consistency.md). The no-data-access statements below describe the earlier pass. That follow-up adds a conserving counterexample, an actual-tomography compatibility test and explicit statistical/calibration limitations.
+
 # December 9 electron–photon measurements: selector constraints and a collective-noise blind spot
 
 Audit date 2026-12-11. This is an independent calculation from published summary statistics, NOT a raw-data tomography or image refit. The new inequalities below are elementary consequences of established quantum measurement/entanglement theory; publication novelty is unverified. No positive evidence for objective collapse or new noise is found.
@@ -47,3 +49,4 @@ The obvious further observables are X_+=x_e+x_p and K_−=k_e−k_p. For indepen
 Run python scripts/electron_photon_data_audit.py (NumPy only). Executed 2026-12-11 with seed 20261211. Checked 5000 random physical Gaussian covariance mixtures with arbitrary component means, no W<c² violations; minimum W−c²=2.4030e-5. Checked approaching sharpness at increasing squeezing: for c=.5, W at r=6 is .2500030721. Checked collective displacement up to n=10000, maximum witness deviation about 1.01e-12 and minimum-PT-symplectic-value deviation about 9.1e-13. Verified independent kick variance addition and opposite-kick cancellation.
 
 Next action: retrieve and inspect the original Zenodo and Fig. 4 datasets when access permits; independently reproduce Henke's posterior state and the Preimesberger fit with measurement calibration. Then compare a fitted conventional radiation/recoil model and a prespecified extra noise law using held-out joint observables. Do not introduce an unconstrained latent noise term and label its fitted amplitude a physical selector. This audit does not derive a law choosing one outcome or establish global novelty. See [photon-noise-selector.md](photon-noise-selector.md) for the independent optical parity/erasure test.
+

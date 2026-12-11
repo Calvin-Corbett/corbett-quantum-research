@@ -1,0 +1,30 @@
+MGVT product from reported widths 0.3213393294239999
+independent-error propagation 0.027041582455459293
+nominal distances to separability, in reported standard deviations 25.14814814814815 7.374999999999999 5.375000000000004
+separable-weight caps (central, illustrative 1.96-sigma conservative)
+CV 0.5665686189686118 0.6114899835647352
+negativity 0.882 0.91336
+concurrence 0.86 0.8992
+Bell fidelity 0.9139999999999999 0.94536
+independent local Gaussian localization: sigma in um, c caps
+0.01 9.48676e-05 0.00010186461184
+0.05 0.0023716900000000005 0.0025466152960000005
+0.1 0.009486760000000002 0.010186461184000002
+0.25 0.05929225 0.0636653824
+0.5 0.237169 0.2546615296
+1 0.948676 1
+2 1 1
+all-pair Gaussian localization, sigma minimum um 1.026694045174538 0.9908053265694357
+dimensionless illustrative squeezed state r 0.2840785389630303
+collective noise variance, W, PT symplectic min, local x variance 0 0.3210000000000001 0.28328430948430594 0.5828949732535329
+collective noise variance, W, PT symplectic min, local x variance 0.1 0.3210000000000001 0.2832843094843059 0.6828949732535329
+collective noise variance, W, PT symplectic min, local x variance 1 0.32099999999999984 0.2832843094843058 1.582894973253533
+collective noise variance, W, PT symplectic min, local x variance 10 0.32099999999999784 0.2832843094843034 10.582894973253532
+collective noise variance, W, PT symplectic min, local x variance 100 0.3209999999999898 0.2832843094842968 100.58289497325353
+collective noise variance, W, PT symplectic min, local x variance 10000 0.3209999999989914 0.2832843094834003 10000.582894973253
+5000 random physical mixture tests, minimum W-c^2 2.4030023385560627e-05
+approach sharpness: r, W, c^2 1 0.32224655134048996 0.25
+approach sharpness: r, W, c^2 2 0.25924168510134227 0.25
+approach sharpness: r, W, c^2 4 0.25016775944771624 0.25
+approach sharpness: r, W, c^2 6 0.2500030721151934 0.25
+Independent versus opposite kick checks passed.
