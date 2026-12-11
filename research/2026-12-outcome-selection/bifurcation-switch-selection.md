@@ -75,3 +75,5 @@ Mallet et al. operated a transmon with a sample-and-hold Josephson bifurcation a
 Katz et al. already showed conditional reversal of a weak tunneling measurement in a superconducting phase qubit using two no-tunnel outcomes and a swap. That verifies the physical possibility of the coherent no-switch update in a related detector. The proposed phase-scan comparison uses the latching detector as its own analyzer and quantifies a hidden exact mark separately from the survivor populations. It addresses selection *before* a switch. A conclusive rule for the actual switch still requires an account of the detector and its output degrees of freedom, beyond their Born-calibrated count probabilities. [Katz et al.](https://doi.org/10.1103/PhysRevLett.101.200401)
 
 Run [the check](bifurcation_switch_selection_check.py) with Python, NumPy, and SciPy. It reproduces 238 history, instrument, and optimization cases.
+
+The [magnetic detector model](magnetic-latch-history.md) separates a first macroscopic switch from earlier information in the microscopic bath and solves both dynamics for a single specified latch.
