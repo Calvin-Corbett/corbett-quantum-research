@@ -1,0 +1,309 @@
+{
+  "status": "PASS: deterministic central-curve inconsistency for the shared-marginal model",
+  "interpretation": "Not statistical significance, a collapse detection, or an experimental confidence limit",
+  "input_sha256": "1141876b7f6d5b1361d29311c3befc01686d96fe62487b5ef802413c80278875",
+  "source_fitted_curves": {
+    "X": {
+      "coefficients_offset_cos_sin": [
+        [
+          5.76635242054175,
+          -1.2097648434092316,
+          0.30008360431362735
+        ],
+        [
+          14.671523705441004,
+          -3.037859491823633,
+          9.586937810809303
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          -0.20979724359191593,
+          0.0520404551141594
+        ],
+        [
+          -0.20705821377618935,
+          0.6534384569241395
+        ]
+      ],
+      "conditional_visibilities": [
+        0.21615525065853605,
+        0.6854596420501988
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.20783100499532056,
+        0.4837597289550806
+      ],
+      "summed_visibility_without_gain_change": 0.5265141992349855,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.21615525065853605,
+        "maximum": 0.6854596420501988,
+        "nearest_weight_port1": 1.0,
+        "nearest_point": [
+          -0.20979724359191593,
+          0.052040455114159445
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        1.867288194435147e-15,
+        1.8630587706705477e-15
+      ],
+      "harmonic_dc_probability_normalizer": 40.87575225196551
+    },
+    "Y": {
+      "coefficients_offset_cos_sin": [
+        [
+          29.807460799840033,
+          3.1023386408812836,
+          3.0193161605955003
+        ],
+        [
+          76.68103776171908,
+          -8.618963626537147,
+          9.491557822212394
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          0.10407926598356652,
+          0.10129397404463597
+        ],
+        [
+          -0.11240019538233126,
+          0.12377972572184978
+        ]
+      ],
+      "conditional_visibilities": [
+        0.1452341653517979,
+        0.16719815914585484
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.051804890294953304,
+        0.11748568297801268
+      ],
+      "summed_visibility_without_gain_change": 0.12840028178817306,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.11150480259982976,
+        "maximum": 0.16719815914585484,
+        "nearest_weight_port1": 0.5724341502852675,
+        "nearest_point": [
+          0.011520041138868828,
+          0.11090811356697837
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        1.0944434195003341e-14,
+        8.255760547102576e-15
+      ],
+      "harmonic_dc_probability_normalizer": 212.97699712311822
+    },
+    "Z": {
+      "coefficients_offset_cos_sin": [
+        [
+          30.42225829408217,
+          2.4106815706577116,
+          15.726092805094849
+        ],
+        [
+          25.217194170674706,
+          -14.076354604624186,
+          10.116336444370411
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          0.07924071735090897,
+          0.5169272002451553
+        ],
+        [
+          -0.5582046324960966,
+          0.40116820197763264
+        ]
+      ],
+      "conditional_visibilities": [
+        0.5229654115135928,
+        0.6874069668093777
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.20966548945383212,
+        0.46446232133276955
+      ],
+      "summed_visibility_without_gain_change": 0.5095928427732672,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.49445037211550413,
+        "maximum": 0.6874069668093777,
+        "nearest_weight_port1": 0.7370956685783451,
+        "nearest_point": [
+          -0.08834642616846095,
+          0.4864936581995917
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        9.010525199196024e-15,
+        5.113007960000095e-15
+      ],
+      "harmonic_dc_probability_normalizer": 111.27890492951374
+    }
+  },
+  "independent_processed_OLS": {
+    "X": {
+      "coefficients_offset_cos_sin": [
+        [
+          5.766352420622707,
+          -1.2097648367524168,
+          0.3000836042748112
+        ],
+        [
+          14.671523704948466,
+          -3.0378594927002824,
+          9.58693781174029
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          -0.20979724243454662,
+          0.05204045510669728
+        ],
+        [
+          -0.20705821384289225,
+          0.6534384570095314
+        ]
+      ],
+      "conditional_visibilities": [
+        0.21615524953341314,
+        0.6854596421517507
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.20783100471668955,
+        0.48375972900847547
+      ],
+      "summed_visibility_without_gain_change": 0.5265141991740605,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.21615524953341314,
+        "maximum": 0.6854596421517507,
+        "nearest_weight_port1": 1.0,
+        "nearest_point": [
+          -0.20979724243454662,
+          0.0520404551066973
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        2.3247202486284637,
+        3.4328779054122944
+      ],
+      "harmonic_dc_probability_normalizer": 40.875752251142345,
+      "sample_mean_to_harmonic_dc_normalization_ratio": 1.0055525829528882
+    },
+    "Y": {
+      "coefficients_offset_cos_sin": [
+        [
+          29.807460800263755,
+          3.1023386315283776,
+          3.019316146903395
+        ],
+        [
+          76.68103776225304,
+          -8.618963666476347,
+          9.491557801309554
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          0.10407926566830966,
+          0.10129397358384443
+        ],
+        [
+          -0.11240019590239704,
+          0.12377972544839322
+        ]
+      ],
+      "conditional_visibilities": [
+        0.1452341648044948,
+        0.16719815929302823
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.05180489075737408,
+        0.11748568265208585
+      ],
+      "summed_visibility_without_gain_change": 0.1284002816765216,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.11150480217955573,
+        "maximum": 0.16719815929302823,
+        "nearest_weight_port1": 0.5724341523343088,
+        "nearest_point": [
+          0.011520041179618024,
+          0.11090811314021062
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        6.446021866275617,
+        10.398492983299176
+      ],
+      "harmonic_dc_probability_normalizer": 212.9769971250336,
+      "sample_mean_to_harmonic_dc_normalization_ratio": 1.001696998099405
+    },
+    "Z": {
+      "coefficients_offset_cos_sin": [
+        [
+          30.42225829410924,
+          2.41068156013321,
+          15.726092813029274
+        ],
+        [
+          25.217194171300232,
+          -14.07635460713501,
+          10.116336448629323
+        ]
+      ],
+      "conditional_phasors_real_imag": [
+        [
+          0.07924071700489105,
+          0.5169272005055051
+        ],
+        [
+          -0.558204632581818,
+          0.4011682021365706
+        ]
+      ],
+      "conditional_visibilities": [
+        0.5229654117185073,
+        0.6874069669717429
+      ],
+      "summed_phasor_without_gain_change": [
+        -0.20966548968565496,
+        0.4644623215464708
+      ],
+      "summed_visibility_without_gain_change": 0.5095928430634232,
+      "arbitrary_positive_constant_port_gain_visibility_range": {
+        "minimum": 0.4944503723950296,
+        "maximum": 0.6874069669717429,
+        "nearest_weight_port1": 0.7370956687631303,
+        "nearest_point": [
+          -0.08834642632825535,
+          0.4864936584546705
+        ]
+      },
+      "processed_intensity_rms_residual_per_port": [
+        6.086006975559702,
+        5.734573727256665
+      ],
+      "harmonic_dc_probability_normalizer": 111.27890493081895,
+      "sample_mean_to_harmonic_dc_normalization_ratio": 0.9968717862254141
+    }
+  },
+  "maximum_coefficient_difference": 3.993920039135901e-08,
+  "projector_completeness_and_idempotence_max_error": 2.223839566919262e-16,
+  "phase_and_gain_independent_Z_minus_Y_visibility_gap": 0.32725221310200137,
+  "necessary_scalar_contrast_factor_Y_over_Z_at_most": 0.33814952647957386,
+  "conditional_state_drift_only_trace_distance_at_least": 0.16362610655100068,
+  "no_gain_change_Y_over_Z": 0.2519664148041048,
+  "largest_individual_visibility": 0.6874069669717429,
+  "uniform_independent_dephasing_central_cap_from_one_fringe": 0.31259303302825714,
+  "caveats": [
+    "Central processed sinusoid estimates only; no covariance or uncertainty inferred.",
+    "Unknown positive constant port gains and a common phase offset per setting are allowed in the radial interval test.",
+    "Phase-dependent acceptance, additive/background/envelope errors, source drift, or a changed electron POVM can violate the tested package.",
+    "The trace-distance consequence applies only if all mismatch is attributed to changed electron states under the same readout.",
+    "The per-fringe cap assumes stable acquisition, calibrated phase readout and an independent uniform path-dephasing channel."
+  ]
+}

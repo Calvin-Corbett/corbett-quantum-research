@@ -1,0 +1,74 @@
+{
+  "model": "One common 4x4 prestate with common free A/B blocks, setting-specific path multipliers; no separate CL constraint",
+  "interpretation": "Retained harmonic summary counterexamples, not full-apparatus confidence limits",
+  "source_convention": "e_phi=[[1,exp(+i phi)],[exp(-i phi),1]]/2; photon UQ dagger UH dagger projector",
+  "max_photon_projector_discrepancy": 0,
+  "harmonic_normalization_to_SI6_sample_mean_factors": [
+    0.9944780779772029,
+    0.9983058768244041,
+    1.0031380302038948
+  ],
+  "drift_multipliers": {
+    "real": [
+      1.0,
+      0.2438575385163088,
+      0.9677002520487626
+    ],
+    "imag": [
+      0.0,
+      0.0023229166307291386,
+      0.017668634913629164
+    ]
+  },
+  "drift_moduli": [
+    1.0,
+    0.24386860198251506,
+    0.9678615388964218
+  ],
+  "kraus_TP_max_error": 2.220446049250313e-16,
+  "offdiagonal_multiplier_max_error": 8.441528768080323e-17,
+  "choi_min_eigenvalues": [
+    -2.2204460492503136e-16,
+    -1.8756658732425538e-16,
+    -1.9962534187161904e-16,
+    -9.601449041882942e-16,
+    -3.960684261207306e-16,
+    -3.992412388645024e-16
+  ],
+  "root_stored_solution_checks": [
+    {
+      "c": 0.0,
+      "max_harmonic_coefficient_error": 8.021201342023332e-10,
+      "max_source_SI6_normalization_curve_error": 9.006654060473675e-10,
+      "prestate_eigenvalues": [
+        0.03367592674600111,
+        0.05769380280640913,
+        0.17069658405419177,
+        0.7379336863933981
+      ],
+      "output_min_eigenvalues": [
+        0.03367592674600111,
+        0.07304780280779757,
+        0.036245058206182526
+      ]
+    },
+    {
+      "c": 0.2,
+      "max_harmonic_coefficient_error": 7.87850298888948e-10,
+      "max_source_SI6_normalization_curve_error": 8.136495592551856e-10,
+      "prestate_eigenvalues": [
+        0.005462825933949649,
+        0.010762678422681983,
+        0.14667934542286704,
+        0.8370951502205006
+      ],
+      "output_min_eigenvalues": [
+        0.02040726883570511,
+        0.057132114898625026,
+        0.022056832162613987
+      ]
+    }
+  ]
+}
+REFIT {"c": 0.0, "solver": "SCS", "status": "optimal", "weighted_objective": 7.278825627116539e-27, "integrated_port_rms": 3.4830124956988354e-14, "max_harmonic_coefficient_error": 2.3755997169416787e-13, "raw_solver_prestate_eigenvalues": [-1.4667588601075441e-16, 0.06313060320282336, 0.22544254078078865, 0.7114268560163883], "repair": "PSD projection, trace normalization, identity mixture of weight1e-12", "prestate_eigenvalues": [2.500391147098211e-13, 0.06313060320301016, 0.22544254078081322, 0.7114268560159263], "output_min_eigenvalues": [2.500391147098211e-13, 0.058192370100038575, 0.006448148951750202]}
+REFIT {"c": 0.2, "solver": "SCS", "status": "optimal", "weighted_objective": 5.601248261103235e-29, "integrated_port_rms": 3.0553909354623332e-15, "max_harmonic_coefficient_error": 2.316202785124233e-13, "raw_solver_prestate_eigenvalues": [0.0002440292394814397, 0.0055970429560359865, 0.16639587568972047, 0.8277630521147625], "repair": "PSD projection, trace normalization, identity mixture of weight1e-12", "prestate_eigenvalues": [0.00024402923973114012, 0.005597042956280449, 0.16639587568980402, 0.8277630521141852], "output_min_eigenvalues": [0.012882679877104309, 0.035792285036494155, 0.014182159830777743]}

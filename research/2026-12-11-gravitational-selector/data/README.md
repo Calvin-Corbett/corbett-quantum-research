@@ -23,7 +23,7 @@ The chain file is MATLAB HDF5. Its 'rec_rho' dataset has shape (6,1000000,4,4) a
 
 ## Run the checks
 
-The default suite uses Python 3, NumPy, SciPy, SymPy and mpmath. It runs the archived and new mathematical checks, using the included small mean-state JSON. Raw output goes to results/stdout.
+The default suite uses Python 3, NumPy, SciPy, SymPy and mpmath. The calibration scripts additionally use CVXPY, Clarabel, SCS and matplotlib; see the pinned [calibration requirements](../requirements-calibration.txt). It runs the archived and new mathematical checks using included portable JSON. Raw output goes to results/stdout.
 
 ~~~bash
 cd research/2026-12-11-gravitational-selector
@@ -63,3 +63,62 @@ The workbooks are processed image-level source data. They do not replace the ori
 The mean-state JSON is a format conversion of the cited dataset, with checks added by this project. Posterior summaries and figures are new analyses of that dataset under a stated hypothetical channel. Data providers have not endorsed these conclusions. No correspondence was sent to them.
 
 The provenance JSON files preserve retrieval evidence. Source HTML, third-party notebooks, full workbooks and the 1.68 GB chain are not duplicated into this repository.
+
+
+## Calibration and drift pass — 11 December 2026
+
+[henke_calibration_data.json](henke_calibration_data.json) converts the processed
+Figure3d/SI6 phase/intensity data and selected photon-polarimetry pixels into a
+portable numerical format. It includes exact source Jones projectors, both source
+plot normalizations, and decoded SHA256 values. The source measurements remain
+attributed to Henke et al. under CC BY 4.0; JSON conversion, checks and derived
+fits are this project's work. They are not new experiments or author-endorsed
+conclusions.
+
+[henke_drift_summaries.json](henke_drift_summaries.json) retains the small X/Z
+entry arrays and descriptive diagnostics. The entry timing/generation conventions
+are unresolved. These standard deviations are not assigned as error bars to the
+main phase observations. [Additional provenance](additional_source_provenance.json),
+[NPY inventory](npy_schema.json) and [image inventory](coincidence_image_schema.json)
+record the supplemental files inspected.
+
+The SI3 image file contains partial genuine integer coincidence counts, but not
+the full background/processing information needed for a calibrated joint
+likelihood. The [source audit](../calibration-source-data.md) and
+[main calibration note](../calibration-drift-and-selection-limits.md) state the
+limits precisely. Source `t` denotes a fitted phase coordinate, not time.
+
+To regenerate the portable conversion from an extracted public archive:
+
+~~~bash
+python data/extract_calibration_data.py /absolute/path/to/extracted/source
+python data/inspect_pattern_data.py /absolute/path/to/extracted/source/Data \
+  --output-dir /absolute/path/to/optional-inspection-output
+~~~
+
+The first parser requires the six source members listed in its provenance table.
+It reads the numerical MATLAB files and hashes the inspected plotting scripts;
+it never executes those scripts. The second parser uses a restricted NumPy
+pickle reader allowing only the numeric construction classes observed in these
+files. It produces larger optional exports and diagnostics. Keep those source
+images and optional full exports outside the git tree.
+
+To reproduce only the new calculations and chart:
+
+~~~bash
+python -m pip install -r requirements-calibration.txt
+bash run_all.sh --calibration-only
+~~~
+
+The five new scripts were executed in Python 3.12.16 with NumPy 2.5.5,
+SciPy 1.18.1, CVXPY 1.9.4, Clarabel 0.11.1, SCS 3.3.2 and matplotlib 3.10.8.
+The numerical source-filter checks retain seed 20261212 as a reproducibility
+identifier; it is not an acquisition or publication date. The two SDP solvers'
+statuses, warnings and explicit witnesses are retained. A narrow numerical
+primal/dual bracket describes optimization precision, not experimental uncertainty.
+
+The sensitivity fits normalize by fitted harmonic DC rather than the finite
+sample mean; both factors are saved, and the independent check converts back to
+the source SI6 normalization. The equal-port integrated residual metric is
+descriptive. No covariance, Poisson likelihood, significance or confidence level
+is synthesized from the processed intensities.

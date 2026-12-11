@@ -1,0 +1,911 @@
+{
+  "SI_Figure3_coincidence_HWP=95.npy": {
+    "t_bins": {
+      "shape": [
+        599
+      ],
+      "dtype": "float64",
+      "min": 0.4,
+      "max": 0.699499165275459
+    },
+    "hist_coin1": {
+      "shape": [
+        599
+      ],
+      "dtype": "int64",
+      "min": 301.0,
+      "max": 16134.0
+    },
+    "hist_coin2": {
+      "shape": [
+        599
+      ],
+      "dtype": "int64",
+      "min": 207.0,
+      "max": 15398.0
+    },
+    "t_coin1": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": 0.5567612687813022,
+      "max": 0.5567612687813022
+    },
+    "dt_coin1": 0.005800579062453742,
+    "t_coin2": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": 0.5577629382303839,
+      "max": 0.5577629382303839
+    },
+    "dt_coin2": 0.004302148001267162
+  },
+  "SI_Figure4_patterns_QWP=30_HWP=28.npy": {
+    "k_axis": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.498046875
+    },
+    "elastic_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": 684.2474209061627,
+      "max": 846359.5396078149
+    },
+    "tdc1_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.16415318729320794,
+      "max": 69.13503724509198
+    },
+    "tdc2_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.15380578461224806,
+      "max": 213.91354578890963
+    },
+    "elastic_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.02464191901426576,
+      "max": 1.0
+    },
+    "tdc1_amp_full": {
+      "shape": [
+        5
+      ],
+      "dtype": "float64",
+      "min": 0.015539896230029018,
+      "max": 1.0
+    },
+    "tdc2_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.23188431347485802,
+      "max": 1.0
+    },
+    "elastic_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.5106408424506613,
+      "max": 0.5106408424506613
+    },
+    "tdc1_phase_full": {
+      "shape": [
+        5
+      ],
+      "dtype": "float64",
+      "min": -2.7014071311645687,
+      "max": 2.7014071311645687
+    },
+    "tdc2_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.8482916579341313,
+      "max": 0.8482916579341313
+    },
+    "x_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "kx": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "y_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "ky": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "t_max": 881,
+    "elastic_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 452534.0431371759,
+      "max": 587013.5321691526
+    },
+    "tdc1_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 15.337850485264447,
+      "max": 54.20353471214786
+    },
+    "tdc2_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 26.23927317549137,
+      "max": 151.67250866254938
+    },
+    "elastic_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.025898148015714557,
+      "max": 1.0
+    },
+    "tdc1_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.07123439211106583,
+      "max": 1.0
+    },
+    "tdc2_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.2678015804240069,
+      "max": 1.0
+    },
+    "elastic_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -1.9707651819569707,
+      "max": 1.9707651819569707
+    },
+    "tdc1_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.8051810925100664,
+      "max": 2.8051810925100664
+    },
+    "tdc2_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.9652736391578416,
+      "max": 2.9652736391578416
+    },
+    "n_bins": 50,
+    "counts_el": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 8454923.749673072,
+      "max": 9365320.690673377
+    },
+    "counts_tdc1": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 474.8482324279231,
+      "max": 632.9943373825799
+    },
+    "counts_tdc2": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 1203.3642011361462,
+      "max": 1526.538628194331
+    },
+    "amplitude_el": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 0.02527751882012935,
+      "max": 0.027045838106377992
+    },
+    "amplitude_tdc1": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 0.03331438751261763,
+      "max": 0.12711481921141773
+    },
+    "amplitude_tdc2": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 0.22719622877596493,
+      "max": 0.30199024880081105
+    },
+    "phase_el": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": -2.0779205922041015,
+      "max": -1.8507178965510707
+    },
+    "phase_tdc1": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": -3.093325435028616,
+      "max": 3.113274971314105
+    },
+    "phase_tdc2": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64",
+      "min": 2.8435751336900914,
+      "max": 3.0981788760126117
+    },
+    "avg_amp_tdc1": 0.07730405606799996,
+    "std_amp_tdc1": 0.02827754268580965,
+    "avg_amp_tdc2": 0.26763033961584065,
+    "std_amp_tdc2": 0.02092765045152333,
+    "avg_ph_tdc1": -1.725644170063657,
+    "std_ph_tdc1": 2.06758018049241,
+    "avg_ph_tdc2": 2.964600809851129,
+    "std_ph_tdc2": 0.08366826073257615,
+    "exp_sigz": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "min": 0.64,
+      "max": 0.784
+    },
+    "exp_sigx": 0.344373782238823,
+    "criterion": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "min": 0.984373782238823,
+      "max": 1.128373782238823
+    }
+  },
+  "SI_Figure4_patterns_QWP=30_HWP=95.npy": {
+    "k_axis": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.498046875
+    },
+    "elastic_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": 3437.08056858181,
+      "max": 3649964.457264391
+    },
+    "tdc1_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.3131633990702286,
+      "max": 493.56733308979216
+    },
+    "tdc2_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.4586549641207238,
+      "max": 455.9795298255448
+    },
+    "elastic_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.01412314978102395,
+      "max": 1.0
+    },
+    "tdc1_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.1618423203409704,
+      "max": 1.0
+    },
+    "tdc2_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.189833640799629,
+      "max": 1.0
+    },
+    "elastic_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.0811529476611663,
+      "max": 2.0811529476611663
+    },
+    "tdc1_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.266073934680933,
+      "max": 2.266073934680933
+    },
+    "tdc2_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.962826047249758,
+      "max": 2.962826047249758
+    },
+    "x_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "kx": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "y_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "ky": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "t_max": 4001,
+    "elastic_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 2221402.0266141132,
+      "max": 2632290.1748751537
+    },
+    "tdc1_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 133.23037398800747,
+      "max": 395.7841069980096
+    },
+    "tdc2_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 109.65807783021812,
+      "max": 366.7152762200648
+    },
+    "elastic_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.014046774271380656,
+      "max": 1.0
+    },
+    "tdc1_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.1627035626529367,
+      "max": 1.0
+    },
+    "tdc2_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.20389318094002434,
+      "max": 1.0
+    },
+    "elastic_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -1.8362785983126533,
+      "max": 1.8362785983126533
+    },
+    "tdc1_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.16147572001117816,
+      "max": 0.16147572001117816
+    },
+    "tdc2_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.8595836071442737,
+      "max": 0.8595836071442737
+    },
+    "n_bins": 50,
+    "counts_el": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 8708701.200912606,
+      "max": 9384604.18960964
+    },
+    "counts_tdc1": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 916.4944648286587,
+      "max": 1081.176245614154
+    },
+    "counts_tdc2": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 762.5113261154896,
+      "max": 945.5713175162894
+    },
+    "amplitude_el": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 0.012910050840897868,
+      "max": 0.016856420832377074
+    },
+    "amplitude_tdc1": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 0.0930234798565988,
+      "max": 0.2263805436235445
+    },
+    "amplitude_tdc2": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 0.11332684798639334,
+      "max": 0.2653286489607793
+    },
+    "phase_el": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 1.5969806029656295,
+      "max": 2.739040653533191
+    },
+    "phase_tdc1": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": -0.5120119265516866,
+      "max": 1.0554471696166263
+    },
+    "phase_tdc2": {
+      "shape": [
+        80
+      ],
+      "dtype": "float64",
+      "min": 0.27440237581714877,
+      "max": 1.8164797555184184
+    },
+    "avg_amp_tdc1": 0.1674056844638633,
+    "std_amp_tdc1": 0.02696501429052232,
+    "avg_amp_tdc2": 0.20905885329673152,
+    "std_amp_tdc2": 0.026006899247231964,
+    "avg_ph_tdc1": -0.1388017284188429,
+    "std_ph_tdc1": 0.24816193448777404,
+    "avg_ph_tdc2": 0.8766196321364067,
+    "std_ph_tdc2": 0.23572476890641136,
+    "exp_sigz": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "min": 0.64,
+      "max": 0.784
+    },
+    "exp_sigx": 0.0772444702952293,
+    "criterion": {
+      "shape": [
+        2
+      ],
+      "dtype": "float64",
+      "min": 0.7172444702952293,
+      "max": 0.8612444702952293
+    }
+  },
+  "SI_Figure4_patterns_QWP=74_HWP=80.npy": {
+    "k_axis": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.498046875
+    },
+    "elastic_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": 1784.8175501353644,
+      "max": 1958544.4130931399
+    },
+    "tdc1_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.3430663952979725,
+      "max": 104.1589078688085
+    },
+    "tdc2_pattern_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "float64",
+      "min": -0.20008127934224526,
+      "max": 217.98778277702127
+    },
+    "elastic_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft_full": {
+      "shape": [
+        512
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.003559540720231447,
+      "max": 1.0
+    },
+    "tdc1_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.03393778652549727,
+      "max": 1.0
+    },
+    "tdc2_amp_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.0383472143218719,
+      "max": 1.0
+    },
+    "elastic_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.1677202747566629,
+      "max": 0.1677202747566629
+    },
+    "tdc1_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.9107767453795428,
+      "max": 0.9107767453795428
+    },
+    "tdc2_phase_full": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -0.6769545482263316,
+      "max": 0.6769545482263316
+    },
+    "x_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "kx": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "y_axis": {
+      "shape": [
+        300
+      ],
+      "dtype": "int32",
+      "min": 100.0,
+      "max": 399.0
+    },
+    "ky": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": -0.5,
+      "max": 0.4966666666666667
+    },
+    "t_max": 5000,
+    "elastic_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 1132845.7949586117,
+      "max": 1351141.334497722
+    },
+    "tdc1_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 29.80841325873752,
+      "max": 70.05065549577952
+    },
+    "tdc2_pattern": {
+      "shape": [
+        300
+      ],
+      "dtype": "float64",
+      "min": 82.01065893331996,
+      "max": 165.20145953024848
+    },
+    "elastic_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc1_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "tdc2_fft": {
+      "shape": [
+        300
+      ],
+      "dtype": "complex128"
+    },
+    "elastic_amp": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": 0.005314311713846156,
+      "max": 1.0
+    },
+    "tdc1_amp": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": 1.0,
+      "max": 1.0
+    },
+    "tdc2_amp": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": 1.0,
+      "max": 1.0
+    },
+    "elastic_phase": {
+      "shape": [
+        3
+      ],
+      "dtype": "float64",
+      "min": -2.1111371298326063,
+      "max": 2.1111371298326063
+    },
+    "tdc1_phase": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": -0.0,
+      "max": -0.0
+    },
+    "tdc2_phase": {
+      "shape": [
+        1
+      ],
+      "dtype": "float64",
+      "min": -0.0,
+      "max": -0.0
+    }
+  }
+}

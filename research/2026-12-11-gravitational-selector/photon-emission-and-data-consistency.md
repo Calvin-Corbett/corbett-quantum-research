@@ -6,6 +6,8 @@ Date: 11 December 2026. Attribution: Calvin Corbett directed the research and su
 
 This pass replaces the earlier access limitation: published source files were downloaded and inspected. We analyzed the authors' reconstructed state and state-posterior chains, not original time-tagged detection events.
 
+**Subsequent calibration audit, 11 December:** [Calibration, drift and selection limits](calibration-drift-and-selection-limits.md) now verifies that the central fringe curves are inconsistent with a simple shared marginal even after arbitrary positive constant port-gain correction. Ordinary CP drift countermodels fit those harmonic summaries. The 4.23% number below remains a conditional point-matrix result. The raw 0.73 visibility must also be distinguished from normalized coherence and from independent dephasing of the full correlated source. Partial raw Z coincidence images exist, but complete background and calibration information remains unavailable. This update preserves the earlier calculations and narrows their experimental interpretation.
+
 ## 1. Work developed and checked here
 
 These are applications and project-specific counterexamples. No mathematical or physical priority is claimed. Published ingredients are identified in section 2.

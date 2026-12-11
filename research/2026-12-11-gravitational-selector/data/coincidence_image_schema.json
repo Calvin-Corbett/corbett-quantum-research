@@ -1,0 +1,66 @@
+{
+  "xbins": {
+    "shape": [
+      1029
+    ],
+    "dtype": "float64",
+    "min": 0.0,
+    "max": 514.0,
+    "sum": 264453.0,
+    "integer_fraction": 0.500485908649174
+  },
+  "ybins": {
+    "shape": [
+      1029
+    ],
+    "dtype": "float64",
+    "min": 0.0,
+    "max": 514.0,
+    "sum": 264453.0,
+    "integer_fraction": 0.500485908649174
+  },
+  "eftem_tdc1": {
+    "shape": [
+      1028,
+      1028
+    ],
+    "dtype": "float64",
+    "min": 0.0,
+    "max": 7.0,
+    "sum": 135116.0,
+    "integer_fraction": 1.0
+  },
+  "eftem_tdc2": {
+    "shape": [
+      1028,
+      1028
+    ],
+    "dtype": "float64",
+    "min": 0.0,
+    "max": 6.0,
+    "sum": 114003.0,
+    "integer_fraction": 1.0
+  },
+  "eftem_tdc1_back_rot": {
+    "shape": [
+      1028,
+      1028
+    ],
+    "dtype": "float64",
+    "min": -0.9634124035311366,
+    "max": 6.259439912423687,
+    "sum": 120171.29196892085,
+    "integer_fraction": 0.14753819134279095
+  },
+  "eftem_tdc2_back_rot": {
+    "shape": [
+      1028,
+      1028
+    ],
+    "dtype": "float64",
+    "min": -0.9307002757973839,
+    "max": 5.964782158955977,
+    "sum": 105782.16266210383,
+    "integer_fraction": 0.14753819134279095
+  }
+}
