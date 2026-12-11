@@ -176,6 +176,8 @@
 
 [Can a detector's lost phase return after the original system is discarded?](quantum-memory-break.md) rechecks a measured entanglement revival and derives a midpoint replacement test with matched noise and event timestamps.
 
+[Does a real photon click already say which ion emitted it?](ion-herald-source-record.md) rechecks archived Bell and storage data to bound permanent emitter records and calibrates a receiver-delay control from the measured pulse.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
