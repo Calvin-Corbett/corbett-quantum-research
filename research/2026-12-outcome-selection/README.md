@@ -100,6 +100,8 @@
 
 [Can two different atoms cancel a gravity disturbance while keeping both paths open?](matched-isotope-gravity-record.md) verifies 3,223 in-orbit phase pairs and derives the residual mass-density response of a matched pair.
 
+[Can the same quantum gate expose a threshold that fixes a detector outcome?](closed-mediator-record.md) compares closed drives with the same gate and ordinary leakage, rules out a pairwise threshold, and gives a counting-channel test.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
