@@ -50,3 +50,7 @@ The physical question remains: what local, conserving dynamics produces one actu
 ### Single-photon pair follow-up
 
 [Single-photon circuit and loss-calibrated pair test](photon-pair-selector-test.md): explicit four-path analyzer; a sharp all-trial antisymmetric-weight bound for independent projection followed by common passive attenuation; matched on/off HOM overlap and delay tests. Conventional fresh phase kicks remain exactly equivalent to the proposed additional dephasing. Synthetic verification only; no experimental bound or physical selector claimed.
+
+### Readable-noise and Bell randomness follow-up
+
+[Can the noise know the outcome?](readable-noise-bell-tradeoff.md) develops a sharp finite-cycle tradeoff between predictor success, chained Bell mismatches and record-conditioned marginal setting dependence; explicit saturation, linear programming checks and setting-leakage extension. Established Bell randomness/relaxed Bell literature credited. Includes May 2026 randomness amplification context; no raw-data fit, physical event law, priority or observed anomaly.
