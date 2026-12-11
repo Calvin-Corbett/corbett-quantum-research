@@ -70,6 +70,8 @@
 
 [Does each sensor electron choose a side of a charge qubit?](charge-sensor-count-conditioned-phase.md) refits a continuous charge sensor's linewidth, compares detector activity with occupancy noise at fixed current, and gives an exact phase test conditioned on the actual count.
 
+[What does an electronic quantum eraser establish about the outcome?](electronic-eraser-pair-witness.md) digitizes the electronic eraser's current-correlation curves, proves a separable ambiguity of the balanced phase scans, and gives a two-setting arm-and-phase witness.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
