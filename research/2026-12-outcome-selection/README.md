@@ -128,6 +128,8 @@
 
 [Does each photon leaked by a stable latch fix its phase?](cat-loss-selection.md) tests a per-photon phase selection rule against parity decay, reconstructs two cat-resonator lifetime figures and specifies a comparison between the zero- and one-count trials.
 
+[Can random magnetic rotations explain the jumps made during spin readout?](nuclear-rotation-jump.md) derives an extreme-state rotation inequality, checks it against ordered antimony readout counts and specifies an ionization echo with the blip retained.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
