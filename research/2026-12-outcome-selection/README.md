@@ -136,6 +136,8 @@
 
 [Does a scattered photon already choose an atom's path?](photon-recoil-selection.md) checks the phase of the recovered sodium fringe and derives a recoil-mirror test for coherence after exactly one emitted photon.
 
+[Does a detected photon force the original spin to choose?](ion-photon-analyzer-selection.md) refits the strontium phase curves, bounds early selection despite false clicks, and derives a delayed polarization flag test at fixed pointer-state count rates.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
