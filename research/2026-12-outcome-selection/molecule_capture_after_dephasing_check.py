@@ -42,7 +42,7 @@ def read_efficiencies(path):
     assert isclose(peak_rate, 0.100, abs_tol=0.001)
     assert isclose(peak_efficiency, 0.470, abs_tol=0.001)
     assert isclose(points[-1][1], 0.231, abs_tol=0.001)
-    return points[-1]
+    return points
 
 
 def calibrated_measurement_rate():
@@ -137,7 +137,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manuscript_pdf", type=Path)
     args = parser.parse_args()
-    measurement_rate, observed_efficiency = read_efficiencies(args.manuscript_pdf)
+    measurement_rate, observed_efficiency = read_efficiencies(args.manuscript_pdf)[-1]
     calibrated = calibrated_measurement_rate()
     assert isclose(measurement_rate, calibrated, abs_tol=0.002)
     print(f"Calibration at 20.5 readout photons: {calibrated:.3f} MHz")
