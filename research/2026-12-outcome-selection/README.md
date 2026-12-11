@@ -2,7 +2,441 @@
 
 ## 1. Work on the selector question
 
+[Did a recorded photon result irreversibly select the diamond nuclear spin?](recorded-diamond-measurement.md) reanalyzes a real-time photon-feedback experiment to constrain a sharp early choice of the nuclear spin.
+
+[Can a photon click happen before a sharp spin outcome?](positive-photon-click.md) uses positive-count spin tomography to constrain a sharp pre-recovery projection. It derives an analyzer sweep with fixed count rates and an independently calibrated timing control.
+
+[Can a detector report parity before the exact photon number is selected?](parity-number-selection-bound.md) applies exact diagonal-mixture witnesses to the archived parity-conditioned microwave tomography and defines a protected-reference test on the same detector.
+
+[Can a recorded heat signal leave the qubit outcome open?](bolometer-phase-recovery.md) re-integrates the public single-shot bolometer traces, derives recovery ceilings from their voltage records, and gives an equal-heating phase-correction test.
+
+[Does a detector choose at a collision or during the buildup of charge?](avalanche-selection-timing.md) matches two proposed selection mechanisms on click and mean echo statistics, then separates them using the timing-resolved echo and a controlled pause.
+
+[Does a nanowire click come from the first photon to trigger it?](nanowire-trigger-race.md) uses archived timing counts to reject a race among unchanged per-photon reports and to bound the extra early response to two photons. It derives a two-threshold test of collective electrical growth.
+
+[How much does electrical buildup move a nanowire click?](nanowire-waveform-growth.md) applies that two-threshold comparison to oscilloscope waveforms. The higher illumination setting shortens the pulse rise in all eleven sampled acquisition periods, including at matched peak height.
+
+[Can a detector export a bright pulse before the outcome becomes irreversible?](nanowire-output-record-eraser.md) calculates the coherence lost when amplified light escapes in different detector lanes and derives a positive-count Fourier erasure test of a sharp choice before readout.
+
+[Does releasing a vibration into a chip already choose the path?](acoustic-herald-selection.md) extracts all four joint outcome curves from a published acoustic eraser, bounds sharp projection at phonon emission and gives a fixed-energy positive-count test for a larger release.
+
+[Does absorbing two phonons make one receiver's outcome final?](acoustic-capture-selection.md) separates upstream acoustic interference from the receiver population measurements, derives a joint phase witness after capture and quantifies how the capture drive can store the receiver label.
+
+[Can two mechanical quanta be deposited before a receiver is chosen?](mechanical-deposition-selection.md) uses archived receiver tomography to bound a sharp outcome during two energy transfers and derives a phase test that tolerates higher occupations.
+
+[When does heat escaping into a chip reveal which wire fired?](substrate-phonon-record.md) derives the role of total lateral phonon momentum, shows that equal heat and single-phonon spectra can conceal opposite path records, and gives a momentum-resolved recovery test.
+
+[Can the standard gravity-noise model choose where acoustic energy lands?](phonon-gravity-selection.md) bounds linear acoustic heating without fixing the mode shape and derives a joint occupation and coherence test of an exact destination choice.
+
+[Can slow force noise erase the acoustic phase without exciting an empty receiver?](colored-force-vacuum-selection.md) gives a sharp relation between vacuum exits and phase transfer for arbitrary linear force statistics, with a separate control for frequency fluctuations.
+
+[Can passive acoustic noise imitate a choice at the second phonon?](passive-phonon-moment-selection.md) gives the exact complex two-phonon limit from a one-phonon calibration and bounds a lasting threshold flag from phases spanning the threshold.
+
+[Does a two-phonon threshold erase phase after the drive stops?](mechanical-threshold-readback.md) reanalyzes archived mechanical parity grids and bounds the coherence that ordinary relaxation could rebuild after a complete occupation projection.
+
+[Does a mechanical outcome become definite while phonons are being driven?](active-mechanical-threshold-clock.md) uses seven archived drive durations and bounds how quickly the pair drive, loss and heating could restore coherence after a sharp occupation projection.
+
+[Can the emitted microwave signal account for a detector’s lost phase?](homodyne-record-recovery.md) reanalyzes a six-setting phase-feedback scan and derives an early-selection bound using independent calibration of the escaping fields.
+
+[Does a reflected microwave pulse already hold a definite qubit outcome?](flying-microwave-record.md) applies published qubit–field entanglement to early-choice claims and compares the collection requirements for two direct correlation tests.
+
+[Did Josephson amplification make the microwave pair count definite?](microwave-pair-commitment.md) uses a measured microwave noise fringe to bound exact counts and binary occupation thresholds before the second mixer.
+
+[Where does electronic amplification stop carrying quantum entanglement?](electronic-amplifier-boundary.md) compares calibrated transistor noise with the Gaussian boundary and tests whether capturing the idler can rescue the original record.
+
+[Do repeated readable copies make one atomic outcome final?](atomic-redundant-record.md) reconstructs individual photon agreement and global parity from the same single-atom experiment and bounds selection during sequential emissions.
+
+[When does a magnetic detector register a spin?](magnetic-latch-history.md) calculates the first switching event, record lifetime, and phase lost to the microscopic flip history in a finite metastable magnet.
+
+[Can gravity choose the direction recorded by a magnetic latch?](current-latch-gravity.md) proves an instantaneous density-record obstruction for opposite flow, derives the ordered density response, and checks ordinary frame dragging with and without angular momentum compensation.
+
+[Can moving a detector mass make it choose an outcome in nanoseconds?](mass-displacement-selection.md) bounds standard gravity-noise dephasing from a finite kinetic-energy budget, calculates the scale for a real atomic echo, and distinguishes three matched single-fringe decay laws with higher spin moments.
+
+[Can pair coherence distinguish a single physical event from phase noise?](paired-coherence-event.md) derives a sign test for shared jumps, refits the published silicon Bell-state decays, and specifies the interleaved single-spin and pair readout needed to calibrate that test.
+
+[Does a recorded thermal excitation choose the cavity outcome?](ancilla-trigger-coherence.md) reconstructs the phase on flagged cavity trials and bounds a sharp-choice process from the calibrated heating response with feedback.
+
+[What does a strong fluorescence record do to an encoded qubit?](fluorescence-record-logical-recovery.md) links actual fluorescence discrimination and logical recovery through a sharp record bound and derives a tilted-measurement test and its continuum limit.
+
+[Does the first fluorescence click change a neighboring ion's phase?](fluorescence-clock.md) refits the empty-focus optical control, identifies the early contrast lost to normalization, and derives a downstream collection test of first-click phase erasure.
+
+[Does absorbing a photon choose its polarization?](raman-absorption-selection.md) applies heralded ion–photon entanglement to an absorption-time choice and derives a shared linewidth and coherence test for a process acting on the excited atom.
+
+[Can an optical readout's disturbance be refocused?](spectator-optical-echo.md) recomputes the optical-readout penalty and the coherent-gate recovery from archived diamond experiments, and derives a phase-reversal bound for finite electronic spin flips.
+
+[What can a photon deposit before the detector clicks?](preavalanche-charge-memory.md) extracts delayed-gate optical memory at two temperatures, rules out a one-lifetime fit to the plotted response, and derives split-gate tests of the carrier reservoir.
+
+[Does a recorded electron capture already choose the photon polarization?](photoelectron-capture-witness.md) rechecks the published coincidence and spin-assignment calibrations, then sets a timing budget for a phase witness after a single-electron charge flag.
+
+[Does each sensor electron choose a side of a charge qubit?](charge-sensor-count-conditioned-phase.md) refits a continuous charge sensor's linewidth, compares detector activity with occupancy noise at fixed current, and gives an exact phase test conditioned on the actual count.
+
+[What does an electronic quantum eraser establish about the outcome?](electronic-eraser-pair-witness.md) digitizes the electronic eraser's current-correlation curves, proves a separable ambiguity of the balanced phase scans, and gives a two-setting arm-and-phase witness.
+
+[Does emitting a photon choose a transverse outcome?](electron-photon-continuum-emission.md) derives an optimal bound on early complete transverse records, checks source coincidence images, and proposes a full slit scan and an inelastic-event tag.
+
+[Does temporary photon absorption select an outcome?](atomic-excitation-phase-kick.md) checks the signed excitation-time data and derives a transmission-count test of whether a temporary atomic excitation leaves a complete record.
+
+[Can a detector still latch after losing phase?](molecule-capture-after-dephasing.md) checks an always-on microwave counter and derives distinct total flag and reflection predictions for phase noise at the same linewidth.
+
+[Can time-correlated phase noise explain the microwave click curve?](molecule-colored-capture.md) solves the finite-correlation capture model and gives a phase test that separates count-compatible noise correlations.
+
+[Did the first photon interaction choose an arrival time?](time-bin-arrival-record-decoys.md) checks a heralded diamond time-bin fringe, constructs a multiphoton ambiguity, and derives a photon-number-isolated test of early time selection.
+
+[Can absorption begin by choosing the photon’s input direction?](coherent-absorption-direction-record.md) uses dark-port counts from a heralded photon to bound a complete record of the incident direction before optical interference.
+
+[Does spontaneous emission already leave a complete photon-number record?](spin-echo-photon-number-record.md) reconstructs the erbium spin-echo covariance curve and bounds early complete photon-number records using the measured correlation and occupations.
+
+[Can gravity already choose an atom's path during free fall?](free-fall-gravity-selection-budget.md) derives the one-body gravity-noise bound for the rubidium free-fall fringe and specifies a two-lobe comparison for slow phase noise.
+
+[Can a gravity probe keep both force histories coherent?](gravity-mirror-probe-parity.md) derives a mirror-force parity test of prior sharp selection and compares the optical readout precedent with the gravitational rate and throughput.
+
+[Can ordinary probe readings test an early gravitational outcome?](gravity-force-quadrature-witness.md) gives a sharp separability bound from ordinary quadrature readouts, checks the optical figure and derives the independent-trial gravity limit.
+
+[Can more probes speed up a test of an early gravitational outcome?](gravity-probe-array-limit.md) bounds the signal from an entire confined probe array, derives a uniform-acceleration control and finds the optimal hold for the source-only dephasing model.
+
+[How much gravitational phase can an outside reference recover?](exterior-gravity-noise-recovery.md) derives the exact exterior noise correction for spherical configurations, a finite-sensor benchmark and a concentric radial control.
+
+[Can equal mass density hide a spin outcome from gravity?](matched-spin-mass-record.md) proves a spin-spectator obstruction, extracts the separated rubidium parity scan and bounds a complete choice before the analyzer.
+
+[Can three published parity records hide an earlier spin choice?](nuclear-parity-record-timing.md) finds a blind interval in a four-read diamond sequence and uses separate tomography to bound a sharp choice.
+
+[Can a late phase test expose a hidden spin choice?](late-nuclear-phase-test.md) gives a random phase test for the blind interval that tolerates downstream memory and bounds leakage from independent phase actuators.
+
+[How much of a parity phase can escaping light keep?](optical-parity-loss-limit.md) uses the published fluorescence assignment rates to bound optical erasure when the discarded port can reproduce the counter.
+
+[Can a one-photon receiver test how often a detector outcome was already chosen?](single-photon-parity-acceptance.md) derives a sharp bound from calibrated acceptance and reprocesses 1,595 telecom spin-readout events. The two-output experiment is proposed.
+
+[Does creating quasiparticles decide where a superconducting detector fired?](andreev-pair-selection.md) constrains a confined pair-number projection, refits the two-link spectroscopy, and derives a site-selection test with distinct ground-to-site noise controls.
+
+[Does the first quasiparticle tunnel choose where a detector fired?](quasiparticle-first-tunnel.md) derives an onset test that separates an immediate tunnel mark from microwave readout buildup, with an unequal-rate control and a published transmon calibration.
+
+[Can the quasiparticle itself keep the detector outcome?](fermion-parity-eraser.md) derives the local-parity obstruction to a microwave eraser, checks the full three-label Kitaev-chain transition matrices, and gives a matter-phase intervention after the tunnel.
+
+[Can a definite charge direction precede the tunnel outcome?](quasiparticle-charge-direction.md) translates the published fluxonium interference coefficient into a sharp rate-weight limit on an exact route record and derives a loss-calibrated charge-meter eraser.
+
+[How much of the detector outcome has reached the chip?](phonon-site-record.md) refits localized infrared response and pulsed phonon data, and derives a sharp early-selection bound from a calibrated lost record.
+
+[Can a vibration split before its source has been decided?](phonon-daughter-eraser.md) derives the best one-daughter phase recovery after a coherent split and calculates the momentum receiver's contrast from three measured optical spectra.
+
+[Had any of the four sound modes already picked a vibration count?](acoustic-number-selection.md) recovers the published four-mode sound covariance, bounds simultaneous early count selection and gives a phase measurement sensitive to a choice in any one mode.
+
+[Can heat spreading across detectors choose the photon outcome?](graphene-heat-race.md) reprocesses the graphene detector's counts and tests whether fractional heating followed by thermal switching can reproduce the waiting law of independent Born-weight triggers.
+
+[How long after absorbing a photon can the crystal keep different frequencies open?](crystal-echo-confinement.md) analyzes seven archived crystal echoes and bounds early confinement to a resonance band using timed gates and spectral harmonics.
+
+[Can a click in a shared waveguide tell which emitter fired?](waveguide-source-readout.md) derives the fastest balanced error-free site receiver, refits two published scattering spectra and separates a tracked phase disturbance from a proposed irreversible site decision.
+
+[Does each photon leaked by a stable latch fix its phase?](cat-loss-selection.md) tests a per-photon phase selection rule against parity decay, reconstructs two cat-resonator lifetime figures and specifies a comparison between the zero- and one-count trials.
+
+[Can random magnetic rotations explain the jumps made during spin readout?](nuclear-rotation-jump.md) derives an extreme-state rotation inequality, checks it against ordered antimony readout counts and specifies an ionization echo with the blip retained.
+
+[Can a microwave readout make the state it reports?](continuous-readout-probe.md) replays 13,000 two-pulse voltage traces, derives a phase bound that accounts for population flips and leakage, and specifies a timed drive cutoff and well probe.
+
+[Can spatial separation make a Stern–Gerlach outcome final?](stern-gerlach-selection.md) refits a fixed-geometry phase scan after atomic path recombination and derives a continuous exposure bound for a selector triggered by separation.
+
+[Does a scattered photon already choose an atom's path?](photon-recoil-selection.md) checks the phase of the recovered sodium fringe and derives a recoil-mirror test for coherence after exactly one emitted photon.
+
+[Does a detected photon force the original spin to choose?](ion-photon-analyzer-selection.md) refits the strontium phase curves, bounds early selection despite false clicks, and derives a delayed polarization flag test at fixed pointer-state count rates.
+
+[Did loading the latch choose the qubit's state?](charge-latch-reservoir-echo.md) reconstructs the silicon-dot charge histograms and derives a fixed-charge control that tests phase recovery by refilling a matched reservoir hole.
+
+[Can collecting the reservoir charge certify that the latch is reversible?](reservoir-mode-coherence.md) reconstructs eight electronic Wigner spectra and bounds phase recovery from a calibrated mixed reservoir state.
+
+[Can transferred charge interfere with no transfer?](electron-hole-phase-witness.md) extracts five-period electron–hole coherence, bounds sharp hole occupation, and derives a phase-reversed decoder that isolates the transferred term.
+
+[Can ordinary reservoir dynamics mimic a detector selection clock?](reservoir-work-balance.md) digitizes the late Fermi-gas echo rates and derives a finite-band work comparison for an extra exponential loss of phase.
+
+[Can a timed work recurrence separate apparatus loss from a selection clock?](nmr-work-recurrence.md) reconstructs ten published NMR traces, bounds extra phase loss after calibration, and shows the remaining ambiguity with random phase flips.
+
+[Can a photon path tag choose an outcome before absorption?](optical-path-selection-bound.md) compares recovered and unrecovered entanglement through the same quartz thickness and derives an input-normalized bound on sharp tag projections.
+
+[Does a parity readout choose one exact photon number?](microwave-parity-number-bound.md) tests two published field reconstructions and bounds the fraction of complete photon-number projections within registered parity outcomes.
+
+[Can a bright optical pulse carry recoverable detector coherence?](bright-pointer-recovery.md) reads two optical recovery experiments and derives an independent vacuum calibration for phase noise from imperfect inverse displacement.
+
+[Can competing detectors constrain a fixed selection axis?](competing-measurement-selection-bound.md) separates coherent rotation in a published current correlator from phase loss and derives a rotated-plane bound on the total hidden-event rate.
+
+[How much apparent detector coincidence comes from a measured mechanical disturbance?](vibration-tag-correlations.md) accounts for pooled excess qubit excitations by their calibrated vibration phase and quantifies the calibration needed to resolve the remaining correlation.
+
+[Which changes at a defect cause reversible mechanical phase loss?](mechanical-defect-noise-test.md) refits a mechanical-memory echo and an individual defect resonance, then derives matched-loss phase tests on the two sides of that resonance.
+
+[Can identical fluorescence clicks leave different quantum phase?](fluorescence-count-instrument.md) recovers a trapped-ion count-only readout error and derives a click-matched optical receiver test for phase survival.
+
+[Can the rising edge alone identify a nanowire pulse start?](nanowire-onset-identifiability.md) reads a fixed-rate circuit intervention and measures how free baseline and amplitude affect timing sensitivity in archived waveforms.
+
+[When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
+
+[Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
+
+[Does a burst that affects many qubits decide a collective outcome?](collective-burst-selection.md) uses the Willow radiation-burst echo to constrain sharp labels and calculates the aligned and balanced collective-state test.
+
+[How much phase survives while a fluxon is held in separate wells?](fluxon-well-echo.md) extracts a fixed-barrier Ramsey trace, computes the well tails and bounds how much phase an exact or finite-resolution declaration could preserve.
+
+[Would noise that chooses a flux qubit's current heat it?](flux-well-selection.md) uses uphill transitions and high-barrier tunneling wings to bound the same type of sharp selector at two different fluxmon settings.
+
+[Can a registered photon loss decide the stored quantum value?](recorded-loss-coherence.md) uses the input-dependent odds and six fidelities from a cavity link to constrain an irreversible decision in the loss-flagged instrument. It gives the balanced Bell-test predictions for counting the emitted photon and keeping its timing.
+
+[Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
+
+[What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
+
+[Has a microwave pulse already acquired an exact emission time?](microwave-emission-time.md) bounds sharp output-time records from archived mean quadratures and quantifies the analog timing leakage that can affect the result.
+
+[Can the receiver create the appearance of uncertain emission time?](microwave-emission-dispersion.md) checks a passive receiver with identical gain and different timing, then bounds sharp time records without knowing the calibrated readout phase.
+
+[Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
+
+[When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
+
+[Can a public click time survive erasure of a four-outcome record?](four-label-photon-eraser.md) gives the sharp photon-only recovery limits with a retained click time and an experimental test of early selection.
+
+[How much does a physical reader delay the first detector click?](passive-click-reader.md) separates the internal event from a passive public report and gives the early timing and optimal gain schedule.
+
+[Can a finite-band detector write its own click time?](finite-band-click-timestamp.md) builds an autonomous outcome and time register from all-positive link currents and gives its timing resolution limit.
+
+[Can a detector click permanently with a finite energy bandwidth?](finite-band-first-click.md) constructs a one-way trigger with a bounded energy band and certifies a finite-chain approximation of the first-event law.
+
+[Do released photons already have one definite energy split?](empirical-emission-energy-selection.md) checks existing optical and trapped-ion experiments for a frequency label selected at emission.
+
+[Did emitting a photon irreversibly select the electron's path?](electron-photon-emission-selection.md) uses the archived electron–photon tomography and 900,000 posterior draws to bound a common-clock projection at emission and quantify the path information any photon polarization outcome can supply.
+
+[Can three-path interference locate a sharp selection clock?](three-path-selection-clock.md) derives exact time-local bounds on common and path-dependent sharp jumps. One fluctuating phase field can erase every pair's interference while giving a zero sharp-jump rate bound in the full three-path experiment.
+
+[Can we rule out a sharp choice when the detector has memory?](selection-with-detector-memory.md) gives a sharp bound on an independent projection inserted at a tested intervention point, without requiring memoryless evolution. It applies a direct counting witness to ten archived superconducting-qubit processes.
+
+[Can a detector choose which runs collapse?](adaptive-detector-selection.md) allows an early path declaration to depend on the path and previous detector history. It separates causal flags from retrospective filtering and tests the general event fraction with complementary preparations in the same archived circuits.
+
+[Does a trapped excitation choose an outcome when it gives energy to a bath?](bath-assisted-radiation-selection.md) derives the cold-bath energy coincidence, the symmetric-jump rate bound, and a test for early selection of the energy split.
+
+[Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.
+
+[Can the relay have chosen the phase outcome before the detector is read?](flying-relay-early-selection.md) proves a sharp two-correlation upper bound on an early exact phase selection during heralded transfer.
+
+[Can one traveling excitation make a repeatable joint detector click?](flying-relay-repeatable-outcome.md) constructs a causal exact joint readout, with an optimal acceptance law for forward loss and a calibrated return flag.
+
+[Can two silent detectors erase their energy records together?](paired-silent-energy-eraser.md) constructs full logical erasure for two matched silent detectors using a common total-energy sector and no added phase reference.
+
+[Can the energy record from a silent trial be erased?](silent-energy-record-eraser.md) derives the exact conserving erasure rates with access to the apparatus and an independently calibrated resonant phase reference.
+
+[Can energy exchange during silence preserve a quantum outcome?](silent-energy-exchange-recovery.md) uses the rest-energy record to bound recoverable entanglement and prove an inverse-square resource cost even for energy-changing silent trials.
+
+[How much fresh energy does a clean continuous click require?](sharp-reference-energy-flux.md) gives the sharp high-supply dephasing scale, the threshold coherent-reference flux, and an exact finite-ladder convex program.
+
+[Can a finite energy reference support a continuous first click?](continuous-click-reference-budget.md) constructs a conserving weak-click continuum, gives the exact silent-interference tradeoff, and bounds the persistent cost at finite reference supply.
+
+[Can an energy-conserving detector choose an outcome and leave silence harmless?](energy-conserving-repeatable-selection.md) gives the optimum repeatable record with a finite energy reference and proves an unavoidable effect in the inconclusive branch.
+
+[Which force jumps can actually select the source outcome?](force-jump-selection-tomography.md) reconstructs the visible jump instrument and gives the exact range of sharp source selections consistent with it.
+
+[Can matched force pulses reveal a hidden outcome record?](matched-impulse-record-test.md) extracts a hidden measurement strength while matching the mean force impulse, and tests for finite jumps by scanning the gain.
+
+[Can a force delay reveal when an outcome was recorded?](retarded-force-record-ambiguity.md) derives the same complete system histories for two differently timed hidden records under a pure delay, and gives empty-line and finite-bandwidth tests.
+
+[How much does a reciprocal classical force reveal about an outcome?](reciprocal-classical-force-readout.md) gives the exact correlated-noise boundary and feedback implementation, and bounds force readout even with an ideal noise reference.
+
+[How well can a nearby gravity probe read a source outcome?](near-field-force-noise-limit.md) bounds nearby force readout for a matched Newtonian and Diósi–Penrose kernel, including correlated probe arrays and a source-only visibility calibration.
+
+[How much gravitational radiation records a closed mass cycle?](closed-quadrupole-radiation-budget.md) computes the outgoing gravitational readout of the balanced spring, proves the minimum radiation for a fixed nearby impulse, and gives a finite-energy control pulse.
+
+[Can a moving mass pointer record only the joint result?](balanced-spring-parity-dynamics.md) exposes single-spring transient leakage and constructs a balanced register that supports a closed mechanical cycle and a late optical count or erasure test.
+
+[Can a gravity record select a joint result without exposing its parts?](mechanical-parity-mass-record.md) derives a sharp limit on additive gravity records given the preserved coherence, and constructs a center-of-mass-balanced mechanical parity response.
+
+[How fast must a detector move before mass noise erases its phase?](bounded-phase-to-mass-conversion.md) proves the optimal finite-speed conversion under an unread mass monitor and compares the local limit with collective conversion under correlated noise.
+
+[Can finite-resolution mass flashes finish a quantum outcome?](finite-resolution-mass-flash.md) proves finite-time equivalence for Gaussian jumps and diffusion, and gives the exact early-coherence and late-readout error law.
+
+[Can tunnelling make a gravitational mass flash read quantum phase?](tunnelling-mass-flash-readout.md) derives the full timed flash information, a bounded drive with exact phase selection, and a matched random-phase control.
+
+[Can local detector clicks choose a result stored in correlations?](correlation-detector-selection.md) constructs a timed detector whose local readouts reveal the source outcome only in their full parity, with a last-readout Bell recovery and a diagonal mass-coupling control.
+
+[Can a detector record an outcome while the basis stays quantum?](controlled-basis-record.md) derives a controlled click with a retained label and a timing-calibrated test for premature basis selection.
+
+[What must a detector keep quantum until a late basis choice?](late-basis-release.md) proves a classical-record bound and constructs a causal one-photon release that preserves the unknown qubit.
+
+[Which exact continuum records require more than a bounded memory?](exact-causal-record.md) proves an adapted continuum record law and derives a rank-growth limit on physical receivers that keep all unresolved information in memory.
+
+[Can one physical receiver follow a continuous outcome schedule?](continuous-record-receiver.md) constructs continuous coherent routing for constant-rank schedules and bounds a memory-only receiver's startup.
+
+[Can detector times alone carry Bell correlations?](bell-timing-channel.md) derives a sharp clock-rate threshold and tests for irreversible selection after a recorded timestamp.
+
+[How often would a local detector have to wait for the distant setting?](bell-setting-dependent-deadline.md) bounds setting-dependent late outcomes and revisions from the archived superconducting Bell data.
+
+[Can the first phase-sensitive click select an outcome?](phase-click-stopping.md) derives dark-count evidence and timing bounds and tests coherence conditioned on actual reports.
+
+[Does the bright state of a bistable detector choose its phase?](bistable-phase-latch.md) uses published two-photon interference and derives a brightness-bit test with exact coherence recovery and loss controls.
+
+[Does the amplifier choose a path before it switches?](bifurcation-switch-selection.md) tests fixed mean-field response with two switching pulses and bounds prior path declarations with a phase scan.
+
+[Can a reference turn thermal gravity noise into a path record?](thermal-reference-record.md) constructs exact path counts from a partly purified bath and contrasts them with phase erasure of the same coupling.
+
+[Can nearby warm matter make gravity choose an outcome?](thermal-mass-noise.md) derives sustained gravitational phase noise from damped matter, with a heat-based bound on readable path information.
+
+[Can ordinary gravitational waves supply the proposed outcome noise?](gravity-wave-noise.md) derives a finite-energy bound and separates the radiative signal from Newtonian white noise by their angle and hold-time dependence.
+
+[Can two balanced masses isolate a gravitational contribution to interference loss?](balanced-mass-noise.md) derives a conserved quadrupole contrast, its calibrated Newtonian phase ratio, and an electric charge reversal control.
+
+[Can separation of a mass make a quantum outcome permanent?](ion-motion-selection.md) bounds permanent choice from published trapped-ion interference and tests position-dependent rates with equal-overlap motional states.
+
+[Can gravity read a photon's linear polarization?](gravity-polarization-readout.md) proves a free-field gravity readout limit and calculates how matter can convert the same-energy tag into a gravity signal.
+
+[Can a definite heat pulse leave the quantum outcome open?](heat-marker-eraser.md) constructs identical heat histories with different path records and a test that preserves the heat bit while erasing its tag.
+
+[Can detector thermodynamics fix the first click?](entropy-first-trigger.md) derives the exact entropy constraint on returned attempts, a condition for Born first marks and a protected-reference test.
+
+[Can an infinite environment make an outcome final at a finite time?](finite-bath-outcome.md) bounds finite-region reversal for local detectors and derives a gravitational clock echo for algebraically correlated noise.
+
+[Which lost amplifier output prevents an exact detector label?](amplifier-loss-receiver.md) builds a noise-canceling receiver, solves the optimal joint exact readout with intact idlers and proves a support obstruction when both outputs are lossy.
+
+[Can amplified photon pairs make a detector outcome definite?](amplifier-pair-record.md) derives the full idler history law, the loss cost of an exact joint record and a published pair-amplifier reversal bound.
+
+[Does an amplified detector bit choose a finer quantum outcome?](coarse-record-selection.md) uses repeated mid-circuit checks to bound extra logical selection and derives a weighted witness and a phase-correction control.
+
+[Do measured excitation swaps already rule out a first-exchange outcome?](exchange-selection-empirical-bound.md) uses native exchange process tomography to bound irreversible input-path selection and test compulsory labeling of every completed swap.
+
+[Can the first thermal exchange identify the input path?](thermal-first-exchange.md) constructs a signed first-exchange instrument, bounds lost-record recovery and derives a coherent reversal test for intrinsic selection.
+
+[Can a conserved mass redistribution make the outcome pulse?](quadrupole-outcome-pulse.md) constructs a conserved quadrupole source, bounds its achievable response and derives a three-radius measurement of the source waveform.
+
+[Can one first event supply the same force law for every preparation?](force-calibration-first-event.md) derives a universal classical force noise bound and the causal pulse needed for a first-event force to reproduce its calibrated mean.
+
+[Does the force change in a single outcome event?](force-increment-selection.md) gives a paired-pulse bound for continuous force records and an exact null control for stationary quantum coupling.
+
+[Can a force probe tell when a mass outcome becomes definite?](gravitational-force-clock.md) derives two-window timing, a four-probe partial-record test, and a protected-reference consistency bound for gravitational sourcing by a classical record.
+
+[Does the gravity pulse from a chosen outcome have negative averaged energy?](collapse-shell-averaged-null.md) tests Fedida and Kent's collapse shell on a complete ray missing both source masses, derives an outcome-conditioned optical expansion signal, and checks finite-width smoothing.
+
+[Can a detector undo a field record after it escapes?](causal-pointer-echo.md) gives the optimal bounded causal reversal of a finite-memory write, proves the equivalence of hidden counts and field loss for detector-only experiments, and derives a capture requirement for a recovery test.
+
+[Can detector amplification make a pointer-field choice fast?](collective-pointer-amplification.md) compares two arrays with matched local records but different field amplification, derives a causal time bound, and calculates the exact edge-count rate.
+
+[Does a spacetime pointer field excite ordinary matter?](pointer-matter-excitation.md) ties the pointer write rate to spontaneous matter excitation in a matched probe and derives the sharp noise cost of suppressing that excitation with a finite causal kernel.
+
+[Can an extra pointer field make an exact causal record?](spacetime-pointer-positive-energy.md) constructs a one-quantum auxiliary count and calculates the loss of exact labels if its spacetime modes are projected onto the forward energy-momentum cone.
+
+[Can a vacuum-dark absorption trigger stay inside the light cone?](positive-frequency-trigger-causality.md) finds a general spacelike response for passive absorption, derives the largest response at a fixed source energy, and calculates its tidal gravity angular dependence.
+
+[Does subtracting vacuum flashes give valid detector histories?](dvs-flash-history-positivity.md) tests dynamical vacuum subtraction on full histories. It finds a silence bound and exact negative probabilities in repeated-qubit and coherent oscillator controls, even with positive flash intensities.
+
+[How much must a local outcome law disturb the vacuum?](vacuum-collapse-stability.md) bounds vacuum excitation from observed return fidelity, derives the least heat for a sharp number record in a two-mode vacuum, and gives a phase-only control at the same energy.
+
+[Can a local field count be exactly conclusive?](local-field-dark-port.md) applies vacuum locality to a finite coherent-field receiver. It derives a boost-invariant energy and error bound for free radiation, including helicity two, and gives a chiral thermal control.
+
+[Can a field count finish an exact detector record?](field-counting-phase-reference.md) builds a two-count process that attains the leading additive selection bound, proves the phase-reference requirement, and proposes a protected-reference test for selection at the first count.
+
+[Can one gravitational event finish several detector records?](additive-gravity-detector-records.md) finds the maximum early probability of complete exact records for additive mass densities. It gives different jump histories with the same dephasing and bounds the joint mass response required for a simultaneous first jump.
+
+[Can the pump make a microwave detector outcome final?](quantized-pump-detector-record.md) quantizes the conversion drive, compares identical click rates with different residual pump coherence, and derives a two-output eraser using one pump photon in each counter.
+
+[Does the first conversion in a microwave counter pick the detector outcome?](microwave-waste-record-eraser.md) uses published outgoing-photon tomography to constrain a sharp radiation time, then derives a two-counter test for actual selection at conversion. It gives the optimum recovered coherence with a time-resolved waste eraser.
+
+[When does absorption make a photon's arrival time final?](time-record-storage-interference.md) derives the maximum compatible sharp time-record fraction for a coherent detector effect and bounds it using raw coincidences from a quantum memory.
+
+[What must happen before the first detector outcome?](no-event-filter-and-relativity.md) finds an exact spacelike signaling failure if an outcome-dependent first-click collapse leaves the no-event state unchanged. It derives the required null backaction, checks spacelike composition, and compares it with published phase-qubit data.
+
+[Does the first detector click physically collapse the measured system?](finite-detector-collapse-echo.md) gives a finite, reversible stopped-clock detector and a first-click collapse variant with identical forward records and detector energy spectra. The unread echo separates the two laws.
+
+[Can a detector write its timestamp at the same instant as its outcome?](autonomous-click-timestamp.md) builds the clock into the first jump of a positive-Hamiltonian detector. It preserves the click law, freezes the timestamp in the same event, and derives its precision and energy cost.
+
+[Can quantum field fluctuations supply the missing detector correlations?](coherent-field-detector-correlations.md) derives a two-pulse transfer of Bell correlations, an intermediate-projection test, and a quantitative limit on the same mechanism using weak gravitational radiation.
+
+[Can the detector commit before a late setting choice?](bell-deadline-and-click-law.md) applies fixed local deadlines to six archived NIST Bell runs. It constructs an order-independent continuous trigger law and derives a late-setting Bell test after reversal of an early detector coupling.
+
+[What must a prepared memory supply for an energy-conserving click?](energy-shell-detector-records.md) gives the optimum probabilities for reliable and exact record flags inside stationary energy sectors. It constructs a first-label process and an echo control with matched energy and source dephasing.
+
+[Does an emitter have a finished local state before its radiation is read?](radiative-count-and-phase-steering.md) quantifies the constraint from a single-photon steering experiment and derives an exact, loss-tolerant test that combines a photon count with phase readout.
+
+[Does a superconducting phase slip make the detector outcome actual?](phase-slip-selection-and-heating.md) connects quantized photon-detector voltage pulses to a winding-localization test. Published circuit parameters constrain symmetric excitation and define a timed winding echo.
+
+[Do many readable copies make the choice, and can a phase scan time it?](many-records-selection-and-phase-timing.md) bounds a sharp selection using raw trapped-ion shots, independently checks a 60-transmon echo, and gives a counterexample and full-phase control for interpreting the timing scan.
+
+[Can a detector avalanche make the outcome irreversible at a finite time?](finite-region-detector-echo.md) derives a finite-time Bell-recovery bound when detector amplification is local. A correction restricted to the region reached by the seed can test whether an avalanche threshold sharply selected a branch.
+
+[Can a field or detector record decide the outcome before the settings are chosen?](bell-preselection-record-test.md) uses the archived superconducting Bell trial to bound how often a proposed selector can use local response rules. It also gives a quantitative test of a readable record claimed to predict a finished outcome before both settings.
+
+[Can independent detector clocks decide a single outcome across space?](spacelike-click-race-test.md) checks an independent race against published spacelike antibunching and gives an ordering-independent remote-gate test. It derives the unique conditional clock dependence given exclusive clicks and no-signaling marginals.
+
+[What does a detector need to make exact records under energy conservation?](finite-phase-reference-outcomes.md) gives the optimum exact-label probability for several qubits using one finite phase reference, including a mean-energy bound and a separate requirement for preserving the reported states.
+
+[Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
+
+[Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
+
+[Can the original quantum state survive several readable copies of the result?](copied-record-recovery-test.md) applies a recovery bound to six-photon record data and calculates how the identity of an inaccessible number bit changes reversible detector recovery while preserving the public click.
+
+[Does a bright signal or a threshold click make an outcome final?](optical-gain-and-threshold-choice.md) uses optical reversal data and compares two physical detector operations with identical threshold probabilities. It calculates how much original entanglement can be recovered after a real threshold record in the ideal model.
+
+[Has an outcome already been chosen when the detector goes quiet?](shelving-silence-selection-test.md) uses drive-off superconducting shelving data to bound a sharp choice during a silent interval. It gives a protected-reference echo and a matched-acceptance timing test.
+
+[Can a mass-dependent flash choose which detector fires?](nanoparticle-compact-flash-bound.md) derives a compact-support overlap bound, fits the published sodium-cluster scans, and tests exact and near-certain selection during electronic amplification. It separates the carrier seed from an outcome-dependent displacement of matter.
+
+[Can photon emission have already selected its source?](emission-selection-empirical-bound.md) uses published single-photon entanglement data to constrain an early emitter-selecting projection. It gives matched optical count predictions and conditional bounds on the fraction and rate of irreversible selection.
+
+[Does the outcome become actual before the detector reports a click?](failed-avalanche-selection-test.md) constructs seed-selection and threshold-selection laws with identical amplifier and public click statistics. A protected-reference test on failed or unreported runs distinguishes their coherence predictions.
+
+[Can an energy-conserving click leave a lasting record?](resonant-first-click-record-retention.md) constructs a resonant stochastic transfer with the Born first-label law. It derives a sharp high-retention bound under detailed balance and a protected-reference test for a detector that has already clicked and returned to ready.
+
+[Can a gravitational flash carry its own energy and momentum?](gravity-flash-conserved-source.md) tests whether a compact conserved stress-energy transient can supply the long-range impulse used in the first-flash model. It derives a gauge-invariant tidal constraint and constructs an allowed quadrupole pulse.
+
+[Can a probe read the flash that selected a mass path?](gravity-flash-probe-self-localization.md) includes the probe's own mass-dependent flashes. It derives the two-body coherence law and a sharp detection limit for disjoint probe paths, with a constructive overlapping-path control.
+
+[Can the event that selects a path also make the gravitational force?](gravity-flash-first-choice-test.md) tests a compact-support version of published Poissonian gravitational localization. It derives the exact first selection and a probe visibility bound linking the source-selection rate to the gravitational phase, with a matched Gaussian control.
+
+[Can gravitational self-attraction select an outcome before a collapse?](gravity-mean-field-first-event.md) shows why finite-rate sharp clicks cannot repair a pure-state-sourced Newtonian mean field. The difference between equivalent local preparations survives regular correlated phase noise. An explicit Gaussian feedback control restores preparation equivalence.
+
+[Can a detector choose a path without changing its energy?](path-latch-energy-test.md) derives the energy signal of a first path-localizing event in a tunnelling pointer. Record accuracy and preservation of the two localized inputs bound the minimum excitation, with a separate thermal rate calibration.
+
+[Can a gravity probe supply a conclusive first trigger?](gravity-probe-first-conclusive-trigger.md) tests a physical dark-port source trigger. It derives the first-click law, the rate limit for rapidly reset coherent probes, and how proposed physical probe marks can create timed clicks that fail to select the source.
+
+[Calibrating ordinary leakage in a protected-reference gravity test](gravity-erasure-leakage-controls.md) gives a sharp compatibility test for the erasure experiment with correlated ordinary leakage. It also specifies which protected-reference terms distinguish a probe mark from a sharp source-path event.
+
+[Can spontaneous emission choose which detector clicks?](spontaneous-emission-source-selection.md) tests spontaneous emission as the microscopic trigger. Collective dark-state decay bounds independent source-selecting events, and a separate pre-emission localization model predicts dark-state leakage.
+
+[Can a gravitational clock record trigger an outcome?](gravitational-clock-echo.md) applies Calvin’s internal-clock and noise-reversal ideas to a matched-energy echo. It bounds a trigger tied to clock distinguishability and an exact phase-noise ambiguity for the tested controls.
+
+[A record-erasure test for a candidate gravitational outcome law](gravity-record-erasure-test.md) specifies matched ordinary records with different late recovery predictions. It gives a gravitational probe benchmark and identifies the independent leakage control needed to interpret the experiment.
+
+[How much of an outcome can a gravity signal record?](gravity-field-record-resolution.md) calculates the best time to decide from a classical long-wavelength gravity record, and tests whether a finite-confidence latch reproduces the Born probabilities.
+
+[Can gravitational noise produce one permanent outcome?](gravity-noise-and-one-outcome.md) connects the original gravity-noise work to the trigger model. A geometric rate bound separates gravitational dephasing, an independent sharp click, and delayed evidence in an available record.
+
+[An event law from competing local triggers](independent-trigger-law.md) tests a physical first-trigger proposal. Independence together with equal waiting under equivalent splits fixes the channel hazards. A timed-label counterexample and a reversible detector test show which physical assumptions remain.
+
 [Does the quantum current decide which outcome happens?](what-fixes-the-first-outcome.md) tests the winning label directly. The same Hamiltonian and one-time occupations admit different first winners unless one imposes extra event conditions. A returning detector can have a bare first-label law no fixed ordinary readout can reproduce.
+
+[Can a detector report its earliest microscopic transition as the outcome?](repeated-first-winner.md) amplifies the bare first-winner discrepancy with reversible loops, solves its best fixed-readout approximation, and derives a bounded-drive continuum limit.
+
+[What must a returning detector remember to keep its first outcome?](returning-detector-memory.md) derives the exact history-dependent current repair, a forbidden joint record from a shared flag, and a physical monitored implementation.
+
+[Can a sequence of silent detectors rotate a qubit without selecting it?](silent-filter-rotation.md) gives matched-acceptance opposite rotations with a protected-reference test, and derives the optimal finite and continuous planar sequences.
+
+[Can a positive click certify interference between two measurement orders?](order-interference-click.md) derives a heralded gate, a sharp acceptance-versus-fidelity curve with order leakage, and a timing-record control.
+
+[What do recorded quantum-switch clicks rule out?](switch-click-empirical-bounds.md) reconstructs the Sagnac switch's archived count score and bounds prior order dephasing, then checks independent click-conditioned transmission data.
+
+[Can a gravitational horizon choose one detector outcome?](horizon-outcome-record.md) derives the finite-cut discrimination law for coherent radiative records and compares held-open and closed profiles with identical power. A finite cut permits increasingly accurate guesses while giving zero yield for a strictly error-free report.
+
+[Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
+
+[How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
+
+[What real detector counts say about a premature choice of path](detector-parity-empirical.md) checks coherence after recorded transmon parity and reconstructs the published dual-rail controlled-phase witness from detector counts. It bounds how many accepted trials could have made either rail definite early.
+
+[How many exact records can one quantum detector setting support?](changing-basis-schedule.md) gives the maximum completion probability for changing spin measurements programmed by two nonorthogonal settings. An online receiver attains the block optimum, and a rejected-state coherence test bounds any advantage over reading the setting first.
+
+[What does the first escaped photon actually select?](emitted-photon-selection.md) derives an exact recovery law after a recorded loss from a four-rail code. A delayed phase setting changes whether the same photon count reads a logical outcome or permits recovery of the original entanglement.
+
+[How much detector record can one absorbed heat quantum create?](absorption-record-capacity.md) calculates the exact record capacity of a thermally prepared absorber. The heated memory can carry a definite label while an equal-heating control preserves the logical coherence.
+
+[Do the same detector events survive the continuum limit?](counted-detector-continuum.md) proves joint time-continuum convergence of the conditional wave, minimal Bell configuration, and full count record for a fixed graph with diagonal probes. The proof controls nodes and covers first-click times and labels.
+
+[Does a counted detector have a spatial continuum limit?](spatial-counted-detector.md) removes the spatial mesh in one dimension after the count-cell limit. Born-weighted rank estimates give convergence through nodes and recover first-click times, labels and positions. A second equivariant law keeps the public clock while changing the hidden position correlation.
+
+[A joint space and time continuum limit for a counted quantum detector](multidimensional-counted-detector.md) proves simultaneous lattice and detector-clock convergence in fixed finite dimension with smooth periodic dynamics. A logarithmic density estimate controls rare visits near nodes, and the two-dimensional benchmark includes a tagged position and a later detector count.
+
+[Coulomb forces, actual paths and indistinguishable detector clicks](coulomb-counted-detector.md) keeps the genuine Coulomb pole in the joint limit. It also proves that adding a circulation to the actual motion can change how an earlier position predicts a later click while preserving the entire public count record.
+
+[Can a ground-state force reveal the motion behind a click?](passive-force-ground-state.md) compares a prescribed rotating actual force with the exact energy budget of a passive receiver. It gives a resonant test and bounds the accumulated change an energy-conserving force-only readout must make to the hidden motion's force history.
 
 [One actual detector click and the cost of reading it](one-click-detector-and-record.md) is the current event mechanism. An explicit positive-energy detector yields one Bell configuration jump to an outcome chain per run and a stable sampled record. It also exposes the obstruction to passively copying the live click time.
 
@@ -97,7 +531,7 @@ Symbolic differentiation checked both functions used in (2) and (5). Solving the
 
 | Allowed error $\delta$ | Backward-equation solve | Exact formula |
 |---:|---:|---:|
-| 0.1 | 0.43944495 | 0.43944492 |
+| 0.1 | 0.43946495 | 0.43946492 |
 | 0.01 | 1.12580455 | 1.12580436 |
 | 0.001 | 1.72323573 | 1.72323532 |
 
