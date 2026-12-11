@@ -74,6 +74,8 @@
 
 [Does emitting a photon choose a transverse outcome?](electron-photon-continuum-emission.md) derives an optimal bound on early complete transverse records, checks source coincidence images, and proposes a full slit scan and an inelastic-event tag.
 
+[Does temporary photon absorption select an outcome?](atomic-excitation-phase-kick.md) checks the signed excitation-time data and derives a transmission-count test of whether a temporary atomic excitation leaves a complete record.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
