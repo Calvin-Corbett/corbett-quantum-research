@@ -1,5 +1,7 @@
 # Can pair coherence distinguish a single physical event from phase noise?
 
+A [cavity experiment with an observed ancilla record](ancilla-trigger-coherence.md) tests the further possibility of restoring phase by using a physical excitation history.
+
 Two single-spin fringes and two Bell-state fringes give a test that cancels any Gaussian phase covariance, regardless of how strongly the two spins share the noise. In a Gaussian model plus a shared sharp event, the test has a fixed positive sign. I refit the archived silicon spin experiment, and the difference has the **opposite sign** when the separate published single-spin calibrations are used. The authors already reported a mismatch between their single- and two-spin calibrations. This analysis shows that adding a shared sharp event of the proposed kind cannot reconcile them under a common noise model. A matched four-coherence run is needed for an experimental bound on its rate. [Boter et al., *Physical Review B* (2020)](https://doi.org/10.1103/PhysRevB.101.235133) · [Raw Ramsey shots and analysis](https://doi.org/10.5281/zenodo.3835990)
 
 ## A check on the physical noise process
