@@ -38,6 +38,8 @@
 
 [Can the emitted microwave signal account for a detector’s lost phase?](homodyne-record-recovery.md) reanalyzes a six-setting phase-feedback scan and derives an early-selection bound using independent calibration of the escaping fields.
 
+[Does a reflected microwave pulse already hold a definite qubit outcome?](flying-microwave-record.md) applies published qubit–field entanglement to early-choice claims and compares the collection requirements for two direct correlation tests.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
