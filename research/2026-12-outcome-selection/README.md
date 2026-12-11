@@ -56,6 +56,8 @@
 
 [Does a recorded thermal excitation choose the cavity outcome?](ancilla-trigger-coherence.md) reconstructs the phase on flagged cavity trials and bounds a sharp-choice process from the calibrated heating response with feedback.
 
+[What does a strong fluorescence record do to an encoded qubit?](fluorescence-record-logical-recovery.md) links actual fluorescence discrimination and logical recovery through a sharp record bound and derives a tilted-measurement test and its continuum limit.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.

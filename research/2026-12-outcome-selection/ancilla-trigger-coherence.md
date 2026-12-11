@@ -1,5 +1,7 @@
 # Does a recorded thermal excitation choose the cavity outcome?
 
+A [fluorescence measurement on an encoded ion register](fluorescence-record-logical-recovery.md) gives a complementary test with a strong physical detector record and an unconditional logical process benchmark.
+
 Goldblatt et al. recorded thermal excitations of a superconducting ancilla coupled to a cavity and used the record for phase feedback. A single detected excitation left about **86% of the no-flag coherence** at the shortest interval in their conditional plot. In a separate run with added ancilla heating, the dephasing rate rose about seven times more slowly with feedback. Since the correction is a cavity number-dependent phase rotation, it cannot rebuild coherence that a sharp choice of cavity photon number already destroyed. The measured heating response limits that proposed sharp choice under a specific event model. [Goldblatt et al., *Physical Review X* (2024), Figs. 2–4](https://doi.org/10.1103/PhysRevX.14.041056) · [Plot source, arXiv v3](https://arxiv.org/pdf/2403.02081v3)
 
 ## The recorded event perturbs phase without reading the cavity bit
