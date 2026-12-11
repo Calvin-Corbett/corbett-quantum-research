@@ -50,6 +50,8 @@
 
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
+[What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.

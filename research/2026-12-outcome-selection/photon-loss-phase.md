@@ -1,5 +1,7 @@
 # Does releasing one microwave photon choose the stored quantum bit?
 
+A separate [optical experiment](photon-click-source-selection.md) already demonstrates phase correction with a real photon timestamp, and its published spin counts bound exact choices between two emitting ions.
+
 The answer for the tested cold-cavity model is that a photon can leave while the two alternatives still share a phase. We reconstructed the odd-photon sector from Ni et al.'s measured Wigner grid after about 90 µs of decay, before any error-correction pulse. Its phase-sensitive matrix element between one and three photons has magnitude 0.0751. Under the loss and preparation budgets below, pre-existing coherence and loss histories outside the tested one-photon transfer could account for at most 0.0531. The excess probes a photon entering the environment, even though the experiment did not time-tag the escaped photon. [Experiment](https://doi.org/10.1038/s41586-023-05784-4), [Figure 2 source data](https://pmc-oa-opendata.s3.amazonaws.com/PMC10076216.1/41586_2023_5784_MOESM2_ESM.xlsx)
 
 ## Read out the phase in the odd-photon sector
