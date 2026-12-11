@@ -116,6 +116,8 @@
 
 [How much of the detector outcome has reached the chip?](phonon-site-record.md) refits localized infrared response and pulsed phonon data, and derives a sharp early-selection bound from a calibrated lost record.
 
+[Can a vibration split before its source has been decided?](phonon-daughter-eraser.md) derives the best one-daughter phase recovery after a coherent split and calculates the momentum receiver's contrast from three measured optical spectra.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
