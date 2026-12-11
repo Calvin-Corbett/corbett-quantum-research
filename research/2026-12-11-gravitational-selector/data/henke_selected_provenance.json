@@ -1,0 +1,143 @@
+[
+  {
+    "file": "SI_Figure6.m",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      978,
+      4734
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x147eb109",
+    "bytes": 7500,
+    "sha256": "e4320838de7d12ebd1baeb96dd5cd3d2cba6622ca50095374f23d4126f65b0e1"
+  },
+  {
+    "file": "SI_Figure7.m",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      2776,
+      5515
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x28eb0b3f",
+    "bytes": 1416,
+    "sha256": "cb1ea3d2b347d8492740b45f18f2cd43c7a703d7d5d00ca07dac77cf2240ed54"
+  },
+  {
+    "file": "Data/Figure4a_rho_avg.mat",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      17193723,
+      17196361
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x631f1fd7",
+    "bytes": 659,
+    "sha256": "63169c565eb43830c261c6ea7744cfe788f4dddf012183e51e2dcd700be8c617"
+  },
+  {
+    "file": "Data/Figure3d_interference_pattern.mat",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      59527359,
+      59548066
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0xc328d6ce",
+    "bytes": 18717,
+    "sha256": "caed894db86554c8593c1ed8d3f5c1c05906f72923860349b58c2ef24a504b2f"
+  },
+  {
+    "file": "Data/SI_Figure6_fitted_interference_patterns.mat",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      61150640,
+      61171348
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0xabddbff1",
+    "bytes": 18717,
+    "sha256": "e76547d7b67306a7ecf76eb8315e3032f0f70b760629433ae6a48b0412c1fa73"
+  },
+  {
+    "file": "Figure_2+3.ipynb",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      366020807,
+      366736886
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x555706c",
+    "bytes": 962091,
+    "sha256": "18ab83f30aee25fb3bd5027e22adf680bfab1d4718795557dbc6d5771f91cf02"
+  },
+  {
+    "file": "Figure_4+5.ipynb",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      366734932,
+      367029485
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x72b1a9e3",
+    "bytes": 395316,
+    "sha256": "9eca8a1e69e9116941c523b399bf79ea371301e0a7b5ebfb2f789843f9700f32"
+  },
+  {
+    "file": "README.md",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      367028731,
+      367031260
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x261fa5b0",
+    "bytes": 838,
+    "sha256": "cbc4404175110721f97f58193b64d38a9983afc50858105efc8acedd1a3b690f"
+  },
+  {
+    "file": "SI_Figure_2+3+4.ipynb",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      367655674,
+      368085339
+    ],
+    "archive_md5": "92610782b5675ac89394f941f199ff03",
+    "crc32_verified": "0x55664266",
+    "bytes": 575134,
+    "sha256": "9bce73d0cb026fc2af948ce4075256c4703a754837ac4b8adc53ebf5f940c54e"
+  },
+  {
+    "file": "SI_Figure5.m",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      0,
+      2936
+    ],
+    "crc32_verified": "0xf76fb0d7",
+    "bytes": 2593,
+    "sha256": "4c3328673108cdd36c69a8df13109440fe52730a1ee1a77006991646cf132595"
+  },
+  {
+    "file": "Data/SI_Figure6_CL_maps_allAngles.mat",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      14390923,
+      15496534
+    ],
+    "crc32_verified": "0xb3e73efa",
+    "bytes": 1200736,
+    "sha256": "d262f5f8191b99c4c43f660faad9a80d7d3f0b1e77ce3e034ff849b7d7f396ec"
+  },
+  {
+    "file": "Data/SI_Figure7_SU_coherence_correction.mat",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      17194416,
+      17196644
+    ],
+    "crc32_verified": "0x1a12888f",
+    "bytes": 221,
+    "sha256": "abd22c5d39f17828bc7d3f58c19a31e8c16604e58a0a74b35e2dad762fd5bf31"
+  }
+]

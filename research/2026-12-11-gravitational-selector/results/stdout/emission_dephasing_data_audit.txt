@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "source": "Henke et al., Nature Physics (2026), Zenodo 22145272, Figure4a_rho_avg.mat",
+  "model": "Independent complete electron-path projection after entanglement, among the reconstructed accepted pairs",
+  "mean_state": {
+    "trace": 1.0000000000000002,
+    "state_eigenvalues": [
+      0.004096561934730033,
+      0.08932866091520707,
+      0.24557011650336705,
+      0.6610046606466959
+    ],
+    "bell_fidelity": 0.5432034933641317,
+    "partial_transpose_min_eigenvalue": -0.05799005704638023,
+    "concurrence": 0.14170683092698716,
+    "path_populations": [
+      0.5648555908401347,
+      0.4351444091598656
+    ],
+    "uniform_event_capacity_at_mean": 0.04230562532841542,
+    "unequal_path_event_capacity_at_mean": 0.0467821786871299,
+    "inverse_factor_073_eigenvalues": [
+      -0.03846886170048611,
+      0.08259972738983083,
+      0.20931945926448975,
+      0.746549675046166
+    ],
+    "inverse_factor_095_min_eigenvalue": -0.0008140366933182825,
+    "systematic_sensitivity": [
+      {
+        "depolarizing_fraction": 0.0,
+        "trace_distance": 0.0,
+        "cmax": 0.04230562532841542
+      },
+      {
+        "depolarizing_fraction": 0.001,
+        "trace_distance": 0.0004110046606467131,
+        "cmax": 0.04469400841119431
+      },
+      {
+        "depolarizing_fraction": 0.005,
+        "trace_distance": 0.002055023303233482,
+        "cmax": 0.05409138383930867
+      },
+      {
+        "depolarizing_fraction": 0.01,
+        "trace_distance": 0.004110046606466977,
+        "cmax": 0.0655006338746702
+      },
+      {
+        "depolarizing_fraction": 0.02,
+        "trace_distance": 0.008220093212933918,
+        "cmax": 0.08727543673167126
+      },
+      {
+        "depolarizing_fraction": 0.05,
+        "trace_distance": 0.020550233032334803,
+        "cmax": 0.1455309890664318
+      }
+    ],
+    "ordinary_conditioning_counterexample": {
+      "initial_contrast": 0.73,
+      "hidden_plus_weight": 0.865,
+      "minus_to_plus_acceptance_ratio": 0.13846358277949536,
+      "conditional_contrast": 0.9576943746715846,
+      "interpretation": "Conventional correlated-source/filter construction, NOT a fit to this apparatus"
+    }
+  },
+  "self_checks": {
+    "seeds": [
+      20261211,
+      20261212,
+      20261213
+    ],
+    "cases": 600,
+    "maximum_boundary_eigenvalue_error": 1.3765495115576918e-15,
+    "maximum_known_input_recovery_error": 5.721958498152797e-17
+  }
+}

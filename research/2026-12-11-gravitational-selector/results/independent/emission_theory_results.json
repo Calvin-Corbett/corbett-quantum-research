@@ -1,0 +1,340 @@
+{
+  "status": "Conserving conventional null construction; no selection derived",
+  "target_mass_kg": 1e-20,
+  "target_mass_energy_eV": 5609588603804452.0,
+  "electron_kinetic_energy_eV": 200000.0,
+  "checked_parameter_cases": 36,
+  "max_double_vs_80_digit_momentum_relative_error": 6.661338147750939e-16,
+  "max_double_vs_80_digit_recoil_energy_relative_error": 1.7763568394002505e-15,
+  "quantum_checks": {
+    "max_unitary_vs_projective_reduced_channel_error": 1.6653345369377348e-16,
+    "dephasing_dstar_interaction_equals_minus_interaction": true,
+    "interaction_operator_norm": 1.0
+  },
+  "cases": [
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 0.7027578163028656,
+      "recoil_energy_eV": 4.4020032773867607e-17,
+      "photon_transverse_wavevector_per_um": 1.3640034162492158,
+      "fixedpoint_relative_error": 4.2001166971173577e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 0.7315218471394089,
+      "recoil_energy_eV": 4.769727787874933e-17,
+      "photon_transverse_wavevector_per_um": 1.3640034162492158,
+      "fixedpoint_relative_error": 1.2921022113056391e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 0.8178139448359245,
+      "recoil_energy_eV": 5.961396597911831e-17,
+      "photon_transverse_wavevector_per_um": 1.3640034162492158,
+      "fixedpoint_relative_error": 4.1352563754593565e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 0.8868709918064359,
+      "recoil_energy_eV": 7.010675930622577e-17,
+      "photon_transverse_wavevector_per_um": 3.927491306201531,
+      "fixedpoint_relative_error": 3.5163375874325186e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 0.9156350226430103,
+      "recoil_energy_eV": 7.472807311768526e-17,
+      "photon_transverse_wavevector_per_um": 3.927491306201531,
+      "fixedpoint_relative_error": 1.6494405823453825e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.0019271203396187,
+      "recoil_energy_eV": 8.947696750802898e-17,
+      "photon_transverse_wavevector_per_um": 3.927491306201531,
+      "fixedpoint_relative_error": 5.510223239504522e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.2328903911008706,
+      "recoil_energy_eV": 1.3548397430053726e-16,
+      "photon_transverse_wavevector_per_um": 6.017265781027559,
+      "fixedpoint_relative_error": 3.6390877098825793e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.261654421937493,
+      "recoil_energy_eV": 1.4187955595485926e-16,
+      "photon_transverse_wavevector_per_um": 6.017265781027559,
+      "fixedpoint_relative_error": 3.4750465804953503e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.3479465196342444,
+      "recoil_energy_eV": 1.6195125419373904e-16,
+      "photon_transverse_wavevector_per_um": 6.017265781027559,
+      "fixedpoint_relative_error": 3.044360898701784e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.6990806836866434,
+      "recoil_energy_eV": 2.573161218738198e-16,
+      "photon_transverse_wavevector_per_um": 7.381269197276776,
+      "fixedpoint_relative_error": 7.664316750505103e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.727844714523308,
+      "recoil_energy_eV": 2.6610216616254055e-16,
+      "photon_transverse_wavevector_per_um": 7.381269197276776,
+      "fixedpoint_relative_error": 1.8528149277145485e-16
+    },
+    {
+      "photon_eV": 1.55,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.814136812220185,
+      "recoil_energy_eV": 2.9334525273568027e-16,
+      "photon_transverse_wavevector_per_um": 7.381269197276776,
+      "fixedpoint_relative_error": 6.722973167830822e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.0201340639634489,
+      "recoil_energy_eV": 9.27584518188011e-17,
+      "photon_transverse_wavevector_per_um": 1.9800049590714421,
+      "fixedpoint_relative_error": 1.328822484894037e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.0488981250569096,
+      "recoil_energy_eV": 9.806309824589882e-17,
+      "photon_transverse_wavevector_per_um": 1.9800049590714421,
+      "fixedpoint_relative_error": 2.513881748498356e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.1351903135242076,
+      "recoil_energy_eV": 1.148619924681478e-16,
+      "photon_transverse_wavevector_per_um": 1.9800049590714421,
+      "fixedpoint_relative_error": 6.438658103983212e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.2873954753849017,
+      "recoil_energy_eV": 1.4772804452339597e-16,
+      "photon_transverse_wavevector_per_um": 5.701197057389319,
+      "fixedpoint_relative_error": 1.6687355043308956e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.3161595364784273,
+      "recoil_energy_eV": 1.5440311650379052e-16,
+      "photon_transverse_wavevector_per_um": 5.701197057389319,
+      "fixedpoint_relative_error": 1.596593634012007e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.402451724945922,
+      "recoil_energy_eV": 1.7531328763305843e-16,
+      "photon_transverse_wavevector_per_um": 5.701197057389319,
+      "fixedpoint_relative_error": 4.2184885619887373e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.7896822367147742,
+      "recoil_energy_eV": 2.854899650074278e-16,
+      "photon_transverse_wavevector_per_um": 8.734740649878715,
+      "fixedpoint_relative_error": 1.7269891281478306e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.8184462978084015,
+      "recoil_energy_eV": 2.9474059254277813e-16,
+      "photon_transverse_wavevector_per_um": 8.734740649878715,
+      "fixedpoint_relative_error": 8.363932187107443e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.904738486276197,
+      "recoil_energy_eV": 3.2337743080135933e-16,
+      "photon_transverse_wavevector_per_um": 8.734740649878715,
+      "fixedpoint_relative_error": 4.573956177535379e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 2.4664105526229623,
+      "recoil_energy_eV": 5.422127578093927e-16,
+      "photon_transverse_wavevector_per_um": 10.714745608950157,
+      "fixedpoint_relative_error": 0.0
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 2.495174613716677,
+      "recoil_energy_eV": 5.549334178190654e-16,
+      "photon_transverse_wavevector_per_um": 10.714745608950157,
+      "fixedpoint_relative_error": 1.776926924677966e-16
+    },
+    {
+      "photon_eV": 2.25,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 2.581466802184737,
+      "recoil_energy_eV": 5.939803541263571e-16,
+      "photon_transverse_wavevector_per_um": 10.714745608950157,
+      "fixedpoint_relative_error": 1.6601157339229055e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.405520971432829,
+      "recoil_energy_eV": 1.7608146877274537e-16,
+      "photon_transverse_wavevector_per_um": 2.7280068324984317,
+      "fixedpoint_relative_error": 4.200084789156247e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.4342850692670832,
+      "recoil_energy_eV": 1.833622574859854e-16,
+      "photon_transverse_wavevector_per_um": 2.7280068324984317,
+      "fixedpoint_relative_error": 4.0333114828782245e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 10.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.5205773679568,
+      "recoil_energy_eV": 2.0608958118375337e-16,
+      "photon_transverse_wavevector_per_um": 2.7280068324984317,
+      "fixedpoint_relative_error": 5.980870829704029e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 1.773748390850661,
+      "recoil_energy_eV": 2.804290631858056e-16,
+      "photon_transverse_wavevector_per_um": 7.854982612403062,
+      "fixedpoint_relative_error": 5.274468275456069e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 1.8025124886850379,
+      "recoil_energy_eV": 2.8959799918856863e-16,
+      "photon_transverse_wavevector_per_um": 7.854982612403062,
+      "fixedpoint_relative_error": 6.80996508462886e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 30.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 1.8888047873751286,
+      "recoil_energy_eV": 3.179897650953982e-16,
+      "photon_transverse_wavevector_per_um": 7.854982612403062,
+      "fixedpoint_relative_error": 1.0853388502320296e-15
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 2.4657888263396757,
+      "recoil_energy_eV": 5.419394331322293e-16,
+      "photon_transverse_wavevector_per_um": 12.034531562055118,
+      "fixedpoint_relative_error": 1.8195319831721293e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 2.4945529241742435,
+      "recoil_energy_eV": 5.546569214795842e-16,
+      "photon_transverse_wavevector_per_um": 12.034531562055118,
+      "fixedpoint_relative_error": 7.11125088925847e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 50.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 2.5808452228649053,
+      "recoil_energy_eV": 5.936943450601029e-16,
+      "photon_transverse_wavevector_per_um": 12.034531562055118,
+      "fixedpoint_relative_error": 0.0
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.0,
+      "recoil_momentum_eV_over_c": 3.3981708509770523,
+      "recoil_energy_eV": 1.0292702324550576e-15,
+      "photon_transverse_wavevector_per_um": 14.762538394553552,
+      "fixedpoint_relative_error": 1.9160684928665147e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.02,
+      "recoil_momentum_eV_over_c": 3.426934948811788,
+      "recoil_energy_eV": 1.0467686645882459e-15,
+      "photon_transverse_wavevector_per_um": 14.762538394553552,
+      "fixedpoint_relative_error": 3.768076614766244e-16
+    },
+    {
+      "photon_eV": 3.1,
+      "theta_degrees": 70.0,
+      "sideband_eV": 0.08,
+      "recoil_momentum_eV_over_c": 3.5132272475029516,
+      "recoil_energy_eV": 1.100148920388408e-15,
+      "photon_transverse_wavevector_per_um": 14.762538394553552,
+      "fixedpoint_relative_error": 3.585246008978967e-16
+    }
+  ]
+}

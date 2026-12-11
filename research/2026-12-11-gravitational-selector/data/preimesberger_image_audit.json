@@ -1,0 +1,201 @@
+{
+  "image_stats": [
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4a Position",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 19586978143.0,
+      "min": 0.0,
+      "max": 730944.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4a Momentum",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 6694772114.0,
+      "min": 523.0,
+      "max": 20965163.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4b Position",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 104625.0,
+      "min": -5.0,
+      "max": 14.0,
+      "negative_pixels": 3232,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4b Momentum",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 104439.0,
+      "min": -16.0,
+      "max": 75.0,
+      "negative_pixels": 5145,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4c Position",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 104625.0,
+      "min": 0.0,
+      "max": 4.421026373501385,
+      "negative_pixels": 0,
+      "fraction_integer": 0.495574951171875
+    },
+    {
+      "file": "41567_2026_3506_MOESM2_ESM.xlsx",
+      "sheet": "Fig4c Momentum",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 104438.99999999999,
+      "min": -0.332813046526549,
+      "max": 57.78422145756714,
+      "negative_pixels": 13,
+      "fraction_integer": 0.85748291015625
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2a",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 124673.0,
+      "min": 0.0,
+      "max": 15.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2a fc",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 19929.0,
+      "min": 0.0,
+      "max": 5.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2b",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 112657.0,
+      "min": 0.0,
+      "max": 63.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2b fc",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 11846.0,
+      "min": 0.0,
+      "max": 40.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2c",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 39967.0,
+      "min": 0.0,
+      "max": 9.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2c fc",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 9392.0,
+      "min": 0.0,
+      "max": 4.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2d",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 41661.0,
+      "min": 0.0,
+      "max": 31.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    },
+    {
+      "file": "41567_2026_3506_MOESM4_ESM.xlsx",
+      "sheet": "Ext. Fig. 2d fc",
+      "shape": [
+        256,
+        256
+      ],
+      "sum": 6643.0,
+      "min": 0.0,
+      "max": 27.0,
+      "negative_pixels": 0,
+      "fraction_integer": 1.0
+    }
+  ],
+  "comparison": [
+    {
+      "a": "Ext. Fig. 2c minus fc",
+      "b": "Fig4b Position",
+      "equal": false,
+      "max_abs_diff": 13.0
+    },
+    {
+      "a": "Ext. Fig. 2d minus fc",
+      "b": "Fig4b Momentum",
+      "equal": false,
+      "max_abs_diff": 60.0
+    }
+  ],
+  "interpretation": "Aggregated images; no time-stamped per-event list or per-trial no-click accounting supplied in these XLSX files."
+}

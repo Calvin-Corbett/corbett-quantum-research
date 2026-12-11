@@ -1,0 +1,18 @@
+5000 randomized exact-jump tests:
+ min ratio observed / lower bound: 1.346685890553331
+ max bound violation: 0.0
+ max sharp-example absolute error: 3.1086244689504383e-15
+5000 arbitrary Schmidt-basis record tests:
+ max bound violation: 0.0  max diagonal saturation error: 2.1094237467877974e-15
+Stationary exact-selection toy, dimensionless energy gap and hazard = 1:
+w=0.001, P*T/gap=0.001998000, predicted=0.001998000
+w=0.010, P*T/gap=0.019800000, predicted=0.019800000
+w=0.100, P*T/gap=0.180000000, predicted=0.180000000
+w=0.250, P*T/gap=0.375000000, predicted=0.375000000
+w=0.500, P*T/gap=0.500000000, predicted=0.500000000
+Six-spin open Ising chain, one-site projective events at unit rate:
+g/J, gap/J, det(rho), lower bound/J, optimal axis power/J
+0.50, 0.023461886, 0.229162872, 0.010753186, 0.144350711
+1.00, 0.482146721, 0.121335479, 0.117003006, 0.717396742
+2.00, 2.293278473, 0.031616521, 0.145010976, 0.516062396
+100 random channels, max commutator identity discrepancy: 7.535706800634225e-15

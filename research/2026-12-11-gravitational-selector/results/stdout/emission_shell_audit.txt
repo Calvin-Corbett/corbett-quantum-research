@@ -1,0 +1,130 @@
+{
+  "status": "PASS",
+  "interpretation": "Project-candidate audit; synthetic null model, not a material prediction or data fit",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "constants": {
+    "electron_rest_energy_ev": 510998.9506917531,
+    "target_kg": 1e-20,
+    "incident_ev": 200000
+  },
+  "grid": {
+    "cases": 1953,
+    "max_energy_residual_ev": 5.820766091346741e-11,
+    "max_momentum_residual_ev_c": 1.1641532182693481e-10,
+    "recoil_momentum_range_ev_c": [
+      0.7027578163051633,
+      3.513227247507666
+    ],
+    "recoil_energy_range_ev": [
+      4.4020032774155455e-17,
+      1.1001489203913611e-15
+    ]
+  },
+  "randomized_checks": {
+    "seeds": [
+      20261211,
+      20261212,
+      20261213
+    ],
+    "cases": 300,
+    "mirror_sign_density_error": 2.7755575615628914e-16,
+    "material_gram_dilation_error": 4.441258233915617e-16,
+    "unitary_error": 5.551117588259048e-16,
+    "echo_error": 6.661338147750939e-16,
+    "trace_error": 4.440892098500626e-16,
+    "minimum_output_eigenvalue": 4.307344864092931e-05
+  },
+  "invalid_no_emission_extension": [
+    {
+      "c": 0.01,
+      "invalid_min_eigenvalue": -0.0033407489619983067
+    },
+    {
+      "c": 0.1,
+      "invalid_min_eigenvalue": -0.0340822079655836
+    },
+    {
+      "c": 0.5,
+      "invalid_min_eigenvalue": -0.1861406616345077
+    },
+    {
+      "c": 1.0,
+      "invalid_min_eigenvalue": -0.4142135623730955
+    }
+  ],
+  "during_emission": {
+    "adjoint_interaction_factor": -0.5,
+    "ground_injection_units_hbar_g_lambda": 0.49999999999999983,
+    "emission_probabilities": [
+      {
+        "lambda_over_g": 0.0,
+        "emitted_probability": 0.9999999999999998
+      },
+      {
+        "lambda_over_g": 0.01,
+        "emitted_probability": 0.9990169330681593
+      },
+      {
+        "lambda_over_g": 0.1,
+        "emitted_probability": 0.9900591226575793
+      },
+      {
+        "lambda_over_g": 1.0,
+        "emitted_probability": 0.8959159606015697
+      },
+      {
+        "lambda_over_g": 10.0,
+        "emitted_probability": 0.3956944643452117
+      },
+      {
+        "lambda_over_g": 100.0,
+        "emitted_probability": 0.05928889499009449
+      },
+      {
+        "lambda_over_g": 1000.0,
+        "emitted_probability": 0.006245806336915072
+      }
+    ]
+  },
+  "sample_kinematics": [
+    {
+      "photon_ev": 2.25,
+      "angle_deg": 45.0,
+      "material_internal_ev": 0.0,
+      "target_kg": 1e-20,
+      "outgoing_electron_ev": 199997.75,
+      "recoil_momentum_ev_c": 1.6449636562856453,
+      "recoil_energy_ev": 2.4118572872398155e-16,
+      "momentum_error_ev_c": 0.0,
+      "energy_error_ev": 0.0,
+      "photon_band_ratio": 0.7071067811865475
+    },
+    {
+      "photon_ev": 2.25,
+      "angle_deg": 45.0,
+      "material_internal_ev": 0.02,
+      "target_kg": 1e-20,
+      "outgoing_electron_ev": 199997.73,
+      "recoil_momentum_ev_c": 1.6737277173792748,
+      "recoil_energy_ev": 2.496942886349756e-16,
+      "momentum_error_ev_c": 5.820766091346741e-11,
+      "energy_error_ev": 0.0,
+      "photon_band_ratio": 0.7071067811865475
+    },
+    {
+      "photon_ev": 2.25,
+      "angle_deg": 45.0,
+      "material_internal_ev": 0.08,
+      "target_kg": 1e-20,
+      "outgoing_electron_ev": 199997.67,
+      "recoil_momentum_ev_c": 1.7600199058470822,
+      "recoil_energy_ev": 2.761049238866747e-16,
+      "momentum_error_ev_c": 1.1641532182693481e-10,
+      "energy_error_ev": 2.9103830456733704e-11,
+      "photon_band_ratio": 0.7071067811865475
+    }
+  ]
+}
