@@ -150,6 +150,8 @@
 
 [Can a photon path tag choose an outcome before absorption?](optical-path-selection-bound.md) compares recovered and unrecovered entanglement through the same quartz thickness and derives an input-normalized bound on sharp tag projections.
 
+[Does a parity readout choose one exact photon number?](microwave-parity-number-bound.md) tests two published field reconstructions and bounds the fraction of complete photon-number projections within registered parity outcomes.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
