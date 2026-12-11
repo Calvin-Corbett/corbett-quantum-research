@@ -112,6 +112,8 @@
 
 [Which early detector results can survive a later reversal test?](realized-event-marker-contexts.md) tests the realized-event handoff with a three-path marker, exact common-record criterion, and a finite preparation-equivalence witness.
 
+[Can an early hidden outcome be read without changing the detector's causal predictions?](steered-early-record-readout.md) uses spacelike steering and all trial flags to bound non-disturbing hidden-record coverage, and calibrates the bound on a million-trial Bell archive.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
