@@ -106,6 +106,8 @@
 
 [Can outgoing gravitational radiation identify one of four paths?](gravity-four-path-record.md) gives a weak quantum radiation witness, a cubic bound on exact readout, and an impossibility result for zero-error bins of a continuum pointer.
 
+[Can a tiny gravity shift make a detector click by crossing a band edge?](band-edge-detector-selection.md) derives the escaped weight of a bare excitation, a detuning speed limit, and a no-go for exact finite-time continuum labels.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
