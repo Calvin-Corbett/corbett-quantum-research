@@ -36,6 +36,8 @@
 
 [Does a mechanical outcome become definite while phonons are being driven?](active-mechanical-threshold-clock.md) uses seven archived drive durations and bounds how quickly the pair drive, loss and heating could restore coherence after a sharp occupation projection.
 
+[Can the emitted microwave signal account for a detector’s lost phase?](homodyne-record-recovery.md) reanalyzes a six-setting phase-feedback scan and derives an early-selection bound using independent calibration of the escaping fields.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
