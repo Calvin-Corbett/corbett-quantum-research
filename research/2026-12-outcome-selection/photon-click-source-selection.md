@@ -1,5 +1,7 @@
 # What does a photon click decide about its source?
 
+A [separate microwave analysis](microwave-emission-time.md) asks whether emission already has a sharp output time and tests that premise using archived voltage quadratures.
+
 A detector can register exactly where and when a photon arrived while the two possible sources remain entangled. Ruskuc et al. combined light from two separated ytterbium ions on a beam splitter. The optical frequencies differed by about 31 MHz. A detection timestamp tracked the phase between the source alternatives. The researchers used it to correct that phase on the ions in real time and measured entanglement after the correction. A definite choice of emitting ion at absorption or at the detector click would leave the ions separable if the subsequent controls act locally. The count witness below bounds the fraction of accepted events that could have undergone such a choice. [Ruskuc et al., *Nature* (2025), Fig. 2 and Extended Data Fig. 8](https://doi.org/10.1038/s41586-024-08537-z)
 
 ## The click combines two emission amplitudes
