@@ -120,6 +120,8 @@
 
 [Had any of the four sound modes already picked a vibration count?](acoustic-number-selection.md) recovers the published four-mode sound covariance, bounds simultaneous early count selection and gives a phase measurement sensitive to a choice in any one mode.
 
+[Can heat spreading across detectors choose the photon outcome?](graphene-heat-race.md) reprocesses the graphene detector's counts and tests whether fractional heating followed by thermal switching can reproduce the waiting law of independent Born-weight triggers.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
