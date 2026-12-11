@@ -1,5 +1,7 @@
 # Can moving a detector mass make it choose an outcome in nanoseconds?
 
+A [follow-up on silicon spin data](paired-coherence-event.md) constructs a covariance-independent check of a shared sharp event and applies it to archived two-spin decays.
+
 For a rigid spherical mass translated in a two-branch echo, standard white-noise Diósi–Penrose (DP) dynamics gives an upper bound that depends on the kinetic-energy budget and time. The mass cancels out at fixed density. Over an 18 ns echo, a silica-density sphere driven with an illustrative energy budget of one 4 GHz excitation per branch can lose at most **\(3.01\times10^{-20}\)** of its contrast through this mechanism. An order-one loss would require at least **88 µJ of mechanical kinetic energy per branch** under the same assumptions. This calculation follows the proposed movable mass attached to a [magnetic readout](current-latch-gravity.md). The single-quantum budget is an example, since a powered amplifier can draw energy from its bias supply. [Flux-qubit timescale and frequency](https://doi.org/10.1038/ncomms13253) · [Standard white-noise DP dynamics](https://doi.org/10.1103/2jm3-4976)
 
 ## A mass that moves faster is also harder to move

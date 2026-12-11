@@ -52,6 +52,8 @@
 
 [Can moving a detector mass make it choose an outcome in nanoseconds?](mass-displacement-selection.md) bounds standard gravity-noise dephasing from a finite kinetic-energy budget, calculates the scale for a real atomic echo, and distinguishes three matched single-fringe decay laws with higher spin moments.
 
+[Can pair coherence distinguish a single physical event from phase noise?](paired-coherence-event.md) derives a sign test for shared jumps, refits the published silicon Bell-state decays, and specifies the interleaved single-spin and pair readout needed to calibrate that test.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
