@@ -21,36 +21,46 @@ The four Lvovsky attenuation markers give concurrence about 0.126, 0.228, 0.260 
 ## Three vacuum-reference probabilities predict the counting artifact
 
 The covariance of linear optical loss is exact. For the pure-loss channel $\mathcal L_\eta$,
-$
+
+$$
 \mathcal L_\eta\!\left(D(\alpha)\rho D^\dagger(\alpha)\right)
 =D(\sqrt\eta\,\alpha)\mathcal L_\eta(\rho)D^\dagger(\sqrt\eta\,\alpha).
-$
+$$
+
 A beam splitter sends displacements $\sqrt\eta\,\alpha$ into the transmitted mode and $\sqrt{1-\eta}\,\alpha$ into the loss mode. The latter displacement disappears when that mode is traced out. Under this model, brightness alone adds no decoherence beyond the same loss on the undisplaced state.
 
 A mismatch in the inverse operation gives another physical effect. Let $\beta$ be the calibrated coherent amplitude at the inverse displacer after ordinary loss. If the bright arm rotates by an unknown phase $\theta$, inverse displacement leaves $\zeta=\beta(e^{i\theta}-1)$ and rotates the signal by $e^{i\theta\hat n}$. For a fluctuating inverse-displacer phase alone, there is also a residual displacement, but the signal need not be rotated. In both cases put $u=|\zeta|^2$. Interleave a run that supplies vacuum in the input signal, with the bright displacers, loss and timing left in place. Its output is a mixture of coherent residuals. Measure the calibrated probabilities $P_0,P_1,P_2$ for exactly 0, 1 and 2 photons in the recovered signal mode. Then
-$
+
+$$
 P_0=\mathbb E[e^{-u}],\qquad P_1=\mathbb E[u e^{-u}],\qquad
 P_2=\mathbb E[u^2e^{-u}]/2.
-$
+$$
+
 This does not require a Gaussian phase distribution or an inference from the mean laser extinction. The vacuum run must sample the same residuals as the signal run.
 
 In the following equations put the untouched reference arm first and the displaced arm second. Let $q_{ij}$ and $x=q_{10,01}$ be the independently calibrated populations and single-excitation coherence after ordinary loss for the undisplaced reference preparation. Assume the prepared state is supported on 0 and 1 in each mode with no other off-diagonal terms. Small contributions above this subspace need separate bounds. If the recovered displaced arm is projected onto 0 and 1, its local matrix at fixed $\zeta$ is
-$
+
+$$
 T_\zeta=e^{-u/2}
 \begin{pmatrix}1&-\zeta^*\\ \zeta&1-u\end{pmatrix}
 \begin{pmatrix}1&0\\0&e^{i\theta}\end{pmatrix},
-$
+$$
+
 with the right factor omitted for noise only in the inverse displacement. The lost higher-number outputs are kept in the normalization. Writing $Q=P_0-2P_1+2P_2$, the recovered populations are
-$
+
+$$
 \begin{aligned}
 p_{00}&=q_{00}P_0+q_{01}P_1,& p_{01}&=q_{00}P_1+q_{01}Q,\\
 p_{10}&=q_{10}P_0+q_{11}P_1,& p_{11}&=q_{10}P_1+q_{11}Q .
 \end{aligned}
-$
+$$
+
 In phase aligned tomography the predicted real ratio $\mathrm{Re}(x_{\rm out}/x)$ is $P_0-P_1$ for noise only in the inverse displacement. If the same phase also rotates the signal, the ratio is
-$
+
+$$
 P_0-P_1-\frac{P_1-2P_2}{2|\beta|^2},
-$
+$$
+
 because $\cos\theta=1-u/(2|\beta|^2)$. This prediction holds without symmetry of the residual phase distribution. Only the real ratio is inferred from the number counts in the second case. The reference must be resolved in the same optical mode, and counter losses and background must be calibrated.
 
 For a small residual $u$ with a negligible second moment, the changes in the displaced-arm single-count probability $p_{01}$ and the coincidence probability $p_{11}$ are $(q_{00}-3q_{01})\mathbb E u$ and $(q_{10}-3q_{11})\mathbb E u$ at first order. With the zero-displacement plotted populations, the coincidence to single-count slope ratio predicted by this reduced model is 0.01597. The slopes fitted to the eleven figure settings give 0.01492. The agreement in scale shows how inverse-displacement noise can generate both increasing count rates. The experiment did not publish the three matched vacuum probabilities needed for the full predictive check.

@@ -5,9 +5,11 @@ Besse et al. used a cavity-coupled transmon to record whether a passing microwav
 ## What the apparatus couples to
 
 In the ideal gate the outgoing field obtains a phase $\pi$ per photon if the transmon is excited and no phase if it is in the ground state. In the transmon basis the interaction is
-$
+
+$$
 U=|g\rangle\langle g|\otimes I + |e\rangle\langle e|\otimes e^{i\pi \hat n}.
-$
+$$
+
 Prepare the transmon in $(|g\rangle+|e\rangle)/\sqrt2$. The final Ramsey rotation and readout convert the two relative phases into classical even and odd signals. The ideal field Kraus operators are $P_\pm=(I\pm e^{i\pi\hat n})/2$. Numbers differing by two have exactly the same transmon state. The binary record thus resolves parity and preserves phase between different number states in each parity sector. The experiment separately reconstructed the outgoing field by heterodyne measurements. [Besse et al., Fig. 1, Fig. 3 and Appendix D](https://arxiv.org/abs/1912.09896).
 
 An additional exact selection of photon number would leave the field number-diagonal if subsequent operations did not recreate number coherence. The test below allows that contribution to be more common at some photon numbers than at others. Its scope is the conditioned field after the actual parity readout. The transmon readout can itself settle on one bit in each run. The available data do not identify a process that produces that individual value.
@@ -24,13 +26,17 @@ The ETH archive contains the real parts of the reconstructed states in the first
 | Odd | 1 and 5 | 0.079 | 0.809, 0.008 | 0.9463 |
 
 Let $D$ be any nonnegative diagonal block of weight $w=\mathrm{Tr}\,D$ with $D\preceq\rho$. Any ensemble of exact photon-number selections that cannot regenerate coherence has this form. Take a real symmetric witness $Y\succeq0$ with every diagonal entry at least one. Then
-$
+
+$$
 w\le\mathrm{Tr}(YD)\le\mathrm{Tr}(Y\rho).
-$
+$$
+
 The unperturbed optimization is the dual witness for the known weight of coherence. The application here uses the published real matrix and propagates entry uncertainty without projecting that matrix onto a positive estimate. If all real entries of $\rho$ differ from the reported matrix $R$ by at most $u$, then
-$
+
+$$
 w\le\sum_{n,m}Y_{nm}R_{nm}+u\sum_{n,m}|Y_{nm}|.
-$
+$$
+
 The imaginary entries cancel in this trace. Minimizing the right side over feasible real witnesses gives the following conditional bounds. The verifier adds a positive diagonal margin to the numerical solution and checks its positivity and diagonal before evaluating the bound. [Bu, Anand and Singh, weight of coherence](https://doi.org/10.1103/PhysRevA.97.032342).
 
 | Assumed absolute error per real matrix entry | Even-conditioned maximum | Odd-conditioned maximum |
