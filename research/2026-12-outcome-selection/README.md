@@ -168,6 +168,8 @@
 
 [Does absorption in a Josephson detector already fix the outcome?](jpm-absorption-echo.md) recovers the published pulse-duration scan and derives a two-detector reversal with matched photon return and different phase predictions.
 
+[Does a two-flux transfer leave a record of the intermediate state?](fluxon-route-monitor.md) rechecks a measured phase-slip spectrum, bounds real visits in a current-based trajectory and gives a strength-dependent occupation monitor.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
