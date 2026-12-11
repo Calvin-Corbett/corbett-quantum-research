@@ -64,6 +64,8 @@
 
 [Can an optical readout's disturbance be refocused?](spectator-optical-echo.md) recomputes the optical-readout penalty and the coherent-gate recovery from archived diamond experiments, and derives a phase-reversal bound for finite electronic spin flips.
 
+[What can a photon deposit before the detector clicks?](preavalanche-charge-memory.md) extracts delayed-gate optical memory at two temperatures, rules out a one-lifetime fit to the plotted response, and derives split-gate tests of the carrier reservoir.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
