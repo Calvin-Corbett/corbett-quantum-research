@@ -29,6 +29,8 @@ To include inaccessible detector records, pull the pulse in each branch back to 
 
 ## Test a compulsory collapse after a positive readout
 
+The [acoustic herald analysis](acoustic-herald-selection.md) tests a sharp projection at an earlier stage with published data, using a phonon as the mechanical path tag.
+
 After the pulse has left the detector, choose between counting the separate lanes or mixing the lanes and counting the Fourier outputs. Both settings can use the same retention rule, at least r signal photons across all ports. This total is unchanged by lossless Fourier mixing. Use a protected reference, common optical phase calibration, and the same source preparation, detector evolution and pulse gate in both settings. Do not copy the lane label into a separate voltage log in the Fourier setting. A coherent preamplifier with individually controllable leakage provides a first implementation. Translating it to a dissipative nanowire requires a way to suppress or reverse path-tagged detector and bias states as well as to capture the optical field.
 
 For balanced scalar loss in the matched model, the retained fraction Aᵣ and conditional coherence Cᵣ are
