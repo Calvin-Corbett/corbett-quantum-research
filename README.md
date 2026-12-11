@@ -6,6 +6,8 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
+**Next research session:** [Handoff to Astra 6.3 — 11 December 2026](HANDOFF_ASTRA_6_3.md). All December 11 rounds are merged. The next priority is a literature-first investigation of realized events as mathematical objects distinct from states, probabilities and physical records. No solution or new empirical signal is claimed.
+
 ## 1. NOVEL WORK AND IDEAS — Calvin’s original contributions only
 
 Nothing in this section is someone else’s result. Results and work actually done here by Calvin directing AI, plus the novel ideas developed into projects. Anything that turns out to be prior art moves to §2 with a source.
