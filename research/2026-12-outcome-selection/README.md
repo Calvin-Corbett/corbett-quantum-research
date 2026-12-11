@@ -108,6 +108,8 @@
 
 [Can a tiny gravity shift make a detector click by crossing a band edge?](band-edge-detector-selection.md) derives the escaped weight of a bare excitation, a detuning speed limit, and a no-go for exact finite-time continuum labels.
 
+[Can a charge detector give a definite report while three spin states stay coherent?](spin-sector-detector-selection.md) models an exact Pauli blockade sector, derives bounds on concealed fine-grained selection, and gives a twelve-direction spin test.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
