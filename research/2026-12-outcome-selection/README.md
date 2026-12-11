@@ -12,6 +12,8 @@
 
 [Does a detector choose at a collision or during the buildup of charge?](avalanche-selection-timing.md) matches two proposed selection mechanisms on click and mean echo statistics, then separates them using the timing-resolved echo and a controlled pause.
 
+[Does a nanowire click come from the first photon to trigger it?](nanowire-trigger-race.md) uses archived timing counts to reject a race among unchanged per-photon reports and to bound the extra early response to two photons. It derives a two-threshold test of collective electrical growth.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
