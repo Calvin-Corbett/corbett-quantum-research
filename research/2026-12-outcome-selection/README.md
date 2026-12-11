@@ -66,6 +66,8 @@
 
 [What can a photon deposit before the detector clicks?](preavalanche-charge-memory.md) extracts delayed-gate optical memory at two temperatures, rules out a one-lifetime fit to the plotted response, and derives split-gate tests of the carrier reservoir.
 
+[Does a recorded electron capture already choose the photon polarization?](photoelectron-capture-witness.md) rechecks the published coincidence and spin-assignment calibrations, then sets a timing budget for a phase witness after a single-electron charge flag.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
