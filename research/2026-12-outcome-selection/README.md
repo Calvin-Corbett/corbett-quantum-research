@@ -28,6 +28,8 @@
 
 [Can the standard gravity-noise model choose where acoustic energy lands?](phonon-gravity-selection.md) bounds linear acoustic heating without fixing the mode shape and derives a joint occupation and coherence test of an exact destination choice.
 
+[Can slow force noise erase the acoustic phase without exciting an empty receiver?](colored-force-vacuum-selection.md) gives a sharp relation between vacuum exits and phase transfer for arbitrary linear force statistics, with a separate control for frequency fluctuations.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
