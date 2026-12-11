@@ -26,6 +26,8 @@
 
 [Do released photons already have one definite energy split?](empirical-emission-energy-selection.md) checks existing optical and trapped-ion experiments for a frequency label selected at emission.
 
+[Did emitting a photon irreversibly select the electron's path?](electron-photon-emission-selection.md) uses the archived electron–photon tomography and 900,000 posterior draws to bound a common-clock projection at emission and quantify the path information any photon polarization outcome can supply.
+
 [Does a trapped excitation choose an outcome when it gives energy to a bath?](bath-assisted-radiation-selection.md) derives the cold-bath energy coincidence, the symmetric-jump rate bound, and a test for early selection of the energy split.
 
 [Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.
