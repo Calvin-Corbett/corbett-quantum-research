@@ -30,6 +30,8 @@
 
 [Can slow force noise erase the acoustic phase without exciting an empty receiver?](colored-force-vacuum-selection.md) gives a sharp relation between vacuum exits and phase transfer for arbitrary linear force statistics, with a separate control for frequency fluctuations.
 
+[Can passive acoustic noise imitate a choice at the second phonon?](passive-phonon-moment-selection.md) gives the exact complex two-phonon limit from a one-phonon calibration and bounds a lasting threshold flag from phases spanning the threshold.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.
