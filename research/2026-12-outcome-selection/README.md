@@ -42,6 +42,8 @@
 
 [Did Josephson amplification make the microwave pair count definite?](microwave-pair-commitment.md) uses a measured microwave noise fringe to bound exact counts and binary occupation thresholds before the second mixer.
 
+[Where does electronic amplification stop carrying quantum entanglement?](electronic-amplifier-boundary.md) compares calibrated transistor noise with the Gaussian boundary and tests whether capturing the idler can rescue the original record.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.

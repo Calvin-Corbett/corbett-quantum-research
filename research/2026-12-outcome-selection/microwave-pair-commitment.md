@@ -55,3 +55,5 @@ For $N=4.202$ and $m=20$, the ordinary fringe ($k=1$) loses only 1.28% of its pa
 The identified physical process in this amplifier is coherent pair production followed by lossy transport. Growth in photon number and the release of the pair into separate lines can precede a definite count. An outcome law linked to a different variable or a later irreversible receiver still requires a separate test.
 
 Run `python microwave_pair_commitment_check.py` with NumPy. It verifies the calibration bounds, checks the adaptive exact-count inequality numerically, and compares the threshold moment formula with the explicit squeezed-state coefficients.
+
+The [electronic amplifier analysis](electronic-amplifier-boundary.md) tests whether the noisier receiver removes entanglement even with joint access to the signal and idler.
