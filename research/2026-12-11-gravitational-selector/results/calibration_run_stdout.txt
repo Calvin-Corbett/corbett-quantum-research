@@ -1,0 +1,9 @@
+Command: bash run_all.sh --calibration-only
+Environment: PYTHONPATH points to the pinned calibration dependencies
+block_event_weight_audit: PASS
+calibration_consistency_audit: PASS
+calibration_physical_fit: PASS
+independent_calibration_fit: PASS
+source_filtering_audit: PASS
+
+Per-script raw outputs are saved in results/stdout/. These statuses indicate script completion and its explicit checks, not external scientific validation.
