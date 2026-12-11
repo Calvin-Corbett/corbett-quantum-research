@@ -1,0 +1,16 @@
+python 3.12.16 numpy 2.3.5 scipy 1.17.0 sympy 1.14.0
+squared thresholds 1,2,3 and test 8/9 805/936 23/27 625/729
+pair 0 1 slack 41/20412 omitted -1222/35721
+pair 0 2 slack 41/20412 omitted -1222/35721
+pair 1 2 slack 41/20412 omitted -1222/35721
+witness threshold 1 test 16/85 + 5*sqrt(69)/51 1.002610182639027
+min radial shift 1/72 min pair trace distance sqrt(3)/144
+visible common parent: eight effects and six marginals exact
+X mean: marker ignored 0, undo 1; mismatch of copied Z bits 0
+ancilla instrument checks 384 seed 20261211; distance attained
+interior restarts 10 status codes [8]
+217 norm-sum optimizations, max threshold gap 4.8802850649565244e-11
+optimal scalar c 0.4617569366745962 uniform deviation 0.002611820619419654
+scalar control: 2000 directions seed 731 + axes and witness; nonlinearity 0.002611820619419669
+one-circuit mu 0.8806264244465818 minimum P(E=+,B+) minus P(E=+,A+) 0.00032647757742745675
+all checks passed
