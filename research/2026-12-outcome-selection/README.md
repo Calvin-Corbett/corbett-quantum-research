@@ -118,6 +118,8 @@
 
 [Can a vibration split before its source has been decided?](phonon-daughter-eraser.md) derives the best one-daughter phase recovery after a coherent split and calculates the momentum receiver's contrast from three measured optical spectra.
 
+[Had any of the four sound modes already picked a vibration count?](acoustic-number-selection.md) recovers the published four-mode sound covariance, bounds simultaneous early count selection and gives a phase measurement sensitive to a choice in any one mode.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
