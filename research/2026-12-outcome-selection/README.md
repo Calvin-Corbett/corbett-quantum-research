@@ -128,6 +128,8 @@
 
 [Does each photon leaked by a stable latch fix its phase?](cat-loss-selection.md) tests a per-photon phase selection rule against parity decay, reconstructs two cat-resonator lifetime figures and specifies a comparison between the zero- and one-count trials.
 
+[Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
+
 [Does a burst that affects many qubits decide a collective outcome?](collective-burst-selection.md) uses the Willow radiation-burst echo to constrain sharp labels and calculates the aligned and balanced collective-state test.
 
 [How much phase survives while a fluxon is held in separate wells?](fluxon-well-echo.md) extracts a fixed-barrier Ramsey trace, computes the well tails and bounds how much phase an exact or finite-resolution declaration could preserve.
