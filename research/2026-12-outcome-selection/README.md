@@ -158,6 +158,8 @@
 
 [How much apparent detector coincidence comes from a measured mechanical disturbance?](vibration-tag-correlations.md) accounts for pooled excess qubit excitations by their calibrated vibration phase and quantifies the calibration needed to resolve the remaining correlation.
 
+[Which changes at a defect cause reversible mechanical phase loss?](mechanical-defect-noise-test.md) refits a mechanical-memory echo and an individual defect resonance, then derives matched-loss phase tests on the two sides of that resonance.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
