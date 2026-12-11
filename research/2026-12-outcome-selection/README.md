@@ -54,6 +54,8 @@
 
 [Has a microwave pulse already acquired an exact emission time?](microwave-emission-time.md) bounds sharp output-time records from archived mean quadratures and quantifies the analog timing leakage that can affect the result.
 
+[Can the receiver create the appearance of uncertain emission time?](microwave-emission-dispersion.md) checks a passive receiver with identical gain and different timing, then bounds sharp time records without knowing the calibrated readout phase.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.

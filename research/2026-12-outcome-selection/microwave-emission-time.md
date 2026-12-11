@@ -1,5 +1,7 @@
 # Has a microwave pulse already acquired an exact emission time?
 
+A [follow-up analysis](microwave-emission-dispersion.md) allows arbitrary receiver phase. It gives a separate test at shorter windows with an explicit amplitude-gain requirement.
+
 An excitation can leave a superconducting circuit while its outgoing field still carries phase across times when it could be detected. The measured phase limits a model in which an actual clock tag irrevocably confines every emitted one-photon alternative to a single output time bin. The primary trace gives a witness of **1.44951** for 16 ns bins, above the ceiling of **1** for that model. A calculation from the first moments alone caps the fully time-resolved fraction at **92.95%** under the stated output-mode and calibration assumptions. This question differs from how one final absorbing detector records a unique click. [Jouanny et al., *Nature Physics* (2026), Fig. 5 and Supplementary Note 11](https://doi.org/10.1038/s41567-026-03481-3) · [Archived quadratures and analysis](https://doi.org/10.5281/zenodo.20746542)
 
 ## A time label restricts the same phase that a voltage trace reads
