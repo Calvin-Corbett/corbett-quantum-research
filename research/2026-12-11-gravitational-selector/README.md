@@ -58,3 +58,7 @@ The physical question remains: what local, conserving dynamics produces one actu
 ### Born-rule race follow-up
 
 [Born probabilities from competing clocks?](born-race-refinement-and-causality.md) distinguishes a conditional proportional-hazard derivation from a physical mechanism. Finite bins with uniform ties violate refinement; simple Brownian hitting times violate Born statistics. Spacelike antibunching defeats independent local actual-click races. A conditional latent-power inequality quantifies the cost of restoring anticorrelation by preallocating power. Source count arithmetic and synthetic checks, not a new experimental fit or novelty claim.
+
+### Conserved-excitation transport follow-up
+
+[Conserved excitation, first departure and stable outcome](conserved-excitation-first-record.md) compares the established minimal Bell first-exit law, unmonitored finite-band scattering weights, and projectively monitored detections in one autonomous local hopping model. Strong coupling separates near-certain first departure from tiny escape; asymmetric leads reverse the favored first and final labels. Known resolvent, trajectory and detection prior art credited. Synthetic checks only; no physical selector, experimental fit or verified novelty.
