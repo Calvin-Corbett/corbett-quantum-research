@@ -88,6 +88,8 @@
 
 [Can gravity already choose an atom's path during free fall?](free-fall-gravity-selection-budget.md) derives the one-body gravity-noise bound for the rubidium free-fall fringe and specifies a two-lobe comparison for slow phase noise.
 
+[Can a shared acceleration fix the paths of two atoms in free fall?](helium-motional-gravity-test.md) replays two helium correlation measurements, bounds early sharp path projection, and derives a shared acceleration and phase recovery test.
+
 [Can a gravity probe keep both force histories coherent?](gravity-mirror-probe-parity.md) derives a mirror-force parity test of prior sharp selection and compares the optical readout precedent with the gravitational rate and throughput.
 
 [Can ordinary probe readings test an early gravitational outcome?](gravity-force-quadrature-witness.md) gives a sharp separability bound from ordinary quadrature readouts, checks the optical figure and derives the independent-trial gravity limit.
