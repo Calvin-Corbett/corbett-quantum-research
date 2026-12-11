@@ -80,6 +80,8 @@
 
 [Can time-correlated phase noise explain the microwave click curve?](molecule-colored-capture.md) solves the finite-correlation capture model and gives a phase test that separates count-compatible noise correlations.
 
+[Did the first photon interaction choose an arrival time?](time-bin-arrival-record-decoys.md) checks a heralded diamond time-bin fringe, constructs a multiphoton ambiguity, and derives a photon-number-isolated test of early time selection.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
