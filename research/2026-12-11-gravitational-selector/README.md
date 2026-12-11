@@ -42,3 +42,7 @@ The previous pass executed 17 archive/emission scripts. This pass executed the f
 Calvin asked whether gravity makes an unavoidable measurement (I80), asked to solve the selector itself (I81), suggested an expanding cosmic record, and clarified that his original intuition involved photons and noise. These questions motivate the attempted models; they do not establish their equations as laws of nature. See [I80–I81 and attribution](../2026-12-gravity-ideas/CALVIN_IDEAS.md).
 
 The physical question remains: what local, conserving dynamics produces one actual event, fixes its sectors and timing, and has operational consequences beyond an ordinary environment record? The present pass identifies a concrete calibration inconsistency, establishes which filtering operations preserve the candidate test, and exposes event-independence assumptions. A calibrated joint likelihood and the physical rule selecting one outcome remain open.
+
+### Four-path follow-up (prospective experiment)
+
+[Four-path photon noise and selection witness](four-path-selector-witness.md) moves beyond the two-path calibration bottleneck: an exact classical-phase boundary for a known SIC marker geometry, measurement-only erasure ceiling under standard QM, all-trial loss-aware selector constraint and synthetic power calculation. No physical selector, experimental result or novelty claim. Prior-art context: Buscemi et al., Helm–Strunz and Kayser–Luoma–Strunz (see references in the note).
