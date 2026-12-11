@@ -144,6 +144,8 @@
 
 [Can transferred charge interfere with no transfer?](electron-hole-phase-witness.md) extracts five-period electron–hole coherence, bounds sharp hole occupation, and derives a phase-reversed decoder that isolates the transferred term.
 
+[Can ordinary reservoir dynamics mimic a detector selection clock?](reservoir-work-balance.md) digitizes the late Fermi-gas echo rates and derives a finite-band work comparison for an extra exponential loss of phase.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
