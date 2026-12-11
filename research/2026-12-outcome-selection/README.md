@@ -166,6 +166,8 @@
 
 [How late would a detector have to decide for a local signal to explain a Bell result?](bell-timing-audit.md) quantifies the timing-overlap budget for setting-aware and locally scheduled deadlines and designs a shot-resolved audit.
 
+[Does absorption in a Josephson detector already fix the outcome?](jpm-absorption-echo.md) recovers the published pulse-duration scan and derives a two-detector reversal with matched photon return and different phase predictions.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
