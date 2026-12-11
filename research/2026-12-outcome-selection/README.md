@@ -60,6 +60,8 @@
 
 [Does the first fluorescence click change a neighboring ion's phase?](fluorescence-clock.md) refits the empty-focus optical control, identifies the early contrast lost to normalization, and derives a downstream collection test of first-click phase erasure.
 
+[Does absorbing a photon choose its polarization?](raman-absorption-selection.md) applies heralded ion–photon entanglement to an absorption-time choice and derives a shared linewidth and coherence test for a process acting on the excited atom.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
