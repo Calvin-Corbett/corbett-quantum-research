@@ -40,6 +40,8 @@
 
 [Does a reflected microwave pulse already hold a definite qubit outcome?](flying-microwave-record.md) applies published qubit–field entanglement to early-choice claims and compares the collection requirements for two direct correlation tests.
 
+[Did Josephson amplification make the microwave pair count definite?](microwave-pair-commitment.md) uses a measured microwave noise fringe to bound exact counts and binary occupation thresholds before the second mixer.
+
 [Can a detector's silence reveal whether it already chose an outcome?](repeated-photon-silence.md) gives a reversible fourth-photon silent branch and a two-basis experiment for an earlier irreversible outcome.
 
 [When can repeated photons first identify a detector outcome exactly?](repeated-photon-outcome.md) solves the first exact report from repeated tetrahedral marks and compares coherent and separate photon readers.

@@ -58,4 +58,6 @@ Linnemann et al. used resonant spin-changing collisions to create two side-mode 
 
 The exact resonant finite-pump model in the reproduction allows the pump population to fall by two for every pair. Across the tested pump counts of 200–500 and first-pulse means of 1.3–1.5 pairs, the lowest output from any definitely occupied pair state was between 4.67 and 5.39 pairs after the matched inverse. This is a robustness calculation for the resonant conversion term, without the apparatus's residual detunings, losses, or detection noise. The detector-specific hypothesis that the seeded input is selected only when a later receiver commits to a path still needs the dual-arm reference test. The unseeded reversal shows directly why spontaneous pair creation alone cannot be assumed to have made a permanent number record in every run.
 
+The [microwave noise-fringe analysis](microwave-pair-commitment.md) reads the pair amplitude from a two-mixer microwave experiment and evaluates both exact counts and binary thresholds.
+
 The [reproduction](amplifier_pair_record_check.py) verifies 194 marginal-count, loss, continuum-history, squeeze and finite-pump cases.
