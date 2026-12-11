@@ -46,6 +46,8 @@
 
 [Do repeated readable copies make one atomic outcome final?](atomic-redundant-record.md) reconstructs individual photon agreement and global parity from the same single-atom experiment and bounds selection during sequential emissions.
 
+[Could at least one detector already have a fixed result in every run?](local-record-fraction.md) combines five published photon scores to bound models with either one or two early local records, allowing readout errors.
+
 [When does a magnetic detector register a spin?](magnetic-latch-history.md) calculates the first switching event, record lifetime, and phase lost to the microscopic flip history in a finite metastable magnet.
 
 [Can gravity choose the direction recorded by a magnetic latch?](current-latch-gravity.md) proves an instantaneous density-record obstruction for opposite flow, derives the ordered density response, and checks ordinary frame dragging with and without angular momentum compensation.
