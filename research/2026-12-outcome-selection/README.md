@@ -102,6 +102,8 @@
 
 [Can a late phase test expose a hidden spin choice?](late-nuclear-phase-test.md) gives a random phase test for the blind interval that tolerates downstream memory and bounds leakage from independent phase actuators.
 
+[How much of a parity phase can escaping light keep?](optical-parity-loss-limit.md) uses the published fluorescence assignment rates to bound optical erasure when the discarded port can reproduce the counter.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
