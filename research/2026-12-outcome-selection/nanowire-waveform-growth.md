@@ -35,6 +35,8 @@ The shape is also informative without looking at either crossing relative to the
 
 The waveforms establish that the detector output records both how early the pulse gets going and how it grows. This supports a contribution from the collective electrical response, whose growth can bring a multi-absorption pulse to a chosen threshold earlier. The comparison by itself leaves open whether the faster growth is mainly due to separate resistive domains, the local hotspot evolution or the readout chain. A calibrated clock for the proposed outcome law should specify which of those physical events it times. The waveform measurement concerns formation of a readable pulse, with the physical selection of a particular quantum outcome still open.
 
+The [optical readout analysis](nanowire-output-record-eraser.md) follows the next physical stage, the transfer of a branch label to outgoing light, and derives an interference test on trials where that light was recorded.
+
 ## 4. Reproduce the sample
 
 The archive is split into ten large ZIP files under a CC BY 4.0 license. The sampler reads the ZIP directory and the selected waveform prefixes using HTTP byte-range requests. This avoids downloading the complete dataset. It retains the leading portions and the late-window maximum used in the published filter. The [sample table](nanowire-waveform-sample.tsv) gives every selected member index, a SHA-256 digest of each raw prefix, the acceptance counts and the measured times. The archive directory supplies the member sizes and CRC metadata. A partial member read does not validate the CRC of the entire member.
