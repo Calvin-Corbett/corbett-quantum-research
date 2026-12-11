@@ -84,6 +84,8 @@
 
 [Can absorption begin by choosing the photon’s input direction?](coherent-absorption-direction-record.md) uses dark-port counts from a heralded photon to bound a complete record of the incident direction before optical interference.
 
+[Does spontaneous emission already leave a complete photon-number record?](spin-echo-photon-number-record.md) reconstructs the erbium spin-echo covariance curve and bounds early complete photon-number records using the measured correlation and occupations.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
