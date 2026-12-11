@@ -128,6 +128,8 @@
 
 [Does each photon leaked by a stable latch fix its phase?](cat-loss-selection.md) tests a per-photon phase selection rule against parity decay, reconstructs two cat-resonator lifetime figures and specifies a comparison between the zero- and one-count trials.
 
+[How much phase survives while a fluxon is held in separate wells?](fluxon-well-echo.md) extracts a fixed-barrier Ramsey trace, computes the well tails and bounds how much phase an exact or finite-resolution declaration could preserve.
+
 [Would noise that chooses a flux qubit's current heat it?](flux-well-selection.md) uses uphill transitions and high-barrier tunneling wings to bound the same type of sharp selector at two different fluxmon settings.
 
 [Can a registered photon loss decide the stored quantum value?](recorded-loss-coherence.md) uses the input-dependent odds and six fidelities from a cavity link to constrain an irreversible decision in the loss-flagged instrument. It gives the balanced Bell-test predictions for counting the emitted photon and keeping its timing.
