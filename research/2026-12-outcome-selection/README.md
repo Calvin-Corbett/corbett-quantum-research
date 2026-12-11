@@ -132,6 +132,8 @@
 
 [Can a microwave readout make the state it reports?](continuous-readout-probe.md) replays 13,000 two-pulse voltage traces, derives a phase bound that accounts for population flips and leakage, and specifies a timed drive cutoff and well probe.
 
+[Can spatial separation make a Stern–Gerlach outcome final?](stern-gerlach-selection.md) refits a fixed-geometry phase scan after atomic path recombination and derives a continuous exposure bound for a selector triggered by separation.
+
 [When can the sender be measured without losing the stored qubit?](teleportation-record-clock.md) extracts an early-selection bound from logical Bell-pair transfer and computes the timing-dependent effect of a sender readout during parity acquisition.
 
 [Can a detector report errors before choosing the stored value?](steane-record-basis.md) bounds sharp choices during archived fluorescence measurements and separates the physical syndrome records from the final logical meter.
