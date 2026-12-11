@@ -6,6 +6,8 @@ This extends the [three-path time-local test](three-path-selection-clock.md). It
 
 ## 1. Put the proposed event at a physical intervention point
 
+The [history-dependent extension](adaptive-detector-selection.md) allows an event rate to depend on path and on previous detector memory. It also enforces when a flag becomes available in the process, separating a real early selection from an end-of-process filter.
+
 At an accessible time, let the tester receive a system from the detector and return a system to it. Call the returned wire \(B\). It can be entangled with an external reference or correlated with the detector memory through earlier interactions. The detector's Choi operator \(W\) describes the entire fixed-order sequence, including these possible laboratory operations. It is positive semidefinite and has the linear causal normalizations of a deterministic quantum comb. The Choi operator and ordinary quantum memory can have arbitrary finite dimensions.
 
 Place the candidate event **after** the tester returns \(B\) and before the next detector interaction. In a fixed physical path basis define \(\Delta_B(X)=\sum_i P_i X P_i\), with each \(P_i\) acting trivially on all other wires. With a constant probability \(p\), independent of the system and memory input in that window, the candidate clock sharply projects the returned system in that basis. The rest of the apparatus continues with the same dynamics, with no extra feedback from the hidden clock beyond the projected state. Averaging over the invisible event produces the linear map

@@ -32,6 +32,8 @@
 
 [Can we rule out a sharp choice when the detector has memory?](selection-with-detector-memory.md) gives a sharp bound on an independent projection inserted at a tested intervention point, without requiring memoryless evolution. It applies a direct counting witness to ten archived superconducting-qubit processes.
 
+[Can a detector choose which runs collapse?](adaptive-detector-selection.md) allows an early path declaration to depend on the path and previous detector history. It separates causal flags from retrospective filtering and tests the general event fraction with complementary preparations in the same archived circuits.
+
 [Does a trapped excitation choose an outcome when it gives energy to a bath?](bath-assisted-radiation-selection.md) derives the cold-bath energy coincidence, the symmetric-jump rate bound, and a test for early selection of the energy split.
 
 [Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.

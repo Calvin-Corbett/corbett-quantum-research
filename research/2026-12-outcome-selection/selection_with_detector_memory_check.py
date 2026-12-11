@@ -147,9 +147,9 @@ def reconstruct(counts):
     return result
 
 
-def binomial_bound(counts, position, tail, upper):
+def binomial_bound(counts, position, tail, upper, failure_bit="1"):
     number = sum(counts.values())
-    failures = sum(value for bit_pair, value in counts.items() if bit_pair[position] == "1")
+    failures = sum(value for bit_pair, value in counts.items() if bit_pair[position] == failure_bit)
     if upper:
         endpoint = 1 if failures == number else beta.ppf(1 - tail, failures + 1, number - failures)
     else:
