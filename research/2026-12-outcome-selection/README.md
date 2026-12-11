@@ -92,6 +92,8 @@
 
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
+[Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
+
 [Can a gravity probe keep both force histories coherent?](gravity-mirror-probe-parity.md) derives a mirror-force parity test of prior sharp selection and compares the optical readout precedent with the gravitational rate and throughput.
 
 [Can ordinary probe readings test an early gravitational outcome?](gravity-force-quadrature-witness.md) gives a sharp separability bound from ordinary quadrature readouts, checks the optical figure and derives the independent-trial gravity limit.
