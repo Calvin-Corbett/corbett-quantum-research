@@ -16,6 +16,8 @@ R_{ij}(t,s)=G_{ij}(t)/G_{ij}(s),\qquad R_{ii}(t,s)=1.
 \]
 This uses the time-local premise, namely that the reduced dynamics between the measured checkpoints is a path-preserving quantum channel on the same modes. A negative eigenvalue of \(R\) would fail that premise under the stated mode and calibration assumptions. A coherent memory can, for example, return interference to the modes and give such a failure. One can separately calibrate fresh-input interval maps and compare them with the checkpoint ratios. State snapshots alone are insufficient to establish the dynamics of an arbitrary intervening operation.
 
+The [detector-memory test](selection-with-detector-memory.md) handles an accessible intervention point when that premise fails. It uses joint outcomes of controlled sequences or a direct dephased-control witness, allowing the detector to retain quantum memory across the proposed event.
+
 ## 2. The largest sharp choice compatible with one interval
 
 In the [independent trigger law](independent-trigger-law.md), with a calibrated common rate \(\gamma(t)\), an event is actual and applies one rank-one path projector. Its total probability by a deadline is independent of the input path weights. Averaging over which projector fired multiplies every off-diagonal element by the common survival \(e^{-\int\gamma(t)\,dt}\), while preserving all populations.

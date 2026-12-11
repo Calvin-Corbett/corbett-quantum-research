@@ -30,6 +30,8 @@
 
 [Can three-path interference locate a sharp selection clock?](three-path-selection-clock.md) derives exact time-local bounds on common and path-dependent sharp jumps. One fluctuating phase field can erase every pair's interference while giving a zero sharp-jump rate bound in the full three-path experiment.
 
+[Can we rule out a sharp choice when the detector has memory?](selection-with-detector-memory.md) gives a sharp bound on an independent projection inserted at a tested intervention point, without requiring memoryless evolution. It applies a direct counting witness to ten archived superconducting-qubit processes.
+
 [Does a trapped excitation choose an outcome when it gives energy to a bath?](bath-assisted-radiation-selection.md) derives the cold-bath energy coincidence, the symmetric-jump rate bound, and a test for early selection of the energy split.
 
 [Would an atom–waveguide split make an outcome before radiation escapes?](bound-radiation-selection.md) derives the escaping spectrum and the exact energy obstruction to a local occupation-selection event in a bound emitter–waveguide state.
