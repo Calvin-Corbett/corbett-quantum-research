@@ -68,6 +68,8 @@
 
 [Does a recorded electron capture already choose the photon polarization?](photoelectron-capture-witness.md) rechecks the published coincidence and spin-assignment calibrations, then sets a timing budget for a phase witness after a single-electron charge flag.
 
+[Does each sensor electron choose a side of a charge qubit?](charge-sensor-count-conditioned-phase.md) refits a continuous charge sensor's linewidth, compares detector activity with occupancy noise at fixed current, and gives an exact phase test conditioned on the actual count.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
