@@ -50,6 +50,8 @@
 
 [Can the early-record test keep every missed detection?](loss-aware-local-record.md) derives a witness for all trials and an asymmetric Hardy design with separate read and reversal efficiencies.
 
+[What survives when a physical memory and its actions are rewound?](rewound-memory-record.md) replays the IBM hardware, measures interference weighted by reset across all trials, and bounds the conditional dependence required by an always-fixed early record.
+
 [When does a magnetic detector register a spin?](magnetic-latch-history.md) calculates the first switching event, record lifetime, and phase lost to the microscopic flip history in a finite metastable magnet.
 
 [Can gravity choose the direction recorded by a magnetic latch?](current-latch-gravity.md) proves an instantaneous density-record obstruction for opposite flow, derives the ordered density response, and checks ordinary frame dragging with and without angular momentum compensation.
