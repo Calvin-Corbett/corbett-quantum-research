@@ -1,0 +1,57 @@
+[
+  {
+    "file": "Data/SI_Figure3_coincidence_HWP=95.npy",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      15494601,
+      15503671
+    ],
+    "crc32_verified": "0x13e1d958",
+    "bytes": 15133,
+    "sha256": "0525ba1aeb88a2d59cd2afe1249cb9e379e8137a3f0b157e1e98270475b35478"
+  },
+  {
+    "file": "Data/SI_Figure4_patterns_QWP=30_HWP=95.npy",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      17197892,
+      17252080
+    ],
+    "crc32_verified": "0xcf625b8c",
+    "bytes": 79235,
+    "sha256": "200747dba60ebf9dc0f52f6d7347d0a0c88e5b11f963dde8466309f92cdcc111"
+  },
+  {
+    "file": "Data/SI_Figure4_patterns_QWP=74_HWP=80.npy",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      17250152,
+      17297944
+    ],
+    "crc32_verified": "0x845a64a6",
+    "bytes": 72060,
+    "sha256": "4b538c13f327c1cefc1b466159e56406563967fd9550687c26e531e425424900"
+  },
+  {
+    "file": "Data/SI_Figure4_patterns_QWP=30_HWP=28.npy",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      61171279,
+      61221133
+    ],
+    "crc32_verified": "0xc69ff031",
+    "bytes": 74704,
+    "sha256": "782be4033a1da43a0d54f9d396120bd0bc93daa6995116c3b2db27faa4861c63"
+  },
+  {
+    "file": "Data/SI_Figure3_patterns_HWP=95.npy",
+    "url": "https://zenodo.org/api/records/22145272/files/Dataset_Henke_Entanglement.zip/content",
+    "zip_byte_range": [
+      5222,
+      14329157
+    ],
+    "crc32_verified": "0xcf3cc84f",
+    "bytes": 33834243,
+    "sha256": "8bdbcf98305369d249bf9a460682cf997517ae5af9b95ab02dca91f3d568a58a"
+  }
+]

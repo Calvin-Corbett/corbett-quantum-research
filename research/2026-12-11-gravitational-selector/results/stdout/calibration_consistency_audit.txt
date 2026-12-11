@@ -1,0 +1,36 @@
+{
+  "status": "PASS: deterministic central-curve inconsistency for the shared-marginal model",
+  "visibility_ranges": {
+    "X": {
+      "minimum": 0.21615524953341314,
+      "maximum": 0.6854596421517507,
+      "nearest_weight_port1": 1.0,
+      "nearest_point": [
+        -0.20979724243454662,
+        0.0520404551066973
+      ]
+    },
+    "Y": {
+      "minimum": 0.11150480217955573,
+      "maximum": 0.16719815929302823,
+      "nearest_weight_port1": 0.5724341523343088,
+      "nearest_point": [
+        0.011520041179618024,
+        0.11090811314021062
+      ]
+    },
+    "Z": {
+      "minimum": 0.4944503723950296,
+      "maximum": 0.6874069669717429,
+      "nearest_weight_port1": 0.7370956687631303,
+      "nearest_point": [
+        -0.08834642632825535,
+        0.4864936584546705
+      ]
+    }
+  },
+  "gap": 0.32725221310200137,
+  "largest_visibility": 0.6874069669717429,
+  "central_one_fringe_cap": 0.31259303302825714,
+  "coefficient_crosscheck_error": 3.993920039135901e-08
+}

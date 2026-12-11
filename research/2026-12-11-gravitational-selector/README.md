@@ -2,7 +2,7 @@
 
 **Status: no physical selection mechanism or experimental collapse signal established.** This project records attempted mechanisms, failures, mathematical constraints and numerical/source-data audits directed by Calvin Corbett. New calculations are unreviewed outside this AI-assisted project; no priority claim is made.
 
-The latest pass uses actual published electron–photon tomography, including all six source posterior chains. It derives a sharp compatibility test for a specified additional path-projection channel, then tests the statistical and calibration assumptions that prevent treating its central value as a firm experimental bound.
+The latest [calibration and drift pass](calibration-drift-and-selection-limits.md) finds a gain-independent inconsistency among central fringe curves under the shared-state model, constructs ordinary CP drift countermodels, and separates uniform independent dephasing from mode-dependent event mixtures. It includes portable source observations and reproducible fits. No new experimental confidence limit is established.
 
 ## 1. NOVEL WORK AND IDEAS — attempts and analyses developed here
 
@@ -10,9 +10,12 @@ The items below are this project's constructions and applications. They do not i
 
 | Investigation | Result | Note |
 |---|---|---|
+| Calibration and source drift | The central Y/Z marginal-contrast ranges are disjoint even with arbitrary positive constant port gains. Conventional CP drift fits the retained harmonic curves at both c=0 and c=0.2; complete apparatus calibration remains unresolved. | [Calibration and selection limits](calibration-drift-and-selection-limits.md) |
+| Source filtering and event independence | Independent dephasing commutes through path-preserving CP filtering. Reduced source coherence cannot generally cap joint coherence when phase tags are retained. | [Filtering and independence](source-filtering-and-event-independence.md) |
+| General path-diagonal event mixtures | The same supplied point matrix permits a maximum path-diagonal component near 45.66%, versus 4.23% for uniform independent dephasing. Different hypotheses; neither is a confidence limit. | [Assumptions and SDP witnesses](calibration-drift-and-selection-limits.md) |
 | Conserving electron–photon–material emission | Opposite emission alternatives can have identical material recoil. Conservation does not force a path record or one outcome. | [Emission and data consistency](photon-emission-and-data-consistency.md) |
 | Extra electron-path projection tested against actual tomography | Central-state compatible fraction 4.23%; unequal fixed rates 4.68%. Posterior upper tails around 10% are statistically/model dependent and are not a robust exclusion. | [Derivation, full-chain audit and limitations](photon-emission-and-data-consistency.md) |
-| Scalar visibility correction | Dividing the supplied state's path coherences by 0.73 gives a nonpositive matrix. Ordinary mode-dependent conditioning supplies a counterexample to an anomalous interpretation. | [Calibration test](photon-emission-and-data-consistency.md) |
+| Scalar visibility correction | Dividing the supplied state's path coherences by 0.73 gives a nonpositive matrix. Ordinary phase-tag correlations supply a counterexample; raw visibility and normalized coherence must also be distinguished. | [Calibration test](photon-emission-and-data-consistency.md) |
 | Ideal collective recoil selector | Exact unread classical-kick representation and an observable disturbance cost; fails as a universal fixed-frequency photon law. | [Collective recoil](collective-recoil-selector.md) |
 | Photon parity bus and readable records | Receiver choice distinguishes informative records from unread dephasing. No unique outcome law follows. | [Photon noise](photon-noise-selector.md) |
 | Transfer-event instrument | Can complete a record without the simple writing Zeno failure, but has a nonselecting unraveling and unitary dilation. | [Transfer-event note](transfer-event.md) |
@@ -20,9 +23,9 @@ The items below are this project's constructions and applications. They do not i
 
 ### Reproduction
 
-Run `bash run_all.sh` in this directory. Python dependencies are NumPy, SciPy, SymPy and mpmath. The optional full-chain analysis also uses h5py and matplotlib. [Data provenance and instructions](data/README.md) explain the external 1.68 GB source file and the distinction between posterior samples and raw experiments.
+Run `bash run_all.sh` in this directory. The new calibration pass alone is `bash run_all.sh --calibration-only`; its pinned dependencies are in [requirements-calibration.txt](requirements-calibration.txt), including CVXPY, Clarabel, SCS and matplotlib. The archive additionally uses SymPy and mpmath. The optional full-chain analysis also uses h5py. [Data provenance and instructions](data/README.md) explain the external 1.68 GB source file and the distinction between posterior samples and raw experiments.
 
-The 13 archive scripts, two primary new scripts and two independent review scripts were executed; raw output and JSON are in [results](results/). Script completion does not certify every analytic/literature claim in the archive. [Independent review record](reviews/emission-review.md) states precisely what was checked and what remains open.
+The previous pass executed 17 archive/emission scripts. This pass executed the five new calibration/filtering scripts, including independent direct-Born and two-solver checks. Raw output and JSON are in [results](results/). Script completion does not certify every analytic/literature claim in the archive. The [calibration review](reviews/calibration-review.md) and [earlier emission review](reviews/emission-review.md) state what was checked and what remains open.
 
 ## 2. STUFF PEOPLE ALREADY DID — prior art and actual experiments
 
@@ -30,6 +33,7 @@ The 13 archive scripts, two primary new scripts and two independent review scrip
 - Translation-covariant dephasing has random-kick representations; quantum channels do not uniquely select a trajectory interpretation. The [earlier rounds](earlier-rounds.md) and [collective-recoil note](collective-recoil-selector.md) give the sources and limitations.
 - Electron–photon recoil, coherent cathodoluminescence pair-state calculations and quantum erasure are already studied. The [latest note's primary-source table](photon-emission-and-data-consistency.md) credits Preimesberger et al. (2025), Yuge et al. (2026 preprint), Henke et al. (2025) and the two December 9, 2026 experiments.
 - The positive-block contraction theorem behind the tomography test is established mathematics (Moslehian, Kian and Xu, 2019). The project applies it to a stated hypothesis and dataset; it does not claim to have invented it.
+- Environment-assisted coherence, block coherence/asymmetry weights and tomography drift are established topics. The [calibration note references](calibration-drift-and-selection-limits.md#references) credit Chitambar et al. (2016), Bu et al. (2018), van Enk and Blume-Kohout (2013), and Proctor et al. (2020).
 - [Published-summary bounds](electron-photon-data-audit.md) remain an earlier, broader audit. Their original no-data-access statement has been superseded by the actual-data pass.
 - [Historical, external-code and frontier survey](research-directions.md) is a research map, not evidence that an independent GitHub proposal solves the measurement problem.
 
@@ -37,4 +41,4 @@ The 13 archive scripts, two primary new scripts and two independent review scrip
 
 Calvin asked whether gravity makes an unavoidable measurement (I80), asked to solve the selector itself (I81), suggested an expanding cosmic record, and clarified that his original intuition involved photons and noise. These questions motivate the attempted models; they do not establish their equations as laws of nature. See [I80–I81 and attribution](../2026-12-gravity-ideas/CALVIN_IDEAS.md).
 
-The physical question remains: what local, conserving dynamics produces one actual event, fixes its sectors and timing, and has operational consequences beyond an ordinary environment record? The present pass offers a sharper candidate test and a calibration problem to resolve, but no answer to why one outcome occurs.
+The physical question remains: what local, conserving dynamics produces one actual event, fixes its sectors and timing, and has operational consequences beyond an ordinary environment record? The present pass identifies a concrete calibration inconsistency, establishes which filtering operations preserve the candidate test, and exposes event-independence assumptions. A calibrated joint likelihood and the physical rule selecting one outcome remain open.

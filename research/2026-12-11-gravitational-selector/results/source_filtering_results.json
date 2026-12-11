@@ -1,0 +1,89 @@
+{
+  "status": "Sharp mathematical filter bounds and counterexamples; not fitted physics",
+  "tests": {
+    "same_population_saturating_cases": 2000,
+    "same_population_max_saturation_error": 3.3306690738754696e-16,
+    "general_quantum_sidefilters_checked": 3000,
+    "maximum_positive_bound_violation": 0.0,
+    "general_feasible_saturating_cases": 2340,
+    "worst_complement_eigenvalue_roundoff": -6.938893903907228e-17,
+    "retained_phase_tag_counterexample": {
+      "acceptance": 1.0,
+      "reduced_electron_coherence": 0.73,
+      "joint_block_norm": 1.0000000000000002,
+      "joint_density_eigenvalues": [
+        0.0,
+        0.0,
+        0.135,
+        0.865
+      ]
+    },
+    "independent_dephasing_CP_commutation_cases": 1000,
+    "max_commutation_error": 1.734723475976807e-17,
+    "max_success_probability_change": 0.0,
+    "mode_dependent_event_counterexample": {
+      "global_event_fraction": 0.999,
+      "acceptance": 0.001,
+      "accepted_normalized_coherence": 1.0
+    }
+  },
+  "illustrative_numbers": {
+    "r0": 0.73,
+    "target_k": 0.9576943746715845,
+    "r0_warning": "Illustrative normalized coherence; experimental raw visibility .73 requires population and POVM calibration",
+    "conditional_reduced_coherence_A_max_for_target": 0.883692583675232,
+    "conditional_reduced_coherence_efficiency_ratio_min_for_target": 7.222115591162387,
+    "acceptance_table": [
+      {
+        "A": 0.001,
+        "maximum_reduced_coherence": 1.0
+      },
+      {
+        "A": 0.5,
+        "maximum_reduced_coherence": 1.0
+      },
+      {
+        "A": 0.865,
+        "maximum_reduced_coherence": 1.0
+      },
+      {
+        "A": 0.883692583675232,
+        "maximum_reduced_coherence": 0.9576943746715844
+      },
+      {
+        "A": 0.9,
+        "maximum_reduced_coherence": 0.9222222222222222
+      },
+      {
+        "A": 0.95,
+        "maximum_reduced_coherence": 0.8210526315789475
+      },
+      {
+        "A": 1.0,
+        "maximum_reduced_coherence": 0.73
+      }
+    ],
+    "ratio_table": [
+      {
+        "ratio": 1.0,
+        "maximum_reduced_coherence": 0.73
+      },
+      {
+        "ratio": 2.0,
+        "maximum_reduced_coherence": 0.8552278820375335
+      },
+      {
+        "ratio": 5.0,
+        "maximum_reduced_coherence": 0.9394618834080718
+      },
+      {
+        "ratio": 7.222115591162387,
+        "maximum_reduced_coherence": 0.9576943746715846
+      },
+      {
+        "ratio": 10.0,
+        "maximum_reduced_coherence": 0.9692657939669892
+      }
+    ]
+  }
+}
