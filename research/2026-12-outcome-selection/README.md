@@ -88,6 +88,8 @@
 
 [Can gravity already choose an atom's path during free fall?](free-fall-gravity-selection-budget.md) derives the one-body gravity-noise bound for the rubidium free-fall fringe and specifies a two-lobe comparison for slow phase noise.
 
+[Can a gravity probe keep both force histories coherent?](gravity-mirror-probe-parity.md) derives a mirror-force parity test of prior sharp selection and compares the optical readout precedent with the gravitational rate and throughput.
+
 [Does releasing one microwave photon choose the stored quantum bit?](photon-loss-phase.md) reanalyzes cavity parity grids before feedback and derives a timing test of coherence through a single photon-loss event.
 
 [What does a photon click decide about its source?](photon-click-source-selection.md) derives a source-selection bound from published ion tomography after time-conditioned optical heralding and gives a timing-noise control.
