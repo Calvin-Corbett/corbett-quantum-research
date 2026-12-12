@@ -146,6 +146,8 @@
 
 [Can a gravity flash keep track of moving mass?](flash-gravity-transport.md) derives the effective mass deficit from fixed-position memory, compares the force lag with a measured moving-source spectrum and tests a transport correction.
 
+[Can a flash follow an accelerating quantum mass and still choose an exact result?](operator-transport-flash.md) constructs a state-independent transported flash, proves the harmonic obstruction for hidden memory ages and calculates the evidence in a trapped-ion mark at a crossing.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
