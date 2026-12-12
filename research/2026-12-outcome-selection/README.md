@@ -126,6 +126,8 @@
 
 [Can a circuit act on a measurement record and still undo it?](agent-record-reversal.md) reprocesses four reversible measuring circuits on quantum hardware and computes the allowed fraction of lasting basis records before the reversal choice.
 
+[Can the amplifier tell whether an early record escaped or became irreversible?](amplifier-preloss-eraser.md) derives the optimal phase correction at finite gain, proves the equivalence of lost upstream radiation and a matching projection in the received state, and checks published conditional tomography.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
