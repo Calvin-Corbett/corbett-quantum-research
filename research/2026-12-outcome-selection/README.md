@@ -152,6 +152,8 @@
 
 [Can ordinary gravity align a randomly timed detector flash?](tidal-flash-alignment.md) derives the exact curvature condition with time-dependent driving, optimizes the ordinary-matter tide and gives a matched-force control for an independent gravity trigger.
 
+[Can gravitational redshift open a detector port for just one branch?](redshift-dark-port.md) constructs the collective clock port, derives its noise and speed limits and proves the finite-width obstruction for arbitrary output measurements on clocks coupled through analytic redshifts.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
