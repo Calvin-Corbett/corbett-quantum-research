@@ -130,6 +130,8 @@
 
 [Where does a two-port detector lose the information needed for reversal?](two-port-record-recovery.md) traces measured outgoing record power through a hybrid, calibrates inaccessible internal loss from the linewidth, and derives a matched phase-recovery comparison.
 
+[Can an optical reset erase the electron while its quantum state survives elsewhere?](double-reset-memory.md) quantifies how much coherence can cross two imperfect local resets and reanalyzes the recovered nuclear phase in a real write and retrieval experiment.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
