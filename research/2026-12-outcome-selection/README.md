@@ -136,6 +136,8 @@
 
 [How much must an early detector outcome change under a stronger probe?](analog-probe-response-drift.md) allows outcome-correlated meter errors, derives a sharp bound for an analog record and extracts a published microwave signal benchmark.
 
+[Which photon count first fixes a phase-coded detector result?](phase-reference-first-record.md) derives the finite-reference time law for a first exact record, compares it with phase kicks and extracts the published four-phase receiver benchmark.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
