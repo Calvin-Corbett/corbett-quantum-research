@@ -480,6 +480,8 @@
 
 [Can a warm detector make an exact outcome from a finite local trigger?](thermal-detector-work.md) relates calorimetric relative work to readable branch error and supplies an interacting thermal echo control with lost interference and identical detector states.
 
+[What must a detector prepare before it can give a certain outcome?](prepared-memory-selector.md) derives the minimum preparation cost of exact flags and uses a matched readout and echo to rule out a trigger based only on empty support in an untagged memory.
+
 [Can an energy-conserving click leave a lasting record?](resonant-first-click-record-retention.md) constructs a resonant stochastic transfer with the Born first-label law. It derives a sharp high-retention bound under detailed balance and a protected-reference test for a detector that has already clicked and returned to ready.
 
 [Can a gravitational flash carry its own energy and momentum?](gravity-flash-conserved-source.md) tests whether a compact conserved stress-energy transient can supply the long-range impulse used in the first-flash model. It derives a gauge-invariant tidal constraint and constructs an allowed quadrupole pulse.
