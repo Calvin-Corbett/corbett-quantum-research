@@ -460,6 +460,8 @@
 
 [Can a continuous detector reach an exact outcome with finite emitted signal?](absorbing-feedback-selector.md) constructs a finite-time absorbing homodyne feedback limit, separates its finite expected emitted signal from its unbounded contrast and quantifies a finite gain cap.
 
+[When can photon counts choose one of three branches?](two-count-branch-selector.md) gives the two-count waiting law, a finite-error bound for classical first-photon memory and a protected-reference test of full selection.
+
 [Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
 
 [Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
