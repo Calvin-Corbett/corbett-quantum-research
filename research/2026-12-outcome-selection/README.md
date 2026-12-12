@@ -132,6 +132,8 @@
 
 [Can an optical reset erase the electron while its quantum state survives elsewhere?](double-reset-memory.md) quantifies how much coherence can cross two imperfect local resets and reanalyzes the recovered nuclear phase in a real write and retrieval experiment.
 
+[Can a detector publish an early result and still reverse its choice?](readable-choice-record.md) derives a sharp finite bound on any readable early report, counts missed detections and gives a deadline test for continuous monitoring.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
