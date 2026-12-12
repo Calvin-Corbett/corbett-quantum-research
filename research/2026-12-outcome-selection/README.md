@@ -122,6 +122,8 @@
 
 [What is lost when emitted radiation becomes a classical record?](fluorescence-recovery-bound.md) derives the optimal coherent and classical recovery bounds for partial collection and uses remote microwave transfer to constrain an early complete record.
 
+[Can a photon already have a definite emission time while the pulse is forming?](temporal-cut-tomography.md) characterizes which pair coherences can arise from exact records at ordered gaps and bounds state-dependent early records using archived microwave tomography.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
