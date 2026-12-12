@@ -140,6 +140,8 @@
 
 [Can nearby ordinary matter stop a gravity-triggered choice?](flash-background-choice.md) derives the timing law for mass-summed flashes, compares it with the increasing probe fluctuations and checks the support condition in published nanograting geometry.
 
+[Would a gravity-triggered outcome shake a free-falling test mass?](pathfinder-flash-noise.md) uses LISA Pathfinder to compare localization and force noise when flashes report total density or a particle of origin.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
