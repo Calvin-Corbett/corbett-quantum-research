@@ -6,7 +6,7 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
-**Latest test.** [Can one earlier event fit every later readout?](research/2026-12-11-gravitational-selector/event-extension.md) follows the [December 11 handoff](HANDOFF_ASTRA_6_3.md). In a finite example every pair passes, but all three readouts exclude the proposed event if it leaves a setting-independent conditional qubit. A scalar model escapes at a calculable cost. The origin of a single result remains open.
+**Latest test.** [A superposition of measurement choices](research/2026-12-11-gravitational-selector/coherent-choice.md) leaves the [earlier hidden event](research/2026-12-11-gravitational-selector/event-extension.md) viable with a lone control. An entangled reference excludes the calibrated rule under conditional no signaling at sufficient coherence. The [handoff](HANDOFF_ASTRA_6_3.md) records the starting question. The origin of one actual result remains open.
 
 ## 1. NOVEL WORK AND IDEAS — Calvin’s original contributions only
 

@@ -4,7 +4,7 @@
 
 The latest [calibration and drift pass](calibration-drift-and-selection-limits.md) finds a gain-independent inconsistency among central fringe curves under the shared-state model, constructs ordinary CP drift countermodels, and separates uniform independent dephasing from mode-dependent event mixtures. It includes portable source observations and reproducible fits. No new experimental confidence limit is established.
 
-**Current continuation.** The [December 11 handoff](../../HANDOFF_ASTRA_6_3.md) led to the [event extension test](event-extension.md) and [prior-work comparison](event-frontier.md). The new calculation separates an earlier sign, a conditional quantum state and a later record.
+**Current continuation.** The [coherent choice test](coherent-choice.md) follows the [event extension test](event-extension.md) and [prior-work comparison](event-frontier.md) from the [December 11 handoff](../../HANDOFF_ASTRA_6_3.md). A single control still allows a hidden sign. Entanglement with a reference tests an additional causal assumption.
 
 ## 1. NOVEL WORK AND IDEAS — attempts and analyses developed here
 
@@ -12,6 +12,7 @@ The items below are this project's constructions and applications. They do not i
 
 | Investigation | Result | Note |
 |---|---|---|
+| Measurement choice in superposition | Single-control countermodel, separate reference test, sharp phase-damping threshold and high-contrast variant. Hidden calibration and conditional no signaling are extra assumptions. | [Proof](coherent-choice.md) · [Checks](results/stdout/coherent_choice_audit.txt) |
 | Earlier event and delayed readouts | Every pair of three visible readouts admits the proposed calibrated event. All three exclude a common conditional qubit. A scalar alternative violates one hidden equivalence by a sharp amount. | [Proof and controls](event-extension.md) · [Output](results/stdout/event_extension_audit.txt) |
 | Calibration and source drift | The central Y/Z marginal-contrast ranges are disjoint even with arbitrary positive constant port gains. Conventional CP drift fits the retained harmonic curves at both c=0 and c=0.2; complete apparatus calibration remains unresolved. | [Calibration and selection limits](calibration-drift-and-selection-limits.md) |
 | Source filtering and event independence | Independent dephasing commutes through path-preserving CP filtering. Reduced source coherence cannot generally cap joint coherence when phase tags are retained. | [Filtering and independence](source-filtering-and-event-independence.md) |
@@ -32,6 +33,7 @@ The previous pass executed 17 archive/emission scripts. This pass executed the f
 
 ## 2. STUFF PEOPLE ALREADY DID — prior art and actual experiments
 
+- Quantum delayed choice, implementation-dependent interference, chained randomness bounds and Hardy ladders are prior work. See the [coherent choice references](coherent-choice.md#7-prior-work-verification-and-the-open-question).
 - The [event literature map](event-frontier.md) credits qubit compatibility, steering, Helly's theorem, histories, single-device contextuality and Wigner's friend results. The finite test makes no priority claim.
 
 - GRW/CSL/DP localization, momentum diffusion and heating are established collapse-model frameworks. The original repo's [sharp stationary-position heat theorem](../2026-12-outcome-selection/spontaneous-localization-heat-bound.md) specifies a restricted candidate class, not a universal price of every kind of selection.
