@@ -370,6 +370,8 @@
 
 [Can ordinary gravitational waves supply the proposed outcome noise?](gravity-wave-noise.md) derives a finite-energy bound and separates the radiative signal from Newtonian white noise by their angle and hold-time dependence.
 
+[Can finite-energy gravitational waves imitate a first-outcome law for a finite experiment?](finite-wave-collapse-mimic.md) constructs the minimum-energy finite-window mimic, verifies its multitime equivalence and derives independent energy and extended-duration tests.
+
 [Can two balanced masses isolate a gravitational contribution to interference loss?](balanced-mass-noise.md) derives a conserved quadrupole contrast, its calibrated Newtonian phase ratio, and an electric charge reversal control.
 
 [Can separation of a mass make a quantum outcome permanent?](ion-motion-selection.md) bounds permanent choice from published trapped-ion interference and tests position-dependent rates with equal-overlap motional states.
