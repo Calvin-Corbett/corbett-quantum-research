@@ -128,6 +128,8 @@
 
 [Can the amplifier tell whether an early record escaped or became irreversible?](amplifier-preloss-eraser.md) derives the optimal phase correction at finite gain, proves the equivalence of lost upstream radiation and a matching projection in the received state, and checks published conditional tomography.
 
+[Where does a two-port detector lose the information needed for reversal?](two-port-record-recovery.md) traces measured outgoing record power through a hybrid, calibrates inaccessible internal loss from the linewidth, and derives a matched phase-recovery comparison.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
