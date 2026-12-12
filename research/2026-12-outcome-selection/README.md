@@ -142,6 +142,8 @@
 
 [Would a gravity-triggered outcome shake a free-falling test mass?](pathfinder-flash-noise.md) uses LISA Pathfinder to compare localization and force noise when flashes report total density or a particle of origin.
 
+[Can a gravity-triggered choice remember what occupied the detector before the split?](flash-memory-first-outcome.md) derives different first-exact-result times at identical interference and checks a spatial path exchange using published atom-interferometer parameters.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
