@@ -156,6 +156,8 @@
 
 [Can a gravitational transition carry an exact branch label?](quadrupole-polarization-record.md) derives a symmetry-protected polarization report in a spatial continuum, tests its recoil and rate limits and gives a protected-reference polarization eraser.
 
+[Can a gravitational emission choose a rotation without a physical axis?](rotational-selector.md) derives a sharp rotational covariance bound, constructs an invariant two-spin reference detector and separates pointer formation from irreversible choice in an echo.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
