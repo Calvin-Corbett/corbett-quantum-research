@@ -134,6 +134,8 @@
 
 [Can a detector publish an early result and still reverse its choice?](readable-choice-record.md) derives a sharp finite bound on any readable early report, counts missed detections and gives a deadline test for continuous monitoring.
 
+[How much must an early detector outcome change under a stronger probe?](analog-probe-response-drift.md) allows outcome-correlated meter errors, derives a sharp bound for an analog record and extracts a published microwave signal benchmark.
+
 [Can the detector surface register an arrival before the electron avalanche?](surface-electron-record.md) derives the maximum recovery after charge transfer, extracts signed neon electron spectra, and calculates the arrival separation in the helium detector.
 
 [Can the probability current supply a detector's first click?](gaussian-flux-click.md) proves that any finite Gaussian time blur leaves a negative current mode and checks a three-mode witness invisible to pair calibrations.
