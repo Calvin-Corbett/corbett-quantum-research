@@ -458,6 +458,8 @@
 
 [Can an energy-conserving detector choose a branch across a continuous range of tunnel gaps?](broadband-energy-selector.md) proves the singular-spectrum obstruction, derives the sharp mean-energy bandwidth bound and gives repeatable and timing-noise controls.
 
+[Can a continuous detector reach an exact outcome with finite emitted signal?](absorbing-feedback-selector.md) constructs a finite-time absorbing homodyne feedback limit, separates its finite expected emitted signal from its unbounded contrast and quantifies a finite gain cap.
+
 [Can an electronic environment supply a definite detector record?](electronic-equilibrium-record-bound.md) connects pure electronic path records to particle-hole excitations and bounds the confidence of any cyclic equilibrium detector by its excess work. A two-mode control has zero source visibility with tunable record quality.
 
 [Can arbitrarily soft radiation choose a detector outcome by a deadline?](finite-time-soft-radiation-record.md) bounds how much branch information finite-energy outgoing radiation can provide by a finite retarded-time deadline, including pulses with infrared memory. It evaluates electric-dipole and gravitational-quadrupole examples.
