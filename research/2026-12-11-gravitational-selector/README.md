@@ -4,7 +4,7 @@
 
 The latest [calibration and drift pass](calibration-drift-and-selection-limits.md) finds a gain-independent inconsistency among central fringe curves under the shared-state model, constructs ordinary CP drift countermodels, and separates uniform independent dephasing from mode-dependent event mixtures. It includes portable source observations and reproducible fits. No new experimental confidence limit is established.
 
-**Current continuation.** The [weak-meter test](weak-event-probe.md) follows the [superposed choice](coherent-choice.md), [event extension](event-extension.md) and [prior-work comparison](event-frontier.md) from the [December 11 handoff](../../HANDOFF_ASTRA_6_3.md). A signal meter can preserve choice interference. Whether it reveals an earlier event depends on the error model.
+**Current continuation.** [Random erasure of one of two probes](random-probe-erasure.md) tests the correlated-error loophole in the [weak-meter test](weak-event-probe.md). It follows the [superposed choice](coherent-choice.md) and [event extension](event-extension.md) from the [December 11 handoff](../../HANDOFF_ASTRA_6_3.md).
 
 ## 1. NOVEL WORK AND IDEAS — attempts and analyses developed here
 
@@ -12,6 +12,7 @@ The items below are this project's constructions and applications. They do not i
 
 | Investigation | Result | Note |
 |---|---|---|
+| Random erasure after two independent probe interactions | At strength 0.7 the previous response fits either survivor but fails when both are read. Exact thresholds, minimum changes and a countermodel. | [Proof](random-probe-erasure.md) · [Checks](results/stdout/random_probe_erasure.txt) |
 | Weak readout of a candidate event | Two strengths exclude an invariant Z calibration with independent copying errors in the sharp-marker circuit. Coupling bounds show what survives correlated errors. | [Proof and assumptions](weak-event-probe.md) · [Checks](results/stdout/weak_event_probe.txt) |
 | Measurement choice in superposition | Single-control countermodel, separate reference test, sharp phase-damping threshold and high-contrast variant. Hidden calibration and conditional no signaling are extra assumptions. | [Proof](coherent-choice.md) · [Checks](results/stdout/coherent_choice_audit.txt) |
 | Earlier event and delayed readouts | Every pair of three visible readouts admits the proposed calibrated event. All three exclude a common conditional qubit. A scalar alternative violates one hidden equivalence by a sharp amount. | [Proof and controls](event-extension.md) · [Output](results/stdout/event_extension_audit.txt) |
@@ -34,6 +35,7 @@ The previous pass executed 17 archive/emission scripts. This pass executed the f
 
 ## 2. STUFF PEOPLE ALREADY DID — prior art and actual experiments
 
+- The [random erasure comparison](random-probe-erasure.md#6-reproduction-and-limits) credits earlier work on feedback correction, sequential weak probes and conditional independence.
 - The [weak-meter comparison](weak-event-probe.md#5-evidence-attribution-and-next-question) credits earlier work on measurement disturbance, qubit compatibility, binary couplings and contextuality.
 - Quantum delayed choice, implementation-dependent interference, chained randomness bounds and Hardy ladders are prior work. See the [coherent choice references](coherent-choice.md#7-prior-work-verification-and-the-open-question).
 - The [event literature map](event-frontier.md) credits qubit compatibility, steering, Helly's theorem, histories, single-device contextuality and Wigner's friend results. The finite test makes no priority claim.

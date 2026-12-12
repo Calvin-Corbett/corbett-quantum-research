@@ -6,7 +6,7 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
-**Latest test.** [Can a weak meter reveal the earlier event?](research/2026-12-11-gravitational-selector/weak-event-probe.md) The meter can preserve the [choice interference](research/2026-12-11-gravitational-selector/coherent-choice.md). In a sharp-marker circuit two probe strengths exclude a fixed event calibration with independent copying errors. Correlated errors allow countermodels. No event has been physically identified.
+**Latest test.** [Two probes and a delayed random erasure](research/2026-12-11-gravitational-selector/random-probe-erasure.md) let the [previous hidden response](research/2026-12-11-gravitational-selector/weak-event-probe.md) survive either retained record at strength 0.7. Reading both rules out that fixed response. A modified response still fits. No hidden event has been identified.
 
 ## 1. NOVEL WORK AND IDEAS — Calvin’s original contributions only
 
