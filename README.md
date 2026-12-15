@@ -6,6 +6,8 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
+**Inverse design.** [Wire response optimizer and analytic limit](research/2026-12-inverse-wire/README.md) test which parameter combinations can match the published curves.
+
 **Material comparison.** [Matching silver to gold](research/2026-12-material-transfer/README.md) tests two different changes that agree at one temperature and separate at others. Includes iron pressure and gravity controls.
 
 **Solids.** [Iron and comparison materials](research/2026-12-solids/README.md) separate magnetic order, nuclear beats, spin lifetimes and electron coherence lengths.
