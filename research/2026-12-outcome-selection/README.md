@@ -548,6 +548,8 @@
 
 [Can a detector get an exact path from two photons when the phase changes once?](one-switch-temporal-exact-mark.md) constructs a coherent temporal effect that is exact under a hard one-switch bound and distinguishes it from individually timestamped photon readout.
 
+[What hardware can produce the exact temporal path mark?](ancilla-photons-for-temporal-mark.md) proves a two-auxiliary-photon minimum for the four-mode passive counting receiver and constructs its herald and protected-reference test.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
