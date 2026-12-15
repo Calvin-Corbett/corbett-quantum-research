@@ -524,6 +524,8 @@
 
 [Can a gravitational horizon choose one detector outcome?](horizon-outcome-record.md) derives the finite-cut discrimination law for coherent radiative records and compares held-open and closed profiles with identical power. A finite cut permits increasingly accurate guesses while giving zero yield for a strictly error-free report.
 
+[Can a gravity pulse choose an outcome within the detector's readout window?](finite-interval-gravity-readout.md) derives the exact interval discrimination spectrum and compares same-power pulses with distinct readout limits, each with zero exact-label yield.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
