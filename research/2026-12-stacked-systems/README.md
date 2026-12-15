@@ -17,3 +17,13 @@ At 50% visibility 870 of 1921 shared Gaussian builds that crossed below later re
 ## 3. Next decision
 
 Predict visibility from independently calibrated noise distributions on unseen layouts before fitting thresholds. Stop if known noise explains the data. A path outcome requires separate evidence.
+
+### Follow-up on individual transitions, 15 December
+
+[Code](attribute.py) and [output](results/attribute.txt). Compare adjacent fresh preparations, holding all prior responses fixed. Each rise from below 0.5 to at least 0.5 counts once. Builds may cross repeatedly. Proportions depend on the sampled designs and threshold.
+
+* Shared Gaussian (17,076 crossings) and blocks of eight (570) required opposite response in the active group. Flip only that last sign and all these crossings disappear. For prior signed sum S and new sign s, the change in log visibility is −σ²(1+2Ss)/2. This follows by subtracting the two squared sums. Independent Gaussian additions always reduce contrast.
+* Shared two-valued phase ±σ gives visibility |cos(σS)|. The change in squared visibility is −sin((2S+s)σ) sin(sσ). Even with increasing |S| the two phase directions can approach each other around the circle. Of 64,661 crossings, 39,343 followed the existing direction and 25,318 opposed it. Flipping the last sign still permits 3,325 crossings. Direction counts are descriptive, not exclusive causal shares.
+* Redraw only the added site's disturbance independently with identical marginal distribution. All 82,307 upward crossings disappear. For additive phases X and Y, independence gives |E exp(i(X+Y))| = |E exp(iX)| |E exp(iY)| ≤ |E exp(iX)|. Dependence is necessary here and insufficient on its own. This is an established probability identity, not a newly inferred law.
+
+A physical test would randomize shared versus independent drives with matched spectra and strengths and measure signed fringe quadratures at fixed exposure. Check that adding a site leaves the original dynamics unchanged. No tested intervention distinguishes individual outcome selection. Two repeated runs matched.
