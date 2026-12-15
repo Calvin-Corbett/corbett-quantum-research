@@ -1,0 +1,8 @@
+1512 independent builds 0 rises 0 crossings 0 opposing 0 same direction 0 flip still crosses 0 independent still crosses 0
+1512 shared builds 436 rises 381746 crossings 8788 opposing 8788 same direction 0 flip still crosses 0 independent still crosses 0
+1512 blocks8 builds 153 rises 218921 crossings 270 opposing 270 same direction 0 flip still crosses 0 independent still crosses 0
+1512 binary builds 980 rises 514616 crossings 32539 opposing 12792 same direction 19747 flip still crosses 1833 independent still crosses 0
+1513 independent builds 0 rises 0 crossings 0 opposing 0 same direction 0 flip still crosses 0 independent still crosses 0
+1513 shared builds 434 rises 383457 crossings 8288 opposing 8288 same direction 0 flip still crosses 0 independent still crosses 0
+1513 blocks8 builds 150 rises 219233 crossings 300 opposing 300 same direction 0 flip still crosses 0 independent still crosses 0
+1513 binary builds 989 rises 515438 crossings 32122 opposing 12526 same direction 19596 flip still crosses 1492 independent still crosses 0
