@@ -6,6 +6,8 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
+**Experimental data.** [Seven source studies and reconstruction plots](research/2026-12-experiment-atlas/README.md) separate observed crossings from fitted and simulated curves.
+
 **Predictability.** [First and sustained crossings](research/2026-12-predictability/README.md) differ. Equal RMS can hide different outcome probabilities.
 
 **Stacked systems.** [Adding components](research/2026-12-stacked-systems/README.md) can restore visibility under shared noise in a model. No universal cutoff inferred.
