@@ -528,6 +528,8 @@
 
 [Can a detector keep the best gravity readout at every instant?](running-gravity-readout.md) proves that separately optimal deadline quadratures cannot form one passive running record, and derives the late information lost to a retained early Gaussian readout.
 
+[What does a continuous gravity record cost in vacuum noise?](causal-brownian-gravity-record.md) derives the optimal Gaussian noise on a fixed clock schedule, proves the factor of two for the running Brownian record, and tests the threshold clock and a proposed irreversible projection.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
