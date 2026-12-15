@@ -542,6 +542,8 @@
 
 [When does a phase-uncertain photon receiver first know the path?](phase-memory-first-exact-click.md) derives the exact two-photon bound and causal clock for a held phase disturbance, with a refreshed-phase continuum control and an echo for different event times.
 
+[Can a slowly switching phase still give a definitive detector click?](switching-phase-count-error.md) rules out exact reports with positive phase switching in time-tagged packets, bounds two-photon confidence, and derives the waiting and reversal laws for a fallible receiver.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
