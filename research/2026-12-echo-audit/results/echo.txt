@@ -1,0 +1,15 @@
+eta=1 first=True p=0.013383187 C=0.973412735 phase_rms=0.232151 rad
+eta=1 first=False p=0.005265874 C=0.989495982 phase_rms=0.145324 rad
+gap=0.016083247 half_gap=0.008041623 trials_per_arm=135525
+eta=0.8 first=True p=0.010785562 C=0.978545203 phase_rms=0.208270 rad
+eta=0.8 first=False p=0.003555784 C=0.992901076 phase_rms=0.119367 rad
+gap=0.014355873 half_gap=0.007177936 trials_per_arm=170101
+eta=0.5 first=True p=0.006816150 C=0.986414159 phase_rms=0.165402 rad
+eta=0.5 first=False p=0.001507727 C=0.996986819 phase_rms=0.077688 rad
+gap=0.010572660 half_gap=0.005286330 trials_per_arm=313615
+eta=0.1 first=True p=0.001383696 C=0.997234523 phase_rms=0.074422 rad
+eta=0.1 first=False p=0.000067484 C=0.999865037 phase_rms=0.016430 rad
+gap=0.002630515 half_gap=0.001315257 trials_per_arm=5066215
+408 channel comparisons, max entry error 0.0
+p=0.013383187 blind_flip=0.503391182 blind_C_and_return=0.973412735 projected_return=0.973591845 return_gap=0.0001791097
+p=0.005265874 blind_flip=0.501323438 blind_C_and_return=0.989495982 projected_return=0.989523711 return_gap=0.0000277294
