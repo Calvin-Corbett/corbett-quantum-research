@@ -12,3 +12,7 @@ Apply this first to every research session, including ongoing branches. Truth ta
 Current decision and reopening criteria are in the [two-click audit](research/2026-12-echo-audit/README.md). This priority supersedes conflicting research priorities. Existing sourcing, execution and Git rules still apply.
 
 Read [AI_README.md](AI_README.md) and [CLAUDE.md](CLAUDE.md) for repo procedures.
+
+## Experimental data collection and interventions
+
+Keep counterexamples and runs without a crossing. Record sample identity, composition, preparation history, geometry, temperature, pressure, applied fields, gravitational geometry, energy scales, surroundings, controls, readout, uncertainties and sources where available. Mark missing inputs unknown. Separate observed, inferred and simulated values. For transfer tests specify which response must match, which inputs can change and what other settings would reveal an accidental match. Preserve failed comparisons alongside successful ones.
