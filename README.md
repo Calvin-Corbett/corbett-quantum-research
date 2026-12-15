@@ -6,7 +6,9 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
-**Latest audit.** [Two-click reversal](research/2026-12-echo-audit/README.md) cannot identify collapse by itself. Ordinary randomized phases reproduce the proposed channel. See [known dephasing theory](https://arxiv.org/abs/0910.5364).
+**Stacked systems.** [Adding components](research/2026-12-stacked-systems/README.md) can restore visibility under shared noise in a model. No universal cutoff inferred.
+
+**Reversal audit.** [Two-click reversal](research/2026-12-echo-audit/README.md) cannot identify collapse by itself. Ordinary randomized phases reproduce the proposed channel. See [known dephasing theory](https://arxiv.org/abs/0910.5364).
 
 **Previous test.** [Two probes and a delayed random erasure](research/2026-12-11-gravitational-selector/random-probe-erasure.md) let the [previous hidden response](research/2026-12-11-gravitational-selector/weak-event-probe.md) survive either retained record at strength 0.7. Reading both rules out that fixed response. A modified response still fits. No hidden event has been identified.
 

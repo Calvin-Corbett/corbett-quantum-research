@@ -1,0 +1,87 @@
+numpy 2.3.5
+T exponent -1 predictions 5-8 [9.89316604 8.24430504 7.06654717 6.18322878] mean absolute percentage error 10.285
+signed residual in units of tabulated uncertainty (ignores fit uncertainty) [ 1.24911194 -1.70640288 -0.89945443 -1.82428626]
+T exponent -2 predictions 5-8 [4.3794352  3.04127444 2.23440571 1.71071687] mean absolute percentage error 63.297
+signed residual in units of tabulated uncertainty (ignores fit uncertainty) [ 8.60075307 12.74645989  4.92240276  9.94548191]
+T exponent -1.00002 predictions 5-8 [9.89302405 8.24416023 7.06640387 6.18308885] mean absolute percentage error 10.284
+signed residual in units of tabulated uncertainty (ignores fit uncertainty) [ 1.24930127 -1.70600065 -0.89928177 -1.82391802]
+seed 1512 builds 8192 prefixes 4194304
+training coefficient 0.5
+independent 0.9 crossed 1502 median N among crossers 14.0 recovered 0
+independent 0.5 crossed 1089 median N among crossers 35.0 recovered 0
+independent 0.1 crossed 855 median N among crossers 73.0 recovered 0
+MAE variance, count+strength 3.7110306223718016e-15 3.7110306223718016e-15
+mean path and aligned guess success 0.5 0.7703566327594182
+shared 0.9 crossed 1194 median N among crossers 6.0 recovered 655
+shared 0.5 crossed 962 median N among crossers 15.0 recovered 436
+shared 0.1 crossed 836 median N among crossers 37.0 recovered 314
+MAE variance, count+strength 3.869031061125851e-18 0.3451513018350638
+mean path and aligned guess success 0.5 0.8202683767824741
+blocks8 0.9 crossed 1351 median N among crossers 7.0 recovered 242
+blocks8 0.5 crossed 1046 median N among crossers 21.5 recovered 153
+blocks8 0.1 crossed 831 median N among crossers 35.0 recovered 105
+MAE variance, count+strength 0.0 0.22896794918638652
+mean path and aligned guess success 0.5 0.7783745086308689
+binary 0.9 crossed 1202 median N among crossers 6.0 recovered 1185
+binary 0.5 crossed 984 median N among crossers 13.0 recovered 980
+binary 0.1 crossed 848 median N among crossers 36.0 recovered 847
+MAE variance, count+strength 0.20166548233769252 0.3792180279509835
+mean path and aligned guess success 0.5 0.9091386604375838
+seed 1513 builds 8192 prefixes 4194304
+training coefficient 0.5
+independent 0.9 crossed 1476 median N among crossers 15.0 recovered 0
+independent 0.5 crossed 1105 median N among crossers 41.0 recovered 0
+independent 0.1 crossed 841 median N among crossers 71.0 recovered 0
+MAE variance, count+strength 3.600931417393981e-15 3.600931417393981e-15
+mean path and aligned guess success 0.5 0.7728896569128038
+shared 0.9 crossed 1200 median N among crossers 6.0 recovered 673
+shared 0.5 crossed 959 median N among crossers 15.0 recovered 434
+shared 0.1 crossed 836 median N among crossers 33.5 recovered 318
+MAE variance, count+strength 3.767737965974643e-18 0.3324936792139601
+mean path and aligned guess success 0.5 0.8187391373789163
+blocks8 0.9 crossed 1368 median N among crossers 7.0 recovered 255
+blocks8 0.5 crossed 1027 median N among crossers 21.0 recovered 150
+blocks8 0.1 crossed 842 median N among crossers 39.0 recovered 103
+MAE variance, count+strength 0.0 0.21976747399944235
+mean path and aligned guess success 0.5 0.7779799016502977
+binary 0.9 crossed 1213 median N among crossers 6.0 recovered 1202
+binary 0.5 crossed 990 median N among crossers 14.0 recovered 989
+binary 0.1 crossed 844 median N among crossers 29.5 recovered 844
+MAE variance, count+strength 0.2036957387692494 0.36966717520485337
+mean path and aligned guess success 0.5 0.9088460587631915
+RMS pi Gaussian vs binary 0.007191883355826368 1.0
+shared fraction 0 N 1 P outside tolerance 0.920344325445942
+shared fraction 0 N 100 P outside tolerance 0.31731050786291415
+shared fraction 0 N 1000 P outside tolerance 0.0015654022580025488
+shared fraction 0 N 10000 P outside tolerance 1.5239706048321186e-23
+shared fraction 0 N 1000000 P outside tolerance 0.0
+shared fraction 0.001 N 1 P outside tolerance 0.920344325445942
+shared fraction 0.001 N 100 P outside tolerance 0.34013614817431737
+shared fraction 0.001 N 1000 P outside tolerance 0.02531071537799181
+shared fraction 0.001 N 10000 P outside tolerance 0.002567670893557115
+shared fraction 0.001 N 1000000 P outside tolerance 0.0015739089754335878
+shared fraction 0.01 N 1 P outside tolerance 0.920344325445942
+shared fraction 0.01 N 100 P outside tolerance 0.47839819944893547
+shared fraction 0.01 N 1000 P outside tolerance 0.34013614817431737
+shared fraction 0.01 N 10000 P outside tolerance 0.3196942187145103
+shared fraction 0.01 N 1000000 P outside tolerance 0.31733446177892266
+H2 4.6 0.7 constant mass-power paper [10.461  8.939  7.3  ]
+D2 8.0 1.2 constant mass-power paper [9.948 7.611 9.2  ]
+He 10.7 1.6 constant mass-power paper [ 9.688  6.982 13.8  ]
+CH4 8.1 1.2 constant mass-power paper [9.936 9.418 7.9  ]
+Ne 13.2 2.0 constant mass-power paper [ 9.505  9.313 16.   ]
+N2 11.5 1.7 constant mass-power paper [ 9.625  9.898 11.3  ]
+Air 10.5 1.6 constant mass-power paper [ 9.705 10.023 11.3  ]
+Ar 10.8 1.6 constant mass-power paper [ 9.68  10.488 11.8  ]
+CO2 8.9 1.3 constant mass-power paper [ 9.852 10.882    nan]
+Kr 12.9 1.9 constant mass-power paper [ 9.525 11.403 12.4  ]
+Xe 10.6 1.6 constant mass-power paper [ 9.696 12.931 11.5  ]
+SF6 11.3 1.7 constant mass-power paper [ 9.64  12.972    nan]
+cases 10 MAPE [28.08189703 23.46169206 15.73328441]
+cases 12 MAPE [25.51672379 22.63972714         nan]
+C70 mass u 840 half visibility pressure paper proxy vs additive 2.0794415416798358e-08 2.079441541679836e-08
+insulin mass u 5730 half visibility pressure paper proxy vs additive 6.931471805599453e-09 3.0483959773316967e-09
+GFP mass u 27000 half visibility pressure paper proxy vs additive 4.1588830833596715e-09 6.469373685226156e-10
+hemoglobin mass u 64000 half visibility pressure paper proxy vs additive 2.7725887222397813e-09 2.729267023454785e-10
+ferritin mass u 480000 half visibility pressure paper proxy vs additive 1.3862943611198906e-09 3.639022697939713e-11
+virus mass u 8000000 half visibility pressure paper proxy vs additive 4.158883083359672e-10 2.183413618763828e-12
