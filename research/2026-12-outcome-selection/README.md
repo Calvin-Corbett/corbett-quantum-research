@@ -534,6 +534,8 @@
 
 [Can a distant detector make an exact choice when its threshold fires?](causal-exact-threshold-record.md) bounds the possible exact marks for an unchanged public observable and constructs a causal single-mode receiver that attains the bound with a calibrated Born yield.
 
+[Can both lossy detector ports still give an exact outcome?](matched-reservoir-threshold-record.md) switches exact-report feasibility by changing only joint loss correlations and computes the independently calibrated protected-reference recovery.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
