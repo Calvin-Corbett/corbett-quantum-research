@@ -1,0 +1,26 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+link distinguishability old 24000 0 miss
+link distinguishability joint 24000 0 miss
+link distinguishability stored 24000 0 miss
+link distinguishability fresh 24000 0 miss
+queries 112 formula A**2 + 2*A*B + B**2 - 4*C**2 log [['no_line_fit', 1], ['basis', [[2, 2, 2, 2], [0, 0, 0, 0]], 11]]
+e24 gate [0.4144 0.4144 0.4144 0.2145 0.2145 0.2145]
+link trace distance conditional on destination 1 vs 2 0.99965123
+matter purity 0.42556096
+live stage one [0.6122913 0.1292362 0.1292362 0.1292362] probe TV 0.019991507
+broken symmetry stage one [0.6221595 0.1262719 0.1333279 0.1182407] probe TV 0.018973255
+no hopping stage one [1. 0. 0. 0.] probe TV 0.0
+pinned open stage one [0.5704375 0.1431875 0.1431875 0.1431875] probe TV 0.0
+pinned shut stage one [1. 0. 0. 0.] probe TV 0.0
+full probe distributions [[0.38213845 0.20595385 0.20595385 0.20595385]
+ [0.36214695 0.2081596  0.21484673 0.21484673]] TV 0.019991507
+dephased probe distributions [[0.451647   0.18278433 0.18278433 0.18278433]
+ [0.43445991 0.183597   0.19097155 0.19097155]] TV 0.017187093
+reset probe distributions [[0.61229128 0.12923624 0.12923624 0.12923624]
+ [0.61229128 0.12923624 0.12923624 0.12923624]] TV 0.0
+TV full vs dephased by input [0.06950855 0.07231296]
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+three exchangeable destinations [[8, 'unsat']]
+discriminant range [[15, 'unsat']]

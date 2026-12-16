@@ -1,0 +1,11 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+link distinguishability old 24000 0 miss
+link distinguishability joint 24000 0 miss
+link distinguishability stored 24000 0 miss
+link distinguishability fresh 24000 0 miss
+Traceback (most recent call last):
+  File "/tmp/tmp.CFGtUT8Cak/search.py", line 54, in <module>
+    assert verified and data[0]
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError
