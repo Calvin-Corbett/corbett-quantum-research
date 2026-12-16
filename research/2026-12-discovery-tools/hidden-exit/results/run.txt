@@ -1,0 +1,19 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+first-A share old 24000 0 miss
+first-A share joint 8429 0 -x*z - z**2 over -x*z - y*z - z**2
+first-A share stored 24000 0 miss
+first-A share fresh 24000 0 miss
+queries 46 formula (A + C)/(A + B + C) log [['basis', [[1, 0, 1, 1], [1, 1, 1, 1]], 7]]
+extra flux multiplier 0 A share in window 1/4
+unmonitored first exit by deadline [none,A,B] [1/4, 3/16, 9/16]
+terminal read [ready,A,B] [1/4, 3/16, 9/16]
+unconditional probability of exit then ready 0
+extra flux multiplier 1 A share in window 5/8
+unmonitored first exit by deadline [none,A,B] [1/8, 23/64, 33/64]
+terminal read [ready,A,B] [1/4, 3/16, 9/16]
+unconditional probability of exit then ready 1/8
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+unchanged boundary current [[8, 'unsat']]
+first A share increases [[8, 'unsat']]
