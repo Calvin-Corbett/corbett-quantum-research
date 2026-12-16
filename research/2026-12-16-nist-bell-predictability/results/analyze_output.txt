@@ -1,0 +1,10 @@
+trials 24042662 | setting balance a=0.5000 b=0.4999 | click rate A=0.00912 B=0.00895
+CH (Clauser-Horne, >0 means Bell violation), all relabelings: ['1.284e-04', '-1.515e-02', '-1.530e-02', '-2.422e-02']
+no-signal Alice own setting 0: click rate vs remote setting 0.004024 / 0.003983  z=+1.13
+no-signal Alice own setting 1: click rate vs remote setting 0.014163 / 0.014294  z=-1.91
+no-signal Bob own setting 0: click rate vs remote setting 0.004169 / 0.004152  z=+0.47
+no-signal Bob own setting 1: click rate vs remote setting 0.013785 / 0.013711  z=+1.10
+history model, side A: held-out log-lik gain -482.4 nats over 12030321 trials, z=-20.77 (pass needs z>5)
+   1-trial history only: gain -8.7 nats, z=-2.13
+history model, side B: held-out log-lik gain -498.2 nats over 12030321 trials, z=-20.49 (pass needs z>5)
+   1-trial history only: gain -22.4 nats, z=-3.08
