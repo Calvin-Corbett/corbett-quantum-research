@@ -566,6 +566,8 @@
 
 [How much of the old source can an in-flight force record carry?](replacement-force-transfer-bound.md) bounds recovered entanglement after source replacement from calibrated path disturbance, including accepted runs and early path choices.
 
+[Can one classical bit unlock quantum information in a force probe?](one-bit-force-recovery.md) derives the optimal force-assisted transfer at any acceptance, with independent loss and a noisy complementary source bit, and gives an early-choice bound.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
