@@ -1,0 +1,21 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+return gap old 24000 0 miss
+return gap joint 24000 0 miss
+return gap stored 24000 0 miss
+return gap fresh 24000 0 miss
+queries 168 formula -2*A**2*C - 2*A*B*C + 2*A*C - 2*B**2*C + 2*B*C log [['no_line_fit', 1], ['no_line_fit', 2], ['basis', [[2, 2, 1, 3], [0, 0, 0, 0]], 15]]
+gap -2*a**2*c - 2*a*b*c + 2*a*c - 2*b**2*c + 2*b*c archive purity 323/726
+copies 1 perfect-copy access cases 2 passed
+copies 2 perfect-copy access cases 3 passed
+copies 3 perfect-copy access cases 4 passed
+copies 4 perfect-copy access cases 5 passed
+copies 5 perfect-copy access cases 6 passed
+copies 6 perfect-copy access cases 7 passed
+overlap 0 coherent return 323/726 dephased return 323/726 gap 0
+overlap 1/2 coherent return 1049/1452 dephased return 323/726 gap 403/1452
+overlap 1 coherent return 1 dephased return 323/726 gap 403/726
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+one inaccessible perfect copy eliminates gap [[15, 'unsat']]
+maximum return gap [[15, 'unsat']]
