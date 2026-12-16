@@ -1117,3 +1117,10 @@ the preceding tomography result.
 | 2026-12-16 | [Elimination selects an actual outcome](research/2026-12-discovery-tools/notes/Outcome_Selection.md) | Codex, after external critique relayed by Calvin | corrected | The fixed-protocol click likelihood also has a preassigned-label representation. The updates assume detection. Retire the inference from timing alone. The ideal short-time receiver analysis is a discrimination claim. |
 | 2026-12-16 | [Detector-only prediction](research/2026-12-discovery-tools/notes/First_Click.md) | Codex | still-open | Exact algebra checked for a conditional bound. Controls are dark ports and the silent instrument. Excludes certainty under the conditional quantum-instrument premise only. No physical data or validated error budget. Require an independent distinguishing control and review before reopening. |
 | 2026-12-16 | [Discovery archive and replay](research/2026-12-discovery-tools/README.md) | Codex | verified (artifact and computation scope) | 48 project package hashes checked. Replayed principal tools from scratch copies. Assisted IMO arguments are ungraded. No independent IMO solution, general Navier–Stokes result, nuclear conversion or physical selector demonstrated. No retraining. |
+
+## 16 December 2026 — Measurement literature comparison
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-16 | [Record and timing prior art](research/2026-12-discovery-tools/notes/Frontier.md) | Codex | corrected | Successive phase elimination is explicit in van Enk. The spectral scaling follows from Gaussian kernel asymptotics. No priority claim for receiver allocation. Known intervention records distinguish specific implementations but do not break equality of the full accessible process. |
+| 2026-12-16 | [First-port predictability](research/2026-12-discovery-tools/notes/Frontier.md) | Codex | still-open | POVM guessing and finite instrument extremality have prior art. No exact continuous match established. No suitable silent-map data identified. Do not apply the ideal number to a histogram. No experiment, training or new selector proposed. |
