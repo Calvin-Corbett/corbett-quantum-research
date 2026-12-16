@@ -1,0 +1,19 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+multiplier old 24000 0 miss
+multiplier joint 24000 0 miss
+multiplier stored 24000 0 miss
+multiplier fresh 24000 0 miss
+queries 147 formula (-A**3 + A*B)/(A**2 - C) log [['no_line_fit', 1], ['no_line_fit', 2], ['basis', [[3, 1, 0, 3], [2, 0, 1, 2]], 12]]
+characteristic polynomial t*x**2 - t/3 + x**3 - x
+multiplier (-3*x**3 + 3*x)/(3*x**2 - 1) leakage (3*x**2 - 1)**2/(3*(3*x**4 + 1)) score (x + 1)**2*(3*x**2 - 2*x + 1)/(2*(3*x**4 + 1))
+exact endpoint sqrt(3)/6 + 1/2
+x, t, leakage, score 183153883575888516121/288230376151711744000 5.377388857923879 0.01 0.8446082858450361
+x, t, leakage, score 146523106860710812981/230584300921369395200 5.377388857923879 0.01 0.8446082858450361
+x, t, leakage, score 823240828124937830057/1152921504606846976000 1.9825479819433611 0.05252544889949326 0.9090909090909091
+x, t, leakage, score 411620414062468915239/576460752303423488000 1.9825479819433611 0.05252544889949326 0.9090909090909091
+minimum iid trials for this Hoeffding design 4738
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+loss and side score [[10, 'unsat']]
+unique positive root by signs of other pair [[8, 'unsat']]

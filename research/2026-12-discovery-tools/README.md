@@ -12,6 +12,8 @@ This heading follows the notebook's filing convention. Priority is unverified. C
 
 **[Can the apparatus force the first event?](first-event/README.md)** Removing the sampling step leaves several record sectors. See the imperfect-darkness bound and the finite-time obstruction under full calibration.
 
+**[Two calibration readings](side-score/README.md)** give a sharp conditional concentration test even without dark-port calibration. The published transmon comparison is illustrative only.
+
 **Read in order.** Start with the [first-click correction and conditional bound](notes/First_Click.md), the original [receiver and timing derivation](notes/Outcome_Selection.md), then the earlier [causal deadlines](../2026-12-outcome-selection/causal-outcome-deadlines.md) and [different records with the same dynamics](../2026-12-readable-diffusion/exact-selection-record.md). The strongest rival reproduces the whole fixed readout record. Do not spend another run optimizing that observation to infer an ontology.
 
 | Question | Surviving result | Limitation |
