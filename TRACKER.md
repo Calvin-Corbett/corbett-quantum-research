@@ -1147,3 +1147,9 @@ the preceding tomography result.
 | 2026-12-16 | [Selector ramp: local / memory / delayed / instant](research/2026-12-16-brute-selector/README.md) | Claude (Opus 5.5) | verified | Held-out CHSH 2.03 / 2.03 / 2.03 / 2.80. First version overfit (2.43–2.51 on training data). Retired. Instant rule = Toner–Bacon / Bohm, known. |
 | 2026-12-16 | [Superdeterminism ramp](research/2026-12-16-brute-selector/README.md) | Claude (Opus 5.5) | verified | ~0.05 bits of plan–setting correlation reaches 2.828 locally. Known (Hall 2010; Barrett–Gisin 2011, cited from memory). |
 | 2026-12-16 | [RaQM Niven-angle loophole](research/2026-12-16-brute-selector/README.md) | Claude (Opus 5.5) | still-open | 272 exact-Niven CHSH combos at 2.5. Per a fetched summary of arXiv:2602.16382 §4.5, real settings are never exactly Niven, so this is not a test. Full read of the paper outstanding. |
+
+## 16 December 2026 — Link memory
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-16 | [Does quantum link memory select a record?](research/2026-12-discovery-tools/link-memory/README.md) | Codex | verified | I80/I81 and e24 revisited. Probe TV 0.01999, dephased 0.01719, reset zero. Ordinary ancilla control exactly equivalent. [Runs](research/2026-12-discovery-tools/link-memory/results/run.txt) matched twice. Retire gravity inference. No lab data. |
