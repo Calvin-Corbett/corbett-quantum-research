@@ -1,0 +1,5 @@
+(0, 0) measured -0.7075 quantum -0.7071 Alice avg -0.0004 Bob avg 0.0006
+(0, 1) measured -0.7075 quantum -0.7071 Alice avg -0.0004 Bob avg 0.0006
+(1, 0) measured -0.7075 quantum -0.7071 Alice avg -0.0004 Bob avg 0.0006
+(1, 1) measured 0.7079 quantum 0.7071 Alice avg -0.0004 Bob avg -0.0002
+CHSH 2.8304 (quantum 2.8284)

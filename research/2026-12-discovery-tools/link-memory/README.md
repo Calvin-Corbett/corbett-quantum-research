@@ -12,6 +12,8 @@ Receiver audit for Calvin. No priority claim. No lab data. ChatGPT designed the 
 - The [spacetime toy Q2/Q3](../../2026-12-spacetime-toy/README.md) found that pinned link occupations could mimic a proposed attraction signal. We reuse [e24.py](../../2026-12-spacetime-toy/code/e24.py) directly and compare frozen links and an occupation-only intermediate memory. This is a different test from the earlier two-particle attraction comparison.
 - [Claude's e26 stability check, pass 11](../../../TRACKER.md) concerns a different feedback loop. We assume no emergent spatial dimension here. The graph describes quantum connectivity only. There is no metric, dynamical time, Einstein equation or claim of a theory of spacetime.
 
+- [Claude’s same-day brute-force selector search, PR #53](../../2026-12-16-brute-selector/README.md) found empirically equivalent rules within its search space. Apply its criterion here as well. The probe separates live from frozen links, but an ordinary ancilla matches the whole protocol. That is the stopping point. Neither search classifies all possible theories.
+
 ### Experiment in the model
 
 First reproduce the e24 four-site held-particle ground-state control. Link occupations touching the held site average 0.4144 versus 0.2145 elsewhere. Then switch to a fresh preparation, one particle at site 0 and six link qubits all off. In e24 units use hopping 1, link cost 0.5, link flip 0.3, zero potential. The hopping operator is enabled by the corresponding link occupation. Link flips do not commute with this control. Diagonalize the real symmetric 256-dimensional Hamiltonian and propagate for two model time units.

@@ -1,0 +1,4 @@
+level 1 local only         CHSH on search data 2.105 | on FRESH runs 2.031
+level 2 + own memory       CHSH on search data 2.143 | on FRESH runs 2.033
+level 3 + delayed signal   CHSH on search data 2.172 | on FRESH runs 2.028
+level 4 + instant signal   CHSH on search data 2.786 | on FRESH runs 2.801
