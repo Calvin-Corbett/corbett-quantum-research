@@ -1,0 +1,21 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+interference squared old 24000 0 miss
+interference squared joint 24000 0 miss
+interference squared stored 24000 0 miss
+interference squared fresh 24000 0 miss
+queries 99 formula (A**2 - A*B - A*C + B**2 - B*C + C**2)/(A**2 + 2*A*B + 2*A*C + B**2 + 2*B*C + C**2) log [['no_line_fit', 1], ['basis', [[2, 2, 2, 2], [2, 2, 2, 2]], 20]]
+normalized squared interference (a**2 - a*b - a*c + b**2 - b*c + c**2)/(a**2 + 2*a*b + 2*a*c + b**2 + 2*b*c + c**2)
+allowed (0, 0, 1) port weights [0, 0, 1] interference squared 1
+allowed (0, 1, 0) port weights [0, 1, 0] interference squared 1
+allowed (0, 1, 1) port weights [0, 4/35, 31/35] interference squared 1/4
+allowed (1, 0, 0) port weights [1, 0, 0] interference squared 1
+allowed (1, 0, 1) port weights [1/2, 0, 1/2] interference squared 1/4
+allowed (1, 1, 0) port weights [31/35, 4/35, 0] interference squared 1/4
+allowed (1, 1, 1) port weights [31/66, 2/33, 31/66] interference squared 0
+99 percent target 0 min squared 145501/182329 min 0.8933160029490013
+99 percent target 1 min squared 9406489/9443329 min 0.9980475105759844
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+zero interference forces equal weights [[9, 'unsat']]
+99 percent edge target support plane [[15, 'unsat']]
