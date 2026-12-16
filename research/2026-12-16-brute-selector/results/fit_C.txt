@@ -1,0 +1,4 @@
+older candidate (x**2 + x*y) / (x**2 + x*y + x*z) exact fit 12 /12 extra 10 / 10 cost 5121 macro jumps 0
+joint candidate (x**2 + x*y) / (x**2 + x*y + x*z) exact fit 12 /12 extra 10 / 10 cost 5221 macro jumps 0
+stored operations candidate (x**2 + x*y) / (x**2 + x*y + x*z) exact fit 12 /12 extra 10 / 10 cost 7940 macro jumps 0
+current operations candidate (x**2 + x*y) / (x**2 + x*y + x*z) exact fit 12 /12 extra 10 / 10 cost 7951 macro jumps 0

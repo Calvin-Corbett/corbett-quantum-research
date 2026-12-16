@@ -6,6 +6,8 @@ Calvin Corbett’s physics research notebook. It holds ideas, the math and code 
 
 **[AI handoff and reproducible tools](research/2026-12-discovery-tools/README.md).** Frozen math and quantum research workers, archives, failed attempts and the first-click correction. The receiver discriminates states. It does not explain why one click occurs.
 
+**Brute-force selector search, 16 Dec.** [Every outcome rule found](research/2026-12-16-brute-selector/README.md) is Bohm-type, superdeterministic or chance, and all are empirically equivalent. Brute force on Bell statistics is retired.
+
 **Current research question.** What physical process makes one particular detector result occur in an individual run? The [one-click detector calculation](research/2026-12-outcome-selection/one-click-detector-and-record.md) builds an explicit candidate, derives its outcome frequencies, and tests when the click can become a stable record.
 
 **Inverse design.** [Wire response optimizer and analytic limit](research/2026-12-inverse-wire/README.md) test which parameter combinations can match the published curves.

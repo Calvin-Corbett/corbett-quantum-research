@@ -1,0 +1,4 @@
+older candidate (x) / (x + y + z) exact fit 12 /12 extra 10 / 10 cost 4750 macro jumps 0
+joint candidate (x) / (x + y + z) exact fit 12 /12 extra 10 / 10 cost 4750 macro jumps 0
+stored operations candidate (x) / (x + y + z) exact fit 12 /12 extra 10 / 10 cost 4750 macro jumps 0
+current operations candidate (x) / (x + y + z) exact fit 12 /12 extra 10 / 10 cost 4750 macro jumps 0

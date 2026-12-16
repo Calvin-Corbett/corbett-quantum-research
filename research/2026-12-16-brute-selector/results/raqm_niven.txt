@@ -1,0 +1,4 @@
+setting combos checked (with a=0): 2985984000
+combos where all four measurements are allowed: 272
+highest CHSH among them: 2.5000   (quantum needs 2.828 at 0/90/45/-45)
+is the standard 45-degree Bell setting allowed? False | cos^2(22.5deg)=0.853553, irrational
