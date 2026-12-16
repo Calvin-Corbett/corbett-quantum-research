@@ -576,6 +576,8 @@
 
 [Can a hidden detector setting make the path actual at an exclusive click?](hidden-setting-force-click.md) derives a sharp classical yield-coherence frontier and a coherent-control example with the same exclusive click reports.
 
+[How much quantum program coherence can an exclusive force click preserve?](noisy-program-force-recovery.md) gives the maximum equal-probe exclusive yield and the exact accepted-fidelity limit for a noisy shared program.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
