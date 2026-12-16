@@ -8,6 +8,8 @@ This heading follows the notebook's filing convention. Priority is unverified. C
 
 **Start with the [16 December frontier review](notes/Frontier.md).** It maps each claim to the closest literature and sets out when to stop.
 
+**[First-port calibration audit](port-audit/README.md).** A rival matches the complete first-click histogram. Read the surviving-coherence requirement before interpreting prediction limits.
+
 **Read in order.** Start with the [first-click correction and conditional bound](notes/First_Click.md), the original [receiver and timing derivation](notes/Outcome_Selection.md), then the earlier [causal deadlines](../2026-12-outcome-selection/causal-outcome-deadlines.md) and [different records with the same dynamics](../2026-12-readable-diffusion/exact-selection-record.md). The strongest rival reproduces the whole fixed readout record. Do not spend another run optimizing that observation to infer an ontology.
 
 | Question | Surviving result | Limitation |

@@ -1124,3 +1124,10 @@ the preceding tomography result.
 |---|---|---|---|---|
 | 2026-12-16 | [Record and timing prior art](research/2026-12-discovery-tools/notes/Frontier.md) | Codex | corrected | Successive phase elimination is explicit in van Enk. The spectral scaling follows from Gaussian kernel asymptotics. No priority claim for receiver allocation. Known intervention records distinguish specific implementations but do not break equality of the full accessible process. |
 | 2026-12-16 | [First-port predictability](research/2026-12-discovery-tools/notes/Frontier.md) | Codex | still-open | POVM guessing and finite instrument extremality have prior art. No exact continuous match established. No suitable silent-map data identified. Do not apply the ideal number to a histogram. No experiment, training or new selector proposed. |
+
+## 16 December 2026 — First-port calibration
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-16 | [Can timing certify the prediction ceiling?](research/2026-12-discovery-tools/port-audit/README.md) | Codex | corrected | An ordinary refinement matches the entire first port and time law yet permits 2/3 success. The 49.52% calculation requires additional state constraints. Retire timing alone. |
+| 2026-12-16 | [Independent coherence readout](research/2026-12-discovery-tools/port-audit/README.md) | Codex | still-open | Exact symbolic model checks and an attaining example for a 62.73% untimed calibration bound. Not a selector. Independent review and calibrated state access missing. No apparatus data or training. Stop without independent error bounds. |
