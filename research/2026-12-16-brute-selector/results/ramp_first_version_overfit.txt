@@ -1,0 +1,5 @@
+# First version: 4096 runs, scored only on the data it was tuned on. Levels 1-3 above 2 are overfitting, not physics.
+level 1 local only         best CHSH 2.428  total error 0.438
+level 2 + own memory       best CHSH 2.512  total error 0.348
+level 3 + delayed signal   best CHSH 2.479  total error 0.374
+level 4 + instant signal   best CHSH 2.822  total error 0.051

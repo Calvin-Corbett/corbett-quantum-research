@@ -1,0 +1,63 @@
+# Brute-force search for an outcome selector — 16 December 2026
+
+**Result: no new selector. Every rule the search could build falls into one of three known families: instant influence (Bohm), hidden values correlated with the settings (superdeterminism), or irreducible chance. All three reproduce the same lab statistics. The search rediscovered known results. It found nothing new.** Session run by Claude (Opus 5.5) at Calvin's direction. Simulations only. No lab data. Nothing here is peer reviewed and no novelty is claimed.
+
+## What came before (ChatGPT's work, same day)
+
+- [Receiver and timing derivation](../2026-12-discovery-tools/notes/Outcome_Selection.md): eliminates alternatives after a click. It is unambiguous state discrimination (van Enk, Eldar, Nair–Guha–Tan), not a mechanism for the click.
+- [First-click correction](../2026-12-discovery-tools/notes/First_Click.md): ChatGPT's own retraction of that reading, plus the failure criterion used below. A proposed selector must name an observable on which it disagrees with a rival.
+- [Frontier review](../2026-12-discovery-tools/notes/Frontier.md) and [first-port calibration audit](../2026-12-discovery-tools/port-audit/README.md): an ordinary rival matches the full first-click record. Do not keep fitting that observable.
+- [Which current decides the click](../2026-12-outcome-selection/what-fixes-the-first-outcome.md): the Bell jump law leaves the winner underdetermined (50:50 vs ~65:35) with identical one-time occupations.
+
+This session takes that conclusion as its starting point. It asks which *kinds* of rule could decide outcomes at all, using the frozen [discovery tool](../2026-12-discovery-tools/README.md) and new brute-force searches.
+
+## 1. The frozen fit tool cannot see a selector in outcome data
+
+`fit.py`, unchanged and with no training, was given the same 22 rational settings three ways ([make_fit_data.py](code/make_fit_data.py)).
+
+| Data | Target | Tool output |
+|---|---|---|
+| A | Born probability of outcome 1 | `x/(x+y+z)`, exact on 22/22 ([fit_A](results/fit_A.txt)) |
+| B | which outcome actually occurred in each run | no fit in all four modes ([fit_B](results/fit_B.txt)) |
+| C | flip point of a hidden value in a deterministic world we built | `(x+y)/(x+y+z)`, exact on 22/22 ([fit_C](results/fit_C.txt)) |
+
+A tool recovers a deciding rule only when the deciding variable is in its input. C is a constructed control: it shows the pipeline works and nothing about nature. Its rule is the Born-quantile map used by Bell's and Bohm's hidden-variable models.
+
+**Checker fix.** `first_click/verify/proof.py` failed because `libz3.so.4` was missing. Installing `z3-solver` and symlinking its `libz3.so` to `libz3.so.4` makes both stored checks return `unsat`. This is an environment fix only. No code changed.
+
+## 2. Ramp of what an outcome rule may see (singlet, CHSH)
+
+Goal: quantum correlations −cos(a−b) at the 0/90/45/−45 settings, 50/50 marginals, no signalling, with settings chosen at random each run. Search: simulated annealing over rule tables, 64 hidden cells, 16,384 runs, 6 restarts. Scores are measured on **fresh runs** the search never saw ([ramp.c](code/ramp.c), [ramp.txt](results/ramp.txt)).
+
+| Level | Rule sees | CHSH on fresh runs |
+|---|---|---|
+| 1 | own setting + hidden value | 2.031 |
+| 2 | + its own previous setting | 2.033 |
+| 3 | + the other side's previous setting (delayed signal) | 2.028 |
+| 4 | + the other side's current setting (instant) | 2.801 |
+
+Values near 2.03 are Bell's bound plus sampling noise. **Overfitting caught.** A first version scored only on its training runs reported 2.43–2.51 for levels 1–3 ([ramp_first_version_overfit.txt](results/ramp_first_version_overfit.txt)). Those numbers are memorized sample quirks. Future searches must report held-out scores.
+
+A blind search did not find an exact level-4 rule ([local_vs_nonlocal_search.txt](results/local_vs_nonlocal_search.txt)). That reflects the search's weakness. A hand-built one-way rule ([nonlocal_rule.py](code/nonlocal_rule.py)) reproduces the singlet: CHSH 2.830 vs 2.828, 2×10⁶ runs, marginals 50/50. This is known prior art: B. F. Toner and D. Bacon, PRL 91, 187904 (2003), and Bohmian mechanics.
+
+## 3. Superdeterminism ramp
+
+Fully local deterministic plans (16 per pair). The cap on mutual information between plan and settings rises. SLSQP maximizes CHSH with exact zero marginals, 12 restarts per cap ([sd.py](code/sd.py), [results](results/superdeterminism_ramp.txt)).
+
+0 bits → 2.001. 0.04 bits → 2.774. 0.06 bits → 2.934. The quantum value 2.828 is reached at roughly 0.05 bits. **Known.** M. J. W. Hall, PRL 105, 250404 (2010), and Barrett & Gisin, PRL 106, 100406 (2011), give closely related minimal-dependence figures (citations from memory, not re-fetched). Empirical pressure: the cosmic Bell tests (Handsteiner et al. 2017, Rauch et al. 2018) and the BIG Bell Test (2018) push any such correlation back by billions of years or into human choices.
+
+## 4. Palmer's Rational Quantum Mechanics (the testable branch of superdeterminism)
+
+RaQM allows a measurement only if cos²(θ/2) and φ/2π are rational ([arXiv:2602.16382](https://arxiv.org/abs/2602.16382), eq. 1). Brute check on a ¼° grid, 2.99×10⁹ setting combos ([raqm.py](code/raqm.py), [results](results/raqm_niven.txt)):
+
+- The 45° CHSH setting is forbidden (cos²22.5° is irrational). This matches Palmer's account of how the Bell argument fails.
+- 272 combos have all four settings and all pairwise relative angles at Niven angles (0, 60, 90, 120, 180…). Quantum CHSH there is 2.5 > 2.
+- **Checked against the paper (a fetched summary, not a full read):** §4.5 relies on real settings never being *exactly* Niven. Exact 60° is measure zero, so a physical detector at "60°" is generically off-Niven and the counterfactual stays forbidden. **The apparent gap is not a test.** The paper does not discuss the exact-Niven case explicitly. Ask Palmer only if a full read confirms that.
+
+RaQM's actual falsifiable claim is that quantum-algorithm advantage saturates near 1,000 perfect qubits ([arXiv:2510.02877](https://arxiv.org/abs/2510.02877)). Hardware will decide it.
+
+## Verdict and next decision
+
+- Retire brute-force rule search on Bell-type statistics. Every family it can reach is mapped and empirically equivalent to quantum mechanics.
+- What survives: a selector proposal has to land in the "predicts a difference" bin (Leggett 2003, tested by Gröblacher 2007; Palmer's qubit ceiling) and name the apparatus first. This matches the [15 December priority](../../CLAUDE.md).
+- Reproduce with [run_all.sh](run_all.sh). It needs the discovery tool's `first_click/pair/eval` built per [its README](../2026-12-discovery-tools/README.md). The sd.py run takes about 9 minutes and ramp about 4 minutes on 2 cores.

@@ -1,0 +1,3 @@
+local                CHSH=2.000 (quantum 2.828, local limit 2)  max error vs quantum=0.207  signalling=0.000
+sees-other-setting   CHSH=1.125 (quantum 2.828, local limit 2)  max error vs quantum=0.457  signalling=0.000
+highest CHSH found by any of 200 random local rules after climbing: 2.0
