@@ -44,7 +44,7 @@ A blind search did not find an exact level-4 rule ([local_vs_nonlocal_search.txt
 
 Fully local deterministic plans (16 per pair). The cap on mutual information between plan and settings rises. SLSQP maximizes CHSH with exact zero marginals, 12 restarts per cap ([sd.py](code/sd.py), [results](results/superdeterminism_ramp.txt)).
 
-0 bits → 2.001. 0.04 bits → 2.774. 0.06 bits → 2.934. The quantum value 2.828 is reached at roughly 0.05 bits. **Known.** M. J. W. Hall, PRL 105, 250404 (2010), and Barrett & Gisin, PRL 106, 100406 (2011), give closely related minimal-dependence figures (citations from memory, not re-fetched). Empirical pressure: the cosmic Bell tests (Handsteiner et al. 2017, Rauch et al. 2018) and the BIG Bell Test (2018) push any such correlation back by billions of years or into human choices.
+0 bits → 2.001. 0.04 bits → 2.774. 0.06 bits → 2.934. The quantum value 2.828 is reached at roughly 0.05 bits. **Known.** M. J. W. Hall, PRL 105, 250404 (2010) ([arXiv:1007.5518](https://arxiv.org/abs/1007.5518)), models all singlet correlations locally by relaxing measurement independence. Hall's follow-up, "Relaxed Bell inequalities and Kochen-Specker theorems", puts the cost at 1/15 bit (≈0.067) of setting–variable correlation for the full singlet. Our ≈0.05 bits reproduces the CHSH value alone, and only the four CHSH settings need matching, so the lower figure is consistent. Barrett & Gisin (PRL 106, 100406, 2011) is still cited from memory. Empirical pressure: the cosmic Bell tests (Handsteiner et al. 2017, Rauch et al. 2018) and the BIG Bell Test (2018) push any such correlation back by billions of years or into human choices.
 
 ## 4. Palmer's Rational Quantum Mechanics (the testable branch of superdeterminism)
 
@@ -52,7 +52,7 @@ RaQM allows a measurement only if cos²(θ/2) and φ/2π are rational ([arXiv:26
 
 - The 45° CHSH setting is forbidden (cos²22.5° is irrational). This matches Palmer's account of how the Bell argument fails.
 - 272 combos have all four settings and all pairwise relative angles at Niven angles (0, 60, 90, 120, 180…). Quantum CHSH there is 2.5 > 2.
-- **Checked against the paper (a fetched summary, not a full read):** §4.5 relies on real settings never being *exactly* Niven. Exact 60° is measure zero, so a physical detector at "60°" is generically off-Niven and the counterfactual stays forbidden. **The apparent gap is not a test.** The paper does not discuss the exact-Niven case explicitly. Ask Palmer only if a full read confirms that.
+- **Closed (follow-up, same day).** A second pass on §4.5 of the paper, again through a fetched summary, confirms the mechanism. Experimenters set orientations only to nominal accuracy, so the exact angles differ from run to run, and Palmer places the measurement-independence violation on the exact settings, not the nominal ones (his eq. 42). §2 says Niven's exceptions are "very sparse" at L≈10^100. The 272 exact-Niven combos are therefore never realized by an apparatus. **This is not a test, and there is nothing to send Palmer.** The paper's §4.5 does not mention the exact-Niven case, which is a presentation gap at most.
 
 RaQM's actual falsifiable claim is that quantum-algorithm advantage saturates near 1,000 perfect qubits ([arXiv:2510.02877](https://arxiv.org/abs/2510.02877)). Hardware will decide it.
 

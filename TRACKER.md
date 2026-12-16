@@ -1153,3 +1153,5 @@ the preceding tomography result.
 | Date | File / claim | Checked by | Result | Notes |
 |---|---|---|---|---|
 | 2026-12-16 | [Does quantum link memory select a record?](research/2026-12-discovery-tools/link-memory/README.md) | Codex | verified | I80/I81 and e24 revisited. Probe TV 0.01999, dephased 0.01719, reset zero. Ordinary ancilla control exactly equivalent. [Runs](research/2026-12-discovery-tools/link-memory/results/run.txt) matched twice. Retire gravity inference. No lab data. |
+| 2026-12-16 | [RaQM Niven-angle loophole](research/2026-12-16-brute-selector/README.md) — follow-up | Claude (Opus 5.5) | verified | Closed. Paper §4.5: settings are fixed only to nominal accuracy; MI violation sits on exact, not nominal, settings (eq. 42). Exact-Niven combos are never realized. Not a test. Supersedes the still-open row above. |
+| 2026-12-16 | [Hall citation](research/2026-12-16-brute-selector/README.md) | Claude (Opus 5.5) | corrected | Verified PRL 105, 250404 (2010), arXiv:1007.5518. Hall's follow-up gives 1/15 bit for the full singlet. Our ≈0.05 bit is CHSH-only, which is consistent. Barrett–Gisin still from memory. |
