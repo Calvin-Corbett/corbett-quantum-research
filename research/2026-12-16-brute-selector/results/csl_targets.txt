@@ -1,0 +1,7 @@
+R=1e-07 m  GRW natural  lam=1e-16/s  CSL force noise 2.1e-51 N^2/Hz
+R=1e-07 m  Adler        lam=1e-08/s  CSL force noise 2.1e-43 N^2/Hz
+R=1e-06 m  GRW natural  lam=1e-16/s  CSL force noise 2.0e-48 N^2/Hz
+R=1e-06 m  Adler        lam=1e-08/s  CSL force noise 2.0e-40 N^2/Hz
+R=1e-05 m  GRW natural  lam=1e-16/s  CSL force noise 2.1e-46 N^2/Hz
+R=1e-05 m  Adler        lam=1e-08/s  CSL force noise 2.1e-38 N^2/Hz
+measured floors cited in the literature: cantilever ~1e-42, levitated nanoparticle ~5e-44 N^2/Hz

@@ -8,3 +8,4 @@ python3 code/nonlocal_rule.py > $r/nonlocal_rule.txt
 gcc -O3 -march=native code/ramp.c -o /tmp/ramp -lm && /tmp/ramp > $r/ramp.txt
 python3 code/sd.py 2>/dev/null > $r/superdeterminism_ramp.txt
 python3 code/raqm.py > $r/raqm_niven.txt
+python3 code/csl_targets.py > $r/csl_targets.txt
