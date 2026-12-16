@@ -588,6 +588,8 @@
 
 [Can a path-dependent gravitational click give a definite position?](gravity-exact-record-analytic-bound.md) extends the smooth-noise obstruction to any compatible finite-time instrument with an exact accessible position mark.
 
+[How can a finite-range click make a left-or-right outcome definite?](finite-range-click-boundary-wait.md) derives actual side-selection times and a protected-reference signature for a compact spatial jump.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
