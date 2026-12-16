@@ -584,6 +584,8 @@
 
 [Did the threshold choose a path, or did the choice happen earlier?](threshold-reversal-event-clock.md) derives a stopped reversal test for an event at the confidence flag and an earlier projection clock.
 
+[Can smooth gravitational noise make a sudden path choice?](gravity-sharp-event-spatial-bound.md) derives a four-position bound and a continuum obstruction for Poisson projective partition events.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
