@@ -1,0 +1,2 @@
+conditional endpoint score 0.9738 leakage floor 0.1620705150676271
+minimum downward shift to reach 99% ceiling (rounded up ceiling) 0.1288

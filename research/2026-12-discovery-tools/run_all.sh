@@ -21,4 +21,8 @@ for name in Quantum_Transfer_Run Outcome_Process Navier_Stokes_Joint_Run Bruting
   esac)
  echo "$name replayed"
 done
+bash first-event/run.sh > "$work/first-event.log"
+bash side-score/run.sh > "$work/side-score.log"
+python side-score/comparison.py > "$work/comparison.txt"
+diff side-score/results/comparison.txt "$work/comparison.txt"
 echo "Completed in $work"
