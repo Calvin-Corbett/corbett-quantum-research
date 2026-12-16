@@ -1,0 +1,18 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+constraint cost old 24000 0 miss
+constraint cost joint 24000 0 miss
+constraint cost stored 24000 0 miss
+constraint cost fresh 24000 0 miss
+queries 44 formula 6/(6*A + 6*B + 5*C) log [['basis', [[0, 0, 0, 0], [1, 1, 1, 1]], 5]]
+unit mismatch coefficient 6/(6*a + 6*b + 5*c)
+unknowns 240 equations 360 rank 240 unfixed nullity 24
+final nonzero (position, memory mask, amplitude) [(0, 1, 3/5), (1, 2, 12/25), (2, 4, 16/25)]
+record 0 weight 9/25 forced residual 96/425
+record 1 weight 144/625 forced residual 2886/10625
+record 2 weight 256/625 forced residual 2214/10625
+deterministic control: bypass both splitters
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+positive residual for a forced record [[15, 'unsat']]
+two nontrivial splitters leave all three [[2, 'unsat']]
