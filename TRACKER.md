@@ -1109,3 +1109,11 @@ the preceding tomography result.
 | 2026-12-15 | [Solids](research/2026-12-solids/README.md) | Codex | verified (reconstructions), still-open (selection) | Iron two-line beat check, magnetic order and 13 wire comparison. Ten output hashes repeated. Copper and lower-purity silver plateau retained. |
 | 2026-12-15 | [Material transfer](research/2026-12-material-transfer/README.md) | Codex | verified (calculation), still-open (experiment) | Two equal-time designs separate under temperature sweep. 15 wire records, iron windows and Cs gravity checks. Seven CSV hashes matched. |
 | 2026-12-15 | [Inverse wire test](research/2026-12-inverse-wire/README.md) | Codex | verified (model only) | 240 fits, two executions. Analytic 11.4% endpoint floor under observed Ag cap. Free fit circular. Silver correction fails on external gold. |
+
+## 16 December 2026 — Discovery tools and first-click correction
+
+| Date | File / claim | Checked by | Result | Notes |
+|---|---|---|---|---|
+| 2026-12-16 | [Elimination selects an actual outcome](research/2026-12-discovery-tools/notes/Outcome_Selection.md) | Codex, after external critique relayed by Calvin | corrected | The fixed-protocol click likelihood also has a preassigned-label representation. The updates assume detection. Retire the inference from timing alone. The ideal short-time receiver analysis is a discrimination claim. |
+| 2026-12-16 | [Detector-only prediction](research/2026-12-discovery-tools/notes/First_Click.md) | Codex | still-open | Exact algebra checked for a conditional bound. Controls are dark ports and the silent instrument. Excludes certainty under the conditional quantum-instrument premise only. No physical data or validated error budget. Require an independent distinguishing control and review before reopening. |
+| 2026-12-16 | [Discovery archive and replay](research/2026-12-discovery-tools/README.md) | Codex | verified (artifact and computation scope) | 48 project package hashes checked. Replayed principal tools from scratch copies. Assisted IMO arguments are ungraded. No independent IMO solution, general Navier–Stokes result, nuclear conversion or physical selector demonstrated. No retraining. |

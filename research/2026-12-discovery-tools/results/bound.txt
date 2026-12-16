@@ -1,0 +1,2 @@
+group edge, middle weights for x=f, y=f-prime x - 6*y/5 x + 6*y
+maximum 2**(1/6)/44 + 31/66 0.49520747079491

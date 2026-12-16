@@ -1,0 +1,4 @@
+IMO by problem Counter({(2, 'unknown'): 80, (1, 'unknown'): 75, (5, 'unknown'): 16, (6, 'unknown'): 16, (1, 'sat'): 5, (3, 'unknown'): 2, (4, 'unknown'): 2})
+Verified 899 certificates across methods. Rejected 899 corruptions.
+Counter({('short', 'start'): 100, ('short', 'selected'): 100, ('short', 'full-grid'): 100, ('short', 'macro'): 100, ('long', 'selected'): 100, ('long', 'full-grid'): 100, ('long', 'macro'): 100, ('wide', 'macro'): 100, ('long', 'start'): 99})
+Olympiad substitutions [('(5, 0)', [['j', 'i', '(forall ((i Int)) (=> (and (>= i 2) (< i i) (<= i 2023)) (distinct (select B i) (select B i))))'], ['i', 'j', '(forall ((j Int)) (=> (and (>= j 2) (< j j) (<= j 2023)) (distinct (select B j) (select B j))))']])]

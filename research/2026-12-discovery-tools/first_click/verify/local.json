@@ -1,0 +1,22 @@
+[
+ [
+  "real local oscillator leaves dephasing unchanged",
+  "(declare-const a Real)(declare-const b Real)(declare-const c Real)\n(assert true)\n(assert (not (= (- (* 2 (- a c) (- b c)) (* (- a c) (- a c)) (* (- b c) (- b c))) (- (* (- a b) (- a b))))))",
+  [
+   [
+    2,
+    "unsat"
+   ]
+  ]
+ ],
+ [
+  "route weight telescopes",
+  "(declare-const s Real)(declare-const w Real)(declare-const m Real)\n(assert (and (> m 0) (> s w) (> w 0)))\n(assert (not (= (* (/ (- s w) (* m s)) (/ 1 (- s w))) (/ 1 (* m s)))))",
+  [
+   [
+    15,
+    "unsat"
+   ]
+  ]
+ ]
+]

@@ -1,0 +1,14 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+edge old 4752 0 x*z - y over z
+edge joint 4752 0 x*z - y over z
+edge stored 4752 0 x*z - y over z
+edge fresh 4752 0 x*z - y over z
+center old 4752 0 x*z + y over z
+center joint 4752 0 x*z + y over z
+center stored 4752 0 x*z + y over z
+center fresh 4752 0 x*z + y over z
+queries 88 formula (A*C - B)/C log [['no_line_fit', 1], ['basis', [[1, 1, 1, 2], [0, 0, 1, 1]], 9]]
+queries 88 formula (A*C + B)/C log [['no_line_fit', 1], ['basis', [[1, 1, 1, 2], [0, 0, 1, 1]], 9]]
+group edge, middle weights for x=f, y=f-prime x - 6*y/5 x + 6*y
+maximum 2**(1/6)/44 + 31/66 0.49520747079491
