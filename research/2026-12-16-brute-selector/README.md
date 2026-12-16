@@ -61,3 +61,21 @@ RaQM's actual falsifiable claim is that quantum-algorithm advantage saturates ne
 - Retire brute-force rule search on Bell-type statistics. Every family it can reach is mapped and empirically equivalent to quantum mechanics.
 - What survives: a selector proposal has to land in the "predicts a difference" bin (Leggett 2003, tested by Gröblacher 2007; Palmer's qubit ceiling) and name the apparatus first. This matches the [15 December priority](../../CLAUDE.md).
 - Reproduce with [run_all.sh](run_all.sh). It needs the discovery tool's `first_click/pair/eval` built per [its README](../2026-12-discovery-tools/README.md). The sd.py run takes about 9 minutes and ramp about 4 minutes on 2 cores.
+
+## 5. Next direction: experiments first, then the math (added same day)
+
+Calvin's instruction: start from experiments that could prove something, then work back to the math. Only one family of outcome selectors predicts a lab difference from standard quantum mechanics: **objective collapse** (GRW/CSL, Diósi–Penrose). The selector there is a physical random noise field that localizes mass. The same noise must also shake everything slightly. That shaking is the observable.
+
+**Claude's view, stated as a view:** if anything physical picks outcomes, it is a mass-dependent collapse process, possibly gravitational. The bet worth testing is CSL at its original GRW strength. Bohm and superdeterminism offer no comparable lab handle, apart from Palmer's qubit ceiling, which hardware will settle anyway.
+
+**Working backwards ([csl_targets.py](code/csl_targets.py), [output](results/csl_targets.txt)).** CSL force noise on a silica sphere is S_F ≈ ħ²λ(m/m₀)²α(R/r_C)/r_C², with r_C = 100 nm. This is order of magnitude only, and conventions differ by about 2×.
+
+| Sphere radius | GRW λ=1e-16/s | Adler λ=1e-8/s |
+|---|---|---|
+| 100 nm | 2e-51 N²/Hz | 2e-43 |
+| 1 µm | 2e-48 | 2e-40 |
+| 10 µm | 2e-46 | 2e-38 |
+
+Measured floors cited in the literature are ~5e-44 N²/Hz (levitated nanoparticle) and ~1e-42 (cantilever). Adler's values at 100 nm lie above the measured floor, consistent with published exclusions of most of Adler's range. GRW lies 10⁷× below at 100 nm and only ~250× below at 10 µm, because the signal grows as mass squared. **Decisive target:** a ~10 µm levitated sphere at ~1e-46 N²/Hz with excess-heating controls. This matches the field's own roadmap (cryogenic Paul/magnetic traps, Vinante et al. arXiv:1903.08492). We claim no novelty. The parameter-free Diósi–Penrose model was reported excluded by the Gran Sasso X-ray experiment (Donadi et al., 2021, cited from memory).
+
+**Next decision.** Next run: pull the current published CSL exclusion plot and check whether the 10 µm, 1e-46 target is already claimed or planned (LISA Pathfinder, MAQRO, levitated-magnet groups). If it is, the repo's contribution is to track it, not to redo it.
