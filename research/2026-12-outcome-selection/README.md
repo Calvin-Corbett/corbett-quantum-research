@@ -602,6 +602,8 @@
 
 [Can an energy-preserving detector choose a path without a spatial cutoff?](energy-preserving-delay-selector.md) derives exact finite-band dark-port marks and a protected-reference test.
 
+[When does delay uncertainty prevent a definite path record?](differential-delay-noise-selection.md) derives the error floor from differential jitter and the exact null restored by common-mode cancellation.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
