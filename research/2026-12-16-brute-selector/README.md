@@ -79,3 +79,14 @@ Calvin's instruction: start from experiments that could prove something, then wo
 Measured floors cited in the literature are ~5e-44 N²/Hz (levitated nanoparticle) and ~1e-42 (cantilever). Adler's values at 100 nm lie above the measured floor, consistent with published exclusions of most of Adler's range. GRW lies 10⁷× below at 100 nm and only ~250× below at 10 µm, because the signal grows as mass squared. **Decisive target:** a ~10 µm levitated sphere at ~1e-46 N²/Hz with excess-heating controls. This matches the field's own roadmap (cryogenic Paul/magnetic traps, Vinante et al. arXiv:1903.08492). We claim no novelty. The parameter-free Diósi–Penrose model was reported excluded by the Gran Sasso X-ray experiment (Donadi et al., 2021, cited from memory).
 
 **Next decision.** Next run: pull the current published CSL exclusion plot and check whether the 10 µm, 1e-46 target is already claimed or planned (LISA Pathfinder, MAQRO, levitated-magnet groups). If it is, the repo's contribution is to track it, not to redo it.
+
+## 6. Published status check (added same day)
+
+**Correction to §5.** The "~250× at 10 µm" figure compares a 10 µm sphere's signal with a nanoparticle's noise floor, and those come from different apparatus. The meaningful gap is in λ itself.
+
+- Best bounds near r_C = 10⁻⁷ m are cold-atom heating, λ < 3.3×10⁻¹¹ s⁻¹, and Neptune's heat, λ < 6.6×10⁻¹¹ s⁻¹ (Carlesso & Donadi review, [arXiv:2508.18822](https://arxiv.org/abs/2508.18822)). LISA Pathfinder gives λ < 3.8×10⁻⁹ s⁻¹ there, per the QUB *Nature Physics* status review.
+- GRW's λ = 10⁻¹⁶ s⁻¹ is therefore still open by about **5 orders of magnitude**. Adler's enhanced values are excluded, consistent with §5.
+- The parameter-free Diósi–Penrose model was ruled out by Gran Sasso X-ray data (Donadi et al., *Nat. Phys.* 17, 74 (2021), now verified). A 2026 paper revisits whether that exclusion holds ([arXiv:2610.35608](https://arxiv.org/abs/2610.35608)). Not read yet.
+- Levitated-sphere programs dedicated to closing the gap already exist (TEQ, the Vinante/Ulbricht cryogenic traps). The repo's job is to track their results, not to redo them.
+
+**Next decision.** Read arXiv:2610.35608. If it shows parameter-free DP survives in some form, that is the sharpest live target, because it has no free knob to tune away a null result. Otherwise the remaining question is GRW-strength CSL, which is in experimentalists' hands.
