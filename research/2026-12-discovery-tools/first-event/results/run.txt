@@ -1,0 +1,24 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+edge old 4752 0 x*z - y over z
+edge joint 4752 0 x*z - y over z
+edge stored 4752 0 x*z - y over z
+edge fresh 4752 0 x*z - y over z
+center old 4752 0 x*z + y over z
+center joint 4752 0 x*z + y over z
+center stored 4752 0 x*z + y over z
+center fresh 4752 0 x*z + y over z
+queries 88 formula (A*C - B)/C log [['no_line_fit', 1], ['basis', [[1, 1, 1, 2], [0, 0, 1, 1]], 9]]
+queries 88 formula (A*C + B)/C log [['no_line_fit', 1], ['basis', [[1, 1, 1, 2], [0, 0, 1, 1]], 9]]
+infinite port norms squared [31/66, 2/33, 31/66]
+flow -6*d/5 + f 6*d + f
+time window ceilings [(log(2), 0.6666666666666666), (1/100, 0.01651760654577378)]
+attained exact aggregate dark floor 1/9
+leakage 0 required dark mean 0.1111111111111111 fraction ceiling at .001 dark 0.009000000000000001
+leakage 1/100 required dark mean 0.08095278382339936 fraction ceiling at .001 dark 0.012352879700610749
+leakage 1/10 required dark mean 0.027941318064015886 fraction ceiling at .001 dark 0.03578929232003003
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+lower flow [[15, 'unsat']]
+survival ratio [[15, 'unsat']]
+overlap identity [[15, 'unsat']]
