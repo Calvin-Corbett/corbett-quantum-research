@@ -1,0 +1,10 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+Ge emitted 432855.5926591359 zero background one-sided 95% mean limit 617.0710335865027
+critical net acceptance 0.001425581750707406
+acceptance 0.1 mean 43285.55926591359 above limit True
+acceptance 0.01 mean 4328.555926591359 above limit True
+acceptance 0.001 mean 432.8555926591359 above limit False
+at 10% acceptance, maximum multiplicative signal fraction 0.01425581750707406
+Ge alone exceeds upper limit at one percent [[15, 'unsat']]
+net acceptance needed for compatibility [[15, 'unsat']]
