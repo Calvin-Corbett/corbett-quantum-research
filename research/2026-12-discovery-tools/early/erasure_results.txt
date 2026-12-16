@@ -1,0 +1,64 @@
+Erased S_only copies two_of_three parity GHZ_sign   entries are D and optimal 80/20 accuracy
+- | 1 1 | 1 1 | 1 1 | 1 1 | 1 1
+S | 0 4/5 | 1 1 | 1 1 | 0 4/5 | 0 4/5
+A | 1 1 | 1 1 | 1 1 | 0 4/5 | 0 4/5
+E | 1 1 | 1 1 | 1 1 | 0 4/5 | 0 4/5
+SA | 0 4/5 | 1 1 | 0 4/5 | 0 4/5 | 0 4/5
+SE | 0 4/5 | 1 1 | 0 4/5 | 0 4/5 | 0 4/5
+AE | 1 1 | 1 1 | 0 4/5 | 0 4/5 | 0 4/5
+SAE | 0 4/5 | 0 4/5 | 0 4/5 | 0 4/5 | 0 4/5
+Ordered encodings 6050
+Erased | perfect | partial | none
+- 6050 0 0
+S 1890 4080 80
+A 1890 4080 80
+E 1890 4080 80
+SA 450 4856 744
+SE 450 4856 744
+AE 450 4856 744
+SAE 0 0 6050
+Minimal sufficient surviving sets, slash means OR
+A 350
+A/E 28
+A/SE 36
+AE 694
+E 350
+E/SA 36
+S 350
+S/A 28
+S/A/E 8
+S/AE 36
+S/E 28
+SA 694
+SA/AE 132
+SA/SE 132
+SA/SE/AE 32
+SAE 2290
+SE 694
+SE/AE 132
+Erased | fixed S only | any surviving copy, fresh draw if none
+- 1 1
+S 17/25 1
+A 1 1
+E 1 1
+SA 17/25 1
+SE 17/25 1
+AE 1 1
+SAE 17/25 17/25
+Erased | U erased? | joint counts 00 01 10 11 out of 25 | match | D
+- False (20, 0, 0, 5) 1 1
+- True (20, 0, 0, 5) 1 1
+S False (20, 0, 0, 5) 1 1
+S True (20, 0, 0, 5) 1 1
+A False (20, 0, 0, 5) 1 1
+A True (20, 0, 0, 5) 1 1
+E False (20, 0, 0, 5) 1 1
+E True (20, 0, 0, 5) 1 1
+SA False (20, 0, 0, 5) 1 1
+SA True (20, 0, 0, 5) 1 1
+SE False (20, 0, 0, 5) 1 1
+SE True (20, 0, 0, 5) 1 1
+AE False (20, 0, 0, 5) 1 1
+AE True (20, 0, 0, 5) 1 1
+SAE False (20, 0, 0, 5) 1 1
+SAE True (16, 4, 4, 1) 17/25 0

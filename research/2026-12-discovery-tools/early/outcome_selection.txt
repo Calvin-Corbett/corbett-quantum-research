@@ -1,0 +1,22 @@
+equal branches d=2 weights [1, 1] ticket maps 2 max disagreement 1
+  P(same after reset) fresh 1/2 reused 1
+equal branches d=3 weights [1, 1, 1] ticket maps 6 max disagreement 1
+  P(same after reset) fresh 1/3 reused 1
+equal branches d=4 weights [1, 1, 1, 1] ticket maps 24 max disagreement 1
+  P(same after reset) fresh 1/4 reused 1
+spin (2,1)/sqrt(5) weights [4, 1] ticket maps 5 max disagreement 2/5
+  P(same after reset) fresh 17/25 reused 1
+three paths (1,1,2)/sqrt(6) weights [1, 1, 4] ticket maps 30 max disagreement 2/3
+  P(same after reset) fresh 1/2 reused 1
+definite state weights [1, 0] ticket maps 1 max disagreement 0
+  P(same after reset) fresh 1 reused 1
+repeat joint 00 01 10 11 out of 25, fresh (20, 0, 0, 5) reused (20, 0, 0, 5)
+reset joint 00 01 10 11 out of 25, fresh (16, 4, 4, 1) reused (20, 0, 0, 5)
+return to Z joint 00 01 10 11 out of 25, fresh (16, 4, 1, 4) reused (20, 0, 0, 5)
+reset compatible joint counts (15, 5, 5, 0) P(match) 3/5
+reset compatible joint counts (16, 4, 4, 1) P(match) 17/25
+reset compatible joint counts (17, 3, 3, 2) P(match) 19/25
+reset compatible joint counts (18, 2, 2, 3) P(match) 21/25
+reset compatible joint counts (19, 1, 1, 4) P(match) 23/25
+reset compatible joint counts (20, 0, 0, 5) P(match) 1
+maps with independent pair counts 1287074250
