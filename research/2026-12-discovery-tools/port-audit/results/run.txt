@@ -1,0 +1,21 @@
+real local oscillator leaves dephasing unchanged [[2, 'unsat']]
+route weight telescopes [[15, 'unsat']]
+[0.5        0.44091463 0.5        0.40909091] -0.6272764217564996 [ 4.40914633e-01  5.90853674e-02  0.00000000e+00  5.00000000e-01
+  4.09090909e-01  0.00000000e+00  0.00000000e+00  1.66533454e-16
+  9.09090909e-02 -2.22044605e-16] [[0.44091463 0.05908537 0.        ]
+ [0.5        0.40909091 0.        ]] True
+projection old 24000 0 miss
+projection joint 24000 0 miss
+projection stored 24000 0 miss
+projection fresh 24000 0 miss
+queries 89 formula (A + B*C)/(B**2 + 1) log [['no_line_fit', 1], ['basis', [[1, 1, 1, 2], [0, 2, 0, 2]], 10]]
+exact peak 33*sqrt(5)/640 + 983/1920 0.6272764217564996
+simple linear upper bound 83/132 0.6287878787878788
+untimed side coherence 0.625 success 0.6272764217564996
+untimed side coherence 0.5 success 0.6666666666666666
+99 percent joint Hoeffding sample sizes, four independent settings, error 0.008
+52224 52224 208896 52224 total 365568
+statistical allowance 0.022222222222222223 gap 0.03787878787878788
+matched density on nine input/port pairs, all t; rival side signal sqrt(55)/16 0.46351240544347894
+projection dual [[2, 'unsat']]
+edge Cauchy bound [[15, 'unsat']]
