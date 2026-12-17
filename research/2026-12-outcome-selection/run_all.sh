@@ -11,3 +11,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" gravity_decay_clock_selector_check.py
 "${PYTHON:-python3}" finite_clock_reversal_bound_check.py
 "${PYTHON:-python3}" swapped_photon_emission_echo_check.py
+"${PYTHON:-python3}" mirror_graviton_first_event_check.py

@@ -1,0 +1,11 @@
+Mirroring preserves the recoil quadrupole and reverses the mass octupole.
+Flux spectra reproduce the quadrupole and octupole occupations.
+direct common quadrupole occupation: 2.84378998e-59
+direct odd differential occupation: 8.3019136e-76
+direct maximum exact radiation label fraction: 4.1509568e-76
+shared occupation=0: ordinary fidelity=0.980394720, first-count projection ceiling=0.990099337
+shared occupation=1: ordinary fidelity=0.980394720, first-count projection ceiling=0.680297470
+shared occupation=2: ordinary fidelity=0.980394720, first-count projection ceiling=0.566327733
+Odd-mode number parity recovers the collected field coherence.
+Separating two fixed ramps keeps the total radiative occupation bounded.
+All mirror-graviton first-event checks passed.
