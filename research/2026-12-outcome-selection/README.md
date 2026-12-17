@@ -614,6 +614,8 @@
 
 [What phase reference lets an emitted mode make one exact choice?](emitted-mode-finite-phase-reference.md) derives the three-level resource needed for exact emitted-mode marks under number conservation.
 
+[Can a tidal force choose between two equal-energy detector modes?](tidal-mode-exchange-selector.md) derives a relative-mode record, its optimal vacuum-loss balance and the direct gravitational scale.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
