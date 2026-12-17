@@ -1,0 +1,11 @@
+finite cadence s=+1, dark=0, errors: 0.0082482253, 0.0020805294, 0.00052129798
+finite cadence s=-1, dark=0.02, errors: 0.0080872778, 0.0020398634, 0.00051110433
+finite cadence s=+1, dark=0.8, errors: 0.003775292, 0.00095165167, 0.00023840635
+exact fraction at T*: 0.206253289
+guessing error at T*: 0.007792618
+tabletop hold (years): 977199.02
+minimum dark lifetime for 1% error (years): 48369707
+reference fidelity at projected fraction 0.000000000: 1.000000000
+reference fidelity at projected fraction 0.206253289: 0.896873356
+reference fidelity at projected fraction 1.000000000: 0.500000000
+All bright-loss detector checks passed.
