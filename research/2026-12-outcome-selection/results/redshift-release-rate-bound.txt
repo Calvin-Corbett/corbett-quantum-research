@@ -1,0 +1,10 @@
+perfect-label windows: a=0.134489229480, b=3.078054394300, A=2.434541011273
+perfect-label optimum: 0.833391737406
+earlier equal-envelope construction: 0.774600326439
+ordinary window-conditioned Bell fidelity: 0.999055056343
+first-emission projection Bell ceiling: 0.583304131297
+independent 680-bin feasible lower bound: 0.830858937465
+inconclusive-permitted windows: a=0.151766809729, b=2.938418363346
+total emission with inconclusive photons: 0.911057430130
+exact-label optimum with inconclusive photons: 0.861144203118
+All redshift release-rate checks passed.
