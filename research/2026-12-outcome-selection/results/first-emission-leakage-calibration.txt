@@ -1,0 +1,9 @@
+unequal-rate source and reference fidelity: 0.767484411
+Hidden tag reproduces the projected instrument for all accessible blocks.
+eta+=0.95, eta-=0.95, visibility=0.96: sharp overlap lower bound=0.880806102
+eta+=0.82, eta-=0.9, visibility=0.7: sharp overlap lower bound=0.584584834
+eta+=0.3, eta-=0.5, visibility=1: sharp overlap lower bound=0.000000000
+eta+=1, eta-=1, visibility=0.8: sharp overlap lower bound=0.894427191
+all-trial fidelity lower bound from ordinary loss: 0.968076342
+all-trial fidelity ceiling if every emission projects: 0.732170362
+All first-emission leakage calibration checks passed.
