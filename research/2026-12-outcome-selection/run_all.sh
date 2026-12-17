@@ -17,3 +17,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" warm_meter_double_echo_check.py
 "${PYTHON:-python3}" warm_meter_field_eraser_check.py
 "${PYTHON:-python3}" gaussian_field_recovery_limit_check.py
+"${PYTHON:-python3}" non_gaussian_field_echo_control_check.py

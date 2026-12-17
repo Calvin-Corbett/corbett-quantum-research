@@ -1,0 +1,11 @@
+collection=0.00: one-quantum optimum=0.500000000, thermal optimum=0.611565080
+collection=0.01: one-quantum optimum=0.560651547, thermal optimum=0.616597257
+collection=0.60: one-quantum optimum=0.927311573, thermal optimum=0.880650193
+one-quantum homodyne return at 60% collection: 0.902059123
+collection=1.00: one-quantum optimum=1.000000000, thermal optimum=1.000000000
+Variance lower bound checked on finite phase distributions and the saturating pair.
+warm example calibrated residual phase variance: 0.069883341
+warm example variance-only fidelity lower bound: 0.931729460
+warm example Gaussian optimum: 0.934780548
+warm example projection-at-mark fidelity ceiling: 0.504335965
+All non-Gaussian field echo checks passed.
