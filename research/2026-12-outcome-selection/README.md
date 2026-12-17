@@ -632,6 +632,8 @@
 
 [Can gravitational time dilation choose a path by changing a decay clock?](gravity-decay-clock-selector.md) derives the maximum information in a redshifted decay timestamp, corrects the unequal-rate Born-weight race, and checks exact recovery with a filter.
 
+[How much timing blur can imitate a path choice at emission?](finite-clock-reversal-bound.md) derives the optimal reversal fidelity at fixed success with finite timing bins, and tests the difference from a real projection at release.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.

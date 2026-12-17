@@ -1,0 +1,6 @@
+bins=15, click overlap=0.973534267: ordinary fidelity=0.987225241, projected fidelity=0.531116918
+bins=30, click overlap=0.993333438: ordinary fidelity=0.996780948, projected fidelity=0.531116918
+bins= 6, click overlap=0.843177502: ordinary fidelity=0.924515911, projected fidelity=0.531116918
+bins= 1, click overlap=0.242162052: ordinary fidelity=0.643265064, projected fidelity=0.531116918
+perfect-fidelity all-trial ceiling for either model: 0.027323722
+All finite-clock reversal checks passed.

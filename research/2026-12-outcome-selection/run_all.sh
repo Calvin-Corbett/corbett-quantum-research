@@ -9,3 +9,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" redshift_release_rate_bound_check.py
 "${PYTHON:-python3}" feng_ion_emission_selection_check.py
 "${PYTHON:-python3}" gravity_decay_clock_selector_check.py
+"${PYTHON:-python3}" finite_clock_reversal_bound_check.py
