@@ -1,0 +1,12 @@
+clock-only guessing: 0.574074074
+ordinary Bell fidelity: 0.990400900
+projected Bell fidelity: 0.524893534
+ordinary exact return: 0.851851852
+projected exact return ceiling: 0.027323722
+fast label among completed decays: 0.500000000
+fast label in finite emission window: 0.516842623
+fast label in the fixed-weight race: 0.600000000
+direct proper-time fractional difference: 1.67088606e-29
+direct clock-only advantage over a guess: 3.07342315e-30
+necessary number of complete decays for 95% guessing: 2.37939019e+58
+All gravity decay-clock selector checks passed.
