@@ -608,6 +608,8 @@
 
 [Can a mechanical vibration count turn a weak gravity force into a definite path?](fock-force-path-selector.md) derives exact force marks in an ideal number-state probe and bounds their gravity and loss limits.
 
+[Can monitoring probe loss restore an exact path choice?](monitored-loss-force-selector.md) derives a vacuum-heralded exact force record and tests whether the bath count itself chooses a path.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
