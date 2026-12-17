@@ -1,0 +1,9 @@
+Two-photon Fock transformation measures exchange parity, including orthogonal modes.
+two-photon all-trial acceptance: 0.884437076
+squared optical waveform overlap: 0.597563226
+order overlap=1, source projection=0: bunching=0.798781613, Bell fidelity=1.000000000
+order overlap=0, source projection=0: bunching=0.500000000, Bell fidelity=0.500000000
+order overlap=1, source projection=1: bunching=0.798781613, Bell fidelity=0.500000000
+order overlap=0.8, source projection=0: bunching=0.739025290, Bell fidelity=0.900000000
+order overlap=0.8, source projection=0.3: bunching=0.739025290, Bell fidelity=0.780000000
+All swapped-photon emission checks passed.
