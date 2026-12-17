@@ -7,3 +7,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" first_emission_leakage_calibration_check.py
 "${PYTHON:-python3}" redshift_emission_time_choice_check.py
 "${PYTHON:-python3}" redshift_release_rate_bound_check.py
+"${PYTHON:-python3}" feng_ion_emission_selection_check.py

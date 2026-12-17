@@ -1,0 +1,15 @@
+publisher workbook SHA-256: ba0721afc3d2c6020d2e59e2366bf86b3b41fdfc8a5ff3c98f795d5afd3fe3eb
+Fig. 2 Z joint counts: [650, 24, 55, 655] (total 1384)
+Fig. 2 X joint counts: [532, 23, 46, 462] (total 1063)
+Fig. 2 scan covers 19 phases and 19598 shots; 2b is the 0.2-rad row.
+Fig. 4b listed totals differ: four classes=1806, total cell=1803.
+Fig. 4c listed totals differ: four classes=1767, total cell=1804.
+Fidelity lower estimate: 0.880297604
+general separable ceiling (point): 0.239404793
+general separable ceiling (one-sided 95%): 0.322878411
+H/V selection ceiling (point): 0.129821261
+H/V selection ceiling (one-sided 95%): 0.177622680
+H/V ceiling with 1% illustrative polarization leakage: 0.221750465
+H/V ceiling allowing unknown relative port weights (95%): 0.270181388
+Injected phase model matches explicit states with resolved ion leakage.
+All Feng ion-photon emission checks passed.

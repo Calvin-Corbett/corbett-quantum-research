@@ -628,6 +628,8 @@
 
 [How fast can a gravity-shifted photon carry an exact path label?](redshift-release-rate-bound.md) proves a finite-rate yield bound, identifies optimal two-window schedules for the benchmark, and checks their predictions for a first-release event.
 
+[Did a real ion emission already choose its decay branch?](feng-ion-emission-selection.md) reconstructs the published ion-photon counts after timestamp feed-forward, bounds a definite first decay branch, and derives a controlled timing comparison.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
