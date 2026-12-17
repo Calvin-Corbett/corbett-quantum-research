@@ -1,0 +1,5 @@
+tilted squeezed example optimal quadrature: (-0.208493213, 0.848349309)
+tilted squeezed example optimal Bell fidelity: 0.820683152
+tilted squeezed example unrotated Bell fidelity: 0.806501190
+warm double loop at 60% collection, optimal fidelity: 0.934780548
+All Gaussian field recovery limit checks passed.
