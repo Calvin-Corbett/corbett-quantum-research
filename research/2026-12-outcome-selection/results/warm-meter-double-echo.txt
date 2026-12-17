@@ -1,0 +1,6 @@
+first loop sign=-1: initial-mode displacement=0.000000000, ordinary Bell fidelity=0.892197098
+first loop sign=+1: initial-mode displacement=0.172335601, ordinary Bell fidelity=0.536444836
+same integrated meter occupation: 1.214217917 s
+same exact report probability at the second loop: 0.991328070
+projection-at-mark Bell ceiling: 0.504335965
+All warm-meter double-echo checks passed.

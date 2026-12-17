@@ -642,6 +642,8 @@
 
 [Can a warm gravity meter give an exact label if both noise records are available?](thermal-bath-reference-routing.md) constructs the loss-tolerant combination of two thermal references and checks the exact-mark, misrouting and reversal predictions.
 
+[Can a closed detector trajectory still lose coherence from initial heat?](warm-meter-double-echo.md) derives the missing thermal term in a closed meter echo and checks a matched sign reversal that separates it from an actual mark.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
