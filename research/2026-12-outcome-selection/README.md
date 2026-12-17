@@ -644,6 +644,8 @@
 
 [Can a closed detector trajectory still lose coherence from initial heat?](warm-meter-double-echo.md) derives the missing thermal term in a closed meter echo and checks a matched sign reversal that separates it from an actual mark.
 
+[Can one field measurement erase the warm detector's apparent path choice?](warm-meter-field-eraser.md) derives the thermal output quadrature filter, the loss-limited recovery, and a fixed-mark projection test.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.

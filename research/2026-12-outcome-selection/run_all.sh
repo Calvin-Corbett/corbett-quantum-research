@@ -15,3 +15,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" static_force_optimal_eraser_check.py
 "${PYTHON:-python3}" thermal_bath_reference_routing_check.py
 "${PYTHON:-python3}" warm_meter_double_echo_check.py
+"${PYTHON:-python3}" warm_meter_field_eraser_check.py

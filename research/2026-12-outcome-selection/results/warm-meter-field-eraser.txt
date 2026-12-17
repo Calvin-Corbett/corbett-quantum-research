@@ -1,0 +1,11 @@
+first loop sign=+1, efficiency=0.0: ordinary fidelity=0.536444836, vacuum-filter fidelity=0.536444836
+first loop sign=+1, efficiency=0.3: ordinary fidelity=0.833565939, vacuum-filter fidelity=0.813803689
+first loop sign=+1, efficiency=0.6: ordinary fidelity=0.934780548, vacuum-filter fidelity=0.929292338
+first loop sign=+1, efficiency=1.0: ordinary fidelity=1.000000000, vacuum-filter fidelity=1.000000000
+first loop sign=-1, efficiency=0.0: ordinary fidelity=0.892197098, vacuum-filter fidelity=0.892197098
+first loop sign=-1, efficiency=0.3: ordinary fidelity=0.921836412, vacuum-filter fidelity=0.921836412
+first loop sign=-1, efficiency=0.6: ordinary fidelity=0.953715643, vacuum-filter fidelity=0.953715643
+first loop sign=-1, efficiency=1.0: ordinary fidelity=1.000000000, vacuum-filter fidelity=1.000000000
+projection-at-mark ceiling at every efficiency: 0.504335965
+Full quadrature access reverses the phase on an arbitrary tested mixed state.
+All warm-meter field-eraser checks passed.
