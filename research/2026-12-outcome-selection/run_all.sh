@@ -5,3 +5,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" tidal_bright_loss_code_check.py
 "${PYTHON:-python3}" tidal_emission_symmetry_echo_check.py
 "${PYTHON:-python3}" first_emission_leakage_calibration_check.py
+"${PYTHON:-python3}" redshift_emission_time_choice_check.py

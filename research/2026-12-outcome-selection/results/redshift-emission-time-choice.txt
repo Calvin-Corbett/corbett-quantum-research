@@ -1,0 +1,10 @@
+two-window all-trial emission probability: 0.774600326439
+coherent exact-report probability: 0.774600326439
+exact-report probability with window copied: 0.001918637183
+exact-report probability after finer time reads: 0.000014003314
+ordinary time-conditioned Bell fidelity: 0.999040681409
+first-emission selection Bell fidelity: 0.612699836780
+direct redshift splitting (radians per second): 5.24924337e-14
+direct redshift half-turn (years): 1896484.06
+direct unshaped exact-report probability: 1.3777278e-39
+All redshift emission-time checks passed.
