@@ -13,3 +13,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" swapped_photon_emission_echo_check.py
 "${PYTHON:-python3}" mirror_graviton_first_event_check.py
 "${PYTHON:-python3}" static_force_optimal_eraser_check.py
+"${PYTHON:-python3}" thermal_bath_reference_routing_check.py

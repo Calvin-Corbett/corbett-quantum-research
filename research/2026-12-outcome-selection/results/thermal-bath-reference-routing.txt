@@ -1,0 +1,6 @@
+loss-tolerant reference vector: (0.840168050, 0.542326145)
+exact-report probability from decoded vacuum mode: 0.198210433
+false-click probability at 0.05-rad misrouting: 0.007016064
+projection-at-mark Bell fidelity ceiling: 0.900894783
+ordinary Bell recovery after explicit force inverse: 1.000000000
+All thermal bath reference routing checks passed.
