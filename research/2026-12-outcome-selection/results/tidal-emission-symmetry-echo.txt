@@ -1,0 +1,12 @@
+Coherent bath symmetry and equal one-bath export states verified.
+cycles= 1, J=+1, dark=0: count fraction=0.535659276, ordinary fidelity=1.000000000
+  first-emission projection fidelity=0.732170362
+cycles= 1, J=+1, dark=0.02: count fraction=0.542346366, ordinary fidelity=0.992720237
+cycles= 4, J=+1, dark=0: count fraction=0.720201062, ordinary fidelity=1.000000000
+  first-emission projection fidelity=0.639899469
+cycles= 4, J=+1, dark=0.02: count fraction=0.723192146, ordinary fidelity=0.992222796
+cycles=16, J=+1, dark=0: count fraction=0.775499028, ordinary fidelity=1.000000000
+  first-emission projection fidelity=0.612250486
+cycles=16, J=+1, dark=0.02: count fraction=0.777425922, ordinary fidelity=0.992207668
+cycles= 4, J=-1, dark=1: count fraction=0.917265398, ordinary fidelity=0.728472364
+All finite-cadence emission tests passed.
