@@ -1,0 +1,12 @@
+optimal write time: 1.025865888 s
+optimal erase time: 0.975803283 s
+minimum integrated detector occupation: 0.667668456 s
+ordinary Bell fidelity: 0.937498994
+exact-label probability: 0.864664717
+actualizing-mark Bell ceiling: 0.567667642
+independent sampled occupation integral: 0.668201969 s
+Newtonian acceleration difference: 4.54292125e-20 m/s^2
+optimistic resonant rate: 6.23967831e-11 s^-1
+lossless time to displacement one: 507.848101 years
+exact-label ceiling at illustrative damping: 3.11468679e-08
+All static-force eraser checks passed.
