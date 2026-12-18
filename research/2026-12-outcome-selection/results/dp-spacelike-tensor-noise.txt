@@ -1,0 +1,8 @@
+Independent boost-invariant real forms=2, PSD invariant forms lie on the trace ray.
+Opposite contractions on trace-free stresses: energy flux=-1, shear=+1.
+Density-calibrated exchange-as-noise: flux exponent=-0.200, reference eigenvalue=-0.110701379.
+Conserved source near the cone: s=1e-01, trace=1.0, static-matched variance density=9.048374180e+00.
+Conserved source near the cone: s=1e-03, trace=1.0, static-matched variance density=9.990004998e+02.
+Conserved source near the cone: s=1e-05, trace=1.0, static-matched variance density=9.999900000e+04.
+Conserved source near the cone: s=1e-07, trace=1.0, static-matched variance density=9.999999000e+06.
+All conserved stress, invariant covariance and near-cone checks passed.
