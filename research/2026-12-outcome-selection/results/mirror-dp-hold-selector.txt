@@ -1,0 +1,9 @@
+m=1e-14 kg, M=1e-12 kg, x=1e-6 m, Gaussian coordinate width sigma
+b=50 um, DeltaC3=-1.499800020e-28 kg m^3
+  sigma=1 um: Gamma=1.499510959e+01 1/s, H_half=0.0462248826 s, pair/Fourier=1.000000000001, cross/leading=1.000826385
+  sigma=1 mm: Gamma=2.984691609e-14 1/s, H_half=2.32234104e+13 s, full/leading=0.998866372
+b=100 um, DeltaC3=-5.999800020e-28 kg m^3
+  sigma=1 um: Gamma=1.499167301e+01 1/s, H_half=0.0462354789 s, pair/Fourier=1.000000000003, cross/leading=1.000206574
+  sigma=1 mm: Gamma=4.760246116e-13 1/s, H_half=1.45611627e+12 s, full/leading=0.995475315
+Doubling b: Gamma_narrow ratio=0.999770820, Gamma_wide ratio=15.948870902, exterior octupole ratio=4.000400013
+Half-visibility hold: F_unread=0.750000, F_with_phase_tag=1.000000, F_sharp_upper=0.750000
