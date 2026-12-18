@@ -1,0 +1,7 @@
+DP rate weights: low=0.081628167, high=0.059920625, ratio=0.734068003
+1 incident speed component(s): high/low raw=0.050586031, DP-normalized high/low=0.068911913
+3 incident speed component(s): high/low raw=0.014115423, DP-normalized high/low=0.019229040
+Illustrative 87 u gas: max transfer k*sigma=2.739821e+05, Sommerfeld parameter=9.143194e-18
+Low band counts per second: Newtonian=1.939046964e-31, DP=3.288892880e+00
+Mirror first counts: raw reference fidelity in sampled channel [0.729483780, 0.999999999], corrected=1.000000000, sharp-first-count ceiling=0.500000000
+All recoil spectrum and first-count reference checks passed.

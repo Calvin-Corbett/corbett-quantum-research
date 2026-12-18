@@ -24,3 +24,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" dp_flash_spectral_limit_check.py
 "${PYTHON:-python3}" dp_flash_rate_precision_check.py
 "${PYTHON:-python3}" dp_flash_delayed_eraser_check.py
+"${PYTHON:-python3}" dp_newtonian_scattering_check.py
