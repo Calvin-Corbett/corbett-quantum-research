@@ -29,3 +29,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" dp_lorentz_noise_check.py
 "${PYTHON:-python3}" dp_spacelike_tensor_check.py
 "${PYTHON:-python3}" dp_spacelike_pair_budget_check.py
+"${PYTHON:-python3}" dp_finite_band_event_check.py

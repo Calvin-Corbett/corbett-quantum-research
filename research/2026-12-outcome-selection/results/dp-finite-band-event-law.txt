@@ -1,0 +1,12 @@
+Omega*H=0.05, Gamma_DP*H=1: D_hold=0.015914389, F_colored_echo=0.999999586, F_sharp_clock=0.992105788
+Omega*H=0.40, Gamma_DP*H=1: D_hold=0.126759877, F_colored_echo=0.999788685, F_sharp_clock=0.940472591
+Omega*H=1.00, Gamma_DP*H=1: D_hold=0.309642548, F_colored_echo=0.996776501, F_sharp_clock=0.866854588
+Omega*H=2.00, Gamma_DP*H=1: D_hold=0.571264105, F_colored_echo=0.976556891, F_sharp_clock=0.782405503
+Omega*H=8.00, Gamma_DP*H=1: D_hold=0.911002460, F_colored_echo=0.724386028, F_sharp_clock=0.701060456
+Minimum Omega*H for 90% of white exponent=5.331476636
+Minimum Omega*H for 99% of white exponent=64.627620699
+Omega/m=1.30: first pair probability order g^4, stripped mean amplitude=-0.360802425
+Omega/m=0.80: first pair probability order g^6, stripped mean amplitude=0.340974525
+Omega/m=0.51: first pair probability order g^8, stripped mean amplitude=-0.512360033
+Omega/m=0.20: first pair probability order g^22, partial-energy sign bound verified
+All finite-band, selection-clock and perturbative-order checks passed.

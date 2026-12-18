@@ -672,6 +672,8 @@
 
 [Does a gravity-noise band that fits static holds keep the vacuum quiet?](dp-spacelike-pair-budget.md) bounds second-order vacuum pair production using only one measured spacelike noise band in an ordinary time-ordered scalar model.
 
+[Can a finite noise bandwidth protect the vacuum and still choose one path?](dp-finite-band-event-law.md) derives the perturbative vacuum threshold, the short-time exact-event bound and a path-swap test of an age-dependent Born clock.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
