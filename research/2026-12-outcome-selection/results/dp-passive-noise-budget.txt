@@ -1,0 +1,10 @@
+Sharp vacuum hold bound D/(Gamma_DP H)=0.724611354 at omega*H/2=1.165561179
+At Gamma_DP H=1: F_vacuum_floor=0.742256418, F_white_DP=0.683939721
+Vacuum DP-level bandwidth ratio <= 4.810477381. Thermal DP-level band from zero has Omega*tau <= 2.109082163.
+At 1 mK: matching lag tau=3.819116289e-09 s, white-band upper edge=8.789228350e+07 Hz
+Damped mode H/tau=  1: thermal D/(Gamma_DP H)=0.567552645, vacuum=0.330051558
+Damped mode H/tau=  5: thermal D/(Gamma_DP H)=1.086069854, vacuum=0.378954381
+Damped mode H/tau= 20: thermal D/(Gamma_DP H)=1.015873892, vacuum=0.133057211
+Damped mode H/tau=100: thermal D/(Gamma_DP H)=1.003174168, vacuum=0.036841731
+With complete phase access at Gamma_DP H=1: ordinary F=1, sharp-clock upper F=0.683939721
+All passive response, finite-temperature and return checks passed.
