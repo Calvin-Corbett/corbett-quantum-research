@@ -1,0 +1,9 @@
+Recoil-balanced three-body mirror apparatus, b=50 um, sigma=1 um
+d/sigma=0.100, A=4.462138493e-02 1/s, B=1.782185184e-01 1/s, kappa_max/a=1.997706839e-03, H(aH=0.1)=2.244436 s
+  independent sharp event upper probability at aH=0.1: 0.000199751
+aH=0.1: exact center=0.009055917, exact endpoint=0.016990125
+first mark at a*t=0.0: reference F=0.600000000, sharp-first-mark bound=0.333333333
+first mark at a*t=0.1: reference F=0.615506636, sharp-first-mark bound=0.333333333
+d/sigma=0.050, A=1.115952774e-02 1/s, B=4.462138487e-02 1/s, kappa_max/a=4.997930885e-04, H(aH=0.1)=8.964312 s
+d/sigma=0.025, A=2.790143425e-03 1/s, B=1.115952774e-02 1/s, kappa_max/a=1.249711569e-04, H(aH=0.1)=35.843811 s
+All recoil rates, marked trajectories, unread channels and reference checks passed.

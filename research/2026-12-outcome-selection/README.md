@@ -652,6 +652,8 @@
 
 [Can gravity choose a path while the masses sit still?](mirror-dp-hold-selector.md) tests the static Diósi–Penrose rate across two mirror geometries and compares exact jumps, continuous monitoring and reversible phase noise.
 
+[Can one count choose among three gravitational paths?](three-path-gravity-record.md) builds a two-count exact record for three held mirror configurations and predicts a protected-reference test directly after the first count.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
