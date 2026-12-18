@@ -1,0 +1,11 @@
+Both invariant transfers are spacelike, their sum is timelike, and the two internal contributions have the same sign.
+E/m=1.0, static invariant band=[0.01,0.04]: spectral weight=1.356665888, normalized pair integral=0.715033866, guaranteed floor=0.694712882
+E/m=1.0, static invariant band=[0.10,0.40]: spectral weight=1.120543840, normalized pair integral=0.444756063, guaranteed floor=0.342416827
+E/m=1.2, static invariant band=[0.01,0.04]: spectral weight=1.356665888, normalized pair integral=0.443845768, guaranteed floor=0.339078290
+E/m=1.2, static invariant band=[0.10,0.40]: spectral weight=1.120543840, normalized pair integral=0.283484062, guaranteed floor=0.183328462
+E/m=2.0, static invariant band=[0.01,0.04]: spectral weight=1.356665888, normalized pair integral=0.124357252, guaranteed floor=0.044725334
+E/m=2.0, static invariant band=[0.10,0.40]: spectral weight=1.120543840, normalized pair integral=0.082748591, guaranteed floor=0.027952394
+Preferred-frame boost cutoff=10: boost measure/(pi cutoff^2)=0.905457554
+Preferred-frame boost cutoff=100: boost measure/(pi cutoff^2)=0.997740315
+Preferred-frame boost cutoff=1000: boost measure/(pi cutoff^2)=0.999964141
+All double-transfer, calibrated-band and boost-measure checks passed.
