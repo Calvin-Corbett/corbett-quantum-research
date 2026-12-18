@@ -1,0 +1,14 @@
+Position mark normalization=1.000000000000, SD is infinite for the full-rate profile.
+d/sigma=  4: mark wrong-side probability=0.101121338, error/asymptotic=1.126153550
+d/sigma=  8: mark wrong-side probability=0.045934931, error/asymptotic=1.023123046
+d/sigma= 30: mark wrong-side probability=0.011990324, error/asymptotic=1.001490815
+d/sigma=100: mark wrong-side probability=0.003592222, error/asymptotic=1.000133408
+Momentum bin width sigma*Delta_k=1.00: factor=0.669257926
+Momentum bin width sigma*Delta_k=0.50: factor=0.858780128
+Momentum bin width sigma*Delta_k=0.20: factor=0.973693228
+Momentum bin width sigma*Delta_k=0.05: factor=0.998323160
+Prior position marking fraction=0.00, CH=1, capture=0.8, bin width=0.2: all-trial return ceiling=0.937803781
+Prior position marking fraction=0.25, CH=1, capture=0.8, bin width=0.2: all-trial return ceiling=0.893562668
+Prior position marking fraction=1.00, CH=1, capture=0.8, bin width=0.2: all-trial return ceiling=0.785901914
+One-tag position copy return ceiling=0.720520348; one-tag coherent fine-momentum return=1.000000000
+All radial mark, conjugate readout and Poisson return checks passed.
