@@ -1,0 +1,10 @@
+Coherent reference A=1.00, B=0.00: balanced exact report=0.000000000
+Coherent reference A=1.00, B=0.25: balanced exact report=0.393469340
+Coherent reference A=1.00, B=1.00: balanced exact report=0.864664717
+Coherent reference A=1.00, B=3.00: balanced exact report=0.864664717
+Nonclassical reference A=1.00, B=0.25: balanced exact report=0.488331537, number-state reference alone=0
+Poisson(A) reference number law convolved with an extra distribution attains the unlimited-reference result.
+Leaking meter Omega*H=1, B/A=0.25: exact count=0.041152091, erasing spare modes after count=0.979423954
+Leaking meter Omega*H=1, B/A=1.00: exact count=0.154723292, erasing spare modes after count=0.922638354
+With full signal capture, number-parity return=1; a prior exact projection explaining total loss would cap F=0.846100314.
+All number-sector, finite reference and parity-erasure checks passed.
