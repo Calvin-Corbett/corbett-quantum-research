@@ -1,0 +1,13 @@
+Fixed span gHL^2=0.4, N= 3: eta=1.236232602e-02, upper=2.000000000e-02, exact/leading=0.92717445
+Fixed span gHL^2=0.4, N= 5: eta=2.076876691e-06, upper=9.375000000e-06, exact/leading=0.96920912
+Fixed span gHL^2=0.4, N= 9: eta=1.840872474e-15, upper=9.387731552e-14, exact/leading=0.98582908
+Fixed span gHL^2=0.4, N=17: eta=2.859724444e-36, upper=2.640827355e-32, exact/leading=0.99320022
+theta=0.3: N=128 eta=0.001748021, many-path limit=0.001734265
+theta=1.0: N=128 eta=0.300801501, many-path limit=0.300625801
+theta=3.0: N=128 eta=0.900467664, many-path limit=0.900438152
+90% limiting theta=2.995607219, illustrative g=4.464363383e+12 1/(m^2 s)
+  spacing=100 nm, affine uniform sufficient H=67.100434 s
+  spacing=10 nm, affine uniform sufficient H=6710.043431 s
+Full recoil model, H=2.239961 s, N=3: eta=1.250024738e-02, reference dark probability=5.702751367e-03
+Full recoil model, H=2.239961 s, N=5: eta=2.255189983e-06, reference dark probability=1.705608148e-06
+All grid refinement, large-grid and protected-reference checks passed.
