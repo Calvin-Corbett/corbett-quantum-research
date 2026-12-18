@@ -1,0 +1,13 @@
+Axial and spherical spectra integrate to the same Gaussian DP displacement law.
+Gaussian mark cutoff s/sigma=0.707106781, zero feasible rate at cutoff.
+s/sigma=0.700000000: axial kappa/C=0.000000000, 3D kappa/C=0.000000000
+s/sigma=0.710000000: axial kappa/C=0.011009625, 3D kappa/C=0.011009264
+s/sigma=0.800000000: axial kappa/C=0.268183521, 3D kappa/C=0.262789230
+s/sigma=1.000000000: axial kappa/C=0.533333379, 3D kappa/C=0.480528879
+s/sigma=1.224744871: axial kappa/C=0.638172458, 3D kappa/C=0.523133582
+s/sigma=1.566688447: axial kappa/C=0.672071246, 3D kappa/C=0.488472434
+s/sigma=2.000000000: axial kappa/C=0.650573347, 3D kappa/C=0.420462769
+s/sigma=4.000000000: axial kappa/C=0.485619258, 3D kappa/C=0.232756176
+3D example: C=35.707103838/s, kappa=18.679585127/s, median first mark=37.107204 ms
+d/sigma=4, single-mark wrong-side rate=0.051235217, H=53.534380 ms, F_unread=0.671764639, F_flash_corrected=0.739416625, F_phase_only_corrected=1.000000000
+All spectral dominance, Gaussian flash and reference return checks passed.
