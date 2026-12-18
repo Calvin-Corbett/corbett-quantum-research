@@ -1,0 +1,12 @@
+Shared prefix Omega*t0=0.2, Gamma_DP*t0=1: exponent=0.063591298, prefix-saturating clock probability=0.061611558
+Level 1, total holds= 2: exponent=8.454383232e-04, upper=8.488263632e-04, reference=0.999577459, early event ceiling=8.450810409e-04
+Level 2, total holds= 4: exponent=8.033133869e-05, upper=8.148733086e-05, reference=0.999959836, early event ceiling=8.032811221e-05
+Level 3, total holds= 8: exponent=3.518224986e-05, upper=3.725135125e-05, reference=0.999982409, early event ceiling=3.518163098e-05
+Level 3 early record: total variation <= 0.008388207, best balanced path guess <= 0.504194104
+Level 4, total holds=16: exponent=5.851965750e-05, upper=7.417157938e-05, reference=0.999970741, early event ceiling=5.851794525e-05
+Level 5, total holds=32: exponent=2.250626920e-04, upper=6.214229778e-04, reference=0.999887481, early event ceiling=2.250373673e-04
+Scaled continuation: order=2, peak amplitude=2, exponent=6.335408373e-04
+Scaled continuation: order=4, peak amplitude=6, exponent=8.779185452e-06
+Scaled continuation: order=8, peak amplitude=70, exponent=2.889106099e-09
+One late cell error 0.01: simulated exponent=3.384625708e-05, triangle bound=7.148018051e-05
+All shared-prefix, finite reversal and calibration checks passed.
