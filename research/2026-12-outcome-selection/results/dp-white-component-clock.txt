@@ -1,0 +1,10 @@
+OU with white floor 0.01, Gamma_color=Omega=1, Omega*t0=0.1:
+  optimal late amplitude=0.861209531, decay/Omega=10.049875621
+  prefix exponent=5.837418036e-03, optimal exponent=2.129008758e-03, truncated exponent=2.129009176e-03
+  early event ceiling falls from 5.820413415e-03 to 2.126744027e-03, white clock probability=9.995001666e-04
+  OU conditional exponent with zero white floor=3.094595329e-04
+Carrier/Omega= 0: measured exponent per squared coupling=1.002363819
+Carrier/Omega= 1: measured exponent per squared coupling=0.511929802
+Carrier/Omega= 8: measured exponent per squared coupling=0.025390052
+Carrier/Omega=40: measured exponent per squared coupling=0.010624619
+All white clock, finite continuation and zero-white limit checks passed.
