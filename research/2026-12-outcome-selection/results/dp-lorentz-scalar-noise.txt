@@ -1,0 +1,14 @@
+mu*sigma=1e-01: static/DP=0.990099010, finite pulse/white=3.366342473, notched pulse/white=1.250314844
+mu*sigma=1e-02: static/DP=0.999900010, finite pulse/white=5.978240241, notched pulse/white=1.267605076
+mu*sigma=1e-03: static/DP=0.999999000, finite pulse/white=8.576695980, notched pulse/white=1.267782452
+mu*sigma=1e-05: static/DP=1.000000000, finite pulse/white=13.773078085, notched pulse/white=1.267784245
+Coefficient of log(1/mu^2): measured=0.207553909, exact=0.207553749
+At mu*sigma=1e-3 and white exponent 0.1: F_white=0.952418709, F_invariant=0.712074685, F_notched=0.940464501
+Band half-width=0.100: notched/ordinary log coefficient=0.015248096
+Band half-width=0.050: notched/ordinary log coefficient=0.003796249
+Band half-width=0.025: notched/ordinary log coefficient=0.000948052
+Fixed regulator, Gaussian duration=  3: finite pulse/static=1.153497388
+Fixed regulator, Gaussian duration= 10: finite pulse/static=1.010192681
+Fixed regulator, Gaussian duration= 30: finite pulse/static=1.001113432
+Fixed regulator, Gaussian duration=100: finite pulse/static=1.000100019
+All cone singularity, notch and static-limit checks passed.
