@@ -1,0 +1,8 @@
+kappa/C=0.523133582, core=0.883678638, optimal coordinate SD/sigma=0.943663260, scaled total variance=1.273949136
+kappa/C=0.750000000, core=0.449151830, optimal coordinate SD/sigma=1.199136836, scaled total variance=1.078446864
+kappa/C=0.900000000, core=0.177643760, optimal coordinate SD/sigma=1.741626071, scaled total variance=0.909978411
+Echo at kappa/C=0.90, CH=1.0, d/sigma=4.0: unread=0.785901914, flash_residual_only_corrected=0.786213034, phase_only_corrected=1.000000000
+kappa/C=0.990000000, core=0.017724939, optimal coordinate SD/sigma=5.158216202, scaled total variance=0.798215831
+kappa/C=0.999000000, core=0.001772454, optimal coordinate SD/sigma=16.193447252, scaled total variance=0.786683202
+Near-full-rate limit: scaled variance=0.785405415, pi/4=0.785398163
+All variance, optimality certificate and reference return checks passed.

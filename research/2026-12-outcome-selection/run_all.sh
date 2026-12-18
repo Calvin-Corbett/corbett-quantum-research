@@ -22,3 +22,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" three_path_gravity_record_check.py
 "${PYTHON:-python3}" gravity_pointer_refinement_check.py
 "${PYTHON:-python3}" dp_flash_spectral_limit_check.py
+"${PYTHON:-python3}" dp_flash_rate_precision_check.py

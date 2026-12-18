@@ -658,6 +658,8 @@
 
 [How sharp can a position flash be without changing the gravity noise?](dp-flash-spectral-limit.md) excludes bounded flashes for the Gaussian DP spectrum, computes compatible rates for fuzzy marks and predicts a different protected-reference return from reversible phase noise.
 
+[How precisely can a fast gravity flash locate a mass?](dp-flash-rate-precision.md) obtains the minimum position variance over all admissible flash shapes at each rate and computes a marked-versus-phase reversal test.
+
 [Can gravity reveal the real configuration that makes a detector click?](configuration-force-history.md) tests a passive force from actual mass motion in a finite Bell jump model and a continuous double well. The force would reveal a distant setting through same-trial correlations. The local quantum meter and force echo give separate, calculable predictions.
 
 [How often could a classical force have already selected the mass path?](finite-force-selection.md) gives a finite-time separability boundary and a constructive local classical protocol at a controlled phase. The maximum fraction of early sharp source records drops when the probe response is calibrated on the marked trials.
