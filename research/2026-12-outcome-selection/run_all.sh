@@ -32,3 +32,4 @@ cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 "${PYTHON:-python3}" dp_finite_band_event_check.py
 "${PYTHON:-python3}" dp_late_control_record_check.py
 "${PYTHON:-python3}" dp_white_component_clock_check.py
+"${PYTHON:-python3}" dp_damped_meter_record_check.py

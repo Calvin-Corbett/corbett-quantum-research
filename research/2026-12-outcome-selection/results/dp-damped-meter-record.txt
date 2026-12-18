@@ -1,0 +1,9 @@
+Meter plus escaping coherent field equal the Lorentzian Gaussian covariance for a hold, an echo and a shaped drive.
+Omega*H=0.1: stored=0.004527959, emitted=0.000309460, full exact count probability=0.000309412, 80% count=0.000247537
+Omega*H=0.5: stored=0.077409061, emitted=0.029121599, full exact count probability=0.028701651, 80% count=0.023027993
+Omega*H=1.0: stored=0.199788200, emitted=0.168091241, full exact count probability=0.154723292, 80% count=0.125823512
+  reference: count arm=0.922638354, phase arm at 80%=0.983470283, phase arm at 100%=1, early-all-loss clock ceiling=0.846100314
+Omega*H=2.0: stored=0.373822536, emitted=0.761512747, full exact count probability=0.533040499, 80% count=0.456219822
+Early exact-count probability is cubic in hold duration.
+White plus damped output at Omega*H=0.1: write exponent=1.309459533e-03, late-control bound exponent=2.129008758e-03
+All damped-meter, Born-label and protected-reference checks passed.
